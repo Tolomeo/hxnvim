@@ -1,17 +1,31 @@
 {
-    "name": "vim.lpeg.Capture",
-    "documentation": [
-        "```lua",
-        "(alias) vim.lpeg.Capture Expand to vim.lpeg.Pattern",
-        "```",
-        "",
-        "---",
-        "",
-        " @nodoc"
+    "documentation": " @nodoc",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "typereference",
+            "value": "vim.lpeg.Pattern"
+        },
+        "view": "vim.lpeg.Pattern"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "typereference",
-        "value": "vim.lpeg.Pattern"
+    "name": "vim.lpeg.Capture",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/lpeg.lua",
+            "finish": [
+                39,
+                44
+            ],
+            "start": [
+                39,
+                11
+            ]
+        },
+        "type": "doc.alias"
     }
 }

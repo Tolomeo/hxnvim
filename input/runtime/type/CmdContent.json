@@ -1,0 +1,34 @@
+{
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "items": {
+                "kind": "typereference",
+                "value": "CmdChunk"
+            },
+            "kind": "array"
+        },
+        "view": "CmdChunk[]"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "CmdContent",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_core/ui2/cmdline.lua",
+            "finish": [
+                44,
+                31
+            ],
+            "start": [
+                44,
+                10
+            ]
+        },
+        "type": "doc.alias"
+    }
+}

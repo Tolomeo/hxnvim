@@ -1,88 +1,120 @@
 {
-    "name": "lsp.SignatureHelpOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.SignatureHelpOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Server Capabilities for a {@link SignatureHelpRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "retriggerCharacters",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SignatureHelpOptions.retriggerCharacters: string[]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "List of characters that re-trigger signature help.",
-                    "",
-                    "These trigger characters are only active when signature help is already showing. All trigger characters",
-                    "are also counted as re-trigger characters.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "Server Capabilities for a {@link SignatureHelpRequest}.",
+    "fields": [
+        {
+            "documentation": "\nList of characters that re-trigger signature help.\n\nThese trigger characters are only active when signature help is already showing. All trigger characters\nare also counted as re-trigger characters.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
-                            "kind": "builtin",
-                            "value": "string"
-                        }
-                    }
-                }
-            },
-            {
-                "name": "triggerCharacters",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SignatureHelpOptions.triggerCharacters: string[]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "List of characters that trigger signature help automatically."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
-                            "kind": "builtin",
-                            "value": "string"
-                        }
-                    }
-                }
-            },
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SignatureHelpOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
+                    "items": {
                         "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                        "value": "string"
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "retriggerCharacters",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2979,
+                        39
+                    ],
+                    "start": [
+                        2979,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.SignatureHelpOptions"
+        },
+        {
+            "documentation": "\nList of characters that trigger signature help automatically.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "builtin",
+                        "value": "string"
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "triggerCharacters",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2971,
+                        37
+                    ],
+                    "start": [
+                        2971,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.SignatureHelpOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2968,
+                63
+            ],
+            "start": [
+                2968,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

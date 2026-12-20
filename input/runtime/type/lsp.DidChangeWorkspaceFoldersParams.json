@@ -1,0 +1,54 @@
+{
+    "documentation": "The parameters of a `workspace/didChangeWorkspaceFolders` notification.",
+    "fields": [
+        {
+            "documentation": "\nThe actual workspace folder change event.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.WorkspaceFoldersChangeEvent"
+                },
+                "view": "lsp.WorkspaceFoldersChangeEvent"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "event",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        49,
+                        47
+                    ],
+                    "start": [
+                        49,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DidChangeWorkspaceFoldersParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                46,
+                45
+            ],
+            "start": [
+                46,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

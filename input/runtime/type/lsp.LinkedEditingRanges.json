@@ -1,0 +1,87 @@
+{
+    "documentation": "The result of a linked editing range request.\n",
+    "fields": [
+        {
+            "documentation": "\nA list of ranges that can be edited together. The ranges must have\nidentical length and contain identical text content. The ranges cannot overlap.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.Range"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.Range[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ranges",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        366,
+                        28
+                    ],
+                    "start": [
+                        366,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nAn optional word pattern (regular expression) that describes valid contents for\nthe given ranges. If no pattern is provided, the client configuration's word\npattern will be used.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "wordPattern",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        371,
+                        29
+                    ],
+                    "start": [
+                        371,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.LinkedEditingRanges",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                362,
+                33
+            ],
+            "start": [
+                362,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

@@ -1,29 +1,10 @@
 {
-    "name": "vim.trust.opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.trust.opts",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "action",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.trust.opts.action: 'allow'|'deny'|'remove'",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " - `'allow'` to add a file to the trust database and trust it,",
-                    " - `'deny'` to add a file to the trust database and deny it,",
-                    " - `'remove'` to remove file from the trust database"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": " @inlinedoc\n\n One of:\n   - `'allow'` to add a file to the trust database and trust it,\n   - `'deny'` to add a file to the trust database and deny it,\n   - `'remove'` to remove file from the trust database",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -40,53 +21,107 @@
                             "value": "'remove'"
                         }
                     ]
-                }
+                },
+                "view": "'allow'|'deny'|'remove'"
             },
-            {
-                "name": "bufnr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.trust.opts.bufnr: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " Buffer number to update. Mutually exclusive with {path}."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "path",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.trust.opts.path: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Path to a file to update. Mutually exclusive with {bufnr}.",
-                    " Cannot be used when {action} is \"allow\"."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "action",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/secure.lua",
+                    "finish": [
+                        175,
+                        41
+                    ],
+                    "start": [
+                        175,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.trust.opts"
+        },
+        {
+            "documentation": " Buffer number to update. Mutually exclusive with {path}.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bufnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/secure.lua",
+                    "finish": [
+                        180,
+                        25
+                    ],
+                    "start": [
+                        180,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Path to a file to update. Mutually exclusive with {bufnr}.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "path",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/secure.lua",
+                    "finish": [
+                        178,
+                        23
+                    ],
+                    "start": [
+                        178,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.trust.opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/secure.lua",
+            "finish": [
+                168,
+                25
+            ],
+            "start": [
+                168,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

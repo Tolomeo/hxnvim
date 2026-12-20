@@ -1,182 +1,204 @@
 {
-    "name": "lsp.ClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Defines the capabilities provided by the client."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "experimental",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientCapabilities.experimental: (boolean|string|number|boolean|string|number|table\u003cstring, lsp.LSPAny\u003e|table\u003cstring, lsp.LSPAny\u003e[]|nil[]|table\u003cstring, lsp.LSPAny\u003e|nil)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "The LSP any type.",
-                    "Please note that strictly speaking a property with the value `undefined`",
-                    "can't be converted into JSON preserving the property name. However for",
-                    "convenience it is allowed and assumed that all these properties are",
-                    "optional as well.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Experimental client capabilities.",
-                    "",
-                    "---",
-                    "",
-                    "LSP object definition.",
-                    "",
-                    "---",
-                    "",
-                    "LSP arrays."
-                ],
-                "meta": [],
+    "documentation": "Defines the capabilities provided by the client.",
+    "fields": [
+        {
+            "documentation": "\nExperimental client capabilities.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.LSPAny"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.LSPAny"
+                },
+                "view": "(lsp.LSPAny)?"
             },
-            {
-                "name": "general",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientCapabilities.general: (lsp.GeneralClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "General client capabilities.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "General client capabilities.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.GeneralClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "notebookDocument",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientCapabilities.notebookDocument: (lsp.NotebookDocumentClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Capabilities specific to the notebook document support.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the notebook document support.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.NotebookDocumentClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "textDocument",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientCapabilities.textDocument: (lsp.TextDocumentClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Text document specific client capabilities.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Text document specific client capabilities."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.TextDocumentClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "window",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientCapabilities.window: (lsp.WindowClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Window specific client capabilities."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.WindowClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "workspace",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientCapabilities.workspace: (lsp.WorkspaceClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Workspace specific client capabilities.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Workspace specific client capabilities."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.WorkspaceClientCapabilities"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "experimental",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3443,
+                        34
+                    ],
+                    "start": [
+                        3443,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientCapabilities"
+        },
+        {
+            "documentation": "\nGeneral client capabilities.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.GeneralClientCapabilities"
+                },
+                "view": "(lsp.GeneralClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "general",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3440,
+                        48
+                    ],
+                    "start": [
+                        3440,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the notebook document support.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.NotebookDocumentClientCapabilities"
+                },
+                "view": "(lsp.NotebookDocumentClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "notebookDocument",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3432,
+                        66
+                    ],
+                    "start": [
+                        3432,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nText document specific client capabilities.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.TextDocumentClientCapabilities"
+                },
+                "view": "(lsp.TextDocumentClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "textDocument",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3427,
+                        58
+                    ],
+                    "start": [
+                        3427,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nWindow specific client capabilities.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.WindowClientCapabilities"
+                },
+                "view": "(lsp.WindowClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "window",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3435,
+                        46
+                    ],
+                    "start": [
+                        3435,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nWorkspace specific client capabilities.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.WorkspaceClientCapabilities"
+                },
+                "view": "(lsp.WorkspaceClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workspace",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3424,
+                        52
+                    ],
+                    "start": [
+                        3424,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3421,
+                32
+            ],
+            "start": [
+                3421,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

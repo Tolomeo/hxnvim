@@ -1,122 +1,234 @@
 {
-    "name": "vim.fn.sign_getdefined.ret.item",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.sign_getdefined.ret.item",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "culhl",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_getdefined.ret.item.culhl: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "icon",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_getdefined.ret.item.icon: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "linehl",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_getdefined.ret.item.linehl: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "name",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_getdefined.ret.item.name: string",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string?"
             },
-            {
-                "name": "numhl",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_getdefined.ret.item.numhl: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "text",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_getdefined.ret.item.text: string",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "string"
-                }
-            },
-            {
-                "name": "texthl",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_getdefined.ret.item.texthl: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "culhl",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        185,
+                        24
+                    ],
+                    "start": [
+                        185,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fn.sign_getdefined.ret.item"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "icon",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        183,
+                        23
+                    ],
+                    "start": [
+                        183,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "linehl",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        187,
+                        25
+                    ],
+                    "start": [
+                        187,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        181,
+                        22
+                    ],
+                    "start": [
+                        181,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "numhl",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        186,
+                        24
+                    ],
+                    "start": [
+                        186,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "text",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        182,
+                        22
+                    ],
+                    "start": [
+                        182,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "texthl",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        184,
+                        25
+                    ],
+                    "start": [
+                        184,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.sign_getdefined.ret.item",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                180,
+                42
+            ],
+            "start": [
+                180,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

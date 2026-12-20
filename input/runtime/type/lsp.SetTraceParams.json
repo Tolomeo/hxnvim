@@ -1,0 +1,54 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.TraceValue"
+                },
+                "view": "lsp.TraceValue"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "value",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1731,
+                        30
+                    ],
+                    "start": [
+                        1731,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.SetTraceParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1729,
+                28
+            ],
+            "start": [
+                1729,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

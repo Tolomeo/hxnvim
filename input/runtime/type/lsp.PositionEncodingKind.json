@@ -1,42 +1,44 @@
 {
-    "name": "lsp.PositionEncodingKind",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.PositionEncodingKind Expand to \"utf-16\"|\"utf-32\"|\"utf-8\"",
-        "```",
-        "",
-        "---",
-        "",
-        "A set of predefined position encoding kinds.",
-        "",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- A set of predefined position encoding kinds.",
-        "-- ",
-        "lsp.PositionEncodingKind:",
-        "    | \"utf-8\" -- UTF8",
-        "    | \"utf-16\" -- UTF16",
-        "    | \"utf-32\" -- UTF32",
-        "```"
+    "documentation": "```lua\n-- A set of predefined position encoding kinds.\n-- \nlsp.PositionEncodingKind:\n    | \"utf-8\" -- UTF8\n    | \"utf-16\" -- UTF16\n    | \"utf-32\" -- UTF32\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "stringliteral",
+                    "value": "\"utf-16\""
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "\"utf-32\""
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "\"utf-8\""
+                }
+            ]
+        },
+        "view": "\"utf-16\"|\"utf-32\"|\"utf-8\""
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "stringliteral",
-                "value": "\"utf-8\""
-            },
-            {
-                "kind": "stringliteral",
-                "value": "\"utf-16\""
-            },
-            {
-                "kind": "stringliteral",
-                "value": "\"utf-32\""
-            }
-        ]
+    "name": "lsp.PositionEncodingKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5494,
+                13
+            ],
+            "start": [
+                5491,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

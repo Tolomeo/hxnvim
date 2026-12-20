@@ -1,0 +1,57 @@
+{
+    "documentation": "The parameters sent in notifications/requests for user-initiated creation of\nfiles.\n",
+    "fields": [
+        {
+            "documentation": "\nAn array of all files/folders created in this operation.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.FileCreate"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.FileCreate[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "files",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        382,
+                        32
+                    ],
+                    "start": [
+                        382,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CreateFilesParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                379,
+                31
+            ],
+            "start": [
+                379,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

@@ -1,52 +1,40 @@
 {
-    "name": "lsp.OptionalVersionedTextDocumentIdentifier",
-    "documentation": [
-        "```lua",
-        "(class) lsp.OptionalVersionedTextDocumentIdentifier",
-        "```",
-        "",
-        "---",
-        "",
-        "A text document identifier to optionally denote a specific version of a text document."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "uri",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.OptionalVersionedTextDocumentIdentifier.uri: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The text document's uri."
-                ],
-                "meta": [],
+    "documentation": "A text document identifier to optionally denote a specific version of a text document.",
+    "fields": [
+        {
+            "documentation": "\nThe text document's uri.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.DocumentUri"
-                }
+                },
+                "view": "lsp.DocumentUri"
             },
-            {
-                "name": "version",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.OptionalVersionedTextDocumentIdentifier.version: integer|nil",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The version number of this document. If a versioned text document identifier",
-                    "is sent from the server to the client and the file is not open in the editor",
-                    "(the server has not received an open notification before) the server can send",
-                    "`null` to indicate that the version is unknown and the content on disk is the",
-                    "truth (as specified with document content ownership)."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "uri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1847,
+                        29
+                    ],
+                    "start": [
+                        1847,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe version number of this document. If a versioned text document identifier\nis sent from the server to the client and the file is not open in the editor\n(the server has not received an open notification before) the server can send\n`null` to indicate that the version is unknown and the content on disk is the\ntruth (as specified with document content ownership).",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -59,11 +47,47 @@
                             "value": "lsp.null"
                         }
                     ]
-                }
+                },
+                "view": "integer|lsp.null"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "version",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3223,
+                        34
+                    ],
+                    "start": [
+                        3223,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.OptionalVersionedTextDocumentIdentifier"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.OptionalVersionedTextDocumentIdentifier",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3216,
+                81
+            ],
+            "start": [
+                3216,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

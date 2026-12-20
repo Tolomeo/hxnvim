@@ -1,484 +1,750 @@
 {
-    "name": "vim.lsp.buf.signature_help.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.lsp.buf.signature_help.Opts",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "_update_win",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts._update_win: integer?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
             },
-            {
-                "name": "anchor_bias",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.anchor_bias: ('above'|'auto'|'below')?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Adjusts placement relative to cursor.",
-                    " - \"auto\": place window based on which side of the cursor has more lines",
-                    " - \"above\": place the window above the cursor unless there are not enough lines",
-                    "   to display the full window height.",
-                    " - \"below\": place the window below the cursor unless there are not enough lines",
-                    "   to display the full window height.",
-                    " (default: `'auto'`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "stringliteral",
-                                "value": "'auto'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'above'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'below'"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "border",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.border: (string|(string|[string, string])[])?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "override `border`"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            },
-                            {
-                                "kind": "array",
-                                "items": {
-                                    "kind": "unknown",
-                                    "documentation": []
-                                }
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "close_events",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.close_events: table?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " List of events that closes the floating window"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "table"
-                    }
-                }
-            },
-            {
-                "name": "focus",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.focus: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " If `true`, and if {focusable} is also `true`, focus an existing floating",
-                    " window with the same {focus_id}",
-                    " (default: `true`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "focus_id",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.focus_id: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " If a popup with this id is opened, then focus it"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "focusable",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.focusable: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Make float focusable.",
-                    " (default: `true`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "height",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.height: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Height of floating window"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "max_height",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.max_height: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Maximal height of floating window"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "max_width",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.max_width: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Maximal width of floating window"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "offset_x",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.offset_x: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " offset to add to `col`"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "offset_y",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.offset_y: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " offset to add to `row`"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "relative",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.relative: ('cursor'|'editor'|'mouse')?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " (default: `'cursor'`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "stringliteral",
-                                "value": "'mouse'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'cursor'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'editor'"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "silent",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.silent: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "title",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.title: (string|[string, string][])?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            },
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "title_pos",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.title_pos: ('center'|'left'|'right')?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "stringliteral",
-                                "value": "'left'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'center'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'right'"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "width",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.width: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Width of floating window"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "wrap",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.wrap: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Wrap long lines",
-                    " (default: `true`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "wrap_at",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.wrap_at: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Character to wrap at for computing height when wrap is enabled"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "zindex",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.buf.signature_help.Opts.zindex: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "override `zindex`, defaults to 50"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "_update_win",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1665,
+                        31
+                    ],
+                    "start": [
+                        1665,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.lsp.buf.signature_help.Opts"
+        },
+        {
+            "documentation": "\n Adjusts placement relative to cursor.\n - \"auto\": place window based on which side of the cursor has more lines\n - \"above\": place the window above the cursor unless there are not enough lines\n   to display the full window height.\n - \"below\": place the window below the cursor unless there are not enough lines\n   to display the full window height.\n (default: `'auto'`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "stringliteral",
+                            "value": "'above'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'auto'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'below'"
+                        }
+                    ]
+                },
+                "view": "('above'|'auto'|'below')?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "anchor_bias",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1663,
+                        46
+                    ],
+                    "start": [
+                        1663,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "override `border`",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "items": {
+                                "kind": "union",
+                                "types": [
+                                    {
+                                        "kind": "builtin",
+                                        "value": "string"
+                                    },
+                                    {
+                                        "fields": [
+                                            {
+                                                "documentation": "",
+                                                "infer": {
+                                                    "optional": false,
+                                                    "type": {
+                                                        "kind": "builtin",
+                                                        "value": "string"
+                                                    },
+                                                    "view": "string"
+                                                },
+                                                "kind": "index",
+                                                "name": "1"
+                                            },
+                                            {
+                                                "documentation": "",
+                                                "infer": {
+                                                    "optional": false,
+                                                    "type": {
+                                                        "kind": "builtin",
+                                                        "value": "string"
+                                                    },
+                                                    "view": "string"
+                                                },
+                                                "kind": "index",
+                                                "name": "2"
+                                            }
+                                        ],
+                                        "kind": "table"
+                                    }
+                                ]
+                            },
+                            "kind": "array"
+                        }
+                    ]
+                },
+                "view": "(string|(string|[string, string])[])?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "border",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1648,
+                        52
+                    ],
+                    "start": [
+                        1648,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n List of events that closes the floating window",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "table"
+                },
+                "view": "table?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "close_events",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1632,
+                        30
+                    ],
+                    "start": [
+                        1632,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n If `true`, and if {focusable} is also `true`, focus an existing floating\n window with the same {focus_id}\n (default: `true`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "focus",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1641,
+                        25
+                    ],
+                    "start": [
+                        1641,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n If a popup with this id is opened, then focus it",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "focus_id",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1629,
+                        27
+                    ],
+                    "start": [
+                        1629,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Make float focusable.\n (default: `true`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "focusable",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1636,
+                        29
+                    ],
+                    "start": [
+                        1636,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Height of floating window",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "height",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1610,
+                        26
+                    ],
+                    "start": [
+                        1610,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Maximal height of floating window",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "max_height",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1626,
+                        30
+                    ],
+                    "start": [
+                        1626,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Maximal width of floating window",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "max_width",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1623,
+                        29
+                    ],
+                    "start": [
+                        1623,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n offset to add to `col`",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "offset_x",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1644,
+                        28
+                    ],
+                    "start": [
+                        1644,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n offset to add to `row`",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "offset_y",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1647,
+                        28
+                    ],
+                    "start": [
+                        1647,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n (default: `'cursor'`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "stringliteral",
+                            "value": "'cursor'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'editor'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'mouse'"
+                        }
+                    ]
+                },
+                "view": "('cursor'|'editor'|'mouse')?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "relative",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1654,
+                        46
+                    ],
+                    "start": [
+                        1654,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "silent",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/buf.lua",
+                    "finish": [
+                        398,
+                        26
+                    ],
+                    "start": [
+                        398,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "items": {
+                                "fields": [
+                                    {
+                                        "documentation": "",
+                                        "infer": {
+                                            "optional": false,
+                                            "type": {
+                                                "kind": "builtin",
+                                                "value": "string"
+                                            },
+                                            "view": "string"
+                                        },
+                                        "kind": "index",
+                                        "name": "1"
+                                    },
+                                    {
+                                        "documentation": "",
+                                        "infer": {
+                                            "optional": false,
+                                            "type": {
+                                                "kind": "builtin",
+                                                "value": "string"
+                                            },
+                                            "view": "string"
+                                        },
+                                        "kind": "index",
+                                        "name": "2"
+                                    }
+                                ],
+                                "kind": "table"
+                            },
+                            "kind": "array"
+                        }
+                    ]
+                },
+                "view": "(string|[string, string][])?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "title",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1650,
+                        42
+                    ],
+                    "start": [
+                        1650,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "stringliteral",
+                            "value": "'center'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'left'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'right'"
+                        }
+                    ]
+                },
+                "view": "('center'|'left'|'right')?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "title_pos",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1651,
+                        45
+                    ],
+                    "start": [
+                        1651,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Width of floating window",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "width",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1613,
+                        25
+                    ],
+                    "start": [
+                        1613,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Wrap long lines\n (default: `true`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "wrap",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1617,
+                        24
+                    ],
+                    "start": [
+                        1617,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Character to wrap at for computing height when wrap is enabled",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "wrap_at",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1620,
+                        27
+                    ],
+                    "start": [
+                        1620,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "override `zindex`, defaults to 50",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "zindex",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1649,
+                        26
+                    ],
+                    "start": [
+                        1649,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.buf.signature_help.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/buf.lua",
+            "finish": [
+                397,
+                84
+            ],
+            "start": [
+                397,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,41 +1,54 @@
 {
-    "name": "lsp.SaveOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.SaveOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Save options."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "includeText",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SaveOptions.includeText: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client is supposed to include the content on save."
-                ],
-                "meta": [],
+    "documentation": "Save options.",
+    "fields": [
+        {
+            "documentation": "\nThe client is supposed to include the content on save.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "includeText",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2671,
+                        30
+                    ],
+                    "start": [
+                        2671,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.SaveOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.SaveOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2668,
+                25
+            ],
+            "start": [
+                2668,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

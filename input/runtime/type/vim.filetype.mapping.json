@@ -1,26 +1,44 @@
 {
-    "name": "vim.filetype.mapping",
-    "documentation": [
-        "```lua",
-        "(alias) vim.filetype.mapping Expand to table\u003cstring, string|[string|fun(path: string, bufnr: integer, ...any):string?, fun(b: integer)?, { priority: number }]|fun(path: string, bufnr: integer, ...any):string?, fun(b: integer)?\u003e",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [],
-        "indexes": [
-            {
-                "key": {
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "arguments": [
+                {
                     "kind": "builtin",
                     "value": "string"
                 },
-                "value": {
+                {
                     "kind": "typereference",
                     "value": "vim.filetype.mapping.value"
                 }
-            }
-        ],
-        "kind": "table",
-        "name": ""
+            ],
+            "base": {
+                "kind": "builtin",
+                "value": "table"
+            },
+            "kind": "typegenericreference"
+        },
+        "view": "table<string, vim.filetype.mapping.value>"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.filetype.mapping",
+    "origin": {
+        "location": {
+            "file": "lua/vim/filetype.lua",
+            "finish": [
+                9,
+                72
+            ],
+            "start": [
+                9,
+                11
+            ]
+        },
+        "type": "doc.alias"
     }
 }

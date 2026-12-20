@@ -1,103 +1,168 @@
 {
-    "name": "TSQueryMatch",
-    "documentation": [
-        "```lua",
-        "(class) TSQueryMatch",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "captures",
-                "documentation": [
-                    "```lua",
-                    "(field) TSQueryMatch.captures: fun(self: TSQueryMatch):table\u003cinteger, TSNode[]\u003e",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (self: TSQueryMatch)",
-                    "  -\u003e table\u003cinteger, TSNode[]\u003e",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "function",
-                    "arguments": [],
+                    "arguments": [
+                        {
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "TSQueryMatch"
+                                },
+                                "view": "TSQueryMatch"
+                            },
+                            "name": "self"
+                        }
+                    ],
                     "generics": [],
-                    "name": "",
-                    "overloads": [],
+                    "kind": "function",
                     "returns": [
                         {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "fields": [],
-                                "indexes": [
-                                    {
-                                        "key": {
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "arguments": [
+                                        {
                                             "kind": "builtin",
                                             "value": "integer"
                                         },
-                                        "value": {
-                                            "kind": "array",
+                                        {
                                             "items": {
                                                 "kind": "typereference",
                                                 "value": "TSNode"
-                                            }
+                                            },
+                                            "kind": "array"
                                         }
-                                    }
-                                ],
-                                "kind": "table",
-                                "name": ""
-                            }
+                                    ],
+                                    "base": {
+                                        "kind": "builtin",
+                                        "value": "table"
+                                    },
+                                    "kind": "typegenericreference"
+                                },
+                                "view": "table<integer, TSNode[]>"
+                            },
+                            "name": ""
                         }
                     ]
-                }
+                },
+                "view": "fun(self: TSQueryMatch):table<integer, TSNode[]>"
             },
-            {
-                "name": "info",
-                "documentation": [
-                    "```lua",
-                    "(method) TSQueryMatch:info()",
-                    "  -\u003e match_id: integer",
-                    "  2. pattern_index: integer",
-                    "```"
-                ],
-                "meta": [
-                    "method"
-                ],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "captures",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/misc.lua",
+                    "finish": [
+                        61,
+                        68
+                    ],
+                    "start": [
+                        61,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "function",
-                    "arguments": [],
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "TSQueryMatch"
+                                },
+                                "view": "TSQueryMatch"
+                            },
+                            "name": "self"
+                        }
+                    ],
                     "generics": [],
-                    "name": "info",
+                    "kind": "function",
                     "overloads": [],
                     "returns": [
                         {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            }
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "match_id"
                         },
                         {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            }
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "pattern_index"
                         }
                     ]
-                }
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "public"
+            ],
+            "name": "info",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/misc.lua",
+                    "finish": [
+                        66,
+                        26
+                    ],
+                    "start": [
+                        66,
+                        9
+                    ]
+                },
+                "type": "setmethod"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "TSQueryMatch"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "TSQueryMatch",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/_meta/misc.lua",
+            "finish": [
+                60,
+                33
+            ],
+            "start": [
+                60,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

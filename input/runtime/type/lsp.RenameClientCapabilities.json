@@ -1,118 +1,144 @@
 {
-    "name": "lsp.RenameClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.RenameClientCapabilities",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.RenameClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether rename supports dynamic registration."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nWhether rename supports dynamic registration.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "honorsChangeAnnotations",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.RenameClientCapabilities.honorsChangeAnnotations: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether the client honors the change annotations in",
-                    "text edits and resource operations returned via the",
-                    "rename request's workspace edit by for example presenting",
-                    "the workspace edit in the user interface and asking",
-                    "for confirmation.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "prepareSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.RenameClientCapabilities.prepareSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Client supports testing for validity of rename operations",
-                    "before execution.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "prepareSupportDefaultBehavior",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.RenameClientCapabilities.prepareSupportDefaultBehavior: 1?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Client supports the default behavior result.",
-                    "",
-                    "The value indicates the default behavior used by the",
-                    "client.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "lsp.PrepareSupportDefaultBehavior:",
-                    "    | 1 -- Identifier",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.PrepareSupportDefaultBehavior"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4602,
+                        38
+                    ],
+                    "start": [
+                        4602,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.RenameClientCapabilities"
+        },
+        {
+            "documentation": "\nWhether the client honors the change annotations in\ntext edits and resource operations returned via the\nrename request's workspace edit by for example presenting\nthe workspace edit in the user interface and asking\nfor confirmation.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "honorsChangeAnnotations",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4625,
+                        42
+                    ],
+                    "start": [
+                        4625,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nClient supports testing for validity of rename operations\nbefore execution.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "prepareSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4608,
+                        33
+                    ],
+                    "start": [
+                        4608,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nClient supports the default behavior result.\n\nThe value indicates the default behavior used by the\nclient.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.PrepareSupportDefaultBehavior"
+                },
+                "view": "(lsp.PrepareSupportDefaultBehavior)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "prepareSupportDefaultBehavior",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4616,
+                        74
+                    ],
+                    "start": [
+                        4616,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.RenameClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4599,
+                38
+            ],
+            "start": [
+                4599,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

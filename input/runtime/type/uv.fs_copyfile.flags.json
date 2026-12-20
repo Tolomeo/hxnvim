@@ -1,22 +1,114 @@
 {
-    "name": "uv.fs_copyfile.flags",
-    "documentation": [
-        "```lua",
-        "(alias) uv.fs_copyfile.flags Expand to integer|uv.fs_copyfile.flags_t",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "typereference",
-                "value": "uv.fs_copyfile.flags_t"
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "kind": "builtin",
-                "value": "integer"
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "excl",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3607,
+                        24
+                    ],
+                    "start": [
+                        3607,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ]
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ficlone",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3608,
+                        27
+                    ],
+                    "start": [
+                        3608,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ficlone_force",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3609,
+                        33
+                    ],
+                    "start": [
+                        3609,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "uv.fs_copyfile.flags",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                3606,
+                31
+            ],
+            "start": [
+                3606,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,48 +1,56 @@
 {
-    "name": "Iterator",
-    "documentation": [
-        "```lua",
-        "(alias) Iterator Expand to fun():string?, string?",
-        "```",
-        "",
-        "---",
-        "",
-        "```lua",
-        "function ()",
-        "  -\u003e string?",
-        "  2. string?",
-        "```"
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "arguments": [],
+            "generics": [],
+            "kind": "function",
+            "returns": [
+                {
+                    "infer": {
+                        "optional": true,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        "view": "string?"
+                    },
+                    "name": ""
+                },
+                {
+                    "infer": {
+                        "optional": true,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        "view": "string?"
+                    },
+                    "name": ""
+                }
+            ]
+        },
+        "view": "fun():string?, string?"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "function",
-        "arguments": [],
-        "generics": [],
-        "name": "",
-        "overloads": [],
-        "returns": [
-            {
-                "documentation": [],
-                "name": "",
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "documentation": [],
-                "name": "",
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            }
-        ]
+    "name": "Iterator",
+    "origin": {
+        "location": {
+            "file": "lua/vim/fs.lua",
+            "finish": [
+                205,
+                42
+            ],
+            "start": [
+                205,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

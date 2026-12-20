@@ -1,35 +1,10 @@
 {
-    "name": "lsp.FoldingRangeRegistrationOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.FoldingRangeRegistrationOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "documentSelector",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.FoldingRangeRegistrationOptions.documentSelector: lsp.NotebookCellTextDocumentFilter|lsp.TextDocumentFilterLanguage|lsp.TextDocumentFilterPattern|lsp.TextDocumentFilterScheme[]|nil",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A document selector is the combination of one or many document filters.",
-                    "",
-                    "\\@sample `let sel:DocumentSelector = [{ language: 'typescript' }, { language: 'json', pattern: '**∕tsconfig.json' }]`;",
-                    "",
-                    "The use of a string as a document filter is deprecated @since 3.16.0.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A document selector to identify the scope of the registration. If set to null",
-                    "the document selector provided on the client side will be used."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nA document selector to identify the scope of the registration. If set to null\nthe document selector provided on the client side will be used.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -42,49 +17,107 @@
                             "value": "lsp.null"
                         }
                     ]
-                }
+                },
+                "view": "lsp.DocumentSelector|lsp.null"
             },
-            {
-                "name": "id",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.FoldingRangeRegistrationOptions.id: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The id used to register the request. The id can be used to deregister",
-                    "the request again. See also Registration#id."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.FoldingRangeRegistrationOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "documentSelector",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        110,
+                        56
+                    ],
+                    "start": [
+                        110,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.FoldingRangeRegistrationOptions"
+        },
+        {
+            "documentation": "\nThe id used to register the request. The id can be used to deregister\nthe request again. See also Registration#id.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "id",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1822,
+                        20
+                    ],
+                    "start": [
+                        1822,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.FoldingRangeRegistrationOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                148,
+                138
+            ],
+            "start": [
+                148,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

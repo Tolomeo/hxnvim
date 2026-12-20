@@ -1,0 +1,63 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe request id to cancel.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        }
+                    ]
+                },
+                "view": "string|integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "id",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1742,
+                        27
+                    ],
+                    "start": [
+                        1742,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CancelParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1739,
+                26
+            ],
+            "start": [
+                1739,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

@@ -1,163 +1,354 @@
 {
-    "name": "vim.lpeg.Locale",
-    "documentation": [
-        "```lua",
-        "(class) vim.lpeg.Locale",
-        "```",
-        "",
-        "---",
-        "",
-        " @nodoc"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "alnum",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lpeg.Locale.alnum: userdata",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": " @nodoc",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "builtin",
+                    "kind": "typereference",
                     "value": "userdata"
-                }
+                },
+                "view": "userdata"
             },
-            {
-                "name": "alpha",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lpeg.Locale.alpha: userdata",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "userdata"
-                }
-            },
-            {
-                "name": "cntrl",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lpeg.Locale.cntrl: userdata",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "userdata"
-                }
-            },
-            {
-                "name": "digit",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lpeg.Locale.digit: userdata",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "userdata"
-                }
-            },
-            {
-                "name": "graph",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lpeg.Locale.graph: userdata",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "userdata"
-                }
-            },
-            {
-                "name": "lower",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lpeg.Locale.lower: userdata",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "userdata"
-                }
-            },
-            {
-                "name": "print",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lpeg.Locale.print: userdata",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "userdata"
-                }
-            },
-            {
-                "name": "punct",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lpeg.Locale.punct: userdata",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "userdata"
-                }
-            },
-            {
-                "name": "space",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lpeg.Locale.space: userdata",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "userdata"
-                }
-            },
-            {
-                "name": "upper",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lpeg.Locale.upper: userdata",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "userdata"
-                }
-            },
-            {
-                "name": "xdigit",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lpeg.Locale.xdigit: userdata",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "userdata"
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "alnum",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/lpeg.lua",
+                    "finish": [
+                        175,
+                        25
+                    ],
+                    "start": [
+                        175,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.lpeg.Locale"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "userdata"
+                },
+                "view": "userdata"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "alpha",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/lpeg.lua",
+                    "finish": [
+                        176,
+                        25
+                    ],
+                    "start": [
+                        176,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "userdata"
+                },
+                "view": "userdata"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "cntrl",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/lpeg.lua",
+                    "finish": [
+                        177,
+                        25
+                    ],
+                    "start": [
+                        177,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "userdata"
+                },
+                "view": "userdata"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "digit",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/lpeg.lua",
+                    "finish": [
+                        178,
+                        25
+                    ],
+                    "start": [
+                        178,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "userdata"
+                },
+                "view": "userdata"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "graph",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/lpeg.lua",
+                    "finish": [
+                        179,
+                        25
+                    ],
+                    "start": [
+                        179,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "userdata"
+                },
+                "view": "userdata"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lower",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/lpeg.lua",
+                    "finish": [
+                        180,
+                        25
+                    ],
+                    "start": [
+                        180,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "userdata"
+                },
+                "view": "userdata"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "print",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/lpeg.lua",
+                    "finish": [
+                        181,
+                        25
+                    ],
+                    "start": [
+                        181,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "userdata"
+                },
+                "view": "userdata"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "punct",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/lpeg.lua",
+                    "finish": [
+                        182,
+                        25
+                    ],
+                    "start": [
+                        182,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "userdata"
+                },
+                "view": "userdata"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "space",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/lpeg.lua",
+                    "finish": [
+                        183,
+                        25
+                    ],
+                    "start": [
+                        183,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "userdata"
+                },
+                "view": "userdata"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "upper",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/lpeg.lua",
+                    "finish": [
+                        184,
+                        25
+                    ],
+                    "start": [
+                        184,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "userdata"
+                },
+                "view": "userdata"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "xdigit",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/lpeg.lua",
+                    "finish": [
+                        185,
+                        26
+                    ],
+                    "start": [
+                        185,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lpeg.Locale",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/lpeg.lua",
+            "finish": [
+                174,
+                26
+            ],
+            "start": [
+                174,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

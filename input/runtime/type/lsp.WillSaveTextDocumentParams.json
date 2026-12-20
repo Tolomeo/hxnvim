@@ -1,0 +1,84 @@
+{
+    "documentation": "The parameters sent in a will save text document notification.",
+    "fields": [
+        {
+            "documentation": "\nThe 'TextDocumentSaveReason'.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.TextDocumentSaveReason"
+                },
+                "view": "lsp.TextDocumentSaveReason"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "reason",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        949,
+                        43
+                    ],
+                    "start": [
+                        949,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe document that will be saved.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.TextDocumentIdentifier"
+                },
+                "view": "lsp.TextDocumentIdentifier"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "textDocument",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        946,
+                        49
+                    ],
+                    "start": [
+                        946,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.WillSaveTextDocumentParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                943,
+                40
+            ],
+            "start": [
+                943,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

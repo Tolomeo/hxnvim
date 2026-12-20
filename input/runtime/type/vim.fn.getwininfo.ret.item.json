@@ -1,237 +1,547 @@
 {
-    "name": "vim.fn.getwininfo.ret.item",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.getwininfo.ret.item",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "botline",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.botline: integer",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "bufnr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.bufnr: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "botline",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        63,
+                        26
+                    ],
+                    "start": [
+                        63,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "height",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.height: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bufnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        64,
+                        24
+                    ],
+                    "start": [
+                        64,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "loclist",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.loclist: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "height",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        65,
+                        25
+                    ],
+                    "start": [
+                        65,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "quickfix",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.quickfix: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "leftcol",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        66,
+                        26
+                    ],
+                    "start": [
+                        66,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "tabnr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.tabnr: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "loclist",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        67,
+                        26
+                    ],
+                    "start": [
+                        67,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "terminal",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.terminal: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "quickfix",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        68,
+                        27
+                    ],
+                    "start": [
+                        68,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "textoff",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.textoff: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "tabnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        69,
+                        24
+                    ],
+                    "start": [
+                        69,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "topline",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.topline: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "terminal",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        70,
+                        27
+                    ],
+                    "start": [
+                        70,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "variables",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.variables: table\u003cstring, any\u003e",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "textoff",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        71,
+                        26
+                    ],
+                    "start": [
+                        71,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "fields": [],
-                    "indexes": [
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "topline",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        72,
+                        26
+                    ],
+                    "start": [
+                        72,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
                         {
-                            "key": {
-                                "kind": "builtin",
-                                "value": "string"
-                            },
-                            "value": {
-                                "kind": "builtin",
-                                "value": "any"
-                            }
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "any"
                         }
                     ],
-                    "kind": "table",
-                    "name": ""
-                }
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, any>"
             },
-            {
-                "name": "width",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.width: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "winbar",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.winbar: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "wincol",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.wincol: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "winid",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.winid: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "winnr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.winnr: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "winrow",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getwininfo.ret.item.winrow: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "variables",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        73,
+                        38
+                    ],
+                    "start": [
+                        73,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fn.getwininfo.ret.item"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "width",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        74,
+                        24
+                    ],
+                    "start": [
+                        74,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "winbar",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        75,
+                        25
+                    ],
+                    "start": [
+                        75,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "wincol",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        76,
+                        25
+                    ],
+                    "start": [
+                        76,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "winid",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        77,
+                        24
+                    ],
+                    "start": [
+                        77,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "winnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        78,
+                        24
+                    ],
+                    "start": [
+                        78,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "winrow",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        79,
+                        25
+                    ],
+                    "start": [
+                        79,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.getwininfo.ret.item",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                62,
+                37
+            ],
+            "start": [
+                62,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

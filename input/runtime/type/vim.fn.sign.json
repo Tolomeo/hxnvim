@@ -1,81 +1,174 @@
 {
-    "name": "vim.fn.sign",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.sign",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "group",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign.group: string",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "id",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign.id: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "lnum",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign.lnum: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "name",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign.name: string",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "string"
-                }
-            },
-            {
-                "name": "priority",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign.priority: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "group",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        5,
+                        23
+                    ],
+                    "start": [
+                        5,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fn.sign"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "id",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        6,
+                        21
+                    ],
+                    "start": [
+                        6,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lnum",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        7,
+                        23
+                    ],
+                    "start": [
+                        7,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        8,
+                        22
+                    ],
+                    "start": [
+                        8,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "priority",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        9,
+                        27
+                    ],
+                    "start": [
+                        9,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.sign",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                4,
+                22
+            ],
+            "start": [
+                4,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,131 +1,174 @@
 {
-    "name": "lsp.DocumentSymbolClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DocumentSymbolClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Client Capabilities for a {@link DocumentSymbolRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbolClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether document symbol supports dynamic registration."
-                ],
-                "meta": [],
+    "documentation": "Client Capabilities for a {@link DocumentSymbolRequest}.",
+    "fields": [
+        {
+            "documentation": "\nWhether document symbol supports dynamic registration.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "hierarchicalDocumentSymbolSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbolClientCapabilities.hierarchicalDocumentSymbolSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports hierarchical document symbols."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "labelSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbolClientCapabilities.labelSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports an additional label presented in the UI when",
-                    "registering a document symbol provider.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "symbolKind",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbolClientCapabilities.symbolKind: (lsp.ClientSymbolKindOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Specific capabilities for the `SymbolKind` in the",
-                    "`textDocument/documentSymbol` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ClientSymbolKindOptions"
-                    }
-                }
-            },
-            {
-                "name": "tagSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbolClientCapabilities.tagSupport: (lsp.ClientSymbolTagOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports tags on `SymbolInformation`. Tags are supported on",
-                    "`DocumentSymbol` if `hierarchicalDocumentSymbolSupport` is set to true.",
-                    "Clients supporting tags have to handle unknown tags gracefully.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ClientSymbolTagOptions"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4465,
+                        38
+                    ],
+                    "start": [
+                        4465,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DocumentSymbolClientCapabilities"
+        },
+        {
+            "documentation": "\nThe client supports hierarchical document symbols.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "hierarchicalDocumentSymbolSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4472,
+                        52
+                    ],
+                    "start": [
+                        4472,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe client supports an additional label presented in the UI when\nregistering a document symbol provider.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "labelSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4485,
+                        31
+                    ],
+                    "start": [
+                        4485,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nSpecific capabilities for the `SymbolKind` in the\n`textDocument/documentSymbol` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ClientSymbolKindOptions"
+                },
+                "view": "(lsp.ClientSymbolKindOptions)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "symbolKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4469,
+                        49
+                    ],
+                    "start": [
+                        4469,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe client supports tags on `SymbolInformation`. Tags are supported on\n`DocumentSymbol` if `hierarchicalDocumentSymbolSupport` is set to true.\nClients supporting tags have to handle unknown tags gracefully.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ClientSymbolTagOptions"
+                },
+                "view": "(lsp.ClientSymbolTagOptions)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "tagSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4479,
+                        48
+                    ],
+                    "start": [
+                        4479,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DocumentSymbolClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4462,
+                46
+            ],
+            "start": [
+                4462,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

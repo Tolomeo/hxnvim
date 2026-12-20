@@ -1,0 +1,54 @@
+{
+    "documentation": "The parameters sent in a close text document notification",
+    "fields": [
+        {
+            "documentation": "\nThe document that was closed.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.TextDocumentIdentifier"
+                },
+                "view": "lsp.TextDocumentIdentifier"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "textDocument",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        927,
+                        49
+                    ],
+                    "start": [
+                        927,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DidCloseTextDocumentParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                924,
+                40
+            ],
+            "start": [
+                924,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

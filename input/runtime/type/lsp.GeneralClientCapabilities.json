@@ -1,140 +1,147 @@
 {
-    "name": "lsp.GeneralClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.GeneralClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "General client capabilities.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "markdown",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.GeneralClientCapabilities.markdown: (lsp.MarkdownClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client capabilities specific to the used markdown parser.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Client capabilities specific to the client's markdown parser.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "General client capabilities.\n",
+    "fields": [
+        {
+            "documentation": "\nClient capabilities specific to the client's markdown parser.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.MarkdownClientCapabilities"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.MarkdownClientCapabilities"
+                },
+                "view": "(lsp.MarkdownClientCapabilities)?"
             },
-            {
-                "name": "positionEncodings",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.GeneralClientCapabilities.positionEncodings: \"utf-16\"|\"utf-32\"|\"utf-8\"[]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The position encodings supported by the client. Client and server",
-                    "have to agree on the same position encoding to ensure that offsets",
-                    "(e.g. character position in a line) are interpreted the same on both",
-                    "sides.",
-                    "",
-                    "To keep the protocol backwards compatible the following applies: if",
-                    "the value 'utf-16' is missing from the array of position encodings",
-                    "servers can assume that the client supports UTF-16. UTF-16 is",
-                    "therefore a mandatory encoding.",
-                    "",
-                    "If omitted it defaults to ['utf-16'].",
-                    "",
-                    "Implementation considerations: since the conversion from one encoding",
-                    "into another requires the content of the file / line the conversion",
-                    "is best done where the file is read which is usually on the server",
-                    "side.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
-                            "kind": "typereference",
-                            "value": "lsp.PositionEncodingKind"
-                        }
-                    }
-                }
-            },
-            {
-                "name": "regularExpressions",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.GeneralClientCapabilities.regularExpressions: (lsp.RegularExpressionsClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client capabilities specific to regular expressions.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Client capabilities specific to regular expressions.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.RegularExpressionsClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "staleRequestSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.GeneralClientCapabilities.staleRequestSupport: (lsp.StaleRequestSupportOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Client capability that signals how the client",
-                    "handles stale requests (e.g. a request",
-                    "for which the client will not process the response",
-                    "anymore since the information is outdated).",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.StaleRequestSupportOptions"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "markdown",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3926,
+                        50
+                    ],
+                    "start": [
+                        3926,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.GeneralClientCapabilities"
+        },
+        {
+            "documentation": "\nThe position encodings supported by the client. Client and server\nhave to agree on the same position encoding to ensure that offsets\n(e.g. character position in a line) are interpreted the same on both\nsides.\n\nTo keep the protocol backwards compatible the following applies: if\nthe value 'utf-16' is missing from the array of position encodings\nservers can assume that the client supports UTF-16. UTF-16 is\ntherefore a mandatory encoding.\n\nIf omitted it defaults to ['utf-16'].\n\nImplementation considerations: since the conversion from one encoding\ninto another requires the content of the file / line the conversion\nis best done where the file is read which is usually on the server\nside.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.PositionEncodingKind"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.PositionEncodingKind[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "positionEncodings",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3946,
+                        55
+                    ],
+                    "start": [
+                        3946,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nClient capabilities specific to regular expressions.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.RegularExpressionsClientCapabilities"
+                },
+                "view": "(lsp.RegularExpressionsClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "regularExpressions",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3921,
+                        70
+                    ],
+                    "start": [
+                        3921,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nClient capability that signals how the client\nhandles stale requests (e.g. a request\nfor which the client will not process the response\nanymore since the information is outdated).\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.StaleRequestSupportOptions"
+                },
+                "view": "(lsp.StaleRequestSupportOptions)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "staleRequestSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3916,
+                        61
+                    ],
+                    "start": [
+                        3916,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.GeneralClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3908,
+                39
+            ],
+            "start": [
+                3908,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

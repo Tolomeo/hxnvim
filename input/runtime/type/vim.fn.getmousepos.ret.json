@@ -1,107 +1,234 @@
 {
-    "name": "vim.fn.getmousepos.ret",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.getmousepos.ret",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "column",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getmousepos.ret.column: integer",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "line",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getmousepos.ret.line: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "screencol",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getmousepos.ret.screencol: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "screenrow",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getmousepos.ret.screenrow: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "wincol",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getmousepos.ret.wincol: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "winid",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getmousepos.ret.winid: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "winrow",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getmousepos.ret.winrow: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "column",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        60,
+                        25
+                    ],
+                    "start": [
+                        60,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fn.getmousepos.ret"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "line",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        59,
+                        23
+                    ],
+                    "start": [
+                        59,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "screencol",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        55,
+                        28
+                    ],
+                    "start": [
+                        55,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "screenrow",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        54,
+                        28
+                    ],
+                    "start": [
+                        54,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "wincol",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        58,
+                        25
+                    ],
+                    "start": [
+                        58,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "winid",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        56,
+                        24
+                    ],
+                    "start": [
+                        56,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "winrow",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        57,
+                        25
+                    ],
+                    "start": [
+                        57,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.getmousepos.ret",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                53,
+                33
+            ],
+            "start": [
+                53,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

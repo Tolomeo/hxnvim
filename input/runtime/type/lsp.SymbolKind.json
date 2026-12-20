@@ -1,155 +1,136 @@
 {
-    "name": "lsp.SymbolKind",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.SymbolKind Expand to 1|10|11|12|13|14|15|16|17|18|19|2|20|21|22|23|24|25|26|3|4|5|6|7|8|9",
-        "```",
-        "",
-        "---",
-        "",
-        "A symbol kind.",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- A symbol kind.",
-        "lsp.SymbolKind:",
-        "    | 1 -- File",
-        "    | 2 -- Module",
-        "    | 3 -- Namespace",
-        "    | 4 -- Package",
-        "    | 5 -- Class",
-        "    | 6 -- Method",
-        "    | 7 -- Property",
-        "    | 8 -- Field",
-        "    | 9 -- Constructor",
-        "    | 10 -- Enum",
-        "    | 11 -- Interface",
-        "    | 12 -- Function",
-        "    | 13 -- Variable",
-        "    | 14 -- Constant",
-        "    | 15 -- String",
-        "    | 16 -- Number",
-        "    | 17 -- Boolean",
-        "    | 18 -- Array",
-        "    | 19 -- Object",
-        "    | 20 -- Key",
-        "    | 21 -- Null",
-        "    | 22 -- EnumMember",
-        "    | 23 -- Struct",
-        "    | 24 -- Event",
-        "    | 25 -- Operator",
-        "    | 26 -- TypeParameter",
-        "```"
+    "documentation": "```lua\n-- A symbol kind.\nlsp.SymbolKind:\n    | 1 -- File\n    | 2 -- Module\n    | 3 -- Namespace\n    | 4 -- Package\n    | 5 -- Class\n    | 6 -- Method\n    | 7 -- Property\n    | 8 -- Field\n    | 9 -- Constructor\n    | 10 -- Enum\n    | 11 -- Interface\n    | 12 -- Function\n    | 13 -- Variable\n    | 14 -- Constant\n    | 15 -- String\n    | 16 -- Number\n    | 17 -- Boolean\n    | 18 -- Array\n    | 19 -- Object\n    | 20 -- Key\n    | 21 -- Null\n    | 22 -- EnumMember\n    | 23 -- Struct\n    | 24 -- Event\n    | 25 -- Operator\n    | 26 -- TypeParameter\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "10"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "11"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "12"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "13"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "14"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "15"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "16"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "17"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "18"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "19"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "2"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "20"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "21"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "22"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "23"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "24"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "25"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "26"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "3"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "4"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "5"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "6"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "7"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "8"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "9"
+                }
+            ]
+        },
+        "view": "1|10|11|12|13...(+21)"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "numericliteral",
-                "value": "1"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "2"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "3"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "4"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "5"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "6"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "7"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "8"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "9"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "10"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "11"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "12"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "13"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "14"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "15"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "16"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "17"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "18"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "19"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "20"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "21"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "22"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "23"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "24"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "25"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "26"
-            }
-        ]
+    "name": "lsp.SymbolKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5272,
+                7
+            ],
+            "start": [
+                5246,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

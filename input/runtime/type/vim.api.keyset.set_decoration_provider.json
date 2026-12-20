@@ -1,442 +1,655 @@
 {
-    "name": "vim.api.keyset.set_decoration_provider",
-    "documentation": [
-        "```lua",
-        "(class) vim.api.keyset.set_decoration_provider",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "_on_conceal_line",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.set_decoration_provider._on_conceal_line: fun(_: \"conceal_line\")?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (_: \"conceal_line\")",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "function",
-                        "arguments": [
-                            {
-                                "documentation": [],
-                                "name": "_",
+                    "arguments": [
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "stringliteral",
                                     "value": "\"conceal_line\""
-                                }
-                            }
-                        ],
-                        "generics": [],
-                        "name": "",
-                        "overloads": [],
-                        "returns": []
-                    }
-                }
+                                },
+                                "view": "\"conceal_line\""
+                            },
+                            "name": "_"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "returns": []
+                },
+                "view": "fun(_: \"conceal_line\")?"
             },
-            {
-                "name": "_on_hl_def",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.set_decoration_provider._on_hl_def: fun(_: \"hl_def\")?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (_: \"hl_def\")",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "_on_conceal_line",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        406,
+                        51
+                    ],
+                    "start": [
+                        406,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "function",
-                        "arguments": [
-                            {
-                                "documentation": [],
-                                "name": "_",
+                    "arguments": [
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "stringliteral",
                                     "value": "\"hl_def\""
-                                }
-                            }
-                        ],
-                        "generics": [],
-                        "name": "",
-                        "overloads": [],
-                        "returns": []
-                    }
-                }
+                                },
+                                "view": "\"hl_def\""
+                            },
+                            "name": "_"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "returns": []
+                },
+                "view": "fun(_: \"hl_def\")?"
             },
-            {
-                "name": "_on_spell_nav",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.set_decoration_provider._on_spell_nav: fun(_: \"spell_nav\")?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (_: \"spell_nav\")",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "_on_hl_def",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        407,
+                        39
+                    ],
+                    "start": [
+                        407,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "function",
-                        "arguments": [
-                            {
-                                "documentation": [],
-                                "name": "_",
+                    "arguments": [
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "stringliteral",
                                     "value": "\"spell_nav\""
-                                }
-                            }
-                        ],
-                        "generics": [],
-                        "name": "",
-                        "overloads": [],
-                        "returns": []
-                    }
-                }
+                                },
+                                "view": "\"spell_nav\""
+                            },
+                            "name": "_"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "returns": []
+                },
+                "view": "fun(_: \"spell_nav\")?"
             },
-            {
-                "name": "on_buf",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.set_decoration_provider.on_buf: fun(_: \"buf\", bufnr: integer, tick: integer)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (_: \"buf\", bufnr: integer, tick: integer)",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "_on_spell_nav",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        408,
+                        45
+                    ],
+                    "start": [
+                        408,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "function",
-                        "arguments": [
-                            {
-                                "documentation": [],
-                                "name": "_",
+                    "arguments": [
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "stringliteral",
                                     "value": "\"buf\""
-                                }
+                                },
+                                "view": "\"buf\""
                             },
-                            {
-                                "documentation": [],
-                                "name": "bufnr",
+                            "name": "_"
+                        },
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
+                                },
+                                "view": "integer"
                             },
-                            {
-                                "documentation": [],
-                                "name": "tick",
+                            "name": "bufnr"
+                        },
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
-                            }
-                        ],
-                        "generics": [],
-                        "name": "",
-                        "overloads": [],
-                        "returns": []
-                    }
-                }
+                                },
+                                "view": "integer"
+                            },
+                            "name": "tick"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "returns": []
+                },
+                "view": "fun(_: \"buf\", bufnr: integer, tick: integer)?"
             },
-            {
-                "name": "on_end",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.set_decoration_provider.on_end: fun(_: \"end\", tick: integer)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (_: \"end\", tick: integer)",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "on_buf",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        400,
+                        63
+                    ],
+                    "start": [
+                        400,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "function",
-                        "arguments": [
-                            {
-                                "documentation": [],
-                                "name": "_",
+                    "arguments": [
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "stringliteral",
                                     "value": "\"end\""
-                                }
+                                },
+                                "view": "\"end\""
                             },
-                            {
-                                "documentation": [],
-                                "name": "tick",
+                            "name": "_"
+                        },
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
-                            }
-                        ],
-                        "generics": [],
-                        "name": "",
-                        "overloads": [],
-                        "returns": []
-                    }
-                }
+                                },
+                                "view": "integer"
+                            },
+                            "name": "tick"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "returns": []
+                },
+                "view": "fun(_: \"end\", tick: integer)?"
             },
-            {
-                "name": "on_line",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.set_decoration_provider.on_line: fun(_: \"line\", winid: integer, bufnr: integer, row: integer):boolean??",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (_: \"line\", winid: integer, bufnr: integer, row: integer)",
-                    "  -\u003e boolean?",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "on_end",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        401,
+                        47
+                    ],
+                    "start": [
+                        401,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "function",
-                        "arguments": [
-                            {
-                                "documentation": [],
-                                "name": "_",
+                    "arguments": [
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "stringliteral",
                                     "value": "\"line\""
-                                }
+                                },
+                                "view": "\"line\""
                             },
-                            {
-                                "documentation": [],
-                                "name": "winid",
+                            "name": "_"
+                        },
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
+                                },
+                                "view": "integer"
                             },
-                            {
-                                "documentation": [],
-                                "name": "bufnr",
+                            "name": "winid"
+                        },
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
+                                },
+                                "view": "integer"
                             },
-                            {
-                                "documentation": [],
-                                "name": "row",
+                            "name": "bufnr"
+                        },
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
-                            }
-                        ],
-                        "generics": [],
-                        "name": "",
-                        "overloads": [],
-                        "returns": [
-                            {
-                                "documentation": [],
-                                "name": "",
+                                },
+                                "view": "integer"
+                            },
+                            "name": "row"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "returns": [
+                        {
+                            "infer": {
+                                "optional": true,
                                 "type": {
-                                    "kind": "optional",
-                                    "type": {
-                                        "kind": "builtin",
-                                        "value": "boolean"
-                                    }
-                                }
-                            }
-                        ]
-                    }
-                }
+                                    "kind": "builtin",
+                                    "value": "boolean"
+                                },
+                                "view": "boolean?"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "fun(_: \"line\", winid: integer, bufnr: integer, row: integer):boolean??"
             },
-            {
-                "name": "on_start",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.set_decoration_provider.on_start: fun(_: \"start\", tick: integer):boolean??",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (_: \"start\", tick: integer)",
-                    "  -\u003e boolean?",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "on_line",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        402,
+                        90
+                    ],
+                    "start": [
+                        402,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "function",
-                        "arguments": [
-                            {
-                                "documentation": [],
-                                "name": "_",
+                    "arguments": [
+                        {
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "stringliteral",
+                                    "value": "\"range\""
+                                },
+                                "view": "\"range\""
+                            },
+                            "name": "_"
+                        },
+                        {
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "winid"
+                        },
+                        {
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "bufnr"
+                        },
+                        {
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "start_row"
+                        },
+                        {
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "start_col"
+                        },
+                        {
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "end_row"
+                        },
+                        {
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "end_col"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "returns": [
+                        {
+                            "infer": {
+                                "optional": true,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "boolean"
+                                },
+                                "view": "boolean?"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "fun(_: \"range\", winid: integer, bufnr: integer, start_row: integer, start_col: integer, end_row: integer, end_col: integer):boolean??"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "on_range",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        403,
+                        154
+                    ],
+                    "start": [
+                        403,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "arguments": [
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "stringliteral",
                                     "value": "\"start\""
-                                }
+                                },
+                                "view": "\"start\""
                             },
-                            {
-                                "documentation": [],
-                                "name": "tick",
+                            "name": "_"
+                        },
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
-                            }
-                        ],
-                        "generics": [],
-                        "name": "",
-                        "overloads": [],
-                        "returns": [
-                            {
-                                "documentation": [],
-                                "name": "",
+                                },
+                                "view": "integer"
+                            },
+                            "name": "tick"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "returns": [
+                        {
+                            "infer": {
+                                "optional": true,
                                 "type": {
-                                    "kind": "optional",
-                                    "type": {
-                                        "kind": "builtin",
-                                        "value": "boolean"
-                                    }
-                                }
-                            }
-                        ]
-                    }
-                }
+                                    "kind": "builtin",
+                                    "value": "boolean"
+                                },
+                                "view": "boolean?"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "fun(_: \"start\", tick: integer):boolean??"
             },
-            {
-                "name": "on_win",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.set_decoration_provider.on_win: fun(_: \"win\", winid: integer, bufnr: integer, toprow: integer, botrow: integer):boolean??",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (_: \"win\", winid: integer, bufnr: integer, toprow: integer, botrow: integer)",
-                    "  -\u003e boolean?",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "on_start",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        404,
+                        61
+                    ],
+                    "start": [
+                        404,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "function",
-                        "arguments": [
-                            {
-                                "documentation": [],
-                                "name": "_",
+                    "arguments": [
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "stringliteral",
                                     "value": "\"win\""
-                                }
+                                },
+                                "view": "\"win\""
                             },
-                            {
-                                "documentation": [],
-                                "name": "winid",
+                            "name": "_"
+                        },
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
+                                },
+                                "view": "integer"
                             },
-                            {
-                                "documentation": [],
-                                "name": "bufnr",
+                            "name": "winid"
+                        },
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
+                                },
+                                "view": "integer"
                             },
-                            {
-                                "documentation": [],
-                                "name": "toprow",
+                            "name": "bufnr"
+                        },
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
+                                },
+                                "view": "integer"
                             },
-                            {
-                                "documentation": [],
-                                "name": "botrow",
+                            "name": "toprow"
+                        },
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
-                            }
-                        ],
-                        "generics": [],
-                        "name": "",
-                        "overloads": [],
-                        "returns": [
-                            {
-                                "documentation": [],
-                                "name": "",
+                                },
+                                "view": "integer"
+                            },
+                            "name": "botrow"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "returns": [
+                        {
+                            "infer": {
+                                "optional": true,
                                 "type": {
-                                    "kind": "optional",
-                                    "type": {
-                                        "kind": "builtin",
-                                        "value": "boolean"
-                                    }
-                                }
-                            }
-                        ]
-                    }
-                }
+                                    "kind": "builtin",
+                                    "value": "boolean"
+                                },
+                                "view": "boolean?"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "fun(_: \"win\", winid: integer, bufnr: integer, toprow: integer, botrow: integer):boolean??"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "on_win",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        405,
+                        108
+                    ],
+                    "start": [
+                        405,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.api.keyset.set_decoration_provider"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.set_decoration_provider",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets.gen.lua",
+            "finish": [
+                399,
+                49
+            ],
+            "start": [
+                399,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,107 +1,144 @@
 {
-    "name": "lsp.CreateFile",
-    "documentation": [
-        "```lua",
-        "(class) lsp.CreateFile",
-        "```",
-        "",
-        "---",
-        "",
-        "Create file operation."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "annotationId",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CreateFile.annotationId: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "An identifier to refer to a change annotation stored with a workspace edit.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "An optional annotation identifier describing the operation.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "Create file operation.",
+    "fields": [
+        {
+            "documentation": "\nAn optional annotation identifier describing the operation.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ChangeAnnotationIdentifier"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.ChangeAnnotationIdentifier"
+                },
+                "view": "(lsp.ChangeAnnotationIdentifier)?"
             },
-            {
-                "name": "kind",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CreateFile.kind: \"create\"",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A create"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "annotationId",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3257,
+                        54
+                    ],
+                    "start": [
+                        3257,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nA create",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "stringliteral",
                     "value": "\"create\""
-                }
+                },
+                "view": "\"create\""
             },
-            {
-                "name": "options",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CreateFile.options: (lsp.CreateFileOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Options to create a file.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Additional options"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "kind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1972,
+                        23
+                    ],
+                    "start": [
+                        1972,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nAdditional options",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.CreateFileOptions"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.CreateFileOptions"
+                },
+                "view": "(lsp.CreateFileOptions)?"
             },
-            {
-                "name": "uri",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CreateFile.uri: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The resource to create."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "options",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1978,
+                        40
+                    ],
+                    "start": [
+                        1978,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe resource to create.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.DocumentUri"
-                }
+                },
+                "view": "lsp.DocumentUri"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "uri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1975,
+                        29
+                    ],
+                    "start": [
+                        1975,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.CreateFile"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CreateFile",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1969,
+                47
+            ],
+            "start": [
+                1969,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

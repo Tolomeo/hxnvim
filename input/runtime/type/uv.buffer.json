@@ -1,29 +1,43 @@
 {
-    "name": "uv.buffer",
-    "documentation": [
-        "```lua",
-        "(alias) uv.buffer Expand to string|string[]",
-        "```",
-        "",
-        "---",
-        "",
-        " Luv APIS that accept a \"buffer\" type will accept either a string or an array-like table of strings"
-    ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "builtin",
-                "value": "string"
-            },
-            {
-                "kind": "array",
-                "items": {
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
                     "kind": "builtin",
                     "value": "string"
+                },
+                {
+                    "items": {
+                        "kind": "builtin",
+                        "value": "string"
+                    },
+                    "kind": "array"
                 }
-            }
-        ]
+            ]
+        },
+        "view": "string|string[]"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "uv.buffer",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                4593,
+                14
+            ],
+            "start": [
+                4591,
+                11
+            ]
+        },
+        "type": "doc.alias"
     }
 }

@@ -1,124 +1,222 @@
 {
-    "name": "vim.fn.sign_placelist.list.item",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.sign_placelist.list.item",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "buffer",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_placelist.list.item.buffer: string|integer",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
                         {
                             "kind": "builtin",
-                            "value": "integer"
+                            "value": "string"
                         },
                         {
                             "kind": "builtin",
-                            "value": "string"
+                            "value": "integer"
                         }
                     ]
-                }
+                },
+                "view": "string|integer"
             },
-            {
-                "name": "group",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_placelist.list.item.group: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "id",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_placelist.list.item.id: integer?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "lnum",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_placelist.list.item.lnum: (string|integer)?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "integer"
-                            },
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "name",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_placelist.list.item.name: string",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "buffer",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        203,
+                        32
+                    ],
+                    "start": [
+                        203,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string?"
             },
-            {
-                "name": "priority",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_placelist.list.item.priority: integer?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "group",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        204,
+                        24
+                    ],
+                    "start": [
+                        204,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fn.sign_placelist.list.item"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "id",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        205,
+                        22
+                    ],
+                    "start": [
+                        205,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        }
+                    ]
+                },
+                "view": "(string|integer)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lnum",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        206,
+                        31
+                    ],
+                    "start": [
+                        206,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        207,
+                        22
+                    ],
+                    "start": [
+                        207,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "priority",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        208,
+                        28
+                    ],
+                    "start": [
+                        208,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.sign_placelist.list.item",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                202,
+                42
+            ],
+            "start": [
+                202,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,277 +1,1331 @@
 {
-    "name": "vim.treesitter.highlighter",
-    "documentation": [
-        "```lua",
-        "(class) vim.treesitter.highlighter",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "_conceal_checked",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.highlighter._conceal_checked: table\u003cinteger, boolean\u003e",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "fields": [],
-                    "indexes": [
+                    "arguments": [
                         {
-                            "key": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            },
-                            "value": {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            }
+                            "kind": "builtin",
+                            "value": "integer"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "boolean"
                         }
                     ],
-                    "kind": "table",
-                    "name": ""
-                }
-            },
-            {
-                "name": "_conceal_line",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.highlighter._conceal_line: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
+                    "base": {
                         "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<integer, boolean>"
             },
-            {
-                "name": "active",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.highlighter.active: table\u003cinteger, vim.treesitter.highlighter\u003e",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "_conceal_checked",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        72,
+                        51
+                    ],
+                    "start": [
+                        72,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "fields": [],
-                    "indexes": [
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "_conceal_line",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        71,
+                        33
+                    ],
+                    "start": [
+                        71,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": " A map from window ID to highlight states.\n This state is kept during rendering across each line update.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "vim.treesitter.highlighter.State"
+                    },
+                    "kind": "array"
+                },
+                "view": "vim.treesitter.highlighter.State[]"
+            },
+            "kind": "property",
+            "meta": [
+                "private"
+            ],
+            "name": "_highlight_states",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        69,
+                        70
+                    ],
+                    "start": [
+                        69,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
                         {
-                            "key": {
-                                "kind": "builtin",
-                                "value": "integer"
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
                             },
-                            "value": {
-                                "kind": "typereference",
-                                "value": "vim.treesitter.highlighter"
-                            }
+                            "name": "_"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
+                            },
+                            "name": "_"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "buf"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "row"
                         }
                     ],
-                    "kind": "table",
-                    "name": ""
-                }
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
             },
-            {
-                "name": "bufnr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.highlighter.bufnr: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "private"
+            ],
+            "name": "_on_conceal_line",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        531,
+                        39
+                    ],
+                    "start": [
+                        531,
+                        9
+                    ]
+                },
+                "type": "setfield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
+                            },
+                            "name": "_"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
+                            },
+                            "name": "_"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "buf"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "br"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "bc"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "er"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "ec"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
+                            },
+                            "name": "_"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "union",
+                                    "types": [
+                                        {
+                                            "kind": "builtin",
+                                            "value": "integer"
+                                        },
+                                        {
+                                            "kind": "builtin",
+                                            "value": "nil"
+                                        }
+                                    ]
+                                },
+                                "view": "integer|nil"
+                            },
+                            "name": ""
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "union",
+                                    "types": [
+                                        {
+                                            "kind": "builtin",
+                                            "value": "integer"
+                                        },
+                                        {
+                                            "kind": "builtin",
+                                            "value": "nil"
+                                        }
+                                    ]
+                                },
+                                "view": "integer|nil"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "private"
+            ],
+            "name": "_on_range",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        499,
+                        32
+                    ],
+                    "start": [
+                        499,
+                        9
+                    ]
+                },
+                "type": "setfield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
+                            },
+                            "name": "_"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
+                            },
+                            "name": "_"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "buf"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "srow"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
+                            },
+                            "name": "_"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "erow"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
+                            },
+                            "name": "_"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "private"
+            ],
+            "name": "_on_spell_nav",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        512,
+                        36
+                    ],
+                    "start": [
+                        512,
+                        9
+                    ]
+                },
+                "type": "setfield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "_on_start",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        567,
+                        32
+                    ],
+                    "start": [
+                        567,
+                        9
+                    ]
+                },
+                "type": "setfield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
+                            },
+                            "name": "_"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
+                            },
+                            "name": "_"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "buf"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "topline"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "botline"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "boolean"
+                                },
+                                "view": "boolean"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "private"
+            ],
+            "name": "_on_win",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        549,
+                        30
+                    ],
+                    "start": [
+                        549,
+                        9
+                    ]
+                },
+                "type": "setfield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "vim.treesitter.highlighter.Query"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, vim.treesitter.highlighter.Query>"
+            },
+            "kind": "property",
+            "meta": [
+                "private"
+            ],
+            "name": "_queries",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        70,
+                        73
+                    ],
+                    "start": [
+                        70,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "vim.treesitter.highlighter"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<integer, vim.treesitter.highlighter>"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "active",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        64,
+                        58
+                    ],
+                    "start": [
+                        64,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "new",
-                "documentation": [
-                    "```lua",
-                    "function vim.treesitter.highlighter.new(tree: vim.treesitter.LanguageTree, opts: table|nil)",
-                    "  -\u003e Created: vim.treesitter.highlighter",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Creates a highlighter for `tree`.",
-                    "",
-                    "@*param* `tree` — parser object to use for highlighting",
-                    "",
-                    "@*param* `opts` — Configuration of the highlighter:",
-                    "",
-                    "           - queries table overwrite queries used by the highlighter",
-                    "",
-                    "@*return* `Created` — highlighter object"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bufnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        65,
+                        23
+                    ],
+                    "start": [
+                        65,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": " @nodoc\n Removes all internal references to the highlighter",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "function",
                     "arguments": [
                         {
-                            "documentation": [],
-                            "name": "tree",
-                            "optional": false,
-                            "type": {
-                                "kind": "typereference",
-                                "value": "vim.treesitter.LanguageTree"
-                            }
-                        },
-                        {
-                            "documentation": [],
-                            "name": "opts",
-                            "optional": false,
-                            "type": {
-                                "kind": "union",
-                                "types": [
-                                    {
-                                        "kind": "builtin",
-                                        "value": "table"
-                                    },
-                                    {
-                                        "kind": "builtin",
-                                        "value": "nil"
-                                    }
-                                ]
-                            }
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.treesitter.highlighter"
+                                },
+                                "view": "vim.treesitter.highlighter"
+                            },
+                            "name": "self"
                         }
                     ],
                     "generics": [],
-                    "name": "new",
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "public"
+            ],
+            "name": "destroy",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        195,
+                        30
+                    ],
+                    "start": [
+                        195,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.treesitter.highlighter"
+                                },
+                                "view": "vim.treesitter.highlighter"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "arguments": [
+                                        {
+                                            "infer": {
+                                                "optional": false,
+                                                "type": {
+                                                    "kind": "typereference",
+                                                    "value": "vim.treesitter.highlighter.State"
+                                                },
+                                                "view": "vim.treesitter.highlighter.State"
+                                            },
+                                            "name": "state"
+                                        }
+                                    ],
+                                    "generics": [],
+                                    "kind": "function",
+                                    "returns": []
+                                },
+                                "view": "fun(state: vim.treesitter.highlighter.State)"
+                            },
+                            "name": "fn"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "package"
+            ],
+            "name": "for_each_highlight_state",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        253,
+                        47
+                    ],
+                    "start": [
+                        253,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": " Gets the query used for @param lang\n\n@*param* `lang` — Language used by the highlighter.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.treesitter.highlighter"
+                                },
+                                "view": "vim.treesitter.highlighter"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "Language used by the highlighter.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "name": "lang"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
                     "overloads": [],
                     "returns": [
                         {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "typereference",
-                                "value": "vim.treesitter.highlighter"
-                            }
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.treesitter.highlighter.Query"
+                                },
+                                "view": "vim.treesitter.highlighter.Query"
+                            },
+                            "name": ""
                         }
                     ]
-                }
+                },
+                "view": "function"
             },
-            {
-                "name": "parsing",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.highlighter.parsing: table\u003cinteger, boolean\u003e",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " A map from window ID to whether we are currently parsing that window asynchronously"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "method",
+                "public"
+            ],
+            "name": "get_query",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        284,
+                        32
+                    ],
+                    "start": [
+                        284,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "\n Creates a highlighter for `tree`.\n\n@*param* `tree` — parser object to use for highlighting\n\n@*param* `opts` — Configuration of the highlighter:\n\n           - queries table overwrite queries used by the highlighter\n\n@*return* `Created` — highlighter object",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "fields": [],
-                    "indexes": [
+                    "arguments": [
                         {
-                            "key": {
-                                "kind": "builtin",
-                                "value": "integer"
+                            "documentation": "parser object to use for highlighting",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.treesitter.LanguageTree"
+                                },
+                                "view": "vim.treesitter.LanguageTree"
                             },
-                            "value": {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            }
+                            "name": "tree"
+                        },
+                        {
+                            "documentation": "Configuration of the highlighter:",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "union",
+                                    "types": [
+                                        {
+                                            "kind": "builtin",
+                                            "value": "table"
+                                        },
+                                        {
+                                            "kind": "builtin",
+                                            "value": "nil"
+                                        }
+                                    ]
+                                },
+                                "view": "table|nil"
+                            },
+                            "name": "opts"
                         }
                     ],
-                    "kind": "table",
-                    "name": ""
-                }
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": [
+                        {
+                            "documentation": "highlighter object",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.treesitter.highlighter"
+                                },
+                                "view": "vim.treesitter.highlighter"
+                            },
+                            "name": "Created"
+                        }
+                    ]
+                },
+                "view": "function"
             },
-            {
-                "name": "tree",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.highlighter.tree: vim.treesitter.LanguageTree",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "new",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        91,
+                        26
+                    ],
+                    "start": [
+                        91,
+                        9
+                    ]
+                },
+                "type": "setfield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.treesitter.highlighter"
+                                },
+                                "view": "vim.treesitter.highlighter"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "items": {
+                                        "kind": "typereference",
+                                        "value": "Range6"
+                                    },
+                                    "kind": "array"
+                                },
+                                "view": "Range6[]"
+                            },
+                            "name": "changes"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "package"
+            ],
+            "name": "on_changedtree",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        266,
+                        37
+                    ],
+                    "start": [
+                        266,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.treesitter.highlighter"
+                                },
+                                "view": "vim.treesitter.highlighter"
+                            },
+                            "name": "self"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "package"
+            ],
+            "name": "on_detach",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        260,
+                        32
+                    ],
+                    "start": [
+                        260,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "private"
+            ],
+            "name": "orig_spelloptions",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        66,
+                        42
+                    ],
+                    "start": [
+                        66,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": " A map from window ID to whether we are currently parsing that window asynchronously",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "parsing",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        76,
+                        25
+                    ],
+                    "start": [
+                        76,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "@*param* `erow` — exclusive",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.treesitter.highlighter"
+                                },
+                                "view": "vim.treesitter.highlighter"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "srow"
+                        },
+                        {
+                            "documentation": "exclusive",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "erow"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "private"
+            ],
+            "name": "prepare_highlight_states",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        217,
+                        47
+                    ],
+                    "start": [
+                        217,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "private"
+            ],
+            "name": "redraw_count",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        74,
+                        38
+                    ],
+                    "start": [
+                        74,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "vim.treesitter.LanguageTree"
-                }
+                },
+                "view": "vim.treesitter.LanguageTree"
             },
-            {
-                "name": "destroy",
-                "documentation": [
-                    "```lua",
-                    "(method) vim.treesitter.highlighter:destroy()",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @nodoc",
-                    " Removes all internal references to the highlighter"
-                ],
-                "meta": [
-                    "method"
-                ],
-                "type": {
-                    "kind": "function",
-                    "arguments": [],
-                    "generics": [],
-                    "name": "destroy",
-                    "overloads": [],
-                    "returns": []
-                }
-            },
-            {
-                "name": "get_query",
-                "documentation": [
-                    "```lua",
-                    "(method) vim.treesitter.highlighter:get_query(lang: string)",
-                    "  -\u003e vim.treesitter.highlighter.Query",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " Gets the query used for @param lang",
-                    "",
-                    "@*param* `lang` — Language used by the highlighter."
-                ],
-                "meta": [
-                    "method"
-                ],
-                "type": {
-                    "kind": "function",
-                    "arguments": [
-                        {
-                            "documentation": [],
-                            "name": "lang",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "string"
-                            }
-                        }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "tree",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/highlighter.lua",
+                    "finish": [
+                        73,
+                        42
                     ],
-                    "generics": [],
-                    "name": "get_query",
-                    "overloads": [],
-                    "returns": [
-                        {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "typereference",
-                                "value": "vim.treesitter.highlighter.Query"
-                            }
-                        }
+                    "start": [
+                        73,
+                        10
                     ]
-                }
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.treesitter.highlighter"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.treesitter.highlighter",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/highlighter.lua",
+            "finish": [
+                63,
+                36
+            ],
+            "start": [
+                63,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

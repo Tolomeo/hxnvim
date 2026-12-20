@@ -1,63 +1,84 @@
 {
-    "name": "lsp.DiagnosticRelatedInformation",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DiagnosticRelatedInformation",
-        "```",
-        "",
-        "---",
-        "",
-        "Represents a related message and source code location for a diagnostic. This should be",
-        "used to point to code locations that cause or related to a diagnostics, e.g when duplicating",
-        "a symbol in a scope."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "location",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticRelatedInformation.location: lsp.Location",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Represents a location inside a resource, such as a line",
-                    "inside a text file.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The location of this related diagnostic information."
-                ],
-                "meta": [],
+    "documentation": "Represents a related message and source code location for a diagnostic. This should be\nused to point to code locations that cause or related to a diagnostics, e.g when duplicating\na symbol in a scope.",
+    "fields": [
+        {
+            "documentation": "\nThe location of this related diagnostic information.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.Location"
-                }
+                },
+                "view": "lsp.Location"
             },
-            {
-                "name": "message",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticRelatedInformation.message: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The message of this related diagnostic information."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "location",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3522,
+                        31
+                    ],
+                    "start": [
+                        3522,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe message of this related diagnostic information.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "message",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3525,
+                        24
+                    ],
+                    "start": [
+                        3525,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DiagnosticRelatedInformation"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DiagnosticRelatedInformation",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3519,
+                42
+            ],
+            "start": [
+                3519,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

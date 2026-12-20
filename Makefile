@@ -1,7 +1,7 @@
 SRC_DIR=input
 DIST_DIR=dist
 
-JSON_EXTERNAL_SOURCES_DIR:=external/anydev.nvim/out
+JSON_EXTERNAL_SOURCES_DIR:=external/anydev.nvim/out/export2
 JSON_EXTERNAL_SOURCES=$(shell find $(JSON_EXTERNAL_SOURCES_DIR) -type f -name "*.json")
 JSON_SOURCES_DIR=$(SRC_DIR)/runtime
 JSON_SOURCES:=$(patsubst $(JSON_EXTERNAL_SOURCES_DIR)/%, $(JSON_SOURCES_DIR)/%, $(JSON_EXTERNAL_SOURCES))
@@ -27,13 +27,13 @@ $(JSON_SOURCES_DIR)/%: $(JSON_EXTERNAL_SOURCES_DIR)/%
 	cp $< $@
 
 $(BUILD): $(JSON_SOURCES) $(TXT_SOURCES) $(HX_SOURCES)
-	@$(MAKE) clean
 	@echo "::> Building externs"
-	@$(call HAXE, haxe build.hxml)
+	# @$(call HAXE, haxe build.hxml)
 	@touch $@
 
 .PHONY=build
-build: $(BUILD)
+build: clean
+	@$(MAKE) $(BUILD)
 
 .PHONY=install
 install:
@@ -45,4 +45,7 @@ install:
 .PHONY=clean
 clean:
 	@echo "::> Cleaning output files"
+	rm -rf $(JSON_SOURCES_DIR)
+	mkdir $(JSON_SOURCES_DIR)
 	rm -rf $(shell dirname $(BUILD))
+	mkdir $(shell dirname $(BUILD))

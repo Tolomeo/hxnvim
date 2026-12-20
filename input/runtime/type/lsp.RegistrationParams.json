@@ -1,0 +1,57 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.Registration"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.Registration[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "registrations",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        815,
+                        42
+                    ],
+                    "start": [
+                        815,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.RegistrationParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                813,
+                32
+            ],
+            "start": [
+                813,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

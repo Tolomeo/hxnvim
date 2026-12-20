@@ -1,0 +1,52 @@
+{
+    "documentation": "```lua\n-- The message type\nlsp.MessageType:\n    | 1 -- Error\n    | 2 -- Warning\n    | 3 -- Info\n    | 4 -- Log\n    | 5 -- Debug\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "2"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "3"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "4"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "5"
+                }
+            ]
+        },
+        "view": "1|2|3|4|5"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.MessageType",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5311,
+                6
+            ],
+            "start": [
+                5306,
+                10
+            ]
+        },
+        "type": "doc.alias"
+    }
+}

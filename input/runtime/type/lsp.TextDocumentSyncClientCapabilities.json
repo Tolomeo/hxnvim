@@ -1,102 +1,144 @@
 {
-    "name": "lsp.TextDocumentSyncClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.TextDocumentSyncClientCapabilities",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "didSave",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentSyncClientCapabilities.didSave: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports did save notifications."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe client supports did save notifications.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentSyncClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether text document synchronization supports dynamic registration."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "willSave",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentSyncClientCapabilities.willSave: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports sending will save notifications."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "willSaveWaitUntil",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentSyncClientCapabilities.willSaveWaitUntil: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports sending a will save request and",
-                    "waits for a response providing text edits which will",
-                    "be applied to the document before it is saved."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "didSave",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4336,
+                        26
+                    ],
+                    "start": [
+                        4336,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.TextDocumentSyncClientCapabilities"
+        },
+        {
+            "documentation": "\nWhether text document synchronization supports dynamic registration.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4325,
+                        38
+                    ],
+                    "start": [
+                        4325,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe client supports sending will save notifications.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "willSave",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4328,
+                        27
+                    ],
+                    "start": [
+                        4328,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe client supports sending a will save request and\nwaits for a response providing text edits which will\nbe applied to the document before it is saved.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "willSaveWaitUntil",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4333,
+                        36
+                    ],
+                    "start": [
+                        4333,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentSyncClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4322,
+                48
+            ],
+            "start": [
+                4322,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

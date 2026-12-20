@@ -1,37 +1,54 @@
 {
-    "name": "lsp.TypeHierarchyOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.TypeHierarchyOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Type hierarchy options used during static registration.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TypeHierarchyOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "Type hierarchy options used during static registration.\n",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.TypeHierarchyOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TypeHierarchyOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2060,
+                63
+            ],
+            "start": [
+                2060,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

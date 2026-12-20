@@ -1,116 +1,220 @@
 {
-    "name": "vim.fn.getscriptinfo.ret",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.getscriptinfo.ret",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "autoload",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getscriptinfo.ret.autoload: false",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "booleanliteral",
                     "value": "false"
-                }
+                },
+                "view": "false"
             },
-            {
-                "name": "functions",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getscriptinfo.ret.functions: string[]?",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "autoload",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        240,
+                        25
+                    ],
+                    "start": [
+                        240,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
+                    "items": {
+                        "kind": "builtin",
+                        "value": "string"
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "functions",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        241,
+                        30
+                    ],
+                    "start": [
+                        241,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        242,
+                        22
+                    ],
+                    "start": [
+                        242,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "sid",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        243,
+                        21
+                    ],
+                    "start": [
+                        243,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "arguments": [
+                        {
                             "kind": "builtin",
                             "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "any"
                         }
-                    }
-                }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, any>?"
             },
-            {
-                "name": "name",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getscriptinfo.ret.name: string",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "string"
-                }
-            },
-            {
-                "name": "sid",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getscriptinfo.ret.sid: string",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "string"
-                }
-            },
-            {
-                "name": "variables",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getscriptinfo.ret.variables: table\u003cstring, any\u003e?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "fields": [],
-                        "indexes": [
-                            {
-                                "key": {
-                                    "kind": "builtin",
-                                    "value": "string"
-                                },
-                                "value": {
-                                    "kind": "builtin",
-                                    "value": "any"
-                                }
-                            }
-                        ],
-                        "kind": "table",
-                        "name": ""
-                    }
-                }
-            },
-            {
-                "name": "version",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getscriptinfo.ret.version: 1",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "variables",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        244,
+                        40
+                    ],
+                    "start": [
+                        244,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "numericliteral",
                     "value": "1"
-                }
+                },
+                "view": "1"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "version",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        245,
+                        20
+                    ],
+                    "start": [
+                        245,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fn.getscriptinfo.ret"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.getscriptinfo.ret",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                239,
+                35
+            ],
+            "start": [
+                239,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

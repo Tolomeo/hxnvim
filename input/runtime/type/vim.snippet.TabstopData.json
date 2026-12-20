@@ -1,0 +1,23 @@
+{
+    "documentation": "",
+    "fields": [],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.snippet.TabstopData",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_snippet_grammar.lua",
+            "finish": [
+                83,
+                56
+            ],
+            "start": [
+                83,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

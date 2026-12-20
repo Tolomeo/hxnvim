@@ -1,34 +1,44 @@
 {
-    "name": "vim.filetype.mapping.value",
-    "documentation": [
-        "```lua",
-        "(alias) vim.filetype.mapping.value Expand to string|[string|fun(path: string, bufnr: integer, ...any):string?, fun(b: integer)?, { priority: number }]|fun(path: string, bufnr: integer, ...any):string?, fun(b: integer)?",
-        "```",
-        "",
-        "---",
-        "",
-        "```lua",
-        "function (path: string, bufnr: integer, ...: any)",
-        "  -\u003e string?",
-        "  2. fun(b: integer)?",
-        "```"
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                {
+                    "kind": "typereference",
+                    "value": "vim.filetype.mapfn"
+                },
+                {
+                    "kind": "typereference",
+                    "value": "vim.filetype.maptbl"
+                }
+            ]
+        },
+        "view": "string|vim.filetype.mapfn|vim.filetype.maptbl"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "builtin",
-                "value": "string"
-            },
-            {
-                "kind": "typereference",
-                "value": "vim.filetype.mapfn"
-            },
-            {
-                "kind": "typereference",
-                "value": "vim.filetype.maptbl"
-            }
-        ]
+    "name": "vim.filetype.mapping.value",
+    "origin": {
+        "location": {
+            "file": "lua/vim/filetype.lua",
+            "finish": [
+                8,
+                83
+            ],
+            "start": [
+                8,
+                11
+            ]
+        },
+        "type": "doc.alias"
     }
 }

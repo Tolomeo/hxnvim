@@ -1,0 +1,211 @@
+{
+    "documentation": " There are things which have special rules in vim._init_packages\n for legacy reasons (uri) or for performance (_inspector).\n most new things should go into a submodule namespace ( vim.foobar.do_thing() )",
+    "infer": {
+        "optional": false,
+        "type": {
+            "fields": [
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "inspect_pos",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/editor.lua",
+                            "finish": [
+                                39,
+                                13
+                            ],
+                            "start": [
+                                39,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "show_pos",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/editor.lua",
+                            "finish": [
+                                38,
+                                10
+                            ],
+                            "start": [
+                                38,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "uri_from_bufnr",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/editor.lua",
+                            "finish": [
+                                35,
+                                16
+                            ],
+                            "start": [
+                                35,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "uri_from_fname",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/editor.lua",
+                            "finish": [
+                                34,
+                                16
+                            ],
+                            "start": [
+                                34,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "uri_to_bufnr",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/editor.lua",
+                            "finish": [
+                                37,
+                                14
+                            ],
+                            "start": [
+                                37,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "uri_to_fname",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/editor.lua",
+                            "finish": [
+                                36,
+                                14
+                            ],
+                            "start": [
+                                36,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                }
+            ],
+            "kind": "table"
+        },
+        "view": "table"
+    },
+    "kind": "property",
+    "meta": [
+        "public"
+    ],
+    "name": "_extra",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_core/editor.lua",
+            "finish": [
+                33,
+                10
+            ],
+            "start": [
+                33,
+                0
+            ]
+        },
+        "type": "setfield"
+    }
+}

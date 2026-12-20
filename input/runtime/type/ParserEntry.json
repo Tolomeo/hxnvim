@@ -1,0 +1,114 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "runtime path index (unique)",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "index",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/health.lua",
+                    "finish": [
+                        25,
+                        25
+                    ],
+                    "start": [
+                        25,
+                        12
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/health.lua",
+                    "finish": [
+                        23,
+                        23
+                    ],
+                    "start": [
+                        23,
+                        12
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "path",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/health.lua",
+                    "finish": [
+                        24,
+                        23
+                    ],
+                    "start": [
+                        24,
+                        12
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "ParserEntry",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/health.lua",
+            "finish": [
+                22,
+                23
+            ],
+            "start": [
+                22,
+                12
+            ]
+        },
+        "type": "doc.class"
+    }
+}

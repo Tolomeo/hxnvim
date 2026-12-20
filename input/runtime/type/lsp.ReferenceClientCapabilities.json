@@ -1,41 +1,54 @@
 {
-    "name": "lsp.ReferenceClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ReferenceClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Client Capabilities for a {@link ReferencesRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ReferenceClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether references supports dynamic registration."
-                ],
-                "meta": [],
+    "documentation": "Client Capabilities for a {@link ReferencesRequest}.",
+    "fields": [
+        {
+            "documentation": "\nWhether references supports dynamic registration.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4453,
+                        38
+                    ],
+                    "start": [
+                        4453,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ReferenceClientCapabilities"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ReferenceClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4450,
+                41
+            ],
+            "start": [
+                4450,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

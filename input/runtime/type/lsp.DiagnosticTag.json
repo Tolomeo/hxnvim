@@ -1,37 +1,40 @@
 {
-    "name": "lsp.DiagnosticTag",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.DiagnosticTag Expand to 1|2",
-        "```",
-        "",
-        "---",
-        "",
-        "The diagnostic tags.",
-        "",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- The diagnostic tags.",
-        "-- ",
-        "lsp.DiagnosticTag:",
-        "    | 1 -- Unnecessary",
-        "    | 2 -- Deprecated",
-        "```"
+    "documentation": "```lua\n-- The diagnostic tags.\n-- \nlsp.DiagnosticTag:\n    | 1 -- Unnecessary\n    | 2 -- Deprecated\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "2"
+                }
+            ]
+        },
+        "view": "1|2"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "numericliteral",
-                "value": "1"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "2"
-            }
-        ]
+    "name": "lsp.DiagnosticTag",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5519,
+                6
+            ],
+            "start": [
+                5517,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

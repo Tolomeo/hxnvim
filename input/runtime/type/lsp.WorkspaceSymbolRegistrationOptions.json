@@ -1,0 +1,84 @@
+{
+    "documentation": "Registration options for a {@link WorkspaceSymbolRequest}.",
+    "fields": [
+        {
+            "documentation": "\nThe server provides support to resolve additional\ninformation for a workspace symbol.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "resolveProvider",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3104,
+                        34
+                    ],
+                    "start": [
+                        3104,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.WorkspaceSymbolRegistrationOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1481,
+                76
+            ],
+            "start": [
+                1481,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

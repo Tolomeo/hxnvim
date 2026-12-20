@@ -1,80 +1,114 @@
 {
-    "name": "uv.udp_recv_start.callback.addr",
-    "documentation": [
-        "```lua",
-        "(class) uv.udp_recv_start.callback.addr",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "family",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.udp_recv_start.callback.addr.family: string|\"appletalk\"|\"atmpvc\"|\"ax25\"|\"inet\"|\"inet6\"|\"ipx\"|\"netlink\"|\"packet\"|\"unix\"|\"x25\"",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "uv.socket.family:",
-                    "    | \"unix\"",
-                    "    | \"inet\"",
-                    "    | \"inet6\"",
-                    "    | \"ipx\"",
-                    "    | \"netlink\"",
-                    "    | \"x25\"",
-                    "    | \"ax25\"",
-                    "    | \"atmpvc\"",
-                    "    | \"appletalk\"",
-                    "    | \"packet\"",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "typereference",
-                            "value": "uv.socket.family"
-                        },
-                        {
-                            "kind": "builtin",
-                            "value": "string"
-                        }
-                    ]
-                }
-            },
-            {
-                "name": "ip",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.udp_recv_start.callback.addr.ip: string",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "port",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.udp_recv_start.callback.addr.port: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "family",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        2981,
+                        24
+                    ],
+                    "start": [
+                        2981,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ip",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        2979,
+                        20
+                    ],
+                    "start": [
+                        2979,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "port",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        2980,
+                        23
+                    ],
+                    "start": [
+                        2980,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "uv.udp_recv_start.callback.addr"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "uv.udp_recv_start.callback.addr",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                2978,
+                42
+            ],
+            "start": [
+                2978,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,136 +1,242 @@
 {
-    "name": "vim.diagnostic.setloclist.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.diagnostic.setloclist.Opts",
-        "```",
-        "",
-        "---",
-        "",
-        "Configuration table with the following keys:"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "namespace",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.setloclist.Opts.namespace: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " Only add diagnostics from the given namespace."
-                ],
-                "meta": [],
+    "documentation": "Configuration table with the following keys:",
+    "fields": [
+        {
+            "documentation": "\n A function that takes a diagnostic as input and returns a string or nil.\n If the return value is nil, the diagnostic is not displayed in the location list.\n Else the output text is used to display the diagnostic.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+                    "arguments": [
+                        {
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.Diagnostic"
+                                },
+                                "view": "vim.Diagnostic"
+                            },
+                            "name": "diagnostic"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "returns": [
+                        {
+                            "infer": {
+                                "optional": true,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string?"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "fun(diagnostic: vim.Diagnostic):string??"
             },
-            {
-                "name": "open",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.setloclist.Opts.open: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Open the location list after setting.",
-                    " (default: `true`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "severity",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.setloclist.Opts.severity: (vim.diagnostic.Severity|vim.diagnostic.Severity[]|{ min: vim.diagnostic.Severity, max: vim.diagnostic.Severity })?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " See |diagnostic-severity| and |vim.diagnostic.get()|",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " See |diagnostic-severity|.",
-                    "",
-                    "---",
-                    "",
-                    " @nodoc"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "vim.diagnostic.SeverityFilter"
-                    }
-                }
-            },
-            {
-                "name": "title",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.setloclist.Opts.title: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Title of the location list. Defaults to \"Diagnostics\"."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "winnr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.setloclist.Opts.winnr: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Window number to set location list for.",
-                    " (default: `0`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "format",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        2774,
+                        58
+                    ],
+                    "start": [
+                        2774,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.diagnostic.setloclist.Opts"
+        },
+        {
+            "documentation": " @inlinedoc\n\n Only add diagnostics from the given namespace(s).",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        },
+                        {
+                            "items": {
+                                "kind": "builtin",
+                                "value": "integer"
+                            },
+                            "kind": "array"
+                        }
+                    ]
+                },
+                "view": "(integer|integer[])?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "namespace",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        2755,
+                        39
+                    ],
+                    "start": [
+                        2755,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Open the location list after setting.\n (default: `true`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "open",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        2763,
+                        24
+                    ],
+                    "start": [
+                        2763,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n See |diagnostic-severity|.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "vim.diagnostic.SeverityFilter"
+                },
+                "view": "(vim.diagnostic.SeverityFilter)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "severity",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        2769,
+                        50
+                    ],
+                    "start": [
+                        2769,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Title of the location list. Defaults to \"Diagnostics\".",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "title",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        2766,
+                        24
+                    ],
+                    "start": [
+                        2766,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Window number to set location list for.\n (default: `0`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "winnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        2759,
+                        25
+                    ],
+                    "start": [
+                        2759,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.diagnostic.setloclist.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/diagnostic.lua",
+            "finish": [
+                2751,
+                41
+            ],
+            "start": [
+                2751,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

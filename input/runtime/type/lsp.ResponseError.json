@@ -1,37 +1,47 @@
 {
-    "name": "lsp.ResponseError",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ResponseError",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "code",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ResponseError.code: integer",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "data",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ResponseError.data: boolean|string|number|table|table[]|nil",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "code",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta.lua",
+                    "finish": [
+                        15,
+                        22
+                    ],
+                    "start": [
+                        15,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
                         {
                             "kind": "builtin",
                             "value": "string"
@@ -42,42 +52,91 @@
                         },
                         {
                             "kind": "builtin",
-                            "value": "boolean"
+                            "value": "table"
                         },
                         {
-                            "kind": "array",
                             "items": {
                                 "kind": "builtin",
                                 "value": "table"
-                            }
-                        },
-                        {
-                            "kind": "builtin",
-                            "value": "table"
+                            },
+                            "kind": "array"
                         },
                         {
                             "kind": "builtin",
                             "value": "nil"
                         }
                     ]
-                }
+                },
+                "view": "boolean|string|number|table|table[]...(+1)"
             },
-            {
-                "name": "message",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ResponseError.message: string",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "data",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta.lua",
+                    "finish": [
+                        17,
+                        54
+                    ],
+                    "start": [
+                        17,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "message",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta.lua",
+                    "finish": [
+                        16,
+                        24
+                    ],
+                    "start": [
+                        16,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ResponseError"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ResponseError",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta.lua",
+            "finish": [
+                14,
+                27
+            ],
+            "start": [
+                14,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

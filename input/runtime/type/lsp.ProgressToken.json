@@ -1,22 +1,40 @@
 {
-    "name": "lsp.ProgressToken",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.ProgressToken Expand to string|integer",
-        "```"
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                {
+                    "kind": "builtin",
+                    "value": "integer"
+                }
+            ]
+        },
+        "view": "string|integer"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "builtin",
-                "value": "integer"
-            },
-            {
-                "kind": "builtin",
-                "value": "string"
-            }
-        ]
+    "name": "lsp.ProgressToken",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5647,
+                42
+            ],
+            "start": [
+                5647,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

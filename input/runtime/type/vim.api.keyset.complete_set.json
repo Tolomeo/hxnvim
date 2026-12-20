@@ -1,32 +1,54 @@
 {
-    "name": "vim.api.keyset.complete_set",
-    "documentation": [
-        "```lua",
-        "(class) vim.api.keyset.complete_set",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "info",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.complete_set.info: string?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "info",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        73,
+                        23
+                    ],
+                    "start": [
+                        73,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.api.keyset.complete_set"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.complete_set",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets.gen.lua",
+            "finish": [
+                72,
+                38
+            ],
+            "start": [
+                72,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

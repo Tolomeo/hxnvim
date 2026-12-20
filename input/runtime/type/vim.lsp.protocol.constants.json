@@ -1,0 +1,4216 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": " A set of predefined code action kinds",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Empty kind.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Empty",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        262,
+                                        9
+                                    ],
+                                    "start": [
+                                        262,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Base kind for quickfix actions",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "QuickFix",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        264,
+                                        12
+                                    ],
+                                    "start": [
+                                        264,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Base kind for refactoring actions",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Refactor",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        266,
+                                        12
+                                    ],
+                                    "start": [
+                                        266,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Base kind for refactoring extraction actions\n\n Example extract actions:\n\n - Extract method\n - Extract function\n - Extract variable\n - Extract interface from class\n - ...",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "RefactorExtract",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        276,
+                                        19
+                                    ],
+                                    "start": [
+                                        276,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Base kind for refactoring inline actions\n\n Example inline actions:\n\n - Inline function\n - Inline variable\n - Inline constant\n - ...",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "RefactorInline",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        285,
+                                        18
+                                    ],
+                                    "start": [
+                                        285,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Base kind for refactoring rewrite actions\n\n Example rewrite actions:\n\n - Convert JavaScript function to class\n - Add or remove parameter\n - Encapsulate field\n - Make method static\n - Move method to base class\n - ...",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "RefactorRewrite",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        296,
+                                        19
+                                    ],
+                                    "start": [
+                                        296,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Base kind for source actions\n\n Source code actions apply to the entire file.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Source",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        300,
+                                        10
+                                    ],
+                                    "start": [
+                                        300,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Base kind for an organize imports source action",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "SourceOrganizeImports",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        302,
+                                        25
+                                    ],
+                                    "start": [
+                                        302,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "CodeActionKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        260,
+                        16
+                    ],
+                    "start": [
+                        260,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " The reason why code actions were requested.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Code actions were requested automatically.\n\n This typically happens when current selection in a file changes, but can\n also be triggered when file content changes.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Automatic",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        312,
+                                        13
+                                    ],
+                                    "start": [
+                                        312,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Code actions were explicitly requested by the user or by an extension.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Invoked",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        307,
+                                        11
+                                    ],
+                                    "start": [
+                                        307,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "CodeActionTriggerKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        305,
+                        23
+                    ],
+                    "start": [
+                        305,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " The kind of a completion entry.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Class",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        66,
+                                        9
+                                    ],
+                                    "start": [
+                                        66,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Color",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        75,
+                                        9
+                                    ],
+                                    "start": [
+                                        75,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Constant",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        80,
+                                        12
+                                    ],
+                                    "start": [
+                                        80,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Constructor",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        63,
+                                        15
+                                    ],
+                                    "start": [
+                                        63,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Enum",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        72,
+                                        8
+                                    ],
+                                    "start": [
+                                        72,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "EnumMember",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        79,
+                                        14
+                                    ],
+                                    "start": [
+                                        79,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Event",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        82,
+                                        9
+                                    ],
+                                    "start": [
+                                        82,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Field",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        64,
+                                        9
+                                    ],
+                                    "start": [
+                                        64,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "File",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        76,
+                                        8
+                                    ],
+                                    "start": [
+                                        76,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Folder",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        78,
+                                        10
+                                    ],
+                                    "start": [
+                                        78,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Function",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        62,
+                                        12
+                                    ],
+                                    "start": [
+                                        62,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Interface",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        67,
+                                        13
+                                    ],
+                                    "start": [
+                                        67,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Keyword",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        73,
+                                        11
+                                    ],
+                                    "start": [
+                                        73,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Method",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        61,
+                                        10
+                                    ],
+                                    "start": [
+                                        61,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Module",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        68,
+                                        10
+                                    ],
+                                    "start": [
+                                        68,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Operator",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        83,
+                                        12
+                                    ],
+                                    "start": [
+                                        83,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Property",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        69,
+                                        12
+                                    ],
+                                    "start": [
+                                        69,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Reference",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        77,
+                                        13
+                                    ],
+                                    "start": [
+                                        77,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Snippet",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        74,
+                                        11
+                                    ],
+                                    "start": [
+                                        74,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Struct",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        81,
+                                        10
+                                    ],
+                                    "start": [
+                                        81,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Text",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        60,
+                                        8
+                                    ],
+                                    "start": [
+                                        60,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "TypeParameter",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        84,
+                                        17
+                                    ],
+                                    "start": [
+                                        84,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Unit",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        70,
+                                        8
+                                    ],
+                                    "start": [
+                                        70,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Value",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        71,
+                                        9
+                                    ],
+                                    "start": [
+                                        71,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Variable",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        65,
+                                        12
+                                    ],
+                                    "start": [
+                                        65,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "CompletionItemKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        59,
+                        20
+                    ],
+                    "start": [
+                        59,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " Completion item tags are extra annotations that tweak the rendering of a\n completion item",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Render a completion as obsolete, usually using a strike-out.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Deprecated",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        103,
+                                        14
+                                    ],
+                                    "start": [
+                                        103,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "CompletionTag",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        101,
+                        15
+                    ],
+                    "start": [
+                        101,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " How a completion was triggered",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Completion was triggered by typing an identifier (24x7 code\n complete), manual invocation (e.g Ctrl+Space) or via API.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Invoked",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        91,
+                                        11
+                                    ],
+                                    "start": [
+                                        91,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Completion was triggered by a trigger character specified by\n the `triggerCharacters` properties of the `CompletionRegistrationOptions`.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "TriggerCharacter",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        94,
+                                        20
+                                    ],
+                                    "start": [
+                                        94,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Completion was re-triggered as the current completion list is incomplete.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "TriggerForIncompleteCompletions",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        96,
+                                        35
+                                    ],
+                                    "start": [
+                                        96,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "CompletionTriggerKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        88,
+                        23
+                    ],
+                    "start": [
+                        88,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Reports an error.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Error",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        19,
+                                        9
+                                    ],
+                                    "start": [
+                                        19,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Reports a hint.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Hint",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        25,
+                                        8
+                                    ],
+                                    "start": [
+                                        25,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Reports an information.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Information",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        23,
+                                        15
+                                    ],
+                                    "start": [
+                                        23,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Reports a warning.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Warning",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        21,
+                                        11
+                                    ],
+                                    "start": [
+                                        21,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "DiagnosticSeverity",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        17,
+                        20
+                    ],
+                    "start": [
+                        17,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Deprecated or obsolete code",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Deprecated",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        32,
+                                        14
+                                    ],
+                                    "start": [
+                                        32,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Unused or unnecessary code",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Unnecessary",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        30,
+                                        15
+                                    ],
+                                    "start": [
+                                        30,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "DiagnosticTag",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        28,
+                        15
+                    ],
+                    "start": [
+                        28,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " A document highlight kind.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Read-access of a symbol, like reading a variable.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Read",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        111,
+                                        8
+                                    ],
+                                    "start": [
+                                        111,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " A textual occurrence.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Text",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        109,
+                                        8
+                                    ],
+                                    "start": [
+                                        109,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Write-access of a symbol, like writing to a variable.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Write",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        113,
+                                        9
+                                    ],
+                                    "start": [
+                                        113,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "DocumentHighlightKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        107,
+                        23
+                    ],
+                    "start": [
+                        107,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "ContentModified",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        173,
+                                        19
+                                    ],
+                                    "start": [
+                                        173,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "InternalError",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        168,
+                                        17
+                                    ],
+                                    "start": [
+                                        168,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "InvalidParams",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        167,
+                                        17
+                                    ],
+                                    "start": [
+                                        167,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "InvalidRequest",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        165,
+                                        18
+                                    ],
+                                    "start": [
+                                        165,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "MethodNotFound",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        166,
+                                        18
+                                    ],
+                                    "start": [
+                                        166,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Defined by JSON RPC",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "ParseError",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        164,
+                                        14
+                                    ],
+                                    "start": [
+                                        164,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Defined by the protocol.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "RequestCancelled",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        172,
+                                        20
+                                    ],
+                                    "start": [
+                                        172,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "RequestFailed",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        175,
+                                        17
+                                    ],
+                                    "start": [
+                                        175,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "ServerCancelled",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        174,
+                                        19
+                                    ],
+                                    "start": [
+                                        174,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "ServerNotInitialized",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        169,
+                                        24
+                                    ],
+                                    "start": [
+                                        169,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "UnknownErrorCode",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        170,
+                                        20
+                                    ],
+                                    "start": [
+                                        170,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ErrorCodes",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        162,
+                        12
+                    ],
+                    "start": [
+                        162,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Applying the workspace change is simply aborted if one of the changes provided\n fails. All operations executed before the failing operation stay executed.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Abort",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        202,
+                                        9
+                                    ],
+                                    "start": [
+                                        202,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " If the workspace edit contains only textual file changes they are executed transactionally.\n If resource changes (create, rename or delete file) are part of the change the failure\n handling strategy is abort.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "TextOnlyTransactional",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        209,
+                                        25
+                                    ],
+                                    "start": [
+                                        209,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " All operations are executed transactionally. That means they either all\n succeed or no changes at all are applied to the workspace.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Transactional",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        205,
+                                        17
+                                    ],
+                                    "start": [
+                                        205,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " The client tries to undo the operations already executed. But there is no\n guarantee that this succeeds.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Undo",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        212,
+                                        8
+                                    ],
+                                    "start": [
+                                        212,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "FailureHandlingKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        199,
+                        21
+                    ],
+                    "start": [
+                        199,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " The file event type.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " The file got changed.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Changed",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        53,
+                                        11
+                                    ],
+                                    "start": [
+                                        53,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " The file got created.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Created",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        51,
+                                        11
+                                    ],
+                                    "start": [
+                                        51,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " The file got deleted.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Deleted",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        55,
+                                        11
+                                    ],
+                                    "start": [
+                                        55,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "FileChangeType",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        49,
+                        16
+                    ],
+                    "start": [
+                        49,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " Known error codes for an `InitializeError`;",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " If the protocol version provided by the client can't be handled by the server.\n @deprecated This initialize error got replaced by client capabilities. There is\n no version handshake in version 3.0x",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "unknownProtocolVersion",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        220,
+                                        26
+                                    ],
+                                    "start": [
+                                        220,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "InitializeError",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        216,
+                        17
+                    ],
+                    "start": [
+                        216,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Completion was triggered automatically while editing.\n It is sufficient to return a single completion item in this case.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Automatic",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        320,
+                                        13
+                                    ],
+                                    "start": [
+                                        320,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Completion was triggered explicitly by a user gesture.\n Return multiple completion items to enable cycling through them.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Invoked",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        317,
+                                        11
+                                    ],
+                                    "start": [
+                                        317,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "InlineCompletionTriggerKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        314,
+                        29
+                    ],
+                    "start": [
+                        314,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " Defines whether the insert text in a completion item should be interpreted as\n plain text or a snippet.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " The primary text to be inserted is treated as a plain string.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "PlainText",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        249,
+                                        13
+                                    ],
+                                    "start": [
+                                        249,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " The primary text to be inserted is treated as a snippet.\n\n A snippet can define tab stops and placeholders with `$1`, `$2`\n and `${3:foo};`. `$0` defines the final tab stop, it defaults to\n the end of the snippet. Placeholders with equal identifiers are linked,\n that is typing in one will update others too.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Snippet",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        256,
+                                        11
+                                    ],
+                                    "start": [
+                                        256,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "InsertTextFormat",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        247,
+                        18
+                    ],
+                    "start": [
+                        247,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " Describes the content type that a client supports in various\n result literals like `Hover`, `ParameterInfo` or `CompletionItem`.\n\n Please note that `MarkupKinds` must not start with a `$`. This kinds\n are reserved for internal usage.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Markdown is supported as a content format",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Markdown",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        187,
+                                        12
+                                    ],
+                                    "start": [
+                                        187,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Plain text is supported as a content format",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "PlainText",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        185,
+                                        13
+                                    ],
+                                    "start": [
+                                        185,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "MarkupKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        183,
+                        12
+                    ],
+                    "start": [
+                        183,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " A debug message.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Debug",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        45,
+                                        9
+                                    ],
+                                    "start": [
+                                        45,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " An error message.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Error",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        37,
+                                        9
+                                    ],
+                                    "start": [
+                                        37,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " An information message.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Info",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        41,
+                                        8
+                                    ],
+                                    "start": [
+                                        41,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " A log message.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Log",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        43,
+                                        7
+                                    ],
+                                    "start": [
+                                        43,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " A warning message.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Warning",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        39,
+                                        11
+                                    ],
+                                    "start": [
+                                        39,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "MessageType",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        35,
+                        13
+                    ],
+                    "start": [
+                        35,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Supports creating new files and folders.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Create",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        192,
+                                        10
+                                    ],
+                                    "start": [
+                                        192,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Supports deleting existing files and folders.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Delete",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        196,
+                                        10
+                                    ],
+                                    "start": [
+                                        196,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Supports renaming existing files and folders.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Rename",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        194,
+                                        10
+                                    ],
+                                    "start": [
+                                        194,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ResourceOperationKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        190,
+                        23
+                    ],
+                    "start": [
+                        190,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " A symbol kind.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Array",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        135,
+                                        9
+                                    ],
+                                    "start": [
+                                        135,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Boolean",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        134,
+                                        11
+                                    ],
+                                    "start": [
+                                        134,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Class",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        122,
+                                        9
+                                    ],
+                                    "start": [
+                                        122,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Constant",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        131,
+                                        12
+                                    ],
+                                    "start": [
+                                        131,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Constructor",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        126,
+                                        15
+                                    ],
+                                    "start": [
+                                        126,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Enum",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        127,
+                                        8
+                                    ],
+                                    "start": [
+                                        127,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "EnumMember",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        139,
+                                        14
+                                    ],
+                                    "start": [
+                                        139,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Event",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        141,
+                                        9
+                                    ],
+                                    "start": [
+                                        141,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Field",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        125,
+                                        9
+                                    ],
+                                    "start": [
+                                        125,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "File",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        118,
+                                        8
+                                    ],
+                                    "start": [
+                                        118,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Function",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        129,
+                                        12
+                                    ],
+                                    "start": [
+                                        129,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Interface",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        128,
+                                        13
+                                    ],
+                                    "start": [
+                                        128,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Key",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        137,
+                                        7
+                                    ],
+                                    "start": [
+                                        137,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Method",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        123,
+                                        10
+                                    ],
+                                    "start": [
+                                        123,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Module",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        119,
+                                        10
+                                    ],
+                                    "start": [
+                                        119,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Namespace",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        120,
+                                        13
+                                    ],
+                                    "start": [
+                                        120,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Null",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        138,
+                                        8
+                                    ],
+                                    "start": [
+                                        138,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Number",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        133,
+                                        10
+                                    ],
+                                    "start": [
+                                        133,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Object",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        136,
+                                        10
+                                    ],
+                                    "start": [
+                                        136,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Operator",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        142,
+                                        12
+                                    ],
+                                    "start": [
+                                        142,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Package",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        121,
+                                        11
+                                    ],
+                                    "start": [
+                                        121,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Property",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        124,
+                                        12
+                                    ],
+                                    "start": [
+                                        124,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "String",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        132,
+                                        10
+                                    ],
+                                    "start": [
+                                        132,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Struct",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        140,
+                                        10
+                                    ],
+                                    "start": [
+                                        140,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "TypeParameter",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        143,
+                                        17
+                                    ],
+                                    "start": [
+                                        143,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Variable",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        130,
+                                        12
+                                    ],
+                                    "start": [
+                                        130,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "SymbolKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        117,
+                        12
+                    ],
+                    "start": [
+                        117,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " Extra annotations that tweak the rendering of a symbol.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Deprecated",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        148,
+                                        14
+                                    ],
+                                    "start": [
+                                        148,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "SymbolTag",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        147,
+                        11
+                    ],
+                    "start": [
+                        147,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " Represents reasons why a text document is saved.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Automatic after a delay.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "AfterDelay",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        157,
+                                        14
+                                    ],
+                                    "start": [
+                                        157,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " When the editor lost focus.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "FocusOut",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        159,
+                                        12
+                                    ],
+                                    "start": [
+                                        159,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Manually triggered, e.g. by the user pressing save, by starting debugging,\n or by an API call.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Manual",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        155,
+                                        10
+                                    ],
+                                    "start": [
+                                        155,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "TextDocumentSaveReason",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        152,
+                        24
+                    ],
+                    "start": [
+                        152,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " Defines how the host (editor) should sync document changes to the language server.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Documents are synced by always sending the full content\n of the document.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Full",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        229,
+                                        8
+                                    ],
+                                    "start": [
+                                        229,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Documents are synced by sending the full content on open.\n After that only incremental updates to the document are\n send.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Incremental",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        233,
+                                        15
+                                    ],
+                                    "start": [
+                                        233,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Documents should not be synced at all.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "None",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        226,
+                                        8
+                                    ],
+                                    "start": [
+                                        226,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "TextDocumentSyncKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        224,
+                        22
+                    ],
+                    "start": [
+                        224,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": " Interested in change events",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Change",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        240,
+                                        10
+                                    ],
+                                    "start": [
+                                        240,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Interested in create events.",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Create",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        238,
+                                        10
+                                    ],
+                                    "start": [
+                                        238,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        },
+                        {
+                            "documentation": " Interested in delete events",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "property",
+                            "meta": [
+                                "public"
+                            ],
+                            "name": "Delete",
+                            "origin": {
+                                "location": {
+                                    "file": "lua/vim/lsp/protocol.lua",
+                                    "finish": [
+                                        242,
+                                        10
+                                    ],
+                                    "start": [
+                                        242,
+                                        4
+                                    ]
+                                },
+                                "type": "tablefield"
+                            }
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "WatchKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/protocol.lua",
+                    "finish": [
+                        236,
+                        11
+                    ],
+                    "start": [
+                        236,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.protocol.constants",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/protocol.lua",
+            "finish": [
+                14,
+                37
+            ],
+            "start": [
+                14,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

@@ -1,0 +1,76 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "union",
+                            "types": [
+                                {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                {
+                                    "kind": "numericliteral",
+                                    "value": "-1"
+                                }
+                            ]
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, string|-1>"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "expect",
+            "origin": {
+                "location": {
+                    "file": "lua/nvim/tutor.lua",
+                    "finish": [
+                        1,
+                        41
+                    ],
+                    "start": [
+                        1,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "nvim.TutorMetadata",
+    "origin": {
+        "location": {
+            "file": "lua/nvim/tutor.lua",
+            "finish": [
+                0,
+                28
+            ],
+            "start": [
+                0,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

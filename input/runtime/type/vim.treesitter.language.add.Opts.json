@@ -1,58 +1,84 @@
 {
-    "name": "vim.treesitter.language.add.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.treesitter.language.add.Opts",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "path",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.language.add.Opts.path: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Optional path the parser is located at"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nOptional path the parser is located at",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
             },
-            {
-                "name": "symbol_name",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.language.add.Opts.symbol_name: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Internal symbol name for the language to load"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "path",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/language.lua",
+                    "finish": [
+                        87,
+                        22
+                    ],
+                    "start": [
+                        87,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.treesitter.language.add.Opts"
+        },
+        {
+            "documentation": "\nInternal symbol name for the language to load",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "symbol_name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/language.lua",
+                    "finish": [
+                        90,
+                        29
+                    ],
+                    "start": [
+                        90,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.treesitter.language.add.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/language.lua",
+            "finish": [
+                83,
+                42
+            ],
+            "start": [
+                83,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

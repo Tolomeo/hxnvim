@@ -1,0 +1,31 @@
+{
+    "documentation": "Information about where a symbol is declared.\n\nProvides additional metadata over normal {@link Location location} declarations, including the range of\nthe declaring symbol.\n\nServers should prefer returning `DeclarationLink` over `Declaration` if supported\nby the client.",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "typereference",
+            "value": "lsp.LocationLink"
+        },
+        "view": "lsp.LocationLink"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DeclarationLink",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5618,
+                46
+            ],
+            "start": [
+                5618,
+                10
+            ]
+        },
+        "type": "doc.alias"
+    }
+}

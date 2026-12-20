@@ -1,0 +1,126 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.HandlerContext"
+                },
+                "view": "lsp.HandlerContext"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "context",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/buf.lua",
+                    "finish": [
+                        1160,
+                        36
+                    ],
+                    "start": [
+                        1160,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ResponseError"
+                },
+                "view": "(lsp.ResponseError)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "err",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/buf.lua",
+                    "finish": [
+                        1158,
+                        32
+                    ],
+                    "start": [
+                        1158,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "union",
+                        "types": [
+                            {
+                                "kind": "typereference",
+                                "value": "lsp.CodeAction"
+                            },
+                            {
+                                "kind": "typereference",
+                                "value": "lsp.Command"
+                            }
+                        ]
+                    },
+                    "kind": "array"
+                },
+                "view": "(lsp.CodeAction|lsp.Command)[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "result",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/buf.lua",
+                    "finish": [
+                        1159,
+                        48
+                    ],
+                    "start": [
+                        1159,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.CodeActionResultEntry",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/buf.lua",
+            "finish": [
+                1157,
+                39
+            ],
+            "start": [
+                1157,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

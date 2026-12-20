@@ -1,20 +1,31 @@
 {
-    "name": "lsp.PrepareSupportDefaultBehavior",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.PrepareSupportDefaultBehavior Expand to 1",
-        "```",
-        "",
-        "---",
-        "",
-        "```lua",
-        "lsp.PrepareSupportDefaultBehavior:",
-        "    | 1 -- Identifier",
-        "```"
+    "documentation": "```lua\nlsp.PrepareSupportDefaultBehavior:\n    | 1 -- Identifier\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "numericliteral",
+            "value": "1"
+        },
+        "view": "1"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "numericliteral",
-        "value": "1"
+    "name": "lsp.PrepareSupportDefaultBehavior",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5577,
+                6
+            ],
+            "start": [
+                5576,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

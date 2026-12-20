@@ -1,84 +1,93 @@
 {
-    "name": "lsp.RelativePattern",
-    "documentation": [
-        "```lua",
-        "(class) lsp.RelativePattern",
-        "```",
-        "",
-        "---",
-        "",
-        "A relative pattern is a helper to construct glob patterns that are matched",
-        "relatively to a base URI. The common value for a `baseUri` is a workspace",
-        "folder root, but it can be another absolute URI as well.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "baseUri",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.RelativePattern.baseUri: string|lsp.WorkspaceFolder",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A workspace folder inside a client.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A workspace folder or a base URI to which this pattern will be matched",
-                    "against relatively."
-                ],
-                "meta": [],
+    "documentation": "A relative pattern is a helper to construct glob patterns that are matched\nrelatively to a base URI. The common value for a `baseUri` is a workspace\nfolder root, but it can be another absolute URI as well.\n",
+    "fields": [
+        {
+            "documentation": "\nA workspace folder or a base URI to which this pattern will be matched\nagainst relatively.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
                         {
                             "kind": "typereference",
-                            "value": "lsp.WorkspaceFolder"
+                            "value": "lsp.URI"
                         },
                         {
                             "kind": "typereference",
-                            "value": "lsp.URI"
+                            "value": "lsp.WorkspaceFolder"
                         }
                     ]
-                }
+                },
+                "view": "lsp.URI|lsp.WorkspaceFolder"
             },
-            {
-                "name": "pattern",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.RelativePattern.pattern: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "The glob pattern to watch relative to the base path. Glob patterns can have the following syntax:",
-                    "- `*` to match one or more characters in a path segment",
-                    "- `?` to match on one character in a path segment",
-                    "- `**` to match any number of path segments, including none",
-                    "- `{}` to group conditions (e.g. `**/*.{ts,js}` matches all TypeScript and JavaScript files)",
-                    "- `[]` to declare a range of characters to match in a path segment (e.g., `example.[0-9]` to match on `example.0`, `example.1`, …)",
-                    "- `[!...]` to negate a range of characters to match in a path segment (e.g., `example.[!0-9]` to match on `example.a`, `example.b`, but not `example.0`)",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The actual glob pattern;"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "baseUri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3994,
+                        45
+                    ],
+                    "start": [
+                        3994,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe actual glob pattern;",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.Pattern"
-                }
+                },
+                "view": "lsp.Pattern"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "pattern",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3997,
+                        29
+                    ],
+                    "start": [
+                        3997,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.RelativePattern"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.RelativePattern",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3990,
+                29
+            ],
+            "start": [
+                3990,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

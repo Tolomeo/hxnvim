@@ -1,26 +1,44 @@
 {
-    "name": "vim.fn.winlayout.ret",
-    "documentation": [
-        "```lua",
-        "(alias) vim.fn.winlayout.ret Expand to vim.fn.winlayout.branch|vim.fn.winlayout.empty|vim.fn.winlayout.leaf",
-        "```"
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "typereference",
+                    "value": "vim.fn.winlayout.branch"
+                },
+                {
+                    "kind": "typereference",
+                    "value": "vim.fn.winlayout.empty"
+                },
+                {
+                    "kind": "typereference",
+                    "value": "vim.fn.winlayout.leaf"
+                }
+            ]
+        },
+        "view": "vim.fn.winlayout.branch|vim.fn.winlayout.empty|vim.fn.winlayout.leaf"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "typereference",
-                "value": "vim.fn.winlayout.leaf"
-            },
-            {
-                "kind": "typereference",
-                "value": "vim.fn.winlayout.branch"
-            },
-            {
-                "kind": "typereference",
-                "value": "vim.fn.winlayout.empty"
-            }
-        ]
+    "name": "vim.fn.winlayout.ret",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                326,
+                28
+            ],
+            "start": [
+                323,
+                11
+            ]
+        },
+        "type": "doc.alias"
     }
 }

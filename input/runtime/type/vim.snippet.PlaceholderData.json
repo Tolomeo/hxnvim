@@ -1,0 +1,23 @@
+{
+    "documentation": "",
+    "fields": [],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.snippet.PlaceholderData",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_snippet_grammar.lua",
+            "finish": [
+                85,
+                90
+            ],
+            "start": [
+                85,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

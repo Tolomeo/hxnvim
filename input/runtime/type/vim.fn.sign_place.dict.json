@@ -1,57 +1,93 @@
 {
-    "name": "vim.fn.sign_place.dict",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.sign_place.dict",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "lnum",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_place.dict.lnum: (string|integer)?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "integer"
-                            },
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            }
-                        ]
-                    }
-                }
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        }
+                    ]
+                },
+                "view": "(string|integer)?"
             },
-            {
-                "name": "priority",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_place.dict.priority: integer?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lnum",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        199,
+                        31
+                    ],
+                    "start": [
+                        199,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fn.sign_place.dict"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "priority",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        200,
+                        28
+                    ],
+                    "start": [
+                        200,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.sign_place.dict",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                198,
+                33
+            ],
+            "start": [
+                198,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,0 +1,44 @@
+{
+    "documentation": "```lua\nvim.snippet.TabStopGravity:\n    | \"expand\" -- Expand the current tabstop on text insert\n    | \"lock\" -- The tabstop should NOT move on text insert\n    | \"shift\" -- The tabstop should move on text insert (default)\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "stringliteral",
+                    "value": "\"expand\""
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "\"lock\""
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "\"shift\""
+                }
+            ]
+        },
+        "view": "\"expand\"|\"lock\"|\"shift\""
+    },
+    "kind": "alias",
+    "meta": [
+        "private"
+    ],
+    "name": "vim.snippet.TabStopGravity",
+    "origin": {
+        "location": {
+            "file": "lua/vim/snippet.lua",
+            "finish": [
+                173,
+                13
+            ],
+            "start": [
+                170,
+                20
+            ]
+        },
+        "type": "doc.alias"
+    }
+}

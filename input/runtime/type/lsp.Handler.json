@@ -1,73 +1,90 @@
 {
-    "name": "lsp.Handler",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.Handler Expand to fun(err?: lsp.ResponseError, result: any, context: lsp.HandlerContext, config?: table):...unknown",
-        "```",
-        "",
-        "---",
-        "",
-        "```lua",
-        "function (err: (lsp.ResponseError)?, result: any, context: lsp.HandlerContext, config?: table)",
-        "  -\u003e ...unknown",
-        "```"
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "arguments": [
+                {
+                    "infer": {
+                        "optional": true,
+                        "type": {
+                            "kind": "typereference",
+                            "value": "lsp.ResponseError"
+                        },
+                        "view": "(lsp.ResponseError)?"
+                    },
+                    "name": "err"
+                },
+                {
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "any"
+                        },
+                        "view": "any"
+                    },
+                    "name": "result"
+                },
+                {
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "typereference",
+                            "value": "lsp.HandlerContext"
+                        },
+                        "view": "lsp.HandlerContext"
+                    },
+                    "name": "context"
+                },
+                {
+                    "infer": {
+                        "optional": true,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "table"
+                        },
+                        "view": "table?"
+                    },
+                    "name": "config"
+                }
+            ],
+            "generics": [],
+            "kind": "function",
+            "returns": [
+                {
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "unknown"
+                        },
+                        "view": "unknown"
+                    },
+                    "name": "..."
+                }
+            ]
+        },
+        "view": "fun(err?: lsp.ResponseError, result: any, context: lsp.HandlerContext, config?: table):...unknown"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "function",
-        "arguments": [
-            {
-                "documentation": [],
-                "name": "err",
-                "optional": false,
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ResponseError"
-                    }
-                }
-            },
-            {
-                "documentation": [],
-                "name": "result",
-                "optional": false,
-                "type": {
-                    "kind": "builtin",
-                    "value": "any"
-                }
-            },
-            {
-                "documentation": [],
-                "name": "context",
-                "optional": false,
-                "type": {
-                    "kind": "typereference",
-                    "value": "lsp.HandlerContext"
-                }
-            },
-            {
-                "documentation": [],
-                "name": "config",
-                "optional": false,
-                "type": {
-                    "kind": "builtin",
-                    "value": "table"
-                }
-            }
-        ],
-        "generics": [],
-        "name": "",
-        "overloads": [],
-        "returns": [
-            {
-                "documentation": [],
-                "name": "",
-                "type": {
-                    "kind": "builtin",
-                    "value": "any"
-                }
-            }
-        ]
+    "name": "lsp.Handler",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta.lua",
+            "finish": [
+                3,
+                113
+            ],
+            "start": [
+                3,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

@@ -1,68 +1,144 @@
 {
-    "name": "uv.os_uname.info",
-    "documentation": [
-        "```lua",
-        "(class) uv.os_uname.info",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "machine",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.os_uname.info.machine: string",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "release",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.os_uname.info.release: string",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "string"
-                }
-            },
-            {
-                "name": "sysname",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.os_uname.info.sysname: string",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "string"
-                }
-            },
-            {
-                "name": "version",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.os_uname.info.version: string",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "string"
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "machine",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        4380,
+                        25
+                    ],
+                    "start": [
+                        4380,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "uv.os_uname.info"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "release",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        4378,
+                        25
+                    ],
+                    "start": [
+                        4378,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "sysname",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        4377,
+                        25
+                    ],
+                    "start": [
+                        4377,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "version",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        4379,
+                        25
+                    ],
+                    "start": [
+                        4379,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "uv.os_uname.info",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                4376,
+                27
+            ],
+            "start": [
+                4376,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

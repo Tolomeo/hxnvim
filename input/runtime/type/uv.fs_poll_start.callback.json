@@ -1,69 +1,67 @@
 {
-    "name": "uv.fs_poll_start.callback",
-    "documentation": [
-        "```lua",
-        "(alias) uv.fs_poll_start.callback Expand to fun(err: string|nil, prev: uv.fs_stat.result|nil, curr: uv.fs_stat.result|nil)",
-        "```",
-        "",
-        "---",
-        "",
-        "```lua",
-        "function (err: string|nil, prev: uv.fs_stat.result|nil, curr: uv.fs_stat.result|nil)",
-        "```"
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "arguments": [
+                {
+                    "infer": {
+                        "optional": true,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        "view": "string?"
+                    },
+                    "name": "err"
+                },
+                {
+                    "infer": {
+                        "optional": true,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "table"
+                        },
+                        "view": "table?"
+                    },
+                    "name": "prev"
+                },
+                {
+                    "infer": {
+                        "optional": true,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "table"
+                        },
+                        "view": "table?"
+                    },
+                    "name": "curr"
+                }
+            ],
+            "generics": [],
+            "kind": "function",
+            "returns": []
+        },
+        "view": "fun(err?: string, prev?: table, curr?: table)"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "function",
-        "arguments": [
-            {
-                "documentation": [],
-                "name": "err",
-                "optional": false,
-                "type": {
-                    "kind": "typereference",
-                    "value": "uv.callback.err"
-                }
-            },
-            {
-                "documentation": [],
-                "name": "prev",
-                "optional": false,
-                "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "typereference",
-                            "value": "uv.fs_stat.result"
-                        },
-                        {
-                            "kind": "builtin",
-                            "value": "nil"
-                        }
-                    ]
-                }
-            },
-            {
-                "documentation": [],
-                "name": "curr",
-                "optional": false,
-                "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "typereference",
-                            "value": "uv.fs_stat.result"
-                        },
-                        {
-                            "kind": "builtin",
-                            "value": "nil"
-                        }
-                    ]
-                }
-            }
-        ],
-        "generics": [],
-        "name": "",
-        "overloads": [],
-        "returns": []
+    "name": "uv.fs_poll_start.callback",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                3136,
+                51
+            ],
+            "start": [
+                3135,
+                11
+            ]
+        },
+        "type": "doc.alias"
     }
 }

@@ -1,44 +1,54 @@
 {
-    "name": "vim.lsp.completion.get.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.lsp.completion.get.Opts",
-        "```",
-        "",
-        "---",
-        "",
-        " @inlinedoc"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "ctx",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.completion.get.Opts.ctx: (lsp.CompletionContext)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Contains additional information about the context in which a completion request is triggered.",
-                    "",
-                    "---",
-                    "",
-                    "Completion context. Defaults to a trigger kind of `invoked`."
-                ],
-                "meta": [],
+    "documentation": " @inlinedoc",
+    "fields": [
+        {
+            "documentation": "Completion context. Defaults to a trigger kind of `invoked`.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.CompletionContext"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.CompletionContext"
+                },
+                "view": "(lsp.CompletionContext)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ctx",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/completion.lua",
+                    "finish": [
+                        1250,
+                        37
+                    ],
+                    "start": [
+                        1250,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.lsp.completion.get.Opts"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.completion.get.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/completion.lua",
+            "finish": [
+                1249,
+                38
+            ],
+            "start": [
+                1249,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

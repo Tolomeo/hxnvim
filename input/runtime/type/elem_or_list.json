@@ -1,13 +1,48 @@
 {
-    "name": "elem_or_list",
-    "documentation": [
-        "```lua",
-        "(alias) elem_or_list Expand to \u003cT\u003e|\u003cT\u003e[]",
-        "```"
+    "documentation": "",
+    "generics": [
+        {
+            "constraints": [],
+            "name": "T"
+        }
     ],
-    "meta": [],
-    "type": {
-        "kind": "unknown",
-        "documentation": []
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "genericreference",
+                    "value": "T"
+                },
+                {
+                    "items": {
+                        "kind": "genericreference",
+                        "value": "T"
+                    },
+                    "kind": "array"
+                }
+            ]
+        },
+        "view": "<T>|<T>[]"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "elem_or_list",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta.lua",
+            "finish": [
+                4,
+                32
+            ],
+            "start": [
+                4,
+                11
+            ]
+        },
+        "type": "doc.alias"
     }
 }

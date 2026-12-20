@@ -1,60 +1,84 @@
 {
-    "name": "lsp.ClientInfo",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientInfo",
-        "```",
-        "",
-        "---",
-        "",
-        "Information about the client",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "name",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientInfo.name: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The name of the client as defined by the client."
-                ],
-                "meta": [],
+    "documentation": "Information about the client\n",
+    "fields": [
+        {
+            "documentation": "\nThe name of the client as defined by the client.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "version",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientInfo.version: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client's version as defined by the client."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3415,
+                        21
+                    ],
+                    "start": [
+                        3415,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientInfo"
+        },
+        {
+            "documentation": "\nThe client's version as defined by the client.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "version",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3418,
+                        25
+                    ],
+                    "start": [
+                        3418,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientInfo",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3412,
+                24
+            ],
+            "start": [
+                3412,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

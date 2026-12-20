@@ -1,40 +1,10 @@
 {
-    "name": "lsp.DiagnosticRegistrationOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DiagnosticRegistrationOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Diagnostic registration options.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "documentSelector",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticRegistrationOptions.documentSelector: lsp.NotebookCellTextDocumentFilter|lsp.TextDocumentFilterLanguage|lsp.TextDocumentFilterPattern|lsp.TextDocumentFilterScheme[]|nil",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A document selector is the combination of one or many document filters.",
-                    "",
-                    "\\@sample `let sel:DocumentSelector = [{ language: 'typescript' }, { language: 'json', pattern: '**∕tsconfig.json' }]`;",
-                    "",
-                    "The use of a string as a document filter is deprecated @since 3.16.0.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A document selector to identify the scope of the registration. If set to null",
-                    "the document selector provided on the client side will be used."
-                ],
-                "meta": [],
+    "documentation": "Diagnostic registration options.\n",
+    "fields": [
+        {
+            "documentation": "\nA document selector to identify the scope of the registration. If set to null\nthe document selector provided on the client side will be used.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -47,110 +17,197 @@
                             "value": "lsp.null"
                         }
                     ]
-                }
+                },
+                "view": "lsp.DocumentSelector|lsp.null"
             },
-            {
-                "name": "id",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticRegistrationOptions.id: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The id used to register the request. The id can be used to deregister",
-                    "the request again. See also Registration#id."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "identifier",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticRegistrationOptions.identifier: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "An optional identifier under which the diagnostics are",
-                    "managed by the client."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "interFileDependencies",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticRegistrationOptions.interFileDependencies: boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether the language has inter file dependencies meaning that",
-                    "editing code in one file can result in a different diagnostic",
-                    "set in another file. Inter file dependencies are common for",
-                    "most programming languages and typically uncommon for linters."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
-            },
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticRegistrationOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "workspaceDiagnostics",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticRegistrationOptions.workspaceDiagnostics: boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The server provides support for workspace diagnostics as well."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "documentSelector",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        110,
+                        56
+                    ],
+                    "start": [
+                        110,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DiagnosticRegistrationOptions"
+        },
+        {
+            "documentation": "\nThe id used to register the request. The id can be used to deregister\nthe request again. See also Registration#id.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "id",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1822,
+                        20
+                    ],
+                    "start": [
+                        1822,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nAn optional identifier under which the diagnostics are\nmanaged by the client.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "identifier",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2258,
+                        28
+                    ],
+                    "start": [
+                        2258,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nWhether the language has inter file dependencies meaning that\nediting code in one file can result in a different diagnostic\nset in another file. Inter file dependencies are common for\nmost programming languages and typically uncommon for linters.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "interFileDependencies",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2264,
+                        39
+                    ],
+                    "start": [
+                        2264,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe server provides support for workspace diagnostics as well.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workspaceDiagnostics",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2267,
+                        38
+                    ],
+                    "start": [
+                        2267,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DiagnosticRegistrationOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                643,
+                134
+            ],
+            "start": [
+                643,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

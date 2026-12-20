@@ -1,58 +1,74 @@
 {
-    "name": "vim.diagnostic.SeverityFilter",
-    "documentation": [
-        "```lua",
-        "(alias) vim.diagnostic.SeverityFilter Expand to vim.diagnostic.Severity|vim.diagnostic.Severity[]|{ min: vim.diagnostic.Severity, max: vim.diagnostic.Severity }",
-        "```",
-        "",
-        "---",
-        "",
-        " See |diagnostic-severity| and |vim.diagnostic.get()|",
-        "",
-        "---",
-        "",
-        " @nodoc"
-    ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "typereference",
-                "value": "vim.diagnostic.Severity"
-            },
-            {
-                "kind": "array",
-                "items": {
+    "documentation": " See |diagnostic-severity| and |vim.diagnostic.get()|",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
                     "kind": "typereference",
                     "value": "vim.diagnostic.Severity"
-                }
-            },
-            {
-                "fields": [
-                    {
-                        "name": "min",
-                        "documentation": [],
-                        "meta": [],
-                        "type": {
-                            "kind": "typereference",
-                            "value": "vim.diagnostic.Severity"
-                        }
+                },
+                {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "vim.diagnostic.Severity"
                     },
-                    {
-                        "name": "max",
-                        "documentation": [],
-                        "meta": [],
-                        "type": {
-                            "kind": "typereference",
-                            "value": "vim.diagnostic.Severity"
+                    "kind": "array"
+                },
+                {
+                    "fields": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.diagnostic.Severity"
+                                },
+                                "view": "vim.diagnostic.Severity"
+                            },
+                            "kind": "property",
+                            "name": "min"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.diagnostic.Severity"
+                                },
+                                "view": "vim.diagnostic.Severity"
+                            },
+                            "kind": "property",
+                            "name": "max"
                         }
-                    }
-                ],
-                "indexes": [],
-                "kind": "table",
-                "name": ""
-            }
-        ]
+                    ],
+                    "kind": "table"
+                }
+            ]
+        },
+        "view": "vim.diagnostic.Severity|vim.diagnostic.Severity[]|{ min: vim.diagnostic.Severity, max: vim.diagnostic.Severity }"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.diagnostic.SeverityFilter",
+    "origin": {
+        "location": {
+            "file": "lua/vim/diagnostic.lua",
+            "finish": [
+                390,
+                63
+            ],
+            "start": [
+                387,
+                11
+            ]
+        },
+        "type": "doc.alias"
     }
 }

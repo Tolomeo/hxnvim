@@ -1,0 +1,90 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "combined",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/languagetree.lua",
+                    "finish": [
+                        965,
+                        26
+                    ],
+                    "start": [
+                        965,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "items": {
+                            "kind": "typereference",
+                            "value": "Range6"
+                        },
+                        "kind": "array"
+                    },
+                    "kind": "array"
+                },
+                "view": "Range6[][]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "regions",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/languagetree.lua",
+                    "finish": [
+                        966,
+                        28
+                    ],
+                    "start": [
+                        966,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.treesitter.languagetree.InjectionElem",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/languagetree.lua",
+            "finish": [
+                964,
+                51
+            ],
+            "start": [
+                964,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

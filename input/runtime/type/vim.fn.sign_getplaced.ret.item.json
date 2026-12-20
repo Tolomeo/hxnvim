@@ -1,45 +1,87 @@
 {
-    "name": "vim.fn.sign_getplaced.ret.item",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.sign_getplaced.ret.item",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "bufnr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_getplaced.ret.item.bufnr: integer",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "signs",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.sign_getplaced.ret.item.signs: vim.fn.sign[]",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bufnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        195,
+                        24
+                    ],
+                    "start": [
+                        195,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "typereference",
                         "value": "vim.fn.sign"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "vim.fn.sign[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "signs",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        196,
+                        30
+                    ],
+                    "start": [
+                        196,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fn.sign_getplaced.ret.item"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.sign_getplaced.ret.item",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                194,
+                41
+            ],
+            "start": [
+                194,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

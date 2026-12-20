@@ -1,39 +1,54 @@
 {
-    "name": "lsp.ClientSignatureParameterInformationOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientSignatureParameterInformationOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "labelOffsetSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientSignatureParameterInformationOptions.labelOffsetSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports processing label offsets instead of a",
-                    "simple label string.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe client supports processing label offsets instead of a\nsimple label string.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "labelOffsetSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5144,
+                        37
+                    ],
+                    "start": [
+                        5144,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientSignatureParameterInformationOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientSignatureParameterInformationOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5138,
+                56
+            ],
+            "start": [
+                5138,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

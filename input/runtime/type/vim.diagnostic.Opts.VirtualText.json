@@ -1,462 +1,575 @@
 {
-    "name": "vim.diagnostic.Opts.VirtualText",
-    "documentation": [
-        "```lua",
-        "(class) vim.diagnostic.Opts.VirtualText",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "current_line",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.current_line: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Only show diagnostics for the current line.",
-                    " (default `false`)"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\n Show or hide diagnostics based on the current cursor line.  If `true`, only diagnostics on the\n current cursor line are shown.  If `false`, all diagnostics are shown except on the current\n cursor line.  If `nil`, all diagnostics are shown.\n (default `nil`)",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "format",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.format: fun(diagnostic: vim.Diagnostic):string??",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " If not nil, the return value is the text used to display the diagnostic. Example:",
-                    " ```lua",
-                    " function(diagnostic)",
-                    "   if diagnostic.severity == vim.diagnostic.severity.ERROR then",
-                    "     return string.format(\"E: %s\", diagnostic.message)",
-                    "   end",
-                    "   return diagnostic.message",
-                    " end",
-                    " ```",
-                    " If the return value is nil, the diagnostic is not displayed by the handler.",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (diagnostic: vim.Diagnostic)",
-                    "  -\u003e string?",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "current_line",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        236,
+                        32
+                    ],
+                    "start": [
+                        236,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n If not nil, the return value is the text used to display the diagnostic. Example:\n ```lua\n function(diagnostic)\n   if diagnostic.severity == vim.diagnostic.severity.ERROR then\n     return string.format(\"E: %s\", diagnostic.message)\n   end\n   return diagnostic.message\n end\n ```\n If the return value is nil, the diagnostic is not displayed by the handler.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "function",
-                        "arguments": [
-                            {
-                                "documentation": [],
-                                "name": "diagnostic",
+                    "arguments": [
+                        {
+                            "infer": {
                                 "optional": false,
                                 "type": {
                                     "kind": "typereference",
                                     "value": "vim.Diagnostic"
-                                }
-                            }
-                        ],
-                        "generics": [],
-                        "name": "",
-                        "overloads": [],
-                        "returns": [
-                            {
-                                "documentation": [],
-                                "name": "",
+                                },
+                                "view": "vim.Diagnostic"
+                            },
+                            "name": "diagnostic"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "returns": [
+                        {
+                            "infer": {
+                                "optional": true,
                                 "type": {
-                                    "kind": "optional",
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "view": "string?"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "fun(diagnostic: vim.Diagnostic):string??"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "format",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        266,
+                        58
+                    ],
+                    "start": [
+                        266,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n See |nvim_buf_set_extmark()|.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "stringliteral",
+                            "value": "'blend'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'combine'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'replace'"
+                        }
+                    ]
+                },
+                "view": "('blend'|'combine'|'replace')?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "hl_mode",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        269,
+                        47
+                    ],
+                    "start": [
+                        269,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Prepend diagnostic message with prefix. If a `function`, {i} is the index\n of the diagnostic being evaluated, and {total} is the total number of\n diagnostics for the line. This can be used to render diagnostic symbols\n or error codes.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "arguments": [
+                                {
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "typereference",
+                                            "value": "vim.Diagnostic"
+                                        },
+                                        "view": "vim.Diagnostic"
+                                    },
+                                    "name": "diagnostic"
+                                },
+                                {
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "integer"
+                                        },
+                                        "view": "integer"
+                                    },
+                                    "name": "i"
+                                },
+                                {
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "integer"
+                                        },
+                                        "view": "integer"
+                                    },
+                                    "name": "total"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "returns": [
+                                {
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        "view": "string"
+                                    },
+                                    "name": ""
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "view": "(string|fun(diagnostic: vim.Diagnostic, i: integer, total: integer):string)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "prefix",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        250,
+                        90
+                    ],
+                    "start": [
+                        250,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Only show virtual text for diagnostics matching the given\n severity |diagnostic-severity|",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "vim.diagnostic.SeverityFilter"
+                },
+                "view": "(vim.diagnostic.SeverityFilter)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "severity",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        230,
+                        50
+                    ],
+                    "start": [
+                        230,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Include the diagnostic source in virtual text. Use `'if_many'` to only\n show sources if there is more than one diagnostic source in the buffer.\n Otherwise, any truthy value means to always show the diagnostic source.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "\"if_many\""
+                        }
+                    ]
+                },
+                "view": "(boolean|\"if_many\")?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "source",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        241,
+                        36
+                    ],
+                    "start": [
+                        241,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Amount of empty spaces inserted at the beginning of the virtual text.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "spacing",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        244,
+                        27
+                    ],
+                    "start": [
+                        244,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Append diagnostic message with suffix.\n This can be used to render an LSP diagnostic error code.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "arguments": [
+                                {
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "typereference",
+                                            "value": "vim.Diagnostic"
+                                        },
+                                        "view": "vim.Diagnostic"
+                                    },
+                                    "name": "diagnostic"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "returns": [
+                                {
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        "view": "string"
+                                    },
+                                    "name": ""
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "view": "(string|fun(diagnostic: vim.Diagnostic):string)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "suffix",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        254,
+                        66
+                    ],
+                    "start": [
+                        254,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n See |nvim_buf_set_extmark()|.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "fields": [
+                            {
+                                "documentation": "",
+                                "infer": {
+                                    "optional": false,
                                     "type": {
                                         "kind": "builtin",
                                         "value": "string"
-                                    }
-                                }
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "hl_mode",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.hl_mode: ('blend'|'combine'|'replace')?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " See |nvim_buf_set_extmark()|."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "stringliteral",
-                                "value": "'replace'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'combine'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'blend'"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "prefix",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.prefix: (string|fun(diagnostic: vim.Diagnostic, i: integer, total: integer):string)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Prepend diagnostic message with prefix. If a `function`, {i} is the index",
-                    " of the diagnostic being evaluated, and {total} is the total number of",
-                    " diagnostics for the line. This can be used to render diagnostic symbols",
-                    " or error codes.",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (diagnostic: vim.Diagnostic, i: integer, total: integer)",
-                    "  -\u003e string",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            },
-                            {
-                                "kind": "function",
-                                "arguments": [
-                                    {
-                                        "documentation": [],
-                                        "name": "diagnostic",
-                                        "optional": false,
-                                        "type": {
-                                            "kind": "typereference",
-                                            "value": "vim.Diagnostic"
-                                        }
                                     },
-                                    {
-                                        "documentation": [],
-                                        "name": "i",
-                                        "optional": false,
-                                        "type": {
-                                            "kind": "builtin",
-                                            "value": "integer"
-                                        }
+                                    "view": "string"
+                                },
+                                "kind": "index",
+                                "name": "1"
+                            },
+                            {
+                                "documentation": "",
+                                "infer": {
+                                    "optional": false,
+                                    "type": {
+                                        "kind": "builtin",
+                                        "value": "any"
                                     },
-                                    {
-                                        "documentation": [],
-                                        "name": "total",
-                                        "optional": false,
-                                        "type": {
-                                            "kind": "builtin",
-                                            "value": "integer"
-                                        }
-                                    }
-                                ],
-                                "generics": [],
-                                "name": "",
-                                "overloads": [],
-                                "returns": [
-                                    {
-                                        "documentation": [],
-                                        "name": "",
-                                        "type": {
-                                            "kind": "builtin",
-                                            "value": "string"
-                                        }
-                                    }
-                                ]
+                                    "view": "any"
+                                },
+                                "kind": "index",
+                                "name": "2"
                             }
-                        ]
-                    }
-                }
+                        ],
+                        "kind": "table"
+                    },
+                    "kind": "array"
+                },
+                "view": "[string, any][]?"
             },
-            {
-                "name": "severity",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.severity: (vim.diagnostic.Severity|vim.diagnostic.Severity[]|{ min: vim.diagnostic.Severity, max: vim.diagnostic.Severity })?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " See |diagnostic-severity| and |vim.diagnostic.get()|",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Only show virtual text for diagnostics matching the given",
-                    " severity |diagnostic-severity|",
-                    "",
-                    "---",
-                    "",
-                    " @nodoc"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "vim.diagnostic.SeverityFilter"
-                    }
-                }
-            },
-            {
-                "name": "source",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.source: (boolean|\"if_many\")?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Include the diagnostic source in virtual text. Use `'if_many'` to only",
-                    " show sources if there is more than one diagnostic source in the buffer.",
-                    " Otherwise, any truthy value means to always show the diagnostic source."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "\"if_many\""
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "spacing",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.spacing: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Amount of empty spaces inserted at the beginning of the virtual text."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "suffix",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.suffix: (string|fun(diagnostic: vim.Diagnostic):string)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Append diagnostic message with suffix.",
-                    " This can be used to render an LSP diagnostic error code.",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (diagnostic: vim.Diagnostic)",
-                    "  -\u003e string",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            },
-                            {
-                                "kind": "function",
-                                "arguments": [
-                                    {
-                                        "documentation": [],
-                                        "name": "diagnostic",
-                                        "optional": false,
-                                        "type": {
-                                            "kind": "typereference",
-                                            "value": "vim.Diagnostic"
-                                        }
-                                    }
-                                ],
-                                "generics": [],
-                                "name": "",
-                                "overloads": [],
-                                "returns": [
-                                    {
-                                        "documentation": [],
-                                        "name": "",
-                                        "type": {
-                                            "kind": "builtin",
-                                            "value": "string"
-                                        }
-                                    }
-                                ]
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "virt_text",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.virt_text: [string, any][]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " See |nvim_buf_set_extmark()|."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "unknown",
-                    "documentation": []
-                }
-            },
-            {
-                "name": "virt_text_hide",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.virt_text_hide: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " See |nvim_buf_set_extmark()|."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "virt_text_pos",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.virt_text_pos: ('eol'|'eol_right_align'|'inline'|'overlay'|'right_align')?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " See |nvim_buf_set_extmark()|."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "stringliteral",
-                                "value": "'eol'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'eol_right_align'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'inline'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'overlay'"
-                            },
-                            {
-                                "kind": "stringliteral",
-                                "value": "'right_align'"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "virt_text_win_col",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.VirtualText.virt_text_win_col: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " See |nvim_buf_set_extmark()|."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "virt_text",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        272,
+                        36
+                    ],
+                    "start": [
+                        272,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.diagnostic.Opts.VirtualText"
+        },
+        {
+            "documentation": "\n See |nvim_buf_set_extmark()|.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "virt_text_hide",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        281,
+                        34
+                    ],
+                    "start": [
+                        281,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n See |nvim_buf_set_extmark()|.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "stringliteral",
+                            "value": "'eol'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'eol_right_align'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'inline'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'overlay'"
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "'right_align'"
+                        }
+                    ]
+                },
+                "view": "('eol'|'eol_right_align'|'inline'|'overlay'|'right_align')?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "virt_text_pos",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        275,
+                        82
+                    ],
+                    "start": [
+                        275,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n See |nvim_buf_set_extmark()|.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "virt_text_win_col",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        278,
+                        37
+                    ],
+                    "start": [
+                        278,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.diagnostic.Opts.VirtualText",
+    "origin": {
+        "location": {
+            "file": "lua/vim/diagnostic.lua",
+            "finish": [
+                226,
+                42
+            ],
+            "start": [
+                226,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,0 +1,252 @@
+{
+    "documentation": "",
+    "infer": {
+        "optional": false,
+        "type": {
+            "fields": [
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "any"
+                                        },
+                                        "view": "any"
+                                    },
+                                    "name": "method"
+                                },
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "any"
+                                        },
+                                        "view": "any"
+                                    },
+                                    "name": "args"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "nil"
+                                        },
+                                        "view": "nil"
+                                    },
+                                    "name": ""
+                                }
+                            ]
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "call",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/provider/ruby.lua",
+                            "finish": [
+                                17,
+                                15
+                            ],
+                            "start": [
+                                17,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        "view": "string"
+                                    },
+                                    "name": ""
+                                },
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        "view": "string"
+                                    },
+                                    "name": ""
+                                }
+                            ]
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "detect",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/provider/ruby.lua",
+                            "finish": [
+                                35,
+                                17
+                            ],
+                            "start": [
+                                35,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "any"
+                                        },
+                                        "view": "any"
+                                    },
+                                    "name": "host"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": []
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "require",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/provider/ruby.lua",
+                            "finish": [
+                                4,
+                                18
+                            ],
+                            "start": [
+                                4,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "any"
+                                        },
+                                        "view": "any"
+                                    },
+                                    "name": "plugin_path"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": []
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "start",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/provider/ruby.lua",
+                            "finish": [
+                                55,
+                                16
+                            ],
+                            "start": [
+                                55,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                }
+            ],
+            "kind": "table"
+        },
+        "view": "table"
+    },
+    "kind": "property",
+    "meta": [
+        "public"
+    ],
+    "name": "ruby",
+    "origin": {
+        "location": {
+            "file": "lua/vim/provider.lua",
+            "finish": [
+                3,
+                6
+            ],
+            "start": [
+                3,
+                2
+            ]
+        },
+        "type": "tablefield"
+    }
+}

@@ -1,150 +1,132 @@
 {
-    "name": "lsp.CompletionItemKind",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.CompletionItemKind Expand to 1|10|11|12|13|14|15|16|17|18|19|2|20|21|22|23|24|25|3|4|5|6|7|8|9",
-        "```",
-        "",
-        "---",
-        "",
-        "The kind of a completion entry.",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- The kind of a completion entry.",
-        "lsp.CompletionItemKind:",
-        "    | 1 -- Text",
-        "    | 2 -- Method",
-        "    | 3 -- Function",
-        "    | 4 -- Constructor",
-        "    | 5 -- Field",
-        "    | 6 -- Variable",
-        "    | 7 -- Class",
-        "    | 8 -- Interface",
-        "    | 9 -- Module",
-        "    | 10 -- Property",
-        "    | 11 -- Unit",
-        "    | 12 -- Value",
-        "    | 13 -- Enum",
-        "    | 14 -- Keyword",
-        "    | 15 -- Snippet",
-        "    | 16 -- Color",
-        "    | 17 -- File",
-        "    | 18 -- Reference",
-        "    | 19 -- Folder",
-        "    | 20 -- EnumMember",
-        "    | 21 -- Constant",
-        "    | 22 -- Struct",
-        "    | 23 -- Event",
-        "    | 24 -- Operator",
-        "    | 25 -- TypeParameter",
-        "```"
+    "documentation": "```lua\n-- The kind of a completion entry.\nlsp.CompletionItemKind:\n    | 1 -- Text\n    | 2 -- Method\n    | 3 -- Function\n    | 4 -- Constructor\n    | 5 -- Field\n    | 6 -- Variable\n    | 7 -- Class\n    | 8 -- Interface\n    | 9 -- Module\n    | 10 -- Property\n    | 11 -- Unit\n    | 12 -- Value\n    | 13 -- Enum\n    | 14 -- Keyword\n    | 15 -- Snippet\n    | 16 -- Color\n    | 17 -- File\n    | 18 -- Reference\n    | 19 -- Folder\n    | 20 -- EnumMember\n    | 21 -- Constant\n    | 22 -- Struct\n    | 23 -- Event\n    | 24 -- Operator\n    | 25 -- TypeParameter\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "10"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "11"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "12"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "13"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "14"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "15"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "16"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "17"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "18"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "19"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "2"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "20"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "21"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "22"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "23"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "24"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "25"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "3"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "4"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "5"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "6"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "7"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "8"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "9"
+                }
+            ]
+        },
+        "view": "1|10|11|12|13...(+20)"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "numericliteral",
-                "value": "1"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "2"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "3"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "4"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "5"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "6"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "7"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "8"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "9"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "10"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "11"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "12"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "13"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "14"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "15"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "16"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "17"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "18"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "19"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "20"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "21"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "22"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "23"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "24"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "25"
-            }
-        ]
+    "name": "lsp.CompletionItemKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5352,
+                7
+            ],
+            "start": [
+                5327,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

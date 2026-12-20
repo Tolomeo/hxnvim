@@ -1,0 +1,87 @@
+{
+    "documentation": "Content changes to a cell in a notebook document.\n",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.TextDocumentContentChangeEvent"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.TextDocumentContentChangeEvent[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "changes",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3657,
+                        54
+                    ],
+                    "start": [
+                        3657,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.VersionedTextDocumentIdentifier"
+                },
+                "view": "lsp.VersionedTextDocumentIdentifier"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "document",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3655,
+                        54
+                    ],
+                    "start": [
+                        3655,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.NotebookDocumentCellContentChanges",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3653,
+                48
+            ],
+            "start": [
+                3653,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

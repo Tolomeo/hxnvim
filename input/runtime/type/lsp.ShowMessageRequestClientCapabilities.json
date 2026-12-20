@@ -1,41 +1,54 @@
 {
-    "name": "lsp.ShowMessageRequestClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ShowMessageRequestClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Show message request client capabilities"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "messageActionItem",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ShowMessageRequestClientCapabilities.messageActionItem: (lsp.ClientShowMessageActionItemOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `MessageActionItem` type."
-                ],
-                "meta": [],
+    "documentation": "Show message request client capabilities",
+    "fields": [
+        {
+            "documentation": "\nCapabilities specific to the `MessageActionItem` type.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ClientShowMessageActionItemOptions"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.ClientShowMessageActionItemOptions"
+                },
+                "view": "(lsp.ClientShowMessageActionItemOptions)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "messageActionItem",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4820,
+                        67
+                    ],
+                    "start": [
+                        4820,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ShowMessageRequestClientCapabilities"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ShowMessageRequestClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4817,
+                50
+            ],
+            "start": [
+                4817,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

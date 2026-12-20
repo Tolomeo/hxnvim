@@ -1,36 +1,105 @@
 {
-    "name": "vim.fn.winlayout.branch",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.winlayout.branch",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [],
-        "indexes": [
-            {
-                "key": {
-                    "kind": "numericliteral",
-                    "value": "1"
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "Node type",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "stringliteral",
+                            "value": "\"col\""
+                        },
+                        {
+                            "kind": "stringliteral",
+                            "value": "\"row\""
+                        }
+                    ]
                 },
-                "value": {
-                    "kind": "unknown",
-                    "documentation": []
-                }
+                "view": "\"col\"|\"row\""
             },
-            {
-                "key": {
-                    "kind": "numericliteral",
-                    "value": "2"
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "1",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        318,
+                        28
+                    ],
+                    "start": [
+                        318,
+                        12
+                    ]
                 },
-                "value": {
-                    "kind": "unknown",
-                    "documentation": []
-                }
+                "type": "doc.field"
             }
-        ],
-        "kind": "table",
-        "name": "vim.fn.winlayout.branch"
+        },
+        {
+            "documentation": "children",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "union",
+                        "types": [
+                            {
+                                "kind": "typereference",
+                                "value": "vim.fn.winlayout.branch"
+                            },
+                            {
+                                "kind": "typereference",
+                                "value": "vim.fn.winlayout.leaf"
+                            }
+                        ]
+                    },
+                    "kind": "array"
+                },
+                "view": "(vim.fn.winlayout.branch|vim.fn.winlayout.leaf)[]"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "2",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        319,
+                        64
+                    ],
+                    "start": [
+                        319,
+                        12
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.winlayout.branch",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                317,
+                34
+            ],
+            "start": [
+                317,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

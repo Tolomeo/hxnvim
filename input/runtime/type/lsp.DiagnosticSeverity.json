@@ -1,45 +1,48 @@
 {
-    "name": "lsp.DiagnosticSeverity",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.DiagnosticSeverity Expand to 1|2|3|4",
-        "```",
-        "",
-        "---",
-        "",
-        "The diagnostic's severity.",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- The diagnostic's severity.",
-        "lsp.DiagnosticSeverity:",
-        "    | 1 -- Error",
-        "    | 2 -- Warning",
-        "    | 3 -- Information",
-        "    | 4 -- Hint",
-        "```"
+    "documentation": "```lua\n-- The diagnostic's severity.\nlsp.DiagnosticSeverity:\n    | 1 -- Error\n    | 2 -- Warning\n    | 3 -- Information\n    | 4 -- Hint\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "2"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "3"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "4"
+                }
+            ]
+        },
+        "view": "1|2|3|4"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "numericliteral",
-                "value": "1"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "2"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "3"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "4"
-            }
-        ]
+    "name": "lsp.DiagnosticSeverity",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5512,
+                6
+            ],
+            "start": [
+                5508,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

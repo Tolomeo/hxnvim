@@ -1,0 +1,57 @@
+{
+    "documentation": "Represents a collection of {@link InlineCompletionItem inline completion items} to be presented in the editor.\n",
+    "fields": [
+        {
+            "documentation": "\nThe inline completion items",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.InlineCompletionItem"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.InlineCompletionItem[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "items",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        751,
+                        42
+                    ],
+                    "start": [
+                        751,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.InlineCompletionList",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                748,
+                34
+            ],
+            "start": [
+                748,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

@@ -1,42 +1,57 @@
 {
-    "name": "lsp.TextDocumentContentOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.TextDocumentContentOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Text document content provider options.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "schemes",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentContentOptions.schemes: string[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The schemes for which the server provides content."
-                ],
-                "meta": [],
+    "documentation": "Text document content provider options.\n",
+    "fields": [
+        {
+            "documentation": "\nThe schemes for which the server provides content.",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "builtin",
                         "value": "string"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "schemes",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2419,
+                        26
+                    ],
+                    "start": [
+                        2419,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.TextDocumentContentOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentContentOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2416,
+                40
+            ],
+            "start": [
+                2416,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

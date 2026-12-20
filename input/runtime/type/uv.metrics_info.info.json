@@ -1,0 +1,114 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "events",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        4531,
+                        25
+                    ],
+                    "start": [
+                        4531,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "number"
+                },
+                "view": "number"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "events_waiting",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        4532,
+                        32
+                    ],
+                    "start": [
+                        4532,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "number"
+                },
+                "view": "number"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "loop_count",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        4530,
+                        28
+                    ],
+                    "start": [
+                        4530,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "uv.metrics_info.info",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                4529,
+                31
+            ],
+            "start": [
+                4529,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

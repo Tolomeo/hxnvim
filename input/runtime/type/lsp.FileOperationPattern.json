@@ -1,112 +1,114 @@
 {
-    "name": "lsp.FileOperationPattern",
-    "documentation": [
-        "```lua",
-        "(class) lsp.FileOperationPattern",
-        "```",
-        "",
-        "---",
-        "",
-        "A pattern to describe in which file operation requests or notifications",
-        "the server is interested in receiving.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "glob",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.FileOperationPattern.glob: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The glob pattern to match. Glob patterns can have the following syntax:",
-                    "- `*` to match one or more characters in a path segment",
-                    "- `?` to match on one character in a path segment",
-                    "- `**` to match any number of path segments, including none",
-                    "- `{}` to group sub patterns into an OR expression. (e.g. `**/*.{ts,js}` matches all TypeScript and JavaScript files)",
-                    "- `[]` to declare a range of characters to match in a path segment (e.g., `example.[0-9]` to match on `example.0`, `example.1`, …)",
-                    "- `[!...]` to negate a range of characters to match in a path segment (e.g., `example.[!0-9]` to match on `example.a`, `example.b`, but not `example.0`)"
-                ],
-                "meta": [],
+    "documentation": "A pattern to describe in which file operation requests or notifications\nthe server is interested in receiving.\n",
+    "fields": [
+        {
+            "documentation": "\nThe glob pattern to match. Glob patterns can have the following syntax:\n- `*` to match one or more characters in a path segment\n- `?` to match on one character in a path segment\n- `**` to match any number of path segments, including none\n- `{}` to group sub patterns into an OR expression. (e.g. `**/*.{ts,js}` matches all TypeScript and JavaScript files)\n- `[]` to declare a range of characters to match in a path segment (e.g., `example.[0-9]` to match on `example.0`, `example.1`, …)\n- `[!...]` to negate a range of characters to match in a path segment (e.g., `example.[!0-9]` to match on `example.a`, `example.b`, but not `example.0`)",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "matches",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.FileOperationPattern.matches: (\"file\"|\"folder\")?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A pattern kind describing if a glob pattern matches a file a folder or",
-                    "both.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether to match files or folders with this pattern.",
-                    "",
-                    "Matches both if undefined.",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "-- A pattern kind describing if a glob pattern matches a file a folder or",
-                    "-- both.",
-                    "-- ",
-                    "lsp.FileOperationPatternKind:",
-                    "    | \"file\" -- file",
-                    "    | \"folder\" -- folder",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.FileOperationPatternKind"
-                    }
-                }
-            },
-            {
-                "name": "options",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.FileOperationPattern.options: (lsp.FileOperationPatternOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Matching options for the file operation pattern.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Additional options used during matching."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.FileOperationPatternOptions"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "glob",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3299,
+                        21
+                    ],
+                    "start": [
+                        3299,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.FileOperationPattern"
+        },
+        {
+            "documentation": "\nWhether to match files or folders with this pattern.\n\nMatches both if undefined.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.FileOperationPatternKind"
+                },
+                "view": "(lsp.FileOperationPatternKind)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "matches",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3304,
+                        47
+                    ],
+                    "start": [
+                        3304,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nAdditional options used during matching.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.FileOperationPatternOptions"
+                },
+                "view": "(lsp.FileOperationPatternOptions)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "options",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3307,
+                        50
+                    ],
+                    "start": [
+                        3307,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.FileOperationPattern",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3290,
+                34
+            ],
+            "start": [
+                3290,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

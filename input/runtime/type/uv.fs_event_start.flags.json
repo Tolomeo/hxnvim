@@ -1,94 +1,114 @@
 {
-    "name": "uv.fs_event_start.flags",
-    "documentation": [
-        "```lua",
-        "(class) uv.fs_event_start.flags",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "recursive",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.fs_event_start.flags.recursive: boolean|nil",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "default: false"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "builtin",
-                            "value": "boolean"
-                        },
-                        {
-                            "kind": "builtin",
-                            "value": "nil"
-                        }
-                    ]
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "stat",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.fs_event_start.flags.stat: boolean|nil",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "default: false"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "builtin",
-                            "value": "boolean"
-                        },
-                        {
-                            "kind": "builtin",
-                            "value": "nil"
-                        }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "recursive",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3068,
+                        29
+                    ],
+                    "start": [
+                        3068,
+                        11
                     ]
-                }
-            },
-            {
-                "name": "watch_entry",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.fs_event_start.flags.watch_entry: boolean|nil",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "default: false"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "builtin",
-                            "value": "boolean"
-                        },
-                        {
-                            "kind": "builtin",
-                            "value": "nil"
-                        }
-                    ]
-                }
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "uv.fs_event_start.flags"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "stat",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3067,
+                        24
+                    ],
+                    "start": [
+                        3067,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "watch_entry",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3066,
+                        31
+                    ],
+                    "start": [
+                        3066,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "uv.fs_event_start.flags",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                3065,
+                34
+            ],
+            "start": [
+                3065,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

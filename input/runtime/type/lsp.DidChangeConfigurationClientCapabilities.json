@@ -1,37 +1,54 @@
 {
-    "name": "lsp.DidChangeConfigurationClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DidChangeConfigurationClientCapabilities",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DidChangeConfigurationClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Did change configuration notification supports dynamic registration."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nDid change configuration notification supports dynamic registration.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4157,
+                        38
+                    ],
+                    "start": [
+                        4157,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DidChangeConfigurationClientCapabilities"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DidChangeConfigurationClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4154,
+                54
+            ],
+            "start": [
+                4154,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

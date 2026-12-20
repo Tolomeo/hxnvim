@@ -1,111 +1,123 @@
 {
-    "name": "lsp.WorkspaceOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.WorkspaceOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Defines workspace specific capabilities of the server.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "fileOperations",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WorkspaceOptions.fileOperations: (lsp.FileOperationOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Options for notifications/requests for user operations on files.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The server is interested in notifications/requests for operations on files.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "Defines workspace specific capabilities of the server.\n",
+    "fields": [
+        {
+            "documentation": "\nThe server is interested in notifications/requests for operations on files.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.FileOperationOptions"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.FileOperationOptions"
+                },
+                "view": "(lsp.FileOperationOptions)?"
             },
-            {
-                "name": "textDocumentContent",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WorkspaceOptions.textDocumentContent: (lsp.TextDocumentContentOptions|lsp.TextDocumentContentRegistrationOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Text document content provider options.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The server supports the `workspace/textDocumentContent` request.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "Text document content provider registration options.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "typereference",
-                                "value": "lsp.TextDocumentContentOptions"
-                            },
-                            {
-                                "kind": "typereference",
-                                "value": "lsp.TextDocumentContentRegistrationOptions"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "workspaceFolders",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WorkspaceOptions.workspaceFolders: (lsp.WorkspaceFoldersServerCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The server supports workspace folder.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.WorkspaceFoldersServerCapabilities"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "fileOperations",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3480,
+                        50
+                    ],
+                    "start": [
+                        3480,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.WorkspaceOptions"
+        },
+        {
+            "documentation": "\nThe server supports the `workspace/textDocumentContent` request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "typereference",
+                            "value": "lsp.TextDocumentContentOptions"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "lsp.TextDocumentContentRegistrationOptions"
+                        }
+                    ]
+                },
+                "view": "(lsp.TextDocumentContentOptions|lsp.TextDocumentContentRegistrationOptions)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "textDocumentContent",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3486,
+                        104
+                    ],
+                    "start": [
+                        3486,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe server supports workspace folder.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.WorkspaceFoldersServerCapabilities"
+                },
+                "view": "(lsp.WorkspaceFoldersServerCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workspaceFolders",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3475,
+                        66
+                    ],
+                    "start": [
+                        3475,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.WorkspaceOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3470,
+                30
+            ],
+            "start": [
+                3470,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

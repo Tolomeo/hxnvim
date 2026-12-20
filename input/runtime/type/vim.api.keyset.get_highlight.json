@@ -1,80 +1,144 @@
 {
-    "name": "vim.api.keyset.get_highlight",
-    "documentation": [
-        "```lua",
-        "(class) vim.api.keyset.get_highlight",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "create",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_highlight.create: boolean?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "id",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_highlight.id: integer?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "link",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_highlight.link: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "name",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_highlight.name: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "create",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        296,
+                        26
+                    ],
+                    "start": [
+                        296,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.api.keyset.get_highlight"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "id",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        297,
+                        22
+                    ],
+                    "start": [
+                        297,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "link",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        298,
+                        24
+                    ],
+                    "start": [
+                        298,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        299,
+                        23
+                    ],
+                    "start": [
+                        299,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.get_highlight",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets.gen.lua",
+            "finish": [
+                295,
+                39
+            ],
+            "start": [
+                295,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

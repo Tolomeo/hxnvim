@@ -1,0 +1,141 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "numericliteral",
+                            "value": "0"
+                        },
+                        {
+                            "kind": "numericliteral",
+                            "value": "1"
+                        }
+                    ]
+                },
+                "view": "(0|1)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "buflisted",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        12,
+                        25
+                    ],
+                    "start": [
+                        12,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "numericliteral",
+                            "value": "0"
+                        },
+                        {
+                            "kind": "numericliteral",
+                            "value": "1"
+                        }
+                    ]
+                },
+                "view": "(0|1)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bufloaded",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        13,
+                        25
+                    ],
+                    "start": [
+                        13,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "numericliteral",
+                            "value": "0"
+                        },
+                        {
+                            "kind": "numericliteral",
+                            "value": "1"
+                        }
+                    ]
+                },
+                "view": "(0|1)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bufmodified",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        14,
+                        27
+                    ],
+                    "start": [
+                        14,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.getbufinfo.dict",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                11,
+                33
+            ],
+            "start": [
+                11,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\n If `true`, no coercion is attempted on input not conforming to semver v2.0.0.\n If `false`, `parse()` attempts to coerce input such as \"1.0\", \"0-x\", \"tmux 3.2a\" into valid\n versions.\n (default: `false`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "strict",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/version.lua",
+                    "finish": [
+                        484,
+                        25
+                    ],
+                    "start": [
+                        484,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.version.parse.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/version.lua",
+            "finish": [
+                477,
+                32
+            ],
+            "start": [
+                477,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

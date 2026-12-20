@@ -1,0 +1,120 @@
+{
+    "documentation": " Corresponds to `lsp.CodeActionContext`, but all fields are optional:",
+    "fields": [
+        {
+            "documentation": " @inlinedoc\n\n Inferred from the current position if not provided.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.Diagnostic"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.Diagnostic[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "diagnostics",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/buf.lua",
+                    "finish": [
+                        1167,
+                        40
+                    ],
+                    "start": [
+                        1167,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n `CodeActionKind`s used to filter the code actions. Most servers support values like \"refactor\" or \"quickfix\".",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.CodeActionKind"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.CodeActionKind[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "only",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/buf.lua",
+                    "finish": [
+                        1170,
+                        37
+                    ],
+                    "start": [
+                        1170,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Why code actions were requested.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.CodeActionTriggerKind"
+                },
+                "view": "(lsp.CodeActionTriggerKind)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "triggerKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/buf.lua",
+                    "finish": [
+                        1173,
+                        49
+                    ],
+                    "start": [
+                        1173,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.buf.code_action.context",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/buf.lua",
+            "finish": [
+                1163,
+                66
+            ],
+            "start": [
+                1163,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

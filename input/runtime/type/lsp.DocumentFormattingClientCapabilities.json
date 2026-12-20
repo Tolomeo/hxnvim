@@ -1,41 +1,54 @@
 {
-    "name": "lsp.DocumentFormattingClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DocumentFormattingClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Client capabilities of a {@link DocumentFormattingRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentFormattingClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether formatting supports dynamic registration."
-                ],
-                "meta": [],
+    "documentation": "Client capabilities of a {@link DocumentFormattingRequest}.",
+    "fields": [
+        {
+            "documentation": "\nWhether formatting supports dynamic registration.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4579,
+                        38
+                    ],
+                    "start": [
+                        4579,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DocumentFormattingClientCapabilities"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DocumentFormattingClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4576,
+                50
+            ],
+            "start": [
+                4576,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

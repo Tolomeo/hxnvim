@@ -1,0 +1,54 @@
+{
+    "documentation": "The params sent in a save notebook document notification.\n",
+    "fields": [
+        {
+            "documentation": "\nThe notebook document that got saved.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.NotebookDocumentIdentifier"
+                },
+                "view": "lsp.NotebookDocumentIdentifier"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "notebookDocument",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        720,
+                        57
+                    ],
+                    "start": [
+                        720,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DidSaveNotebookDocumentParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                717,
+                43
+            ],
+            "start": [
+                717,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

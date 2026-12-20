@@ -1,39 +1,54 @@
 {
-    "name": "lsp.ClientFoldingRangeOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientFoldingRangeOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "collapsedText",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientFoldingRangeOptions.collapsedText: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "If set, the client signals that it supports setting collapsedText on",
-                    "folding ranges to display custom labels instead of the default text.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nIf set, the client signals that it supports setting collapsedText on\nfolding ranges to display custom labels instead of the default text.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "collapsedText",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5069,
+                        32
+                    ],
+                    "start": [
+                        5069,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientFoldingRangeOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientFoldingRangeOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5063,
+                39
+            ],
+            "start": [
+                5063,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

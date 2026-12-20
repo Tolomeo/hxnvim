@@ -1,0 +1,84 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bar",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        236,
+                        22
+                    ],
+                    "start": [
+                        236,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "file",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        237,
+                        23
+                    ],
+                    "start": [
+                        237,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.cmd.magic",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets_extra.lua",
+            "finish": [
+                235,
+                35
+            ],
+            "start": [
+                235,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

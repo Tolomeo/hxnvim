@@ -1,40 +1,44 @@
 {
-    "name": "lsp.DocumentHighlightKind",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.DocumentHighlightKind Expand to 1|2|3",
-        "```",
-        "",
-        "---",
-        "",
-        "A document highlight kind.",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- A document highlight kind.",
-        "lsp.DocumentHighlightKind:",
-        "    | 1 -- Text",
-        "    | 2 -- Read",
-        "    | 3 -- Write",
-        "```"
+    "documentation": "```lua\n-- A document highlight kind.\nlsp.DocumentHighlightKind:\n    | 1 -- Text\n    | 2 -- Read\n    | 3 -- Write\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "2"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "3"
+                }
+            ]
+        },
+        "view": "1|2|3"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "numericliteral",
-                "value": "1"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "2"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "3"
-            }
-        ]
+    "name": "lsp.DocumentHighlightKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5379,
+                6
+            ],
+            "start": [
+                5376,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

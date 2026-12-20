@@ -1,221 +1,354 @@
 {
-    "name": "vim.keymap.set.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.keymap.set.Opts",
-        "```",
-        "",
-        "---",
-        "",
-        " Table of |:map-arguments|.",
-        " Same as |nvim_set_keymap()| {opts}, except:",
-        " - {replace_keycodes} defaults to `true` if \"expr\" is `true`.",
-        "",
-        " Also accepts:"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "buffer",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.keymap.set.Opts.buffer: (boolean|integer)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " Creates buffer-local mapping, `0` or `true` for current buffer."
-                ],
-                "meta": [],
+    "documentation": " Table of |:map-arguments|.\n Same as |nvim_set_keymap()| {opts}, except:\n - {replace_keycodes} defaults to `true` if \"expr\" is `true`.\n - {noremap} is not supported; use {remap} instead (see below).\n\n Also accepts:",
+    "fields": [
+        {
+            "documentation": " @inlinedoc\n\n Creates buffer-local mapping, `0` for current buffer.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "integer"
-                            },
-                            {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            }
-                        ]
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
             },
-            {
-                "name": "callback",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.keymap.set.Opts.callback: function?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "function"
-                    }
-                }
-            },
-            {
-                "name": "desc",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.keymap.set.Opts.desc: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "expr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.keymap.set.Opts.expr: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "noremap",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.keymap.set.Opts.noremap: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "nowait",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.keymap.set.Opts.nowait: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "remap",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.keymap.set.Opts.remap: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Make the mapping recursive. Inverse of {noremap}.",
-                    " (Default: `false`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "replace_keycodes",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.keymap.set.Opts.replace_keycodes: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "script",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.keymap.set.Opts.script: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "silent",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.keymap.set.Opts.silent: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "unique",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.keymap.set.Opts.unique: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "buf",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/keymap.lua",
+                    "finish": [
+                        12,
+                        23
+                    ],
+                    "start": [
+                        12,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.keymap.set.Opts"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "function"
+                },
+                "view": "function?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "callback",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        360,
+                        29
+                    ],
+                    "start": [
+                        360,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "desc",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        361,
+                        23
+                    ],
+                    "start": [
+                        361,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "expr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        362,
+                        24
+                    ],
+                    "start": [
+                        362,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "noremap",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        363,
+                        27
+                    ],
+                    "start": [
+                        363,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "nowait",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        364,
+                        26
+                    ],
+                    "start": [
+                        364,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Make the mapping recursive. Inverse of {noremap}.\n (Default: `false`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "remap",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/keymap.lua",
+                    "finish": [
+                        16,
+                        25
+                    ],
+                    "start": [
+                        16,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "replace_keycodes",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        365,
+                        36
+                    ],
+                    "start": [
+                        365,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "script",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        366,
+                        26
+                    ],
+                    "start": [
+                        366,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "silent",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        367,
+                        26
+                    ],
+                    "start": [
+                        367,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "unique",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        368,
+                        26
+                    ],
+                    "start": [
+                        368,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.keymap.set.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/keymap.lua",
+            "finish": [
+                8,
+                54
+            ],
+            "start": [
+                8,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

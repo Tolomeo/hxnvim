@@ -1,88 +1,114 @@
 {
-    "name": "lsp.SignatureHelpClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.SignatureHelpClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Client Capabilities for a {@link SignatureHelpRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "contextSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SignatureHelpClientCapabilities.contextSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports to send additional context information for a",
-                    "`textDocument/signatureHelp` request. A client that opts into",
-                    "contextSupport will also support the `retriggerCharacters` on",
-                    "`SignatureHelpOptions`.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "Client Capabilities for a {@link SignatureHelpRequest}.",
+    "fields": [
+        {
+            "documentation": "\nThe client supports to send additional context information for a\n`textDocument/signatureHelp` request. A client that opts into\ncontextSupport will also support the `retriggerCharacters` on\n`SignatureHelpOptions`.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SignatureHelpClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether signature help supports dynamic registration."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "signatureInformation",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SignatureHelpClientCapabilities.signatureInformation: (lsp.ClientSignatureInformationOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports the following `SignatureInformation`",
-                    "specific properties."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ClientSignatureInformationOptions"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "contextSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4399,
+                        33
+                    ],
+                    "start": [
+                        4399,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.SignatureHelpClientCapabilities"
+        },
+        {
+            "documentation": "\nWhether signature help supports dynamic registration.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4387,
+                        38
+                    ],
+                    "start": [
+                        4387,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe client supports the following `SignatureInformation`\nspecific properties.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ClientSignatureInformationOptions"
+                },
+                "view": "(lsp.ClientSignatureInformationOptions)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "signatureInformation",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4391,
+                        69
+                    ],
+                    "start": [
+                        4391,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.SignatureHelpClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4384,
+                45
+            ],
+            "start": [
+                4384,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

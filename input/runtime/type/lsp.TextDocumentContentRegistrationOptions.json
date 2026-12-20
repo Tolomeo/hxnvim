@@ -1,64 +1,87 @@
 {
-    "name": "lsp.TextDocumentContentRegistrationOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.TextDocumentContentRegistrationOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Text document content provider registration options.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "id",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentContentRegistrationOptions.id: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The id used to register the request. The id can be used to deregister",
-                    "the request again. See also Registration#id."
-                ],
-                "meta": [],
+    "documentation": "Text document content provider registration options.\n",
+    "fields": [
+        {
+            "documentation": "\nThe id used to register the request. The id can be used to deregister\nthe request again. See also Registration#id.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
             },
-            {
-                "name": "schemes",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentContentRegistrationOptions.schemes: string[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The schemes for which the server provides content."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "id",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1822,
+                        20
+                    ],
+                    "start": [
+                        1822,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe schemes for which the server provides content.",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "builtin",
                         "value": "string"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "schemes",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2419,
+                        26
+                    ],
+                    "start": [
+                        2419,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.TextDocumentContentRegistrationOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentContentRegistrationOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                802,
+                115
+            ],
+            "start": [
+                802,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

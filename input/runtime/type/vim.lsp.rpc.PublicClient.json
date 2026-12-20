@@ -1,270 +1,317 @@
 {
-    "name": "vim.lsp.rpc.PublicClient",
-    "documentation": [
-        "```lua",
-        "(class) vim.lsp.rpc.PublicClient",
-        "```",
-        "",
-        "---",
-        "",
-        " Client RPC object"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "is_closing",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.rpc.PublicClient.is_closing: fun():boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Indicates if the RPC is closing.",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function ()",
-                    "  -\u003e boolean",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": " Client RPC object",
+    "fields": [
+        {
+            "documentation": "\n Indicates if the RPC is closing.",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "function",
                     "arguments": [],
                     "generics": [],
-                    "name": "",
-                    "overloads": [],
+                    "kind": "function",
                     "returns": [
                         {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            }
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "boolean"
+                                },
+                                "view": "boolean"
+                            },
+                            "name": ""
                         }
                     ]
-                }
+                },
+                "view": "fun():boolean"
             },
-            {
-                "name": "notify",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.rpc.PublicClient.notify: fun(method: string, params: any):boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " See [vim.lsp.rpc.notify()]",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (method: string, params: any)",
-                    "  -\u003e boolean",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "is_closing",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/rpc.lua",
+                    "finish": [
+                        523,
+                        36
+                    ],
+                    "start": [
+                        523,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n See [vim.lsp.rpc.notify()]",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "function",
                     "arguments": [
                         {
-                            "documentation": [],
-                            "name": "method",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "string"
-                            }
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.protocol.Method.ClientToServer.Notification"
+                                },
+                                "view": "vim.lsp.protocol.Method.ClientToServer.Notification"
+                            },
+                            "name": "method"
                         },
                         {
-                            "documentation": [],
-                            "name": "params",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "any"
-                            }
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "any"
+                                },
+                                "view": "any"
+                            },
+                            "name": "params"
                         }
                     ],
                     "generics": [],
-                    "name": "",
-                    "overloads": [],
+                    "kind": "function",
                     "returns": [
                         {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            }
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "boolean"
+                                },
+                                "view": "boolean"
+                            },
+                            "name": ""
                         }
                     ]
-                }
+                },
+                "view": "fun(method: vim.lsp.protocol.Method.ClientToServer.Notification, params: any):boolean"
             },
-            {
-                "name": "request",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.rpc.PublicClient.request: fun(method: string, params?: table, callback: fun(err?: lsp.ResponseError, result: any), notify_reply_callback?: fun(message_id: integer)):boolean, integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " See [vim.lsp.rpc.request()]",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function (method: string, params: table?, callback: fun(err?: lsp.ResponseError, result: any), notify_reply_callback?: fun(message_id: integer))",
-                    "  -\u003e boolean",
-                    "  2. integer?",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "notify",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/rpc.lua",
+                    "finish": [
+                        520,
+                        104
+                    ],
+                    "start": [
+                        520,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n See [vim.lsp.rpc.request()]",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "function",
                     "arguments": [
                         {
-                            "documentation": [],
-                            "name": "method",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "string"
-                            }
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.protocol.Method.ClientToServer.Request"
+                                },
+                                "view": "vim.lsp.protocol.Method.ClientToServer.Request"
+                            },
+                            "name": "method"
                         },
                         {
-                            "documentation": [],
-                            "name": "params",
-                            "optional": false,
-                            "type": {
-                                "kind": "optional",
+                            "infer": {
+                                "optional": true,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "table"
-                                }
-                            }
+                                },
+                                "view": "table?"
+                            },
+                            "name": "params"
                         },
                         {
-                            "documentation": [],
-                            "name": "callback",
-                            "optional": false,
-                            "type": {
-                                "kind": "function",
-                                "arguments": [
-                                    {
-                                        "documentation": [],
-                                        "name": "err",
-                                        "optional": false,
-                                        "type": {
-                                            "kind": "typereference",
-                                            "value": "lsp.ResponseError"
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "arguments": [
+                                        {
+                                            "infer": {
+                                                "optional": true,
+                                                "type": {
+                                                    "kind": "typereference",
+                                                    "value": "lsp.ResponseError"
+                                                },
+                                                "view": "(lsp.ResponseError)?"
+                                            },
+                                            "name": "err"
+                                        },
+                                        {
+                                            "infer": {
+                                                "optional": false,
+                                                "type": {
+                                                    "kind": "builtin",
+                                                    "value": "any"
+                                                },
+                                                "view": "any"
+                                            },
+                                            "name": "result"
+                                        },
+                                        {
+                                            "infer": {
+                                                "optional": false,
+                                                "type": {
+                                                    "kind": "builtin",
+                                                    "value": "integer"
+                                                },
+                                                "view": "integer"
+                                            },
+                                            "name": "request_id"
                                         }
-                                    },
-                                    {
-                                        "documentation": [],
-                                        "name": "result",
-                                        "optional": false,
-                                        "type": {
-                                            "kind": "builtin",
-                                            "value": "any"
-                                        }
-                                    }
-                                ],
-                                "generics": [],
-                                "name": "",
-                                "overloads": [],
-                                "returns": []
-                            }
+                                    ],
+                                    "generics": [],
+                                    "kind": "function",
+                                    "returns": []
+                                },
+                                "view": "fun(err?: lsp.ResponseError, result: any, request_id: integer)"
+                            },
+                            "name": "callback"
                         },
                         {
-                            "documentation": [],
-                            "name": "notify_reply_callback",
-                            "optional": false,
-                            "type": {
-                                "kind": "function",
-                                "arguments": [
-                                    {
-                                        "documentation": [],
-                                        "name": "message_id",
-                                        "optional": false,
-                                        "type": {
-                                            "kind": "builtin",
-                                            "value": "integer"
+                            "infer": {
+                                "optional": true,
+                                "type": {
+                                    "arguments": [
+                                        {
+                                            "infer": {
+                                                "optional": false,
+                                                "type": {
+                                                    "kind": "builtin",
+                                                    "value": "integer"
+                                                },
+                                                "view": "integer"
+                                            },
+                                            "name": "message_id"
                                         }
-                                    }
-                                ],
-                                "generics": [],
-                                "name": "",
-                                "overloads": [],
-                                "returns": []
-                            }
+                                    ],
+                                    "generics": [],
+                                    "kind": "function",
+                                    "returns": []
+                                },
+                                "view": "fun(message_id: integer)?"
+                            },
+                            "name": "notify_reply_callback"
                         }
                     ],
                     "generics": [],
-                    "name": "",
-                    "overloads": [],
+                    "kind": "function",
                     "returns": [
                         {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            }
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "boolean"
+                                },
+                                "view": "boolean"
+                            },
+                            "name": ""
                         },
                         {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "optional",
+                            "infer": {
+                                "optional": true,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
-                                }
-                            }
+                                },
+                                "view": "integer?"
+                            },
+                            "name": ""
                         }
                     ]
-                }
+                },
+                "view": "fun(method: vim.lsp.protocol.Method.ClientToServer.Request, params?: table, callback: fun(err?: lsp.ResponseError, result: any, request_id: integer), notify_reply_callback?: fun(message_id: integer)):boolean, integer?"
             },
-            {
-                "name": "terminate",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.rpc.PublicClient.terminate: fun()",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Terminates the RPC client.",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "function ()",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "request",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/rpc.lua",
+                    "finish": [
+                        517,
+                        235
+                    ],
+                    "start": [
+                        517,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Terminates the RPC client.",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "function",
                     "arguments": [],
                     "generics": [],
-                    "name": "",
-                    "overloads": [],
+                    "kind": "function",
                     "returns": []
-                }
+                },
+                "view": "fun()"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "terminate",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/rpc.lua",
+                    "finish": [
+                        526,
+                        26
+                    ],
+                    "start": [
+                        526,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.lsp.rpc.PublicClient"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.rpc.PublicClient",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/rpc.lua",
+            "finish": [
+                514,
+                35
+            ],
+            "start": [
+                514,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

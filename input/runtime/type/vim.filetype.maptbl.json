@@ -1,13 +1,67 @@
 {
-    "name": "vim.filetype.maptbl",
-    "documentation": [
-        "```lua",
-        "(alias) vim.filetype.maptbl Expand to [string|fun(path: string, bufnr: integer, ...any):string?, fun(b: integer)?, { priority: number }]",
-        "```"
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "fields": [
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "union",
+                            "types": [
+                                {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                {
+                                    "kind": "typereference",
+                                    "value": "vim.filetype.mapfn"
+                                }
+                            ]
+                        },
+                        "view": "string|vim.filetype.mapfn"
+                    },
+                    "kind": "index",
+                    "name": "1"
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "typereference",
+                            "value": "vim.filetype.mapopts"
+                        },
+                        "view": "vim.filetype.mapopts"
+                    },
+                    "kind": "index",
+                    "name": "2"
+                }
+            ],
+            "kind": "table"
+        },
+        "view": "[string|vim.filetype.mapfn, vim.filetype.mapopts]"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "unknown",
-        "documentation": []
+    "name": "vim.filetype.maptbl",
+    "origin": {
+        "location": {
+            "file": "lua/vim/filetype.lua",
+            "finish": [
+                7,
+                80
+            ],
+            "start": [
+                7,
+                11
+            ]
+        },
+        "type": "doc.alias"
     }
 }

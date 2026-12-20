@@ -1,36 +1,84 @@
 {
-    "name": "vim.var_accessor",
-    "documentation": [
-        "```lua",
-        "(class) vim.var_accessor",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [],
-        "indexes": [
-            {
-                "key": {
-                    "kind": "builtin",
-                    "value": "string"
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "vim.var_accessor"
                 },
-                "value": {
-                    "kind": "builtin",
-                    "value": "any"
-                }
+                "view": "vim.var_accessor"
             },
-            {
-                "key": {
-                    "kind": "builtin",
-                    "value": "string"
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "integer",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/editor.lua",
+                    "finish": [
+                        388,
+                        37
+                    ],
+                    "start": [
+                        388,
+                        12
+                    ]
                 },
-                "value": {
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
                     "kind": "builtin",
                     "value": "any"
-                }
+                },
+                "view": "any"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "string",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/editor.lua",
+                    "finish": [
+                        387,
+                        23
+                    ],
+                    "start": [
+                        387,
+                        12
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "kind": "table",
-        "name": "vim.var_accessor"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "private"
+    ],
+    "name": "vim.var_accessor",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_core/editor.lua",
+            "finish": [
+                386,
+                37
+            ],
+            "start": [
+                386,
+                21
+            ]
+        },
+        "type": "doc.class"
     }
 }

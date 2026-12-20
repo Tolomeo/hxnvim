@@ -1,42 +1,84 @@
 {
-    "name": "uv.fs_stat.result.time",
-    "documentation": [
-        "```lua",
-        "(class) uv.fs_stat.result.time",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "nsec",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.fs_stat.result.time.nsec: integer",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "sec",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.fs_stat.result.time.sec: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "nsec",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3377,
+                        23
+                    ],
+                    "start": [
+                        3377,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "sec",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3376,
+                        22
+                    ],
+                    "start": [
+                        3376,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "uv.fs_stat.result.time"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "uv.fs_stat.result.time",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                3375,
+                33
+            ],
+            "start": [
+                3375,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

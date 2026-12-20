@@ -1,62 +1,90 @@
 {
-    "name": "lsp.WorkspaceFoldersChangeEvent",
-    "documentation": [
-        "```lua",
-        "(class) lsp.WorkspaceFoldersChangeEvent",
-        "```",
-        "",
-        "---",
-        "",
-        "The workspace folder change event."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "added",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WorkspaceFoldersChangeEvent.added: lsp.WorkspaceFolder[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The array of added workspace folders"
-                ],
-                "meta": [],
+    "documentation": "The workspace folder change event.",
+    "fields": [
+        {
+            "documentation": "\nThe array of added workspace folders",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "typereference",
                         "value": "lsp.WorkspaceFolder"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.WorkspaceFolder[]"
             },
-            {
-                "name": "removed",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WorkspaceFoldersChangeEvent.removed: lsp.WorkspaceFolder[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The array of the removed workspace folders"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "added",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1830,
+                        37
+                    ],
+                    "start": [
+                        1830,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe array of the removed workspace folders",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "typereference",
                         "value": "lsp.WorkspaceFolder"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.WorkspaceFolder[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "removed",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1833,
+                        39
+                    ],
+                    "start": [
+                        1833,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.WorkspaceFoldersChangeEvent"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.WorkspaceFoldersChangeEvent",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1827,
+                41
+            ],
+            "start": [
+                1827,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

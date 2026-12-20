@@ -1,38 +1,54 @@
 {
-    "name": "lsp.TextDocumentFilterClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.TextDocumentFilterClientCapabilities",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "relativePatternSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentFilterClientCapabilities.relativePatternSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports Relative Patterns.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe client supports Relative Patterns.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "relativePatternSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4343,
+                        41
+                    ],
+                    "start": [
+                        4343,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.TextDocumentFilterClientCapabilities"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentFilterClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4338,
+                50
+            ],
+            "start": [
+                4338,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

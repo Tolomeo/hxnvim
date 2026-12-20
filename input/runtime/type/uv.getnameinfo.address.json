@@ -1,26 +1,10 @@
 {
-    "name": "uv.getnameinfo.address",
-    "documentation": [
-        "```lua",
-        "(class) uv.getnameinfo.address",
-        "```",
-        "",
-        "---",
-        "",
-        " uv.getnameinfo.address",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "family",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getnameinfo.address.family: string|integer",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -33,37 +17,107 @@
                             "value": "integer"
                         }
                     ]
-                }
+                },
+                "view": "(string|integer)?"
             },
-            {
-                "name": "ip",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getnameinfo.address.ip: string",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "family",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3773,
+                        33
+                    ],
+                    "start": [
+                        3773,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string?"
             },
-            {
-                "name": "port",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getnameinfo.address.port: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ip",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3771,
+                        21
+                    ],
+                    "start": [
+                        3771,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "port",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3772,
+                        24
+                    ],
+                    "start": [
+                        3772,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "uv.getnameinfo.address"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "uv.getnameinfo.address",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                3770,
+                33
+            ],
+            "start": [
+                3770,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

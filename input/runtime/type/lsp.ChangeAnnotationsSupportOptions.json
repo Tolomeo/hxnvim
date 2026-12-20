@@ -1,39 +1,54 @@
 {
-    "name": "lsp.ChangeAnnotationsSupportOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ChangeAnnotationsSupportOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "groupsOnLabel",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ChangeAnnotationsSupportOptions.groupsOnLabel: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether the client groups edits with equal labels into tree nodes,",
-                    "for instance all edits labelled with \"Changes in Strings\" would",
-                    "be a tree node."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nWhether the client groups edits with equal labels into tree nodes,\nfor instance all edits labelled with \"Changes in Strings\" would\nbe a tree node.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "groupsOnLabel",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4876,
+                        32
+                    ],
+                    "start": [
+                        4876,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ChangeAnnotationsSupportOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ChangeAnnotationsSupportOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4871,
+                45
+            ],
+            "start": [
+                4871,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

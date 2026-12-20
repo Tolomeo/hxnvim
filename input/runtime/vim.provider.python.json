@@ -1,0 +1,252 @@
+{
+    "documentation": "",
+    "infer": {
+        "optional": false,
+        "type": {
+            "fields": [
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "any"
+                                        },
+                                        "view": "any"
+                                    },
+                                    "name": "method"
+                                },
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "any"
+                                        },
+                                        "view": "any"
+                                    },
+                                    "name": "args"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "nil"
+                                        },
+                                        "view": "nil"
+                                    },
+                                    "name": ""
+                                }
+                            ]
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "call",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/provider/python.lua",
+                            "finish": [
+                                128,
+                                15
+                            ],
+                            "start": [
+                                128,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "@*return* `path` — to detected python, if any; nil if not found\n\n@*return* `error` — message if python can't be detected by {module}; nil if success",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        "view": "string"
+                                    },
+                                    "name": "module"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": [
+                                {
+                                    "documentation": "to detected python, if any; nil if not found",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        "view": "string?"
+                                    },
+                                    "name": "path"
+                                },
+                                {
+                                    "documentation": "message if python can't be detected by {module}; nil if success",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        "view": "string?"
+                                    },
+                                    "name": "error"
+                                }
+                            ]
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "detect_by_module",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/provider/python.lua",
+                            "finish": [
+                                79,
+                                27
+                            ],
+                            "start": [
+                                79,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "any"
+                                        },
+                                        "view": "any"
+                                    },
+                                    "name": "host"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": []
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "require",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/provider/python.lua",
+                            "finish": [
+                                104,
+                                18
+                            ],
+                            "start": [
+                                104,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": []
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "start",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/provider/python.lua",
+                            "finish": [
+                                147,
+                                16
+                            ],
+                            "start": [
+                                147,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                }
+            ],
+            "kind": "table"
+        },
+        "view": "table"
+    },
+    "kind": "property",
+    "meta": [
+        "public"
+    ],
+    "name": "python",
+    "origin": {
+        "location": {
+            "file": "lua/vim/provider.lua",
+            "finish": [
+                2,
+                8
+            ],
+            "start": [
+                2,
+                2
+            ]
+        },
+        "type": "tablefield"
+    }
+}

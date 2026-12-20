@@ -1,73 +1,115 @@
 {
-    "name": "TSQueryInfo",
-    "documentation": [
-        "```lua",
-        "(class) TSQueryInfo",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "captures",
-                "documentation": [
-                    "```lua",
-                    "(field) TSQueryInfo.captures: string[]",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "builtin",
                         "value": "string"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]"
             },
-            {
-                "name": "patterns",
-                "documentation": [
-                    "```lua",
-                    "(field) TSQueryInfo.patterns: table\u003cinteger, (string|integer)[][]\u003e",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "captures",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/misc.lua",
+                    "finish": [
+                        15,
+                        27
+                    ],
+                    "start": [
+                        15,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "fields": [],
-                    "indexes": [
+                    "arguments": [
                         {
-                            "key": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            },
-                            "value": {
-                                "kind": "array",
+                            "kind": "builtin",
+                            "value": "integer"
+                        },
+                        {
+                            "items": {
                                 "items": {
-                                    "kind": "array",
-                                    "items": {
-                                        "kind": "union",
-                                        "types": [
-                                            {
-                                                "kind": "builtin",
-                                                "value": "integer"
-                                            },
-                                            {
-                                                "kind": "builtin",
-                                                "value": "string"
-                                            }
-                                        ]
-                                    }
-                                }
-                            }
+                                    "kind": "union",
+                                    "types": [
+                                        {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        {
+                                            "kind": "builtin",
+                                            "value": "integer"
+                                        }
+                                    ]
+                                },
+                                "kind": "array"
+                            },
+                            "kind": "array"
                         }
                     ],
-                    "kind": "table",
-                    "name": ""
-                }
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<integer, (string|integer)[][]>"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "patterns",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/misc.lua",
+                    "finish": [
+                        16,
+                        55
+                    ],
+                    "start": [
+                        16,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "TSQueryInfo"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "TSQueryInfo",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/_meta/misc.lua",
+            "finish": [
+                14,
+                29
+            ],
+            "start": [
+                14,
+                18
+            ]
+        },
+        "type": "doc.class"
     }
 }

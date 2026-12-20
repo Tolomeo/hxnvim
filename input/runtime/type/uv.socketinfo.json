@@ -1,85 +1,114 @@
 {
-    "name": "uv.socketinfo",
-    "documentation": [
-        "```lua",
-        "(class) uv.socketinfo",
-        "```",
-        "",
-        "---",
-        "",
-        " socket info",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "family",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.socketinfo.family: string|\"appletalk\"|\"atmpvc\"|\"ax25\"|\"inet\"|\"inet6\"|\"ipx\"|\"netlink\"|\"packet\"|\"unix\"|\"x25\"",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "uv.socket.family:",
-                    "    | \"unix\"",
-                    "    | \"inet\"",
-                    "    | \"inet6\"",
-                    "    | \"ipx\"",
-                    "    | \"netlink\"",
-                    "    | \"x25\"",
-                    "    | \"ax25\"",
-                    "    | \"atmpvc\"",
-                    "    | \"appletalk\"",
-                    "    | \"packet\"",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "builtin",
-                            "value": "string"
-                        },
-                        {
-                            "kind": "typereference",
-                            "value": "uv.socket.family"
-                        }
-                    ]
-                }
-            },
-            {
-                "name": "ip",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.socketinfo.ip: string",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "port",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.socketinfo.port: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "family",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        4597,
+                        24
+                    ],
+                    "start": [
+                        4597,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ip",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        4596,
+                        20
+                    ],
+                    "start": [
+                        4596,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "port",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        4598,
+                        23
+                    ],
+                    "start": [
+                        4598,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "uv.socketinfo"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "uv.socketinfo",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                4595,
+                24
+            ],
+            "start": [
+                4595,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

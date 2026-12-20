@@ -1,0 +1,84 @@
+{
+    "documentation": " Key-value pairs used to filter the returned configs.",
+    "fields": [
+        {
+            "documentation": " @inlinedoc\n\n If true, only return enabled configs. If false, only return configs that\n aren't enabled.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "enabled",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp.lua",
+                    "finish": [
+                        418,
+                        27
+                    ],
+                    "start": [
+                        418,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Only return configs which attach to the given filetype.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "filetype",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp.lua",
+                    "finish": [
+                        421,
+                        27
+                    ],
+                    "start": [
+                        421,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.get_configs.Filter",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp.lua",
+            "finish": [
+                413,
+                37
+            ],
+            "start": [
+                413,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

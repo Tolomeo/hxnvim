@@ -1,313 +1,444 @@
 {
-    "name": "vim.quickfix.entry",
-    "documentation": [
-        "```lua",
-        "(class) vim.quickfix.entry",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "bufnr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.bufnr: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " buffer number; must be the number of a valid buffer"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": " buffer number; must be the number of a valid buffer",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
             },
-            {
-                "name": "col",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.col: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " column number"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "end_col",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.end_col: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " end column, if the item spans multiple columns"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "end_lnum",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.end_lnum: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " end of lines, if the item spans multiple lines"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "filename",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.filename: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " name of a file; only used when \"bufnr\" is not",
-                    " present or it is invalid."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "lnum",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.lnum: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " line number in the file"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "module",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.module: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " name of a module; if given it will be used in",
-                    " quickfix error window instead of the filename."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "nr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.nr: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " error number"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "pattern",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.pattern: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " search pattern used to locate the error"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "text",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.text: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " description of the error"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "type",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.type: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " single-character error type, 'E', 'W', etc."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "user_data",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.user_data: any",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " custom data associated with the item, can be",
-                    " any type."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "any"
-                    }
-                }
-            },
-            {
-                "name": "valid",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.valid: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " recognized error message"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "vcol",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.quickfix.entry.vcol: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " when non-zero: \"col\" is visual column",
-                    " when zero: \"col\" is byte index"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bufnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        83,
+                        25
+                    ],
+                    "start": [
+                        83,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.quickfix.entry"
+        },
+        {
+            "documentation": "\n column number",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "col",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        103,
+                        23
+                    ],
+                    "start": [
+                        103,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n end column, if the item spans multiple columns",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "end_col",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        110,
+                        27
+                    ],
+                    "start": [
+                        110,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n end of lines, if the item spans multiple lines",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "end_lnum",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        97,
+                        28
+                    ],
+                    "start": [
+                        97,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n name of a file; only used when \"bufnr\" is not\n present or it is invalid.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "filename",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        87,
+                        27
+                    ],
+                    "start": [
+                        87,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n line number in the file",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lnum",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        94,
+                        24
+                    ],
+                    "start": [
+                        94,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n name of a module; if given it will be used in\n quickfix error window instead of the filename.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "module",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        91,
+                        25
+                    ],
+                    "start": [
+                        91,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n error number",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "nr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        113,
+                        22
+                    ],
+                    "start": [
+                        113,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n search pattern used to locate the error",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "pattern",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        100,
+                        26
+                    ],
+                    "start": [
+                        100,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n description of the error",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "text",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        116,
+                        23
+                    ],
+                    "start": [
+                        116,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n single-character error type, 'E', 'W', etc.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "type",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        119,
+                        23
+                    ],
+                    "start": [
+                        119,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n custom data associated with the item, can be\n any type.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "any"
+                },
+                "view": "any"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "user_data",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        126,
+                        25
+                    ],
+                    "start": [
+                        126,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n recognized error message",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "valid",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        122,
+                        25
+                    ],
+                    "start": [
+                        122,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n when non-zero: \"col\" is visual column\n when zero: \"col\" is byte index",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "vcol",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        107,
+                        24
+                    ],
+                    "start": [
+                        107,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.quickfix.entry",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                81,
+                29
+            ],
+            "start": [
+                81,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,0 +1,87 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe actual tokens.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "uinteger"
+                    },
+                    "kind": "array"
+                },
+                "view": "uinteger[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "data",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        282,
+                        25
+                    ],
+                    "start": [
+                        282,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nAn optional result id. If provided and clients support delta updating\nthe client will include the result id in the next semantic token request.\nA server can then instead of computing all semantic tokens again simply\nsend a delta.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "resultId",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        279,
+                        26
+                    ],
+                    "start": [
+                        279,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.SemanticTokens",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                273,
+                28
+            ],
+            "start": [
+                273,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

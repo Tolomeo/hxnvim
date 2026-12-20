@@ -1,116 +1,162 @@
 {
-    "name": "lsp.SemanticTokensOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.SemanticTokensOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "full",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SemanticTokensOptions.full: (boolean|lsp.SemanticTokensFullDelta)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Semantic tokens options to support deltas for full documents",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Server supports providing semantic tokens for a full document."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nServer supports providing semantic tokens for a full document.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            },
-                            {
-                                "kind": "typereference",
-                                "value": "lsp.SemanticTokensFullDelta"
-                            }
-                        ]
-                    }
-                }
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "lsp.SemanticTokensFullDelta"
+                        }
+                    ]
+                },
+                "view": "(boolean|lsp.SemanticTokensFullDelta)?"
             },
-            {
-                "name": "legend",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SemanticTokensOptions.legend: lsp.SemanticTokensLegend",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The legend used by the server"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "full",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1926,
+                        51
+                    ],
+                    "start": [
+                        1926,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe legend used by the server",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.SemanticTokensLegend"
-                }
+                },
+                "view": "lsp.SemanticTokensLegend"
             },
-            {
-                "name": "range",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SemanticTokensOptions.range: (boolean|lsp._anonym1.range)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Server supports providing semantic tokens for a specific range",
-                    "of a document."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            },
-                            {
-                                "kind": "typereference",
-                                "value": "lsp._anonym1.range"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SemanticTokensOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "legend",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1919,
+                        41
+                    ],
+                    "start": [
+                        1919,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.SemanticTokensOptions"
+        },
+        {
+            "documentation": "\nServer supports providing semantic tokens for a specific range\nof a document.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "lsp._anonym1.range"
+                        }
+                    ]
+                },
+                "view": "(boolean|lsp._anonym1.range)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "range",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1923,
+                        43
+                    ],
+                    "start": [
+                        1923,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.SemanticTokensOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1916,
+                64
+            ],
+            "start": [
+                1916,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

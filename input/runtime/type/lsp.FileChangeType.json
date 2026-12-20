@@ -1,0 +1,44 @@
+{
+    "documentation": "```lua\n-- The file event type\nlsp.FileChangeType:\n    | 1 -- Created\n    | 2 -- Changed\n    | 3 -- Deleted\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "2"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "3"
+                }
+            ]
+        },
+        "view": "1|2|3"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.FileChangeType",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5500,
+                6
+            ],
+            "start": [
+                5497,
+                10
+            ]
+        },
+        "type": "doc.alias"
+    }
+}

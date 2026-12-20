@@ -1,30 +1,44 @@
 {
-    "name": "lsp.LSPObject",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.LSPObject Expand to table\u003cstring, boolean|string|number|unknown[]|nil\u003e",
-        "```",
-        "",
-        "---",
-        "",
-        "LSP object definition."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [],
-        "indexes": [
-            {
-                "key": {
+    "documentation": "LSP object definition.",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "arguments": [
+                {
                     "kind": "builtin",
                     "value": "string"
                 },
-                "value": {
+                {
                     "kind": "typereference",
                     "value": "lsp.LSPAny"
                 }
-            }
-        ],
-        "kind": "table",
-        "name": ""
+            ],
+            "base": {
+                "kind": "builtin",
+                "value": "table"
+            },
+            "kind": "typegenericreference"
+        },
+        "view": "table<string, lsp.LSPAny>"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.LSPObject",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5683,
+                49
+            ],
+            "start": [
+                5683,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

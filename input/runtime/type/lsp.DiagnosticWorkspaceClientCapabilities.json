@@ -1,48 +1,54 @@
 {
-    "name": "lsp.DiagnosticWorkspaceClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DiagnosticWorkspaceClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Workspace client capabilities specific to diagnostic pull requests.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "refreshSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticWorkspaceClientCapabilities.refreshSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether the client implementation supports a refresh request sent from",
-                    "the server to the client.",
-                    "",
-                    "Note that this event is global and will force the client to refresh all",
-                    "pulled diagnostics currently shown. It should be used with absolute care and",
-                    "is useful for situation where a server for example detects a project wide",
-                    "change that requires such a calculation."
-                ],
-                "meta": [],
+    "documentation": "Workspace client capabilities specific to diagnostic pull requests.\n",
+    "fields": [
+        {
+            "documentation": "\nWhether the client implementation supports a refresh request sent from\nthe server to the client.\n\nNote that this event is global and will force the client to refresh all\npulled diagnostics currently shown. It should be used with absolute care and\nis useful for situation where a server for example detects a project wide\nchange that requires such a calculation.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "refreshSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4293,
+                        33
+                    ],
+                    "start": [
+                        4293,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DiagnosticWorkspaceClientCapabilities"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DiagnosticWorkspaceClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4284,
+                51
+            ],
+            "start": [
+                4284,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,0 +1,57 @@
+{
+    "documentation": "The parameters sent in notifications/requests for user-initiated renames of\nfiles.\n",
+    "fields": [
+        {
+            "documentation": "\nAn array of all files/folders renamed in this operation. When a folder is renamed, only\nthe folder will be included, and not its children.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.FileRename"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.FileRename[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "files",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        437,
+                        32
+                    ],
+                    "start": [
+                        437,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.RenameFilesParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                433,
+                31
+            ],
+            "start": [
+                433,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

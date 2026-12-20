@@ -1,70 +1,78 @@
 {
-    "name": "vim.log.levels",
-    "documentation": [
-        "```lua",
-        "(enum) vim.log.levels",
-        "```",
-        "",
-        "---",
-        "",
-        "```lua",
-        "{",
-        "    TRACE: integer = 0,",
-        "    DEBUG: integer = 1,",
-        "    INFO: integer = 2,",
-        "    WARN: integer = 3,",
-        "    ERROR: integer = 4,",
-        "    OFF: integer = 5,",
-        "}",
-        "```"
+    "documentation": "```lua\n{\n    TRACE: integer = 0,\n    DEBUG: integer = 1,\n    INFO: integer = 2,\n    WARN: integer = 3,\n    ERROR: integer = 4,\n    OFF: integer = 5,\n}\n```",
+    "fields": [
+        {
+            "kind": "property",
+            "name": "TRACE",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "0"
+        },
+        {
+            "kind": "property",
+            "name": "DEBUG",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "1"
+        },
+        {
+            "kind": "property",
+            "name": "INFO",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "2"
+        },
+        {
+            "kind": "property",
+            "name": "WARN",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "3"
+        },
+        {
+            "kind": "property",
+            "name": "ERROR",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "4"
+        },
+        {
+            "kind": "property",
+            "name": "OFF",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "5"
+        }
     ],
-    "meta": [],
-    "type": {
-        "kind": "enumerator",
-        "name": "vim.log.levels",
-        "fields": [
-            {
-                "name": "TRACE",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "0"
-                }
-            },
-            {
-                "name": "DEBUG",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "1"
-                }
-            },
-            {
-                "name": "INFO",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "2"
-                }
-            },
-            {
-                "name": "WARN",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "3"
-                }
-            },
-            {
-                "name": "ERROR",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "4"
-                }
-            },
-            {
-                "name": "OFF",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "5"
-                }
-            }
-        ]
+    "kind": "enum",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.log.levels",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_core/editor.lua",
+            "finish": [
+                44,
+                26
+            ],
+            "start": [
+                44,
+                12
+            ]
+        },
+        "type": "doc.enum"
     }
 }

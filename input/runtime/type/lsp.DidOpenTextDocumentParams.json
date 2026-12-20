@@ -1,0 +1,54 @@
+{
+    "documentation": "The parameters sent in an open text document notification",
+    "fields": [
+        {
+            "documentation": "\nThe document that was opened.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.TextDocumentItem"
+                },
+                "view": "lsp.TextDocumentItem"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "textDocument",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        894,
+                        43
+                    ],
+                    "start": [
+                        894,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DidOpenTextDocumentParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                891,
+                39
+            ],
+            "start": [
+                891,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

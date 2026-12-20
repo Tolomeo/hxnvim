@@ -1,0 +1,54 @@
+{
+    "documentation": "The parameters of a change configuration notification.",
+    "fields": [
+        {
+            "documentation": "\nThe actual changed settings",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.LSPAny"
+                },
+                "view": "lsp.LSPAny"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "settings",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        850,
+                        29
+                    ],
+                    "start": [
+                        850,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DidChangeConfigurationParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                847,
+                42
+            ],
+            "start": [
+                847,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

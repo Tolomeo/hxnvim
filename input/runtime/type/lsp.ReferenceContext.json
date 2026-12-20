@@ -1,39 +1,54 @@
 {
-    "name": "lsp.ReferenceContext",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ReferenceContext",
-        "```",
-        "",
-        "---",
-        "",
-        "Value-object that contains additional information when",
-        "requesting references."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "includeDeclaration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ReferenceContext.includeDeclaration: boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Include the declaration of the current symbol."
-                ],
-                "meta": [],
+    "documentation": "Value-object that contains additional information when\nrequesting references.",
+    "fields": [
+        {
+            "documentation": "\nInclude the declaration of the current symbol.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "boolean"
-                }
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "includeDeclaration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2989,
+                        36
+                    ],
+                    "start": [
+                        2989,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ReferenceContext"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ReferenceContext",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2986,
+                30
+            ],
+            "start": [
+                2986,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

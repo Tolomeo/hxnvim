@@ -1,38 +1,54 @@
 {
-    "name": "lsp.TextDocumentIdentifier",
-    "documentation": [
-        "```lua",
-        "(class) lsp.TextDocumentIdentifier",
-        "```",
-        "",
-        "---",
-        "",
-        "A literal to identify a text document in the client."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "uri",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentIdentifier.uri: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The text document's uri."
-                ],
-                "meta": [],
+    "documentation": "A literal to identify a text document in the client.",
+    "fields": [
+        {
+            "documentation": "\nThe text document's uri.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.DocumentUri"
-                }
+                },
+                "view": "lsp.DocumentUri"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "uri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1847,
+                        29
+                    ],
+                    "start": [
+                        1847,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.TextDocumentIdentifier"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentIdentifier",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1844,
+                36
+            ],
+            "start": [
+                1844,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

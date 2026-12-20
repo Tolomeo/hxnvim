@@ -1,75 +1,60 @@
 {
-    "name": "vim.diagnostic.Severity",
-    "documentation": [
-        "```lua",
-        "(enum) vim.diagnostic.Severity",
-        "```",
-        "",
-        "---",
-        "",
-        " @nodoc"
+    "documentation": " @nodoc",
+    "fields": [
+        {
+            "kind": "property",
+            "name": "ERROR",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "1"
+        },
+        {
+            "kind": "property",
+            "name": "WARN",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "2"
+        },
+        {
+            "kind": "property",
+            "name": "INFO",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "3"
+        },
+        {
+            "kind": "property",
+            "name": "HINT",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "4"
+        }
     ],
-    "meta": [],
-    "type": {
-        "kind": "enumerator",
-        "name": "vim.diagnostic.Severity",
-        "fields": [
-            {
-                "name": "ERROR",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "1"
-                }
-            },
-            {
-                "name": "WARN",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "2"
-                }
-            },
-            {
-                "name": "INFO",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "3"
-                }
-            },
-            {
-                "name": "HINT",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "4"
-                }
-            },
-            {
-                "name": "E",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "1"
-                }
-            },
-            {
-                "name": "W",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "2"
-                }
-            },
-            {
-                "name": "I",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "3"
-                }
-            },
-            {
-                "name": "N",
-                "value": {
-                    "kind": "numericliteral",
-                    "value": "4"
-                }
-            }
-        ]
+    "kind": "enum",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.diagnostic.Severity",
+    "origin": {
+        "location": {
+            "file": "lua/vim/diagnostic.lua",
+            "finish": [
+                355,
+                33
+            ],
+            "start": [
+                355,
+                10
+            ]
+        },
+        "type": "doc.enum"
     }
 }

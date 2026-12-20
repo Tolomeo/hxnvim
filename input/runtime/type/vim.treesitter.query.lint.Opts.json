@@ -1,73 +1,96 @@
 {
-    "name": "vim.treesitter.query.lint.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.treesitter.query.lint.Opts",
-        "```",
-        "",
-        "---",
-        "",
-        " Optional keyword arguments:"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "clear",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.query.lint.Opts.clear: boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Just clear current lint errors"
-                ],
-                "meta": [],
+    "documentation": " Optional keyword arguments:",
+    "fields": [
+        {
+            "documentation": "\n Just clear current lint errors",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "boolean"
-                }
+                },
+                "view": "boolean"
             },
-            {
-                "name": "langs",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.query.lint.Opts.langs: (string|string[])?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " Language(s) to use for checking the query.",
-                    " If multiple languages are specified, queries are validated for all of them"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "clear",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        1102,
+                        24
+                    ],
+                    "start": [
+                        1102,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": " @inlinedoc\n\n Language(s) to use for checking the query.\n If multiple languages are specified, queries are validated for all of them",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "items": {
                                 "kind": "builtin",
                                 "value": "string"
                             },
-                            {
-                                "kind": "array",
-                                "items": {
-                                    "kind": "builtin",
-                                    "value": "string"
-                                }
-                            }
-                        ]
-                    }
-                }
+                            "kind": "array"
+                        }
+                    ]
+                },
+                "view": "(string|string[])?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "langs",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        1099,
+                        33
+                    ],
+                    "start": [
+                        1099,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.treesitter.query.lint.Opts"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.treesitter.query.lint.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/query.lua",
+            "finish": [
+                1094,
+                41
+            ],
+            "start": [
+                1094,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

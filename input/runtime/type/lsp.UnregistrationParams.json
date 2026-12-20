@@ -1,0 +1,57 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.Unregistration"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.Unregistration[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "unregisterations",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        819,
+                        47
+                    ],
+                    "start": [
+                        819,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.UnregistrationParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                817,
+                34
+            ],
+            "start": [
+                817,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

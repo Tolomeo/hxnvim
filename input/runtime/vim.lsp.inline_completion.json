@@ -1,0 +1,253 @@
+{
+    "documentation": "",
+    "infer": {
+        "optional": false,
+        "type": {
+            "fields": [
+                {
+                    "documentation": " Enables or disables inline completion for the {filter}ed scope,\n inline completion will automatically be refreshed when you are in insert mode.\n\n To \"toggle\", pass the inverse of `is_enabled()`:\n\n ```lua\n vim.lsp.inline_completion.enable(not vim.lsp.inline_completion.is_enabled())\n ```\n\n@*param* `enable` — true/nil to enable, false to disable",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "true/nil to enable, false to disable",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "boolean"
+                                        },
+                                        "view": "boolean?"
+                                    },
+                                    "name": "enable"
+                                },
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "typereference",
+                                            "value": "vim.lsp.capability.enable.Filter"
+                                        },
+                                        "view": "(vim.lsp.capability.enable.Filter)?"
+                                    },
+                                    "name": "filter"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": []
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "enable",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp/inline_completion.lua",
+                            "finish": [
+                                386,
+                                17
+                            ],
+                            "start": [
+                                386,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": " Accept the currently displayed completion candidate to the buffer.\n\n It returns false when no candidate can be accepted,\n so you can use the return value to implement a fallback:\n\n ```lua\n  vim.keymap.set('i', '<Tab>', function()\n   if not vim.lsp.inline_completion.get() then\n     return '<Tab>'\n   end\n end, { expr = true, desc = 'Accept the current inline completion' })\n ````\n\n@*return* — `true` if a completion was applied, else `false`.",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "typereference",
+                                            "value": "vim.lsp.inline_completion.get.Opts"
+                                        },
+                                        "view": "(vim.lsp.inline_completion.get.Opts)?"
+                                    },
+                                    "name": "opts"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": [
+                                {
+                                    "documentation": "`true` if a completion was applied, else `false`.",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "boolean"
+                                        },
+                                        "view": "boolean"
+                                    },
+                                    "name": ""
+                                }
+                            ]
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "get",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp/inline_completion.lua",
+                            "finish": [
+                                464,
+                                14
+                            ],
+                            "start": [
+                                464,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": " Query whether inline completion is enabled in the {filter}ed scope",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "typereference",
+                                            "value": "vim.lsp.capability.enable.Filter"
+                                        },
+                                        "view": "(vim.lsp.capability.enable.Filter)?"
+                                    },
+                                    "name": "filter"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "typereference",
+                                            "value": "false"
+                                        },
+                                        "view": "false"
+                                    },
+                                    "name": ""
+                                }
+                            ]
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "is_enabled",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp/inline_completion.lua",
+                            "finish": [
+                                371,
+                                21
+                            ],
+                            "start": [
+                                371,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": " Switch between available inline completion candidates.",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "typereference",
+                                            "value": "vim.lsp.inline_completion.select.Opts"
+                                        },
+                                        "view": "(vim.lsp.inline_completion.select.Opts)?"
+                                    },
+                                    "name": "opts"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": []
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "select",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp/inline_completion.lua",
+                            "finish": [
+                                409,
+                                17
+                            ],
+                            "start": [
+                                409,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                }
+            ],
+            "kind": "table"
+        },
+        "view": "table"
+    },
+    "kind": "property",
+    "meta": [
+        "public"
+    ],
+    "name": "inline_completion",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp.lua",
+            "finish": [
+                18,
+                19
+            ],
+            "start": [
+                18,
+                2
+            ]
+        },
+        "type": "tablefield"
+    }
+}

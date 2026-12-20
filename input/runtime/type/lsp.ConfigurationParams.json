@@ -1,0 +1,57 @@
+{
+    "documentation": "The parameters of a configuration request.",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.ConfigurationItem"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.ConfigurationItem[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "items",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        54,
+                        39
+                    ],
+                    "start": [
+                        54,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ConfigurationParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                52,
+                33
+            ],
+            "start": [
+                52,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

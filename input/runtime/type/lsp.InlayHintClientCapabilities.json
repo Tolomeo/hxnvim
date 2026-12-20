@@ -1,64 +1,84 @@
 {
-    "name": "lsp.InlayHintClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.InlayHintClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Inlay hint client capabilities.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InlayHintClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether inlay hints support dynamic registration."
-                ],
-                "meta": [],
+    "documentation": "Inlay hint client capabilities.\n",
+    "fields": [
+        {
+            "documentation": "\nWhether inlay hints support dynamic registration.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "resolveSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InlayHintClientCapabilities.resolveSupport: (lsp.ClientInlayHintResolveOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Indicates which properties a client can resolve lazily on an inlay",
-                    "hint."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ClientInlayHintResolveOptions"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4774,
+                        38
+                    ],
+                    "start": [
+                        4774,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.InlayHintClientCapabilities"
+        },
+        {
+            "documentation": "\nIndicates which properties a client can resolve lazily on an inlay\nhint.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ClientInlayHintResolveOptions"
+                },
+                "view": "(lsp.ClientInlayHintResolveOptions)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "resolveSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4778,
+                        59
+                    ],
+                    "start": [
+                        4778,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.InlayHintClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4771,
+                41
+            ],
+            "start": [
+                4771,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

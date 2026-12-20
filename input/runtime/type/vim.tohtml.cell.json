@@ -1,0 +1,162 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "start",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "builtin",
+                        "value": "integer"
+                    },
+                    "kind": "array"
+                },
+                "view": "integer[]"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "1",
+            "origin": {
+                "location": {
+                    "file": "pack/dist/opt/nvim.tohtml/lua/tohtml.lua",
+                    "finish": [
+                        59,
+                        24
+                    ],
+                    "start": [
+                        59,
+                        12
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "close",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "builtin",
+                        "value": "integer"
+                    },
+                    "kind": "array"
+                },
+                "view": "integer[]"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "2",
+            "origin": {
+                "location": {
+                    "file": "pack/dist/opt/nvim.tohtml/lua/tohtml.lua",
+                    "finish": [
+                        60,
+                        24
+                    ],
+                    "start": [
+                        60,
+                        12
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "virt_text",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "items": {
+                            "kind": "builtin",
+                            "value": "any"
+                        },
+                        "kind": "array"
+                    },
+                    "kind": "array"
+                },
+                "view": "any[][]"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "3",
+            "origin": {
+                "location": {
+                    "file": "pack/dist/opt/nvim.tohtml/lua/tohtml.lua",
+                    "finish": [
+                        61,
+                        22
+                    ],
+                    "start": [
+                        61,
+                        12
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "overlay_text",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "items": {
+                            "kind": "builtin",
+                            "value": "any"
+                        },
+                        "kind": "array"
+                    },
+                    "kind": "array"
+                },
+                "view": "any[][]"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "4",
+            "origin": {
+                "location": {
+                    "file": "pack/dist/opt/nvim.tohtml/lua/tohtml.lua",
+                    "finish": [
+                        62,
+                        22
+                    ],
+                    "start": [
+                        62,
+                        12
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "private"
+    ],
+    "name": "vim.tohtml.cell",
+    "origin": {
+        "location": {
+            "file": "pack/dist/opt/nvim.tohtml/lua/tohtml.lua",
+            "finish": [
+                58,
+                36
+            ],
+            "start": [
+                58,
+                21
+            ]
+        },
+        "type": "doc.class"
+    }
+}

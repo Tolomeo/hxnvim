@@ -1,0 +1,54 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "Thematic breaks are expanded to this size. Defaults to 80.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "width",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/util.lua",
+                    "finish": [
+                        1438,
+                        24
+                    ],
+                    "start": [
+                        1438,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "private"
+    ],
+    "name": "vim.lsp.util._normalize_markdown.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/util.lua",
+            "finish": [
+                1437,
+                58
+            ],
+            "start": [
+                1437,
+                21
+            ]
+        },
+        "type": "doc.class"
+    }
+}

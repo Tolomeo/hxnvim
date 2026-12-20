@@ -1,143 +1,130 @@
 {
-    "name": "lsp.InitializeParams",
-    "documentation": [
-        "```lua",
-        "(class) lsp.InitializeParams",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "capabilities",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InitializeParams.capabilities: lsp.ClientCapabilities",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Defines the capabilities provided by the client.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The capabilities provided by the client (editor or tool)"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe capabilities provided by the client (editor or tool)",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.ClientCapabilities"
-                }
+                },
+                "view": "lsp.ClientCapabilities"
             },
-            {
-                "name": "clientInfo",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InitializeParams.clientInfo: (lsp.ClientInfo)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Information about the client",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Information about the client",
-                    ""
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "capabilities",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2483,
+                        45
+                    ],
+                    "start": [
+                        2483,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nInformation about the client\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ClientInfo"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.ClientInfo"
+                },
+                "view": "(lsp.ClientInfo)?"
             },
-            {
-                "name": "initializationOptions",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InitializeParams.initializationOptions: (boolean|string|number|boolean|string|number|table\u003cstring, lsp.LSPAny\u003e|table\u003cstring, lsp.LSPAny\u003e[]|nil[]|table\u003cstring, lsp.LSPAny\u003e|nil)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "The LSP any type.",
-                    "Please note that strictly speaking a property with the value `undefined`",
-                    "can't be converted into JSON preserving the property name. However for",
-                    "convenience it is allowed and assumed that all these properties are",
-                    "optional as well.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "User provided initialization options.",
-                    "",
-                    "---",
-                    "",
-                    "LSP object definition.",
-                    "",
-                    "---",
-                    "",
-                    "LSP arrays."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "clientInfo",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2457,
+                        36
+                    ],
+                    "start": [
+                        2457,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nUser provided initialization options.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.LSPAny"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.LSPAny"
+                },
+                "view": "(lsp.LSPAny)?"
             },
-            {
-                "name": "locale",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InitializeParams.locale: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The locale the client is currently showing the user interface",
-                    "in. This must not necessarily be the locale of the operating",
-                    "system.",
-                    "",
-                    "Uses IETF language tags as the value's syntax",
-                    "(See https://en.wikipedia.org/wiki/IETF_language_tag)",
-                    ""
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "initializationOptions",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2486,
+                        43
+                    ],
+                    "start": [
+                        2486,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe locale the client is currently showing the user interface\nin. This must not necessarily be the locale of the operating\nsystem.\n\nUses IETF language tags as the value's syntax\n(See https://en.wikipedia.org/wiki/IETF_language_tag)\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
             },
-            {
-                "name": "processId",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InitializeParams.processId: integer|nil",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The process Id of the parent process that started",
-                    "the server.",
-                    "",
-                    "Is `null` if the process has not been started by another process.",
-                    "If the parent process is not alive then the server should exit."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "locale",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2467,
+                        24
+                    ],
+                    "start": [
+                        2467,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe process Id of the parent process that started\nthe server.\n\nIs `null` if the process has not been started by another process.\nIf the parent process is not alive then the server should exit.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -150,56 +137,72 @@
                             "value": "lsp.null"
                         }
                     ]
-                }
+                },
+                "view": "integer|lsp.null"
             },
-            {
-                "name": "rootPath",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InitializeParams.rootPath: (string|nil)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The rootPath of the workspace. Is null",
-                    "if no folder is open.",
-                    ""
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "processId",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2452,
+                        36
+                    ],
+                    "start": [
+                        2452,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe rootPath of the workspace. Is null\nif no folder is open.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            },
-                            {
-                                "kind": "typereference",
-                                "value": "lsp.null"
-                            }
-                        ]
-                    }
-                }
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "lsp.null"
+                        }
+                    ]
+                },
+                "view": "(string|lsp.null)?"
             },
-            {
-                "name": "rootUri",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InitializeParams.rootUri: string|nil",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The rootUri of the workspace. Is null if no",
-                    "folder is open. If both `rootPath` and `rootUri` are set",
-                    "`rootUri` wins.",
-                    ""
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "rootPath",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2473,
+                        35
+                    ],
+                    "start": [
+                        2473,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe rootUri of the workspace. Is null if no\nfolder is open. If both `rootPath` and `rootUri` are set\n`rootUri` wins.\n",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -212,100 +215,149 @@
                             "value": "lsp.null"
                         }
                     ]
-                }
+                },
+                "view": "lsp.DocumentUri|lsp.null"
             },
-            {
-                "name": "trace",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InitializeParams.trace: (\"messages\"|\"off\"|\"verbose\")?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The initial trace setting. If omitted trace is disabled ('off').",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "lsp.TraceValue:",
-                    "    | \"off\" -- Off",
-                    "    | \"messages\" -- Messages",
-                    "    | \"verbose\" -- Verbose",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.TraceValue"
-                    }
-                }
-            },
-            {
-                "name": "workDoneToken",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InitializeParams.workDoneToken: (string|integer)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "An optional token that a server can use to report work done progress."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ProgressToken"
-                    }
-                }
-            },
-            {
-                "name": "workspaceFolders",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.InitializeParams.workspaceFolders: (lsp.WorkspaceFolder[]|nil)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The workspace folders configured in the client when the server starts.",
-                    "",
-                    "This property is only available if the client supports workspace folders.",
-                    "It can be `null` if the client supports workspace folders but none are",
-                    "configured.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "array",
-                                "items": {
-                                    "kind": "typereference",
-                                    "value": "lsp.WorkspaceFolder"
-                                }
-                            },
-                            {
-                                "kind": "typereference",
-                                "value": "lsp.null"
-                            }
-                        ]
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "rootUri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2480,
+                        42
+                    ],
+                    "start": [
+                        2480,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.InitializeParams"
+        },
+        {
+            "documentation": "\nThe initial trace setting. If omitted trace is disabled ('off').",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.TraceValue"
+                },
+                "view": "(lsp.TraceValue)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "trace",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2489,
+                        31
+                    ],
+                    "start": [
+                        2489,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nAn optional token that a server can use to report work done progress.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ProgressToken"
+                },
+                "view": "(lsp.ProgressToken)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneToken",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1765,
+                        42
+                    ],
+                    "start": [
+                        1765,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe workspace folders configured in the client when the server starts.\n\nThis property is only available if the client supports workspace folders.\nIt can be `null` if the client supports workspace folders but none are\nconfigured.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "items": {
+                                "kind": "typereference",
+                                "value": "lsp.WorkspaceFolder"
+                            },
+                            "kind": "array"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "lsp.null"
+                        }
+                    ]
+                },
+                "view": "(lsp.WorkspaceFolder[]|lsp.null)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workspaceFolders",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2500,
+                        58
+                    ],
+                    "start": [
+                        2500,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.InitializeParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                821,
+                91
+            ],
+            "start": [
+                821,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

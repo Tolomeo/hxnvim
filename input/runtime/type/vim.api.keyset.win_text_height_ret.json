@@ -1,0 +1,144 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "all",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        250,
+                        22
+                    ],
+                    "start": [
+                        250,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "end_row",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        252,
+                        26
+                    ],
+                    "start": [
+                        252,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "end_vcol",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        253,
+                        27
+                    ],
+                    "start": [
+                        253,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "fill",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        251,
+                        23
+                    ],
+                    "start": [
+                        251,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.win_text_height_ret",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets_extra.lua",
+            "finish": [
+                249,
+                45
+            ],
+            "start": [
+                249,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

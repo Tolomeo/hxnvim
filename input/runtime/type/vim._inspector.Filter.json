@@ -1,27 +1,10 @@
 {
-    "name": "vim._inspector.Filter",
-    "documentation": [
-        "```lua",
-        "(class) vim._inspector.Filter",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "extmarks",
-                "documentation": [
-                    "```lua",
-                    "(field) vim._inspector.Filter.extmarks: boolean|\"all\"",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Include extmarks. When `all`, then extmarks without a `hl_group` will also be included.",
-                    " (default: true)"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\n Include extmarks. When `all`, then extmarks without a `hl_group` will also be included.\n (default: true)",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -34,69 +17,137 @@
                             "value": "\"all\""
                         }
                     ]
-                }
+                },
+                "view": "boolean|\"all\""
             },
-            {
-                "name": "semantic_tokens",
-                "documentation": [
-                    "```lua",
-                    "(field) vim._inspector.Filter.semantic_tokens: boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Include semantic token highlights.",
-                    " (default: true)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
-            },
-            {
-                "name": "syntax",
-                "documentation": [
-                    "```lua",
-                    "(field) vim._inspector.Filter.syntax: boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " Include syntax based highlight groups.",
-                    " (default: `true`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
-            },
-            {
-                "name": "treesitter",
-                "documentation": [
-                    "```lua",
-                    "(field) vim._inspector.Filter.treesitter: boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Include treesitter based highlight groups.",
-                    " (default: `true`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "extmarks",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_inspector.lua",
+                    "finish": [
+                        15,
+                        33
+                    ],
+                    "start": [
+                        15,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim._inspector.Filter"
+        },
+        {
+            "documentation": "\n Include semantic token highlights.\n (default: true)",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "semantic_tokens",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_inspector.lua",
+                    "finish": [
+                        19,
+                        34
+                    ],
+                    "start": [
+                        19,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": " @inlinedoc\n\n Include syntax based highlight groups.\n (default: `true`)",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "syntax",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_inspector.lua",
+                    "finish": [
+                        7,
+                        25
+                    ],
+                    "start": [
+                        7,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Include treesitter based highlight groups.\n (default: `true`)",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "treesitter",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_inspector.lua",
+                    "finish": [
+                        11,
+                        29
+                    ],
+                    "start": [
+                        11,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim._inspector.Filter",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_inspector.lua",
+            "finish": [
+                2,
+                32
+            ],
+            "start": [
+                2,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

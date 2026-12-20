@@ -1,63 +1,84 @@
 {
-    "name": "lsp.DocumentLinkClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DocumentLinkClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "The client capabilities of a {@link DocumentLinkRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentLinkClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether document link supports dynamic registration."
-                ],
-                "meta": [],
+    "documentation": "The client capabilities of a {@link DocumentLinkRequest}.",
+    "fields": [
+        {
+            "documentation": "\nWhether document link supports dynamic registration.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "tooltipSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentLinkClientCapabilities.tooltipSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether the client supports the `tooltip` property on `DocumentLink`.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4561,
+                        38
+                    ],
+                    "start": [
+                        4561,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DocumentLinkClientCapabilities"
+        },
+        {
+            "documentation": "\nWhether the client supports the `tooltip` property on `DocumentLink`.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "tooltipSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4566,
+                        33
+                    ],
+                    "start": [
+                        4566,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DocumentLinkClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4558,
+                44
+            ],
+            "start": [
+                4558,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

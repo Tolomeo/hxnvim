@@ -1,367 +1,627 @@
 {
-    "name": "vim.api.keyset.get_keymap",
-    "documentation": [
-        "```lua",
-        "(class) vim.api.keyset.get_keymap",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "abbr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.abbr: (0|1)?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "numericliteral",
-                                "value": "0"
-                            },
-                            {
-                                "kind": "numericliteral",
-                                "value": "1"
-                            }
-                        ]
-                    }
-                }
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "numericliteral",
+                            "value": "0"
+                        },
+                        {
+                            "kind": "numericliteral",
+                            "value": "1"
+                        }
+                    ]
+                },
+                "view": "(0|1)?"
             },
-            {
-                "name": "buffer",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.buffer: (0|1)?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "numericliteral",
-                                "value": "0"
-                            },
-                            {
-                                "kind": "numericliteral",
-                                "value": "1"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "callback",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.callback: function?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "function"
-                    }
-                }
-            },
-            {
-                "name": "desc",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.desc: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "expr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.expr: (0|1)?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "numericliteral",
-                                "value": "0"
-                            },
-                            {
-                                "kind": "numericliteral",
-                                "value": "1"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "lhs",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.lhs: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "lhsraw",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.lhsraw: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "lhsrawalt",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.lhsrawalt: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "lnum",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.lnum: integer?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "mode",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.mode: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "mode_bits",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.mode_bits: integer?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "noremap",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.noremap: (0|1)?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "numericliteral",
-                                "value": "0"
-                            },
-                            {
-                                "kind": "numericliteral",
-                                "value": "1"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "nowait",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.nowait: (0|1)?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "numericliteral",
-                                "value": "0"
-                            },
-                            {
-                                "kind": "numericliteral",
-                                "value": "1"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "rhs",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.rhs: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "script",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.script: (0|1)?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "numericliteral",
-                                "value": "0"
-                            },
-                            {
-                                "kind": "numericliteral",
-                                "value": "1"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "scriptversion",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.scriptversion: integer?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "sid",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.sid: integer?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "silent",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.get_keymap.silent: (0|1)?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "numericliteral",
-                                "value": "0"
-                            },
-                            {
-                                "kind": "numericliteral",
-                                "value": "1"
-                            }
-                        ]
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "abbr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        175,
+                        20
+                    ],
+                    "start": [
+                        175,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.api.keyset.get_keymap"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "numericliteral",
+                            "value": "0"
+                        },
+                        {
+                            "kind": "numericliteral",
+                            "value": "1"
+                        }
+                    ]
+                },
+                "view": "(0|1)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "buf",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        176,
+                        19
+                    ],
+                    "start": [
+                        176,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "function"
+                },
+                "view": "function?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "callback",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        177,
+                        29
+                    ],
+                    "start": [
+                        177,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "desc",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        178,
+                        23
+                    ],
+                    "start": [
+                        178,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "numericliteral",
+                            "value": "0"
+                        },
+                        {
+                            "kind": "numericliteral",
+                            "value": "1"
+                        }
+                    ]
+                },
+                "view": "(0|1)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "expr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        179,
+                        20
+                    ],
+                    "start": [
+                        179,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lhs",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        180,
+                        22
+                    ],
+                    "start": [
+                        180,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lhsraw",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        181,
+                        25
+                    ],
+                    "start": [
+                        181,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lhsrawalt",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        182,
+                        28
+                    ],
+                    "start": [
+                        182,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lnum",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        183,
+                        24
+                    ],
+                    "start": [
+                        183,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "mode",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        184,
+                        23
+                    ],
+                    "start": [
+                        184,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "mode_bits",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        185,
+                        29
+                    ],
+                    "start": [
+                        185,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "numericliteral",
+                            "value": "0"
+                        },
+                        {
+                            "kind": "numericliteral",
+                            "value": "1"
+                        }
+                    ]
+                },
+                "view": "(0|1)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "noremap",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        186,
+                        23
+                    ],
+                    "start": [
+                        186,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "numericliteral",
+                            "value": "0"
+                        },
+                        {
+                            "kind": "numericliteral",
+                            "value": "1"
+                        }
+                    ]
+                },
+                "view": "(0|1)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "nowait",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        187,
+                        22
+                    ],
+                    "start": [
+                        187,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "rhs",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        188,
+                        22
+                    ],
+                    "start": [
+                        188,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "numericliteral",
+                            "value": "0"
+                        },
+                        {
+                            "kind": "numericliteral",
+                            "value": "1"
+                        }
+                    ]
+                },
+                "view": "(0|1)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "script",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        189,
+                        22
+                    ],
+                    "start": [
+                        189,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "scriptversion",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        190,
+                        33
+                    ],
+                    "start": [
+                        190,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "sid",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        191,
+                        23
+                    ],
+                    "start": [
+                        191,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "numericliteral",
+                            "value": "0"
+                        },
+                        {
+                            "kind": "numericliteral",
+                            "value": "1"
+                        }
+                    ]
+                },
+                "view": "(0|1)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "silent",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        192,
+                        22
+                    ],
+                    "start": [
+                        192,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.get_keymap",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets_extra.lua",
+            "finish": [
+                174,
+                36
+            ],
+            "start": [
+                174,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

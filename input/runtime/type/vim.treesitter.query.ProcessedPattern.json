@@ -1,0 +1,90 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "vim.treesitter.query.ProcessedDirective"
+                    },
+                    "kind": "array"
+                },
+                "view": "vim.treesitter.query.ProcessedDirective[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "directives",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        41,
+                        62
+                    ],
+                    "start": [
+                        41,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "vim.treesitter.query.ProcessedPredicate"
+                    },
+                    "kind": "array"
+                },
+                "view": "vim.treesitter.query.ProcessedPredicate[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "predicates",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        40,
+                        62
+                    ],
+                    "start": [
+                        40,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.treesitter.query.ProcessedPattern",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/query.lua",
+            "finish": [
+                39,
+                47
+            ],
+            "start": [
+                39,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

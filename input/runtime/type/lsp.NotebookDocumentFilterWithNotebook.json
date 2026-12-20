@@ -1,74 +1,43 @@
 {
-    "name": "lsp.NotebookDocumentFilterWithNotebook",
-    "documentation": [
-        "```lua",
-        "(class) lsp.NotebookDocumentFilterWithNotebook",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "cells",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.NotebookDocumentFilterWithNotebook.cells: lsp.NotebookCellLanguage[]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The cells of the matching notebook to be synced."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe cells of the matching notebook to be synced.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
-                            "kind": "typereference",
-                            "value": "lsp.NotebookCellLanguage"
-                        }
-                    }
-                }
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.NotebookCellLanguage"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.NotebookCellLanguage[]?"
             },
-            {
-                "name": "notebook",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.NotebookDocumentFilterWithNotebook.notebook: string|lsp.NotebookDocumentFilterNotebookType|lsp.NotebookDocumentFilterPattern|lsp.NotebookDocumentFilterScheme",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A notebook document filter denotes a notebook document by",
-                    "different properties. The properties will be match",
-                    "against the notebook's URI (same as with documents)",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The notebook to be synced If a string",
-                    "value is provided it matches against the",
-                    "notebook type. '*' matches every notebook.",
-                    "",
-                    "---",
-                    "",
-                    "A notebook document filter where `notebookType` is required field.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "A notebook document filter where `scheme` is required field.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "A notebook document filter where `pattern` is required field.",
-                    ""
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "cells",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3367,
+                        43
+                    ],
+                    "start": [
+                        3367,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe notebook to be synced If a string\nvalue is provided it matches against the\nnotebook type. '*' matches every notebook.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -81,11 +50,47 @@
                             "value": "lsp.NotebookDocumentFilter"
                         }
                     ]
-                }
+                },
+                "view": "string|lsp.NotebookDocumentFilter"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "notebook",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3364,
+                        52
+                    ],
+                    "start": [
+                        3364,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.NotebookDocumentFilterWithNotebook"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.NotebookDocumentFilterWithNotebook",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3359,
+                48
+            ],
+            "start": [
+                3359,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

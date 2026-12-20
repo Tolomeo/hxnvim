@@ -1,57 +1,84 @@
 {
-    "name": "lsp.WorkspaceFolder",
-    "documentation": [
-        "```lua",
-        "(class) lsp.WorkspaceFolder",
-        "```",
-        "",
-        "---",
-        "",
-        "A workspace folder inside a client."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "name",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WorkspaceFolder.name: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The name of the workspace folder. Used to refer to this",
-                    "workspace folder in the user interface."
-                ],
-                "meta": [],
+    "documentation": "A workspace folder inside a client.",
+    "fields": [
+        {
+            "documentation": "\nThe name of the workspace folder. Used to refer to this\nworkspace folder in the user interface.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "uri",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WorkspaceFolder.uri: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The associated URI for this workspace folder."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        43,
+                        21
+                    ],
+                    "start": [
+                        43,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe associated URI for this workspace folder.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.URI"
-                }
+                },
+                "view": "lsp.URI"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "uri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        39,
+                        21
+                    ],
+                    "start": [
+                        39,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.WorkspaceFolder"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.WorkspaceFolder",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                36,
+                29
+            ],
+            "start": [
+                36,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

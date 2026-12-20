@@ -1,36 +1,54 @@
 {
-    "name": "lsp.HoverOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.HoverOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Hover options."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.HoverOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "Hover options.",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.HoverOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.HoverOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2911,
+                55
+            ],
+            "start": [
+                2911,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

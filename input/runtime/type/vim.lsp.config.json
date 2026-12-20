@@ -1,30 +1,97 @@
 {
-    "name": "vim.lsp.config",
-    "documentation": [
-        "```lua",
-        "(class) vim.lsp.config",
-        "```",
-        "",
-        "---",
-        "",
-        " @nodoc"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [],
-        "indexes": [
-            {
-                "key": {
-                    "kind": "builtin",
-                    "value": "string"
+    "documentation": " @nodoc",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "vim.lsp.Config"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
                 },
-                "value": {
+                "view": "table<string, vim.lsp.Config>"
+            },
+            "kind": "property",
+            "meta": [
+                "package"
+            ],
+            "name": "_configs",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp.lua",
+                    "finish": [
+                        321,
+                        56
+                    ],
+                    "start": [
+                        321,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
                     "kind": "typereference",
                     "value": "vim.lsp.Config"
-                }
+                },
+                "view": "(vim.lsp.Config)?"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "string",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp.lua",
+                    "finish": [
+                        320,
+                        35
+                    ],
+                    "start": [
+                        320,
+                        12
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "kind": "table",
-        "name": "vim.lsp.config"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.config",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp.lua",
+            "finish": [
+                319,
+                25
+            ],
+            "start": [
+                319,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

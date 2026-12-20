@@ -1,36 +1,54 @@
 {
-    "name": "lsp.ReferenceOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ReferenceOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Reference options."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ReferenceOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "Reference options.",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ReferenceOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ReferenceOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2992,
+                59
+            ],
+            "start": [
+                2992,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

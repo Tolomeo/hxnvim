@@ -1,0 +1,57 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\n Command used to open the path or URL.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "builtin",
+                        "value": "string"
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "cmd",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/ui.lua",
+                    "finish": [
+                        146,
+                        23
+                    ],
+                    "start": [
+                        146,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.ui.open.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/ui.lua",
+            "finish": [
+                142,
+                26
+            ],
+            "start": [
+                142,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

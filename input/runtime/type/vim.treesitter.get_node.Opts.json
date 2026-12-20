@@ -1,124 +1,201 @@
 {
-    "name": "vim.treesitter.get_node.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.treesitter.get_node.Opts",
-        "```",
-        "",
-        "---",
-        "",
-        " Optional keyword arguments:"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "bufnr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.get_node.Opts.bufnr: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " Buffer number (nil or 0 for current buffer)"
-                ],
-                "meta": [],
+    "documentation": " Optional keyword arguments:",
+    "fields": [
+        {
+            "documentation": " @inlinedoc\n\n Buffer number (nil or 0 for current buffer)",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
             },
-            {
-                "name": "ignore_injections",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.get_node.Opts.ignore_injections: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Ignore injected languages (default true)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "include_anonymous",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.get_node.Opts.include_anonymous: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Include anonymous nodes (default false)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "lang",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.get_node.Opts.lang: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Parser language. (default: from buffer filetype)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "pos",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.get_node.Opts.pos: [integer, integer]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " 0-indexed (row, col) tuple. Defaults to cursor position in the",
-                    " current window. Required if {bufnr} is not the current buffer"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "unknown",
-                    "documentation": []
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bufnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter.lua",
+                    "finish": [
+                        362,
+                        25
+                    ],
+                    "start": [
+                        362,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.treesitter.get_node.Opts"
+        },
+        {
+            "documentation": "\n Ignore injected languages\n (default: true)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ignore_injections",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter.lua",
+                    "finish": [
+                        374,
+                        37
+                    ],
+                    "start": [
+                        374,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Include anonymous nodes\n (default: false)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "include_anonymous",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter.lua",
+                    "finish": [
+                        378,
+                        37
+                    ],
+                    "start": [
+                        378,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Parser language.\n (default: from 'filetype')",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lang",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter.lua",
+                    "finish": [
+                        370,
+                        23
+                    ],
+                    "start": [
+                        370,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n 0-indexed (row, col) tuple. Required if {bufnr} is not the current buffer\n (default: window-local cursor)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "index",
+                            "name": "1"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "index",
+                            "name": "2"
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "[integer, integer]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "pos",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter.lua",
+                    "finish": [
+                        366,
+                        34
+                    ],
+                    "start": [
+                        366,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.treesitter.get_node.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter.lua",
+            "finish": [
+                358,
+                89
+            ],
+            "start": [
+                358,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

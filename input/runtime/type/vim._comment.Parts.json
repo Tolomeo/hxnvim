@@ -1,0 +1,84 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "Left part of comment",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "left",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_comment.lua",
+                    "finish": [
+                        1,
+                        21
+                    ],
+                    "start": [
+                        1,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "Right part of comment",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "right",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_comment.lua",
+                    "finish": [
+                        2,
+                        22
+                    ],
+                    "start": [
+                        2,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim._comment.Parts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_comment.lua",
+            "finish": [
+                0,
+                28
+            ],
+            "start": [
+                0,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

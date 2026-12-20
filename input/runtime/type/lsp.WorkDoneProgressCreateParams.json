@@ -1,0 +1,54 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe token to be used to report progress.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ProgressToken"
+                },
+                "view": "lsp.ProgressToken"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "token",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        178,
+                        33
+                    ],
+                    "start": [
+                        178,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.WorkDoneProgressCreateParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                175,
+                42
+            ],
+            "start": [
+                175,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

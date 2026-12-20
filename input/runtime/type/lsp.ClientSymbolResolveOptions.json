@@ -1,38 +1,57 @@
 {
-    "name": "lsp.ClientSymbolResolveOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientSymbolResolveOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "properties",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientSymbolResolveOptions.properties: string[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The properties that a client can resolve lazily. Usually",
-                    "`location.range`"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe properties that a client can resolve lazily. Usually\n`location.range`",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "builtin",
                         "value": "string"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "properties",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4902,
+                        29
+                    ],
+                    "start": [
+                        4902,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientSymbolResolveOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientSymbolResolveOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4898,
+                40
+            ],
+            "start": [
+                4898,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

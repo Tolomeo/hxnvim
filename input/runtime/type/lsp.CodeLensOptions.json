@@ -1,57 +1,84 @@
 {
-    "name": "lsp.CodeLensOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.CodeLensOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Code Lens provider options of a {@link CodeLensRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "resolveProvider",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CodeLensOptions.resolveProvider: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Code lens has a resolve provider as well."
-                ],
-                "meta": [],
+    "documentation": "Code Lens provider options of a {@link CodeLensRequest}.",
+    "fields": [
+        {
+            "documentation": "\nCode lens has a resolve provider as well.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CodeLensOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "resolveProvider",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3110,
+                        34
+                    ],
+                    "start": [
+                        3110,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.CodeLensOptions"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CodeLensOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3107,
+                58
+            ],
+            "start": [
+                3107,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,97 +1,114 @@
 {
-    "name": "lsp.WindowClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.WindowClientCapabilities",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "showDocument",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WindowClientCapabilities.showDocument: (lsp.ShowDocumentClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client capabilities for the showDocument request.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the showDocument request.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nCapabilities specific to the showDocument request.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ShowDocumentClientCapabilities"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.ShowDocumentClientCapabilities"
+                },
+                "view": "(lsp.ShowDocumentClientCapabilities)?"
             },
-            {
-                "name": "showMessage",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WindowClientCapabilities.showMessage: (lsp.ShowMessageRequestClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Show message request client capabilities",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the showMessage request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ShowMessageRequestClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WindowClientCapabilities.workDoneProgress: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "It indicates whether the client supports server initiated",
-                    "progress using the `window/workDoneProgress/create` request.",
-                    "",
-                    "The capability also controls Whether client supports handling",
-                    "of progress notifications. If set servers are allowed to report a",
-                    "`workDoneProgress` property in the request specific server",
-                    "capabilities.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "showDocument",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3903,
+                        58
+                    ],
+                    "start": [
+                        3903,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.WindowClientCapabilities"
+        },
+        {
+            "documentation": "\nCapabilities specific to the showMessage request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ShowMessageRequestClientCapabilities"
+                },
+                "view": "(lsp.ShowMessageRequestClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "showMessage",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3898,
+                        63
+                    ],
+                    "start": [
+                        3898,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nIt indicates whether the client supports server initiated\nprogress using the `window/workDoneProgress/create` request.\n\nThe capability also controls Whether client supports handling\nof progress notifications. If set servers are allowed to report a\n`workDoneProgress` property in the request specific server\ncapabilities.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3893,
+                        35
+                    ],
+                    "start": [
+                        3893,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.WindowClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3882,
+                38
+            ],
+            "start": [
+                3882,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

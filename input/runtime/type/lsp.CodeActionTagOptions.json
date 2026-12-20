@@ -1,37 +1,57 @@
 {
-    "name": "lsp.CodeActionTagOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.CodeActionTagOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "valueSet",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CodeActionTagOptions.valueSet: 1[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The tags supported by the client."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe tags supported by the client.",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "typereference",
                         "value": "lsp.CodeActionTag"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.CodeActionTag[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "valueSet",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5045,
+                        38
+                    ],
+                    "start": [
+                        5045,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.CodeActionTagOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CodeActionTagOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5042,
+                34
+            ],
+            "start": [
+                5042,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

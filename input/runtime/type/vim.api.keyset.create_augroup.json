@@ -1,32 +1,54 @@
 {
-    "name": "vim.api.keyset.create_augroup",
-    "documentation": [
-        "```lua",
-        "(class) vim.api.keyset.create_augroup",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "clear",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_augroup.clear: boolean?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "clear",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        79,
+                        25
+                    ],
+                    "start": [
+                        79,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.api.keyset.create_augroup"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.create_augroup",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets.gen.lua",
+            "finish": [
+                78,
+                40
+            ],
+            "start": [
+                78,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

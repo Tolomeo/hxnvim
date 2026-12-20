@@ -1,37 +1,57 @@
 {
-    "name": "lsp.ClientDiagnosticsTagOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientDiagnosticsTagOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "valueSet",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientDiagnosticsTagOptions.valueSet: 1|2[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The tags supported by the client."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe tags supported by the client.",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "typereference",
                         "value": "lsp.DiagnosticTag"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.DiagnosticTag[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "valueSet",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5159,
+                        38
+                    ],
+                    "start": [
+                        5159,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientDiagnosticsTagOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientDiagnosticsTagOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5156,
+                41
+            ],
+            "start": [
+                5156,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

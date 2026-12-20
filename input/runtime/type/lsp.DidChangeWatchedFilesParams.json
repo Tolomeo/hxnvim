@@ -1,0 +1,57 @@
+{
+    "documentation": "The watched files change notification's parameters.",
+    "fields": [
+        {
+            "documentation": "\nThe actual file events.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.FileEvent"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.FileEvent[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "changes",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        966,
+                        33
+                    ],
+                    "start": [
+                        966,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DidChangeWatchedFilesParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                963,
+                41
+            ],
+            "start": [
+                963,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

@@ -1,0 +1,117 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "vim.api.keyset.eval_statusline_ret.highlight"
+                    },
+                    "kind": "array"
+                },
+                "view": "vim.api.keyset.eval_statusline_ret.highlight[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "highlights",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        247,
+                        68
+                    ],
+                    "start": [
+                        247,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "str",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        245,
+                        21
+                    ],
+                    "start": [
+                        245,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "width",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        246,
+                        24
+                    ],
+                    "start": [
+                        246,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.eval_statusline_ret",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets_extra.lua",
+            "finish": [
+                244,
+                45
+            ],
+            "start": [
+                244,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

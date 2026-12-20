@@ -1,42 +1,84 @@
 {
-    "name": "lsp.MarkedStringWithLanguage",
-    "documentation": [
-        "```lua",
-        "(class) lsp.MarkedStringWithLanguage",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "language",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.MarkedStringWithLanguage.language: string",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "value",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.MarkedStringWithLanguage.value: string",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "language",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3550,
+                        25
+                    ],
+                    "start": [
+                        3550,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "value",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3552,
+                        22
+                    ],
+                    "start": [
+                        3552,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.MarkedStringWithLanguage"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.MarkedStringWithLanguage",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3548,
+                38
+            ],
+            "start": [
+                3548,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

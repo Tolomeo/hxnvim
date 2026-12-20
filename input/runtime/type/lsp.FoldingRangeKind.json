@@ -1,40 +1,44 @@
 {
-    "name": "lsp.FoldingRangeKind",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.FoldingRangeKind Expand to \"comment\"|\"imports\"|\"region\"",
-        "```",
-        "",
-        "---",
-        "",
-        "A set of predefined range kinds.",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- A set of predefined range kinds.",
-        "lsp.FoldingRangeKind:",
-        "    | \"comment\" -- Comment",
-        "    | \"imports\" -- Imports",
-        "    | \"region\" -- Region",
-        "```"
+    "documentation": "```lua\n-- A set of predefined range kinds.\nlsp.FoldingRangeKind:\n    | \"comment\" -- Comment\n    | \"imports\" -- Imports\n    | \"region\" -- Region\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "stringliteral",
+                    "value": "\"comment\""
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "\"imports\""
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "\"region\""
+                }
+            ]
+        },
+        "view": "\"comment\"|\"imports\"|\"region\""
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "stringliteral",
-                "value": "\"comment\""
-            },
-            {
-                "kind": "stringliteral",
-                "value": "\"imports\""
-            },
-            {
-                "kind": "stringliteral",
-                "value": "\"region\""
-            }
-        ]
+    "name": "lsp.FoldingRangeKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5243,
+                13
+            ],
+            "start": [
+                5240,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

@@ -1,58 +1,90 @@
 {
-    "name": "lsp.SemanticTokensLegend",
-    "documentation": [
-        "```lua",
-        "(class) lsp.SemanticTokensLegend",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "tokenModifiers",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SemanticTokensLegend.tokenModifiers: string[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The token modifiers a server uses."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe token modifiers a server uses.",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "builtin",
                         "value": "string"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]"
             },
-            {
-                "name": "tokenTypes",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.SemanticTokensLegend.tokenTypes: string[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The token types a server uses."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "tokenModifiers",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3205,
+                        33
+                    ],
+                    "start": [
+                        3205,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe token types a server uses.",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "builtin",
                         "value": "string"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "tokenTypes",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3202,
+                        29
+                    ],
+                    "start": [
+                        3202,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.SemanticTokensLegend"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.SemanticTokensLegend",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3199,
+                34
+            ],
+            "start": [
+                3199,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,38 +1,54 @@
 {
-    "name": "lsp.ClientSemanticTokensRequestFullDelta",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientSemanticTokensRequestFullDelta",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "delta",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientSemanticTokensRequestFullDelta.delta: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client will send the `textDocument/semanticTokens/full/delta` request if",
-                    "the server provides a corresponding handler."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe client will send the `textDocument/semanticTokens/full/delta` request if\nthe server provides a corresponding handler.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "delta",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5166,
+                        24
+                    ],
+                    "start": [
+                        5166,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientSemanticTokensRequestFullDelta"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientSemanticTokensRequestFullDelta",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5162,
+                50
+            ],
+            "start": [
+                5162,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

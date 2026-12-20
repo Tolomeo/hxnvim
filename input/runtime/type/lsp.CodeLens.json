@@ -1,122 +1,114 @@
 {
-    "name": "lsp.CodeLens",
-    "documentation": [
-        "```lua",
-        "(class) lsp.CodeLens",
-        "```",
-        "",
-        "---",
-        "",
-        "A code lens represents a {@link Command command} that should be shown along with",
-        "source text, like the number of references, a way to run tests, etc.",
-        "",
-        "A code lens is _unresolved_ when no command is associated to it. For performance",
-        "reasons the creation of a code lens and resolving should be done in two stages."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "command",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CodeLens.command: (lsp.Command)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Represents a reference to a command. Provides a title which",
-                    "will be used to represent a command in the UI and, optionally,",
-                    "an array of arguments which will be passed to the command handler",
-                    "function when invoked.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The command this code lens represents."
-                ],
-                "meta": [],
+    "documentation": "A code lens represents a {@link Command command} that should be shown along with\nsource text, like the number of references, a way to run tests, etc.\n\nA code lens is _unresolved_ when no command is associated to it. For performance\nreasons the creation of a code lens and resolving should be done in two stages.",
+    "fields": [
+        {
+            "documentation": "\nThe command this code lens represents.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.Command"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.Command"
+                },
+                "view": "(lsp.Command)?"
             },
-            {
-                "name": "data",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CodeLens.data: (boolean|string|number|boolean|string|number|table\u003cstring, lsp.LSPAny\u003e|table\u003cstring, lsp.LSPAny\u003e[]|nil[]|table\u003cstring, lsp.LSPAny\u003e|nil)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "The LSP any type.",
-                    "Please note that strictly speaking a property with the value `undefined`",
-                    "can't be converted into JSON preserving the property name. However for",
-                    "convenience it is allowed and assumed that all these properties are",
-                    "optional as well.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A data entry field that is preserved on a code lens item between",
-                    "a {@link CodeLensRequest} and a {@link CodeLensResolveRequest}",
-                    "",
-                    "---",
-                    "",
-                    "LSP object definition.",
-                    "",
-                    "---",
-                    "",
-                    "LSP arrays."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "command",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1500,
+                        30
+                    ],
+                    "start": [
+                        1500,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nA data entry field that is preserved on a code lens item between\na {@link CodeLensRequest} and a {@link CodeLensResolveRequest}",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.LSPAny"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.LSPAny"
+                },
+                "view": "(lsp.LSPAny)?"
             },
-            {
-                "name": "range",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CodeLens.range: lsp.Range",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A range in a text document expressed as (zero-based) start and end positions.",
-                    "",
-                    "If you want to specify a range that contains a line including the line ending",
-                    "character(s) then use an end position denoting the start of the next line.",
-                    "For example:",
-                    "```ts",
-                    "{",
-                    "    start: { line: 5, character: 23 }",
-                    "    end : { line 6, character : 0 }",
-                    "}",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The range in which this code lens is valid. Should only span a single line."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "data",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1504,
+                        26
+                    ],
+                    "start": [
+                        1504,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe range in which this code lens is valid. Should only span a single line.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.Range"
-                }
+                },
+                "view": "lsp.Range"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "range",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1497,
+                        25
+                    ],
+                    "start": [
+                        1497,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.CodeLens"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CodeLens",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1494,
+                22
+            ],
+            "start": [
+                1494,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

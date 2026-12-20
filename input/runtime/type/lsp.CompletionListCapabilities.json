@@ -1,82 +1,87 @@
 {
-    "name": "lsp.CompletionListCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.CompletionListCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "The client supports the following `CompletionList` specific",
-        "capabilities.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "applyKindSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CompletionListCapabilities.applyKindSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Specifies whether the client supports `CompletionList.applyKind` to",
-                    "indicate how supported values from `completionList.itemDefaults`",
-                    "and `completion` will be combined.",
-                    "",
-                    "If a client supports `applyKind` it must support it for all fields",
-                    "that it supports that are listed in `CompletionList.applyKind`. This",
-                    "means when clients add support for new/future fields in completion",
-                    "items the MUST also support merge for them if those fields are",
-                    "defined in `CompletionList.applyKind`.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "The client supports the following `CompletionList` specific\ncapabilities.\n",
+    "fields": [
+        {
+            "documentation": "\nSpecifies whether the client supports `CompletionList.applyKind` to\nindicate how supported values from `completionList.itemDefaults`\nand `completion` will be combined.\n\nIf a client supports `applyKind` it must support it for all fields\nthat it supports that are listed in `CompletionList.applyKind`. This\nmeans when clients add support for new/future fields in completion\nitems the MUST also support merge for them if those fields are\ndefined in `CompletionList.applyKind`.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "itemDefaults",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CompletionListCapabilities.itemDefaults: string[]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports the following itemDefaults on",
-                    "a completion list.",
-                    "",
-                    "The value lists the supported property names of the",
-                    "`CompletionList.itemDefaults` object. If omitted",
-                    "no properties are supported.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
-                            "kind": "builtin",
-                            "value": "string"
-                        }
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "applyKindSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5002,
+                        35
+                    ],
+                    "start": [
+                        5002,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.CompletionListCapabilities"
+        },
+        {
+            "documentation": "\nThe client supports the following itemDefaults on\na completion list.\n\nThe value lists the supported property names of the\n`CompletionList.itemDefaults` object. If omitted\nno properties are supported.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "builtin",
+                        "value": "string"
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "itemDefaults",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4989,
+                        32
+                    ],
+                    "start": [
+                        4989,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CompletionListCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4979,
+                40
+            ],
+            "start": [
+                4979,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,45 +1,54 @@
 {
-    "name": "lsp.NotebookDocumentClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.NotebookDocumentClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Capabilities specific to the notebook document support.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "synchronization",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.NotebookDocumentClientCapabilities.synchronization: lsp.NotebookDocumentSyncClientCapabilities",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Notebook specific client capabilities.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to notebook document synchronization",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "Capabilities specific to the notebook document support.\n",
+    "fields": [
+        {
+            "documentation": "\nCapabilities specific to notebook document synchronization\n",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.NotebookDocumentSyncClientCapabilities"
-                }
+                },
+                "view": "lsp.NotebookDocumentSyncClientCapabilities"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "synchronization",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3880,
+                        68
+                    ],
+                    "start": [
+                        3880,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.NotebookDocumentClientCapabilities"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.NotebookDocumentClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3875,
+                48
+            ],
+            "start": [
+                3875,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

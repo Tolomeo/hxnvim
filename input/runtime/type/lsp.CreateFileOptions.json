@@ -1,62 +1,84 @@
 {
-    "name": "lsp.CreateFileOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.CreateFileOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Options to create a file."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "ignoreIfExists",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CreateFileOptions.ignoreIfExists: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Ignore if exists."
-                ],
-                "meta": [],
+    "documentation": "Options to create a file.",
+    "fields": [
+        {
+            "documentation": "\nIgnore if exists.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "overwrite",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CreateFileOptions.overwrite: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Overwrite existing file. Overwrite wins over `ignoreIfExists`"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ignoreIfExists",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3266,
+                        33
+                    ],
+                    "start": [
+                        3266,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.CreateFileOptions"
+        },
+        {
+            "documentation": "\nOverwrite existing file. Overwrite wins over `ignoreIfExists`",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "overwrite",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3263,
+                        28
+                    ],
+                    "start": [
+                        3263,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CreateFileOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3260,
+                31
+            ],
+            "start": [
+                3260,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

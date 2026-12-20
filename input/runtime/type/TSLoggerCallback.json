@@ -1,0 +1,65 @@
+{
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "arguments": [
+                {
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "union",
+                            "types": [
+                                {
+                                    "kind": "stringliteral",
+                                    "value": "'lex'"
+                                },
+                                {
+                                    "kind": "stringliteral",
+                                    "value": "'parse'"
+                                }
+                            ]
+                        },
+                        "view": "'lex'|'parse'"
+                    },
+                    "name": "logtype"
+                },
+                {
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        "view": "string"
+                    },
+                    "name": "msg"
+                }
+            ],
+            "generics": [],
+            "kind": "function",
+            "returns": []
+        },
+        "view": "fun(logtype: 'lex'|'parse', msg: string)"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "TSLoggerCallback",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/_meta/misc.lua",
+            "finish": [
+                4,
+                67
+            ],
+            "start": [
+                4,
+                10
+            ]
+        },
+        "type": "doc.alias"
+    }
+}

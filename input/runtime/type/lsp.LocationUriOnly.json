@@ -1,0 +1,54 @@
+{
+    "documentation": "Location with only uri and does not include range.\n",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DocumentUri"
+                },
+                "view": "lsp.DocumentUri"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "uri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3095,
+                        29
+                    ],
+                    "start": [
+                        3095,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.LocationUriOnly",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3093,
+                29
+            ],
+            "start": [
+                3093,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

@@ -1,95 +1,126 @@
 {
-    "name": "lsp.NotebookDocumentSyncRegistrationOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.NotebookDocumentSyncRegistrationOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Registration options specific to a notebook.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "id",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.NotebookDocumentSyncRegistrationOptions.id: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The id used to register the request. The id can be used to deregister",
-                    "the request again. See also Registration#id."
-                ],
-                "meta": [],
+    "documentation": "Registration options specific to a notebook.\n",
+    "fields": [
+        {
+            "documentation": "\nThe id used to register the request. The id can be used to deregister\nthe request again. See also Registration#id.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
             },
-            {
-                "name": "notebookSelector",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.NotebookDocumentSyncRegistrationOptions.notebookSelector: (lsp.NotebookDocumentFilterWithCells|lsp.NotebookDocumentFilterWithNotebook)[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The notebooks to be synced"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "id",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1822,
+                        20
+                    ],
+                    "start": [
+                        1822,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe notebooks to be synced",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "union",
                         "types": [
                             {
                                 "kind": "typereference",
-                                "value": "lsp.NotebookDocumentFilterWithNotebook"
+                                "value": "lsp.NotebookDocumentFilterWithCells"
                             },
                             {
                                 "kind": "typereference",
-                                "value": "lsp.NotebookDocumentFilterWithCells"
+                                "value": "lsp.NotebookDocumentFilterWithNotebook"
                             }
                         ]
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "(lsp.NotebookDocumentFilterWithCells|lsp.NotebookDocumentFilterWithNotebook)[]"
             },
-            {
-                "name": "save",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.NotebookDocumentSyncRegistrationOptions.save: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether save notification should be forwarded to",
-                    "the server. Will only be honored if mode === `notebook`."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "notebookSelector",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2338,
+                        105
+                    ],
+                    "start": [
+                        2338,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.NotebookDocumentSyncRegistrationOptions"
+        },
+        {
+            "documentation": "\nWhether save notification should be forwarded to\nthe server. Will only be honored if mode === `notebook`.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "save",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2342,
+                        23
+                    ],
+                    "start": [
+                        2342,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.NotebookDocumentSyncRegistrationOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                686,
+                117
+            ],
+            "start": [
+                686,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

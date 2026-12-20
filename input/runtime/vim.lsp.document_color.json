@@ -1,0 +1,193 @@
+{
+    "documentation": "",
+    "infer": {
+        "optional": false,
+        "type": {
+            "fields": [
+                {
+                    "documentation": " Select from a list of presentations for the color under the cursor.",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": []
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "color_presentation",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp/document_color.lua",
+                            "finish": [
+                                313,
+                                29
+                            ],
+                            "start": [
+                                313,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": " Enables or disables document color highlighting for the {filter}ed scope.\n\n To \"toggle\", pass the inverse of `is_enabled()`:\n\n ```lua\n vim.lsp.document_color.enable(not vim.lsp.document_color.is_enabled())\n ```\n\n@*param* `enable` — True to enable, false to disable. (default: `true`)",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "True to enable, false to disable. (default: `true`)",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "boolean"
+                                        },
+                                        "view": "boolean?"
+                                    },
+                                    "name": "enable"
+                                },
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "typereference",
+                                            "value": "vim.lsp.capability.enable.Filter"
+                                        },
+                                        "view": "(vim.lsp.capability.enable.Filter)?"
+                                    },
+                                    "name": "filter"
+                                },
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "typereference",
+                                            "value": "vim.lsp.document_color.Opts"
+                                        },
+                                        "view": "(vim.lsp.document_color.Opts)?"
+                                    },
+                                    "name": "opts"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": []
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "enable",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp/document_color.lua",
+                            "finish": [
+                                396,
+                                17
+                            ],
+                            "start": [
+                                396,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": " Query whether document colors are enabled in the {filter}ed scope.",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "typereference",
+                                            "value": "vim.lsp.capability.enable.Filter"
+                                        },
+                                        "view": "(vim.lsp.capability.enable.Filter)?"
+                                    },
+                                    "name": "filter"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "boolean"
+                                        },
+                                        "view": "boolean"
+                                    },
+                                    "name": ""
+                                }
+                            ]
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "is_enabled",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp/document_color.lua",
+                            "finish": [
+                                381,
+                                21
+                            ],
+                            "start": [
+                                381,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                }
+            ],
+            "kind": "table"
+        },
+        "view": "table"
+    },
+    "kind": "property",
+    "meta": [
+        "public"
+    ],
+    "name": "document_color",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp.lua",
+            "finish": [
+                15,
+                16
+            ],
+            "start": [
+                15,
+                2
+            ]
+        },
+        "type": "tablefield"
+    }
+}

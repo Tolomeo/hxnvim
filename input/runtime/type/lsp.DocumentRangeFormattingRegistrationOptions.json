@@ -1,0 +1,123 @@
+{
+    "documentation": "Registration options for a {@link DocumentRangeFormattingRequest}.",
+    "fields": [
+        {
+            "documentation": "\nA document selector to identify the scope of the registration. If set to null\nthe document selector provided on the client side will be used.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "typereference",
+                            "value": "lsp.DocumentSelector"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "lsp.null"
+                        }
+                    ]
+                },
+                "view": "lsp.DocumentSelector|lsp.null"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "documentSelector",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        110,
+                        56
+                    ],
+                    "start": [
+                        110,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nWhether the server supports formatting multiple ranges at once.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "rangesSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3152,
+                        32
+                    ],
+                    "start": [
+                        3152,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DocumentRangeFormattingRegistrationOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1566,
+                129
+            ],
+            "start": [
+                1566,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

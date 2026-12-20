@@ -1,85 +1,114 @@
 {
-    "name": "lsp.DocumentFormattingParams",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DocumentFormattingParams",
-        "```",
-        "",
-        "---",
-        "",
-        "The parameters of a {@link DocumentFormattingRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "options",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentFormattingParams.options: lsp.FormattingOptions",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Value-object describing what options formatting should use.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The format options."
-                ],
-                "meta": [],
+    "documentation": "The parameters of a {@link DocumentFormattingRequest}.",
+    "fields": [
+        {
+            "documentation": "\nThe format options.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.FormattingOptions"
-                }
+                },
+                "view": "lsp.FormattingOptions"
             },
-            {
-                "name": "textDocument",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentFormattingParams.textDocument: lsp.TextDocumentIdentifier",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A literal to identify a text document in the client.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The document to format."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "options",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1548,
+                        39
+                    ],
+                    "start": [
+                        1548,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe document to format.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.TextDocumentIdentifier"
-                }
+                },
+                "view": "lsp.TextDocumentIdentifier"
             },
-            {
-                "name": "workDoneToken",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentFormattingParams.workDoneToken: (string|integer)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "An optional token that a server can use to report work done progress."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ProgressToken"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "textDocument",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1545,
+                        49
+                    ],
+                    "start": [
+                        1545,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DocumentFormattingParams"
+        },
+        {
+            "documentation": "\nAn optional token that a server can use to report work done progress.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ProgressToken"
+                },
+                "view": "(lsp.ProgressToken)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneToken",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1765,
+                        42
+                    ],
+                    "start": [
+                        1765,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DocumentFormattingParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1542,
+                66
+            ],
+            "start": [
+                1542,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

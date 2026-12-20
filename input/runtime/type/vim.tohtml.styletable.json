@@ -1,0 +1,54 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "(integer: (1-index, exclusive))",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "vim.tohtml.line"
+                },
+                "view": "vim.tohtml.line"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "integer",
+            "origin": {
+                "location": {
+                    "file": "pack/dist/opt/nvim.tohtml/lua/tohtml.lua",
+                    "finish": [
+                        50,
+                        36
+                    ],
+                    "start": [
+                        50,
+                        12
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "private"
+    ],
+    "name": "vim.tohtml.styletable",
+    "origin": {
+        "location": {
+            "file": "pack/dist/opt/nvim.tohtml/lua/tohtml.lua",
+            "finish": [
+                49,
+                42
+            ],
+            "start": [
+                49,
+                21
+            ]
+        },
+        "type": "doc.class"
+    }
+}

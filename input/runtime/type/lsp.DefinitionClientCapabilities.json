@@ -1,63 +1,84 @@
 {
-    "name": "lsp.DefinitionClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DefinitionClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Client Capabilities for a {@link DefinitionRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DefinitionClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether definition supports dynamic registration."
-                ],
-                "meta": [],
+    "documentation": "Client Capabilities for a {@link DefinitionRequest}.",
+    "fields": [
+        {
+            "documentation": "\nWhether definition supports dynamic registration.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "linkSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DefinitionClientCapabilities.linkSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports additional metadata in the form of definition links.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4416,
+                        38
+                    ],
+                    "start": [
+                        4416,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DefinitionClientCapabilities"
+        },
+        {
+            "documentation": "\nThe client supports additional metadata in the form of definition links.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "linkSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4421,
+                        30
+                    ],
+                    "start": [
+                        4421,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DefinitionClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4413,
+                42
+            ],
+            "start": [
+                4413,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

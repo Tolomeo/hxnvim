@@ -1,181 +1,213 @@
 {
-    "name": "vim.diagnostic.Opts.Signs",
-    "documentation": [
-        "```lua",
-        "(class) vim.diagnostic.Opts.Signs",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "linehl",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.Signs.linehl: table\u003cvim.diagnostic.Severity, string\u003e?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " A table mapping |diagnostic-severity| to the highlight group used for the",
-                    " whole line the sign is placed in."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\n A table mapping |diagnostic-severity| to the highlight group used for the\n whole line the sign is placed in.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "fields": [],
-                        "indexes": [
-                            {
-                                "key": {
-                                    "kind": "typereference",
-                                    "value": "vim.diagnostic.Severity"
-                                },
-                                "value": {
-                                    "kind": "builtin",
-                                    "value": "string"
-                                }
-                            }
-                        ],
-                        "kind": "table",
-                        "name": ""
-                    }
-                }
-            },
-            {
-                "name": "numhl",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.Signs.numhl: table\u003cvim.diagnostic.Severity, string\u003e?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " A table mapping |diagnostic-severity| to the highlight group used for the",
-                    " line number where the sign is placed."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "fields": [],
-                        "indexes": [
-                            {
-                                "key": {
-                                    "kind": "typereference",
-                                    "value": "vim.diagnostic.Severity"
-                                },
-                                "value": {
-                                    "kind": "builtin",
-                                    "value": "string"
-                                }
-                            }
-                        ],
-                        "kind": "table",
-                        "name": ""
-                    }
-                }
-            },
-            {
-                "name": "priority",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.Signs.priority: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Base priority to use for signs. When {severity_sort} is used, the priority",
-                    " of a sign is adjusted based on its severity.",
-                    " Otherwise, all signs use the same priority.",
-                    " (default: `10`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
+                    "arguments": [
+                        {
+                            "kind": "typereference",
+                            "value": "vim.diagnostic.Severity"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        }
+                    ],
+                    "base": {
                         "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<vim.diagnostic.Severity, string>?"
             },
-            {
-                "name": "severity",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.Signs.severity: (vim.diagnostic.Severity|vim.diagnostic.Severity[]|{ min: vim.diagnostic.Severity, max: vim.diagnostic.Severity })?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " See |diagnostic-severity| and |vim.diagnostic.get()|",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Only show signs for diagnostics matching the given",
-                    " severity |diagnostic-severity|",
-                    "",
-                    "---",
-                    "",
-                    " @nodoc"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "vim.diagnostic.SeverityFilter"
-                    }
-                }
-            },
-            {
-                "name": "text",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.Opts.Signs.text: table\u003cvim.diagnostic.Severity, string\u003e?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " A table mapping |diagnostic-severity| to the sign text to display in the",
-                    " sign column. The default is to use `\"E\"`, `\"W\"`, `\"I\"`, and `\"H\"` for errors,",
-                    " warnings, information, and hints, respectively. Example:",
-                    " ```lua",
-                    " vim.diagnostic.config({",
-                    "   signs = { text = { [vim.diagnostic.severity.ERROR] = 'E', ... } }",
-                    " })",
-                    " ```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "fields": [],
-                        "indexes": [
-                            {
-                                "key": {
-                                    "kind": "typereference",
-                                    "value": "vim.diagnostic.Severity"
-                                },
-                                "value": {
-                                    "kind": "builtin",
-                                    "value": "string"
-                                }
-                            }
-                        ],
-                        "kind": "table",
-                        "name": ""
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "linehl",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        326,
+                        56
+                    ],
+                    "start": [
+                        326,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.diagnostic.Opts.Signs"
+        },
+        {
+            "documentation": "\n A table mapping |diagnostic-severity| to the highlight group used for the\n line number where the sign is placed.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "typereference",
+                            "value": "vim.diagnostic.Severity"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<vim.diagnostic.Severity, string>?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "numhl",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        322,
+                        55
+                    ],
+                    "start": [
+                        322,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Base priority to use for signs. When {severity_sort} is used, the priority\n of a sign is adjusted based on its severity.\n Otherwise, all signs use the same priority.\n (default: `10`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "priority",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        308,
+                        28
+                    ],
+                    "start": [
+                        308,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Only show signs for diagnostics matching the given\n severity |diagnostic-severity|",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "vim.diagnostic.SeverityFilter"
+                },
+                "view": "(vim.diagnostic.SeverityFilter)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "severity",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        302,
+                        50
+                    ],
+                    "start": [
+                        302,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n A table mapping |diagnostic-severity| to the sign text to display in the\n sign column and statusline. The default is to use `\"E\"`, `\"W\"`, `\"I\"`, and `\"H\"`\n for errors, warnings, information, and hints, respectively. Example:\n ```lua\n vim.diagnostic.config({\n   signs = { text = { [vim.diagnostic.severity.ERROR] = 'E', ... } }\n })\n ```",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "typereference",
+                            "value": "vim.diagnostic.Severity"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<vim.diagnostic.Severity, string>?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "text",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        318,
+                        54
+                    ],
+                    "start": [
+                        318,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.diagnostic.Opts.Signs",
+    "origin": {
+        "location": {
+            "file": "lua/vim/diagnostic.lua",
+            "finish": [
+                298,
+                36
+            ],
+            "start": [
+                298,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

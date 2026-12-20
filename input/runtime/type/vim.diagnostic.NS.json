@@ -1,79 +1,144 @@
 {
-    "name": "vim.diagnostic.NS",
-    "documentation": [
-        "```lua",
-        "(class) vim.diagnostic.NS",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "disabled",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.NS.disabled: boolean?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "name",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.NS.name: string",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "disabled",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        479,
+                        28
+                    ],
+                    "start": [
+                        479,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "opts",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.NS.opts: vim.diagnostic.Opts",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " Many of the configuration options below accept one of the following:",
-                    " - `false`: Disable this feature",
-                    " - `true`: Enable this feature, use default settings.",
-                    " - `table`: Enable this feature with overrides. Use an empty table to use default values.",
-                    " - `function`: Function with signature (namespace, bufnr) that returns any of the above."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        476,
+                        22
+                    ],
+                    "start": [
+                        476,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": " Many of the configuration options below accept one of the following:\n - `false`: Disable this feature\n - `true`: Enable this feature, use default settings.\n - `table`: Enable this feature with overrides. Use an empty table to use default values.\n - `function`: Function with signature (namespace, bufnr) that returns any of the above.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "vim.diagnostic.Opts"
-                }
+                },
+                "view": "vim.diagnostic.Opts"
             },
-            {
-                "name": "user_data",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.NS.user_data: table",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "opts",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        477,
+                        35
+                    ],
+                    "start": [
+                        477,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "table"
-                }
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "user_data",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        478,
+                        26
+                    ],
+                    "start": [
+                        478,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.diagnostic.NS"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.diagnostic.NS",
+    "origin": {
+        "location": {
+            "file": "lua/vim/diagnostic.lua",
+            "finish": [
+                475,
+                28
+            ],
+            "start": [
+                475,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

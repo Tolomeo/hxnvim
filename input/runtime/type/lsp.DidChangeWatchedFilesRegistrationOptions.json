@@ -1,0 +1,57 @@
+{
+    "documentation": "Describe options to be used when registered for text document change events.",
+    "fields": [
+        {
+            "documentation": "\nThe watchers to register.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.FileSystemWatcher"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.FileSystemWatcher[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "watchers",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        972,
+                        42
+                    ],
+                    "start": [
+                        972,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DidChangeWatchedFilesRegistrationOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                969,
+                54
+            ],
+            "start": [
+                969,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

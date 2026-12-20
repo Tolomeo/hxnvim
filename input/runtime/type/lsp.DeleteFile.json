@@ -1,107 +1,144 @@
 {
-    "name": "lsp.DeleteFile",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DeleteFile",
-        "```",
-        "",
-        "---",
-        "",
-        "Delete file operation"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "annotationId",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DeleteFile.annotationId: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "An identifier to refer to a change annotation stored with a workspace edit.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "An optional annotation identifier describing the operation.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "Delete file operation",
+    "fields": [
+        {
+            "documentation": "\nAn optional annotation identifier describing the operation.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ChangeAnnotationIdentifier"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.ChangeAnnotationIdentifier"
+                },
+                "view": "(lsp.ChangeAnnotationIdentifier)?"
             },
-            {
-                "name": "kind",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DeleteFile.kind: \"delete\"",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A delete"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "annotationId",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3257,
+                        54
+                    ],
+                    "start": [
+                        3257,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nA delete",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "stringliteral",
                     "value": "\"delete\""
-                }
+                },
+                "view": "\"delete\""
             },
-            {
-                "name": "options",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DeleteFile.options: (lsp.DeleteFileOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Delete file options",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Delete options."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "kind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1999,
+                        23
+                    ],
+                    "start": [
+                        1999,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nDelete options.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.DeleteFileOptions"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.DeleteFileOptions"
+                },
+                "view": "(lsp.DeleteFileOptions)?"
             },
-            {
-                "name": "uri",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DeleteFile.uri: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The file to delete."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "options",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2005,
+                        40
+                    ],
+                    "start": [
+                        2005,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe file to delete.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.DocumentUri"
-                }
+                },
+                "view": "lsp.DocumentUri"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "uri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2002,
+                        29
+                    ],
+                    "start": [
+                        2002,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DeleteFile"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DeleteFile",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1996,
+                47
+            ],
+            "start": [
+                1996,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

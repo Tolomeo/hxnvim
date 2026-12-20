@@ -1,234 +1,387 @@
 {
-    "name": "vim.api.keyset.create_user_command.command_args",
-    "documentation": [
-        "```lua",
-        "(class) vim.api.keyset.create_user_command.command_args",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "args",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.args: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " The args passed to the command, if any \u003cargs\u003e"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\n The args passed to the command, if any <args>",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "bang",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.bang: boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " \"true\" if the command was executed with a ! modifier \u003cbang\u003e"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "args",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        84,
+                        22
+                    ],
+                    "start": [
+                        84,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n \"true\" if the command was executed with a ! modifier <bang>",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "boolean"
-                }
+                },
+                "view": "boolean"
             },
-            {
-                "name": "count",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.count: integer",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Any count supplied \u003ccount\u003e"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bang",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        94,
+                        23
+                    ],
+                    "start": [
+                        94,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Any count supplied <count>",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "fargs",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.fargs: string[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " The args split by unescaped whitespace",
-                    " (when more than one argument is allowed), if any \u003cf-args\u003e"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "count",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        106,
+                        24
+                    ],
+                    "start": [
+                        106,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n The args split by unescaped whitespace\n (when more than one argument is allowed), if any <f-args>",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "builtin",
                         "value": "string"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]"
             },
-            {
-                "name": "line1",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.line1: integer",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " The starting line of the command range \u003cline1\u003e"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "fargs",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        88,
+                        25
+                    ],
+                    "start": [
+                        88,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n The starting line of the command range <line1>",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "line2",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.line2: integer",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " The final line of the command range \u003cline2\u003e"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "line1",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        97,
+                        24
+                    ],
+                    "start": [
+                        97,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n The final line of the command range <line2>",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "mods",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.mods: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " Command modifiers, if any \u003cmods\u003e"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "line2",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        100,
+                        24
+                    ],
+                    "start": [
+                        100,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": " Command modifiers, if any <mods>",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "name",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.name: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Command name"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "mods",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        110,
+                        22
+                    ],
+                    "start": [
+                        110,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "Command name",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "nargs",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.nargs: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Number of arguments |:command-nargs|"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        81,
+                        22
+                    ],
+                    "start": [
+                        81,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Number of arguments |:command-nargs|",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "range",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.range: integer",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " The number of items in the command range: 0, 1, or 2 \u003crange\u003e"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "nargs",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        91,
+                        23
+                    ],
+                    "start": [
+                        91,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n The number of items in the command range: 0, 1, or 2 <range>",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "reg",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.reg: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " The optional register, if specified \u003creg\u003e"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "range",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        103,
+                        24
+                    ],
+                    "start": [
+                        103,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": " The optional register, if specified <reg>",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "smods",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_user_command.command_args.smods: table",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Command modifiers in a structured format. Has the same structure as the",
-                    " \"mods\" key of |nvim_parse_cmd()|."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "reg",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        108,
+                        21
+                    ],
+                    "start": [
+                        108,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Command modifiers in a structured format. Has the same structure as the\n \"mods\" key of |nvim_parse_cmd()|.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "table"
-                }
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "smods",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        114,
+                        22
+                    ],
+                    "start": [
+                        114,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.api.keyset.create_user_command.command_args"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.create_user_command.command_args",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets_extra.lua",
+            "finish": [
+                80,
+                58
+            ],
+            "start": [
+                80,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

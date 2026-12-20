@@ -1,36 +1,54 @@
 {
-    "name": "lsp.DocumentHighlightOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DocumentHighlightOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Provider options for a {@link DocumentHighlightRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentHighlightOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "Provider options for a {@link DocumentHighlightRequest}.",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DocumentHighlightOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DocumentHighlightOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2995,
+                67
+            ],
+            "start": [
+                2995,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,256 +1,270 @@
 {
-    "name": "lsp.DocumentSymbol",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DocumentSymbol",
-        "```",
-        "",
-        "---",
-        "",
-        "Represents programming constructs like variables, classes, interfaces etc.",
-        "that appear in a document. Document symbols can be hierarchical and they",
-        "have two ranges: one that encloses its definition and one that points to",
-        "its most interesting range, e.g. the range of an identifier."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "children",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbol.children: lsp.DocumentSymbol[]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Children of this symbol, e.g. properties of a class."
-                ],
-                "meta": [],
+    "documentation": "Represents programming constructs like variables, classes, interfaces etc.\nthat appear in a document. Document symbols can be hierarchical and they\nhave two ranges: one that encloses its definition and one that points to\nits most interesting range, e.g. the range of an identifier.",
+    "fields": [
+        {
+            "documentation": "\nChildren of this symbol, e.g. properties of a class.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
-                            "kind": "typereference",
-                            "value": "lsp.DocumentSymbol"
-                        }
-                    }
-                }
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.DocumentSymbol"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.DocumentSymbol[]?"
             },
-            {
-                "name": "deprecated",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbol.deprecated: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Indicates if this symbol is deprecated.",
-                    ""
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "children",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1345,
+                        40
+                    ],
+                    "start": [
+                        1345,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nIndicates if this symbol is deprecated.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "detail",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbol.detail: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "More detail for this symbol, e.g the signature of a function."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "kind",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbol.kind: 1|10|11|12|13|14|15|16|17|18|19|2|20|21|22|23|24|25|26|3|4|5|6|7|8|9",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A symbol kind.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The kind of this symbol.",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "-- A symbol kind.",
-                    "lsp.SymbolKind:",
-                    "    | 1 -- File",
-                    "    | 2 -- Module",
-                    "    | 3 -- Namespace",
-                    "    | 4 -- Package",
-                    "    | 5 -- Class",
-                    "    | 6 -- Method",
-                    "    | 7 -- Property",
-                    "    | 8 -- Field",
-                    "    | 9 -- Constructor",
-                    "    | 10 -- Enum",
-                    "    | 11 -- Interface",
-                    "    | 12 -- Function",
-                    "    | 13 -- Variable",
-                    "    | 14 -- Constant",
-                    "    | 15 -- String",
-                    "    | 16 -- Number",
-                    "    | 17 -- Boolean",
-                    "    | 18 -- Array",
-                    "    | 19 -- Object",
-                    "    | 20 -- Key",
-                    "    | 21 -- Null",
-                    "    | 22 -- EnumMember",
-                    "    | 23 -- Struct",
-                    "    | 24 -- Event",
-                    "    | 25 -- Operator",
-                    "    | 26 -- TypeParameter",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "typereference",
-                    "value": "lsp.SymbolKind"
-                }
-            },
-            {
-                "name": "name",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbol.name: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The name of this symbol. Will be displayed in the user interface and therefore must not be",
-                    "an empty string or a string only consisting of white spaces."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "deprecated",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1333,
+                        29
+                    ],
+                    "start": [
+                        1333,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nMore detail for this symbol, e.g the signature of a function.",
+            "infer": {
+                "optional": true,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string?"
             },
-            {
-                "name": "range",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbol.range: lsp.Range",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A range in a text document expressed as (zero-based) start and end positions.",
-                    "",
-                    "If you want to specify a range that contains a line including the line ending",
-                    "character(s) then use an end position denoting the start of the next line.",
-                    "For example:",
-                    "```ts",
-                    "{",
-                    "    start: { line: 5, character: 23 }",
-                    "    end : { line 6, character : 0 }",
-                    "}",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The range enclosing this symbol not including leading/trailing whitespace but everything else",
-                    "like comments. This information is typically used to determine if the clients cursor is",
-                    "inside the symbol to reveal in the symbol in the UI."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "typereference",
-                    "value": "lsp.Range"
-                }
-            },
-            {
-                "name": "selectionRange",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbol.selectionRange: lsp.Range",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A range in a text document expressed as (zero-based) start and end positions.",
-                    "",
-                    "If you want to specify a range that contains a line including the line ending",
-                    "character(s) then use an end position denoting the start of the next line.",
-                    "For example:",
-                    "```ts",
-                    "{",
-                    "    start: { line: 5, character: 23 }",
-                    "    end : { line 6, character : 0 }",
-                    "}",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The range that should be selected and revealed when this symbol is being picked, e.g the name of a function.",
-                    "Must be contained by the `range`."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "typereference",
-                    "value": "lsp.Range"
-                }
-            },
-            {
-                "name": "tags",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbol.tags: 1[]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Tags for this document symbol.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
-                            "kind": "typereference",
-                            "value": "lsp.SymbolTag"
-                        }
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "detail",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1320,
+                        24
+                    ],
+                    "start": [
+                        1320,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DocumentSymbol"
+        },
+        {
+            "documentation": "\nThe kind of this symbol.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.SymbolKind"
+                },
+                "view": "lsp.SymbolKind"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "kind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1323,
+                        29
+                    ],
+                    "start": [
+                        1323,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe name of this symbol. Will be displayed in the user interface and therefore must not be\nan empty string or a string only consisting of white spaces.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1317,
+                        21
+                    ],
+                    "start": [
+                        1317,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe range enclosing this symbol not including leading/trailing whitespace but everything else\nlike comments. This information is typically used to determine if the clients cursor is\ninside the symbol to reveal in the symbol in the UI.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.Range"
+                },
+                "view": "lsp.Range"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "range",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1338,
+                        25
+                    ],
+                    "start": [
+                        1338,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe range that should be selected and revealed when this symbol is being picked, e.g the name of a function.\nMust be contained by the `range`.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.Range"
+                },
+                "view": "lsp.Range"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "selectionRange",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1342,
+                        34
+                    ],
+                    "start": [
+                        1342,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nTags for this document symbol.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.SymbolTag"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.SymbolTag[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "tags",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1328,
+                        31
+                    ],
+                    "start": [
+                        1328,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DocumentSymbol",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1313,
+                28
+            ],
+            "start": [
+                1313,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

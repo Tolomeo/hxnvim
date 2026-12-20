@@ -1,59 +1,84 @@
 {
-    "name": "vim.gsplit.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.gsplit.Opts",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "plain",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.gsplit.Opts.plain: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " Use `sep` literally (as in string.find)."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": " @inlinedoc\n\n Use `sep` literally (as in string.find).",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "trimempty",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.gsplit.Opts.trimempty: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Discard empty segments at start and end of the sequence."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "plain",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/shared.lua",
+                    "finish": [
+                        95,
+                        25
+                    ],
+                    "start": [
+                        95,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.gsplit.Opts"
+        },
+        {
+            "documentation": "\n Discard empty segments at start and end of the sequence.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "trimempty",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/shared.lua",
+                    "finish": [
+                        98,
+                        29
+                    ],
+                    "start": [
+                        98,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.gsplit.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_core/shared.lua",
+            "finish": [
+                91,
+                26
+            ],
+            "start": [
+                91,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

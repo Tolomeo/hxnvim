@@ -1,59 +1,84 @@
 {
-    "name": "lsp.WorkspaceSymbolOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.WorkspaceSymbolOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Server capabilities for a {@link WorkspaceSymbolRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "resolveProvider",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WorkspaceSymbolOptions.resolveProvider: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The server provides support to resolve additional",
-                    "information for a workspace symbol.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "Server capabilities for a {@link WorkspaceSymbolRequest}.",
+    "fields": [
+        {
+            "documentation": "\nThe server provides support to resolve additional\ninformation for a workspace symbol.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WorkspaceSymbolOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "resolveProvider",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3104,
+                        34
+                    ],
+                    "start": [
+                        3104,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.WorkspaceSymbolOptions"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.WorkspaceSymbolOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3098,
+                65
+            ],
+            "start": [
+                3098,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

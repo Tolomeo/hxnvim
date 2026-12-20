@@ -1,43 +1,40 @@
 {
-    "name": "lsp.MarkupKind",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.MarkupKind Expand to \"markdown\"|\"plaintext\"",
-        "```",
-        "",
-        "---",
-        "",
-        "Describes the content type that a client supports in various",
-        "result literals like `Hover`, `ParameterInfo` or `CompletionItem`.",
-        "",
-        "Please note that `MarkupKinds` must not start with a `$`. This kinds",
-        "are reserved for internal usage.",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- Describes the content type that a client supports in various",
-        "-- result literals like `Hover`, `ParameterInfo` or `CompletionItem`.",
-        "-- ",
-        "-- Please note that `MarkupKinds` must not start with a `$`. This kinds",
-        "-- are reserved for internal usage.",
-        "lsp.MarkupKind:",
-        "    | \"plaintext\" -- PlainText",
-        "    | \"markdown\" -- Markdown",
-        "```"
+    "documentation": "```lua\n-- Describes the content type that a client supports in various\n-- result literals like `Hover`, `ParameterInfo` or `CompletionItem`.\n-- \n-- Please note that `MarkupKinds` must not start with a `$`. This kinds\n-- are reserved for internal usage.\nlsp.MarkupKind:\n    | \"plaintext\" -- PlainText\n    | \"markdown\" -- Markdown\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "stringliteral",
+                    "value": "\"markdown\""
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "\"plaintext\""
+                }
+            ]
+        },
+        "view": "\"markdown\"|\"plaintext\""
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "stringliteral",
-                "value": "\"plaintext\""
-            },
-            {
-                "kind": "stringliteral",
-                "value": "\"markdown\""
-            }
-        ]
+    "name": "lsp.MarkupKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5413,
+                15
+            ],
+            "start": [
+                5411,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

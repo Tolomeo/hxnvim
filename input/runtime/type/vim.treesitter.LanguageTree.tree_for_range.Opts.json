@@ -1,39 +1,54 @@
 {
-    "name": "vim.treesitter.LanguageTree.tree_for_range.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.treesitter.LanguageTree.tree_for_range.Opts",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "ignore_injections",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.LanguageTree.tree_for_range.Opts.ignore_injections: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " Ignore injected languages",
-                    " (default: `true`)"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": " @inlinedoc\n\n Ignore injected languages\n (default: `true`)",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ignore_injections",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/languagetree.lua",
+                    "finish": [
+                        1386,
+                        37
+                    ],
+                    "start": [
+                        1386,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.treesitter.LanguageTree.tree_for_range.Opts"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.treesitter.LanguageTree.tree_for_range.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/languagetree.lua",
+            "finish": [
+                1381,
+                58
+            ],
+            "start": [
+                1381,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,0 +1,87 @@
+{
+    "documentation": "Represents an outgoing call, e.g. calling a getter from a method or a method from a constructor etc.\n",
+    "fields": [
+        {
+            "documentation": "\nThe range at which this item is called. This is the range relative to the caller, e.g the item\npassed to {@link CallHierarchyItemProvider.provideCallHierarchyOutgoingCalls `provideCallHierarchyOutgoingCalls`}\nand not {@link CallHierarchyOutgoingCall.to `this.to`}.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.Range"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.Range[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "fromRanges",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        264,
+                        32
+                    ],
+                    "start": [
+                        264,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe item that is called.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.CallHierarchyItem"
+                },
+                "view": "lsp.CallHierarchyItem"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "to",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        259,
+                        34
+                    ],
+                    "start": [
+                        259,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CallHierarchyOutgoingCall",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                256,
+                39
+            ],
+            "start": [
+                256,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

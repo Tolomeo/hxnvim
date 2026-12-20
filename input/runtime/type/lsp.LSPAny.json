@@ -1,62 +1,60 @@
 {
-    "name": "lsp.LSPAny",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.LSPAny Expand to boolean|string|number|lsp.LSPAny[]|table\u003cstring, lsp.LSPAny\u003e|nil",
-        "```",
-        "",
-        "---",
-        "",
-        "The LSP any type.",
-        "Please note that strictly speaking a property with the value `undefined`",
-        "can't be converted into JSON preserving the property name. However for",
-        "convenience it is allowed and assumed that all these properties are",
-        "optional as well.",
-        "",
-        "---",
-        "",
-        "LSP object definition.",
-        "",
-        "---",
-        "",
-        "LSP arrays."
+    "documentation": "The LSP any type.\nPlease note that strictly speaking a property with the value `undefined`\ncan't be converted into JSON preserving the property name. However for\nconvenience it is allowed and assumed that all these properties are\noptional as well.",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                {
+                    "kind": "typereference",
+                    "value": "decimal"
+                },
+                {
+                    "kind": "typereference",
+                    "value": "lsp.LSPArray"
+                },
+                {
+                    "kind": "typereference",
+                    "value": "lsp.LSPObject"
+                },
+                {
+                    "kind": "typereference",
+                    "value": "lsp.null"
+                },
+                {
+                    "kind": "typereference",
+                    "value": "uinteger"
+                }
+            ]
+        },
+        "view": "boolean|string|decimal|lsp.LSPArray|lsp.LSPObject...(+2)"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "typereference",
-                "value": "lsp.LSPObject"
-            },
-            {
-                "kind": "typereference",
-                "value": "lsp.LSPArray"
-            },
-            {
-                "kind": "builtin",
-                "value": "string"
-            },
-            {
-                "kind": "builtin",
-                "value": "integer"
-            },
-            {
-                "kind": "typereference",
-                "value": "uinteger"
-            },
-            {
-                "kind": "typereference",
-                "value": "decimal"
-            },
-            {
-                "kind": "builtin",
-                "value": "boolean"
-            },
-            {
-                "kind": "typereference",
-                "value": "lsp.null"
-            }
-        ]
+    "name": "lsp.LSPAny",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5606,
+                96
+            ],
+            "start": [
+                5606,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

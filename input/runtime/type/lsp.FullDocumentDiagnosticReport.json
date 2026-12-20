@@ -1,83 +1,117 @@
 {
-    "name": "lsp.FullDocumentDiagnosticReport",
-    "documentation": [
-        "```lua",
-        "(class) lsp.FullDocumentDiagnosticReport",
-        "```",
-        "",
-        "---",
-        "",
-        "A diagnostic report with a full set of problems.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "items",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.FullDocumentDiagnosticReport.items: lsp.Diagnostic[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The actual items."
-                ],
-                "meta": [],
+    "documentation": "A diagnostic report with a full set of problems.\n",
+    "fields": [
+        {
+            "documentation": "\nThe actual items.",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "typereference",
                         "value": "lsp.Diagnostic"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.Diagnostic[]"
             },
-            {
-                "name": "kind",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.FullDocumentDiagnosticReport.kind: \"full\"",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A full document diagnostic report."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "items",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2233,
+                        32
+                    ],
+                    "start": [
+                        2233,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nA full document diagnostic report.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "stringliteral",
                     "value": "\"full\""
-                }
+                },
+                "view": "\"full\""
             },
-            {
-                "name": "resultId",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.FullDocumentDiagnosticReport.resultId: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "An optional result id. If provided it will",
-                    "be sent on the next diagnostic request for the",
-                    "same document."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "kind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2225,
+                        21
+                    ],
+                    "start": [
+                        2225,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.FullDocumentDiagnosticReport"
+        },
+        {
+            "documentation": "\nAn optional result id. If provided it will\nbe sent on the next diagnostic request for the\nsame document.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "resultId",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2230,
+                        26
+                    ],
+                    "start": [
+                        2230,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.FullDocumentDiagnosticReport",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2222,
+                42
+            ],
+            "start": [
+                2222,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

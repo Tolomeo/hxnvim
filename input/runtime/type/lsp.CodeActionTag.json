@@ -1,27 +1,31 @@
 {
-    "name": "lsp.CodeActionTag",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.CodeActionTag Expand to 1",
-        "```",
-        "",
-        "---",
-        "",
-        "Code action tags are extra annotations that tweak the behavior of a code action.",
-        "",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- Code action tags are extra annotations that tweak the behavior of a code action.",
-        "-- ",
-        "lsp.CodeActionTag:",
-        "    | 1 -- LLMGenerated",
-        "```"
+    "documentation": "```lua\n-- Code action tags are extra annotations that tweak the behavior of a code action.\n-- \nlsp.CodeActionTag:\n    | 1 -- LLMGenerated\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "numericliteral",
+            "value": "1"
+        },
+        "view": "1"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "numericliteral",
-        "value": "1"
+    "name": "lsp.CodeActionTag",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5399,
+                6
+            ],
+            "start": [
+                5398,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

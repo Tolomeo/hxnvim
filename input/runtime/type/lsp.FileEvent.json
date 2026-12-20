@@ -1,0 +1,84 @@
+{
+    "documentation": "An event describing a file change.",
+    "fields": [
+        {
+            "documentation": "\nThe change type.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.FileChangeType"
+                },
+                "view": "lsp.FileChangeType"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "type",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2680,
+                        33
+                    ],
+                    "start": [
+                        2680,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe file's uri.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DocumentUri"
+                },
+                "view": "lsp.DocumentUri"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "uri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2677,
+                        29
+                    ],
+                    "start": [
+                        2677,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.FileEvent",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2674,
+                23
+            ],
+            "start": [
+                2674,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

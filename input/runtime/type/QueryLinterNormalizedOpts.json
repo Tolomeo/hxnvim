@@ -1,0 +1,87 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "clear",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_query_linter.lua",
+                    "finish": [
+                        8,
+                        24
+                    ],
+                    "start": [
+                        8,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "builtin",
+                        "value": "string"
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "langs",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_query_linter.lua",
+                    "finish": [
+                        7,
+                        25
+                    ],
+                    "start": [
+                        7,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "QueryLinterNormalizedOpts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/_query_linter.lua",
+            "finish": [
+                6,
+                36
+            ],
+            "start": [
+                6,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

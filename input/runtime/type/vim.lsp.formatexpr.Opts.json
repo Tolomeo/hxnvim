@@ -1,36 +1,54 @@
 {
-    "name": "vim.lsp.formatexpr.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.lsp.formatexpr.Opts",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "timeout_ms",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.formatexpr.Opts.timeout_ms: integer",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " The timeout period for the formatting request.",
-                    " (default: 500ms)."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": " @inlinedoc\n\n The timeout period for the formatting request.\n (default: 500ms).",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "timeout_ms",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp.lua",
+                    "finish": [
+                        1392,
+                        29
+                    ],
+                    "start": [
+                        1392,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.lsp.formatexpr.Opts"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.formatexpr.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp.lua",
+            "finish": [
+                1387,
+                34
+            ],
+            "start": [
+                1387,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

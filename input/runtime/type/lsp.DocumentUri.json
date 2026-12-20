@@ -1,13 +1,31 @@
 {
-    "name": "lsp.DocumentUri",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.DocumentUri Expand to string",
-        "```"
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "builtin",
+            "value": "string"
+        },
+        "view": "string"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "builtin",
-        "value": "string"
+    "name": "lsp.DocumentUri",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                16,
+                32
+            ],
+            "start": [
+                16,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

@@ -1,37 +1,40 @@
 {
-    "name": "lsp.CodeActionTriggerKind",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.CodeActionTriggerKind Expand to 1|2",
-        "```",
-        "",
-        "---",
-        "",
-        "The reason why code actions were requested.",
-        "",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- The reason why code actions were requested.",
-        "-- ",
-        "lsp.CodeActionTriggerKind:",
-        "    | 1 -- Invoked",
-        "    | 2 -- Automatic",
-        "```"
+    "documentation": "```lua\n-- The reason why code actions were requested.\n-- \nlsp.CodeActionTriggerKind:\n    | 1 -- Invoked\n    | 2 -- Automatic\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "2"
+                }
+            ]
+        },
+        "view": "1|2"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "numericliteral",
-                "value": "1"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "2"
-            }
-        ]
+    "name": "lsp.CodeActionTriggerKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5548,
+                6
+            ],
+            "start": [
+                5546,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

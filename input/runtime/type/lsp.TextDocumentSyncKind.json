@@ -1,42 +1,44 @@
 {
-    "name": "lsp.TextDocumentSyncKind",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.TextDocumentSyncKind Expand to 0|1|2",
-        "```",
-        "",
-        "---",
-        "",
-        "Defines how the host (editor) should sync",
-        "document changes to the language server.",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- Defines how the host (editor) should sync",
-        "-- document changes to the language server.",
-        "lsp.TextDocumentSyncKind:",
-        "    | 0 -- None",
-        "    | 1 -- Full",
-        "    | 2 -- Incremental",
-        "```"
+    "documentation": "```lua\n-- Defines how the host (editor) should sync\n-- document changes to the language server.\nlsp.TextDocumentSyncKind:\n    | 0 -- None\n    | 1 -- Full\n    | 2 -- Incremental\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "0"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "2"
+                }
+            ]
+        },
+        "view": "0|1|2"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "numericliteral",
-                "value": "0"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "1"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "2"
-            }
-        ]
+    "name": "lsp.TextDocumentSyncKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5318,
+                6
+            ],
+            "start": [
+                5315,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

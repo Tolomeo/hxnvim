@@ -1,222 +1,351 @@
 {
-    "name": "uv.getaddrinfo.hints",
-    "documentation": [
-        "```lua",
-        "(class) uv.getaddrinfo.hints",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "addrconfig",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getaddrinfo.hints.addrconfig: boolean",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
                     "kind": "builtin",
                     "value": "boolean"
-                }
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "all",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getaddrinfo.hints.all: boolean",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
-            },
-            {
-                "name": "canonname",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getaddrinfo.hints.canonname: boolean",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
-            },
-            {
-                "name": "family",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getaddrinfo.hints.family: string|integer|\"appletalk\"|\"atmpvc\"|\"ax25\"|\"inet\"|\"inet6\"|\"ipx\"|\"netlink\"|\"packet\"|\"unix\"|\"x25\"",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "uv.socket.family:",
-                    "    | \"unix\"",
-                    "    | \"inet\"",
-                    "    | \"inet6\"",
-                    "    | \"ipx\"",
-                    "    | \"netlink\"",
-                    "    | \"x25\"",
-                    "    | \"ax25\"",
-                    "    | \"atmpvc\"",
-                    "    | \"appletalk\"",
-                    "    | \"packet\"",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "builtin",
-                            "value": "string"
-                        },
-                        {
-                            "kind": "builtin",
-                            "value": "integer"
-                        },
-                        {
-                            "kind": "typereference",
-                            "value": "uv.socket.family"
-                        }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "addrconfig",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3742,
+                        30
+                    ],
+                    "start": [
+                        3742,
+                        11
                     ]
-                }
-            },
-            {
-                "name": "numerichost",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getaddrinfo.hints.numerichost: boolean",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
-            },
-            {
-                "name": "numericserv",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getaddrinfo.hints.numericserv: boolean",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
-            },
-            {
-                "name": "passive",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getaddrinfo.hints.passive: boolean",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
-            },
-            {
-                "name": "protocol",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getaddrinfo.hints.protocol: string|integer|\"icmp\"|\"ip\"|\"tcp\"|\"udp\"",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "uv.socket.protocol:",
-                    "    | \"ip\"",
-                    "    | \"icmp\"",
-                    "    | \"tcp\"",
-                    "    | \"udp\"",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "builtin",
-                            "value": "string"
-                        },
-                        {
-                            "kind": "builtin",
-                            "value": "integer"
-                        },
-                        {
-                            "kind": "typereference",
-                            "value": "uv.socket.protocol"
-                        }
-                    ]
-                }
-            },
-            {
-                "name": "socktype",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getaddrinfo.hints.socktype: string|integer|\"dgram\"|\"raw\"|\"rdm\"|\"seqpacket\"|\"stream\"",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "uv.socket.type:",
-                    "    | \"stream\"",
-                    "    | \"dgram\"",
-                    "    | \"raw\"",
-                    "    | \"rdm\"",
-                    "    | \"seqpacket\"",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "builtin",
-                            "value": "string"
-                        },
-                        {
-                            "kind": "builtin",
-                            "value": "integer"
-                        },
-                        {
-                            "kind": "typereference",
-                            "value": "uv.socket.type"
-                        }
-                    ]
-                }
-            },
-            {
-                "name": "v4mapped",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.getaddrinfo.hints.v4mapped: boolean",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "uv.getaddrinfo.hints"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "all",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3744,
+                        23
+                    ],
+                    "start": [
+                        3744,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "canonname",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3748,
+                        29
+                    ],
+                    "start": [
+                        3748,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        }
+                    ]
+                },
+                "view": "(string|integer)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "family",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3739,
+                        33
+                    ],
+                    "start": [
+                        3739,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "numerichost",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3745,
+                        31
+                    ],
+                    "start": [
+                        3745,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "numericserv",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3747,
+                        31
+                    ],
+                    "start": [
+                        3747,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "passive",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3746,
+                        27
+                    ],
+                    "start": [
+                        3746,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        }
+                    ]
+                },
+                "view": "(string|integer)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "protocol",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3741,
+                        35
+                    ],
+                    "start": [
+                        3741,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        }
+                    ]
+                },
+                "view": "(string|integer)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "socktype",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3740,
+                        35
+                    ],
+                    "start": [
+                        3740,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "v4mapped",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        3743,
+                        28
+                    ],
+                    "start": [
+                        3743,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "uv.getaddrinfo.hints",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                3738,
+                31
+            ],
+            "start": [
+                3738,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

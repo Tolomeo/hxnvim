@@ -1,0 +1,298 @@
+{
+    "documentation": " @nodoc",
+    "fields": [
+        {
+            "documentation": " @nodoc",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.completion.Context"
+                                },
+                                "view": "vim.lsp.completion.Context"
+                            },
+                            "name": "self"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "public"
+            ],
+            "name": "cancel_pending",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/completion.lua",
+                    "finish": [
+                        75,
+                        31
+                    ],
+                    "start": [
+                        75,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "index",
+                            "name": "1"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "index",
+                            "name": "2"
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "[integer, integer]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "cursor",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/completion.lua",
+                    "finish": [
+                        66,
+                        8
+                    ],
+                    "start": [
+                        66,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "isIncomplete",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/completion.lua",
+                    "finish": [
+                        69,
+                        14
+                    ],
+                    "start": [
+                        69,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "last_request_time",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/completion.lua",
+                    "finish": [
+                        67,
+                        19
+                    ],
+                    "start": [
+                        67,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "builtin",
+                        "value": "function"
+                    },
+                    "kind": "array"
+                },
+                "view": "function[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "pending_requests",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/completion.lua",
+                    "finish": [
+                        68,
+                        18
+                    ],
+                    "start": [
+                        68,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": " @nodoc",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.completion.Context"
+                                },
+                                "view": "vim.lsp.completion.Context"
+                            },
+                            "name": "self"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "public"
+            ],
+            "name": "reset",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/completion.lua",
+                    "finish": [
+                        84,
+                        22
+                    ],
+                    "start": [
+                        84,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": " Handles \"completionItem/resolve\".",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "CompletionResolver"
+                },
+                "view": "CompletionResolver?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "resolve_handler",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/completion.lua",
+                    "finish": [
+                        71,
+                        17
+                    ],
+                    "start": [
+                        71,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.completion.Context",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/completion.lua",
+            "finish": [
+                64,
+                37
+            ],
+            "start": [
+                64,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

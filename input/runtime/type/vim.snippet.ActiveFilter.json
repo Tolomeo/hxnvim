@@ -1,41 +1,54 @@
 {
-    "name": "vim.snippet.ActiveFilter",
-    "documentation": [
-        "```lua",
-        "(class) vim.snippet.ActiveFilter",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "direction",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.snippet.ActiveFilter.direction: -1|1",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Navigation direction. -1 for previous, 1 for next.",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "vim.snippet.Direction:",
-                    "    | -1",
-                    "    | 1",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "Navigation direction. -1 for previous, 1 for next.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "vim.snippet.Direction"
-                }
+                },
+                "view": "vim.snippet.Direction"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "direction",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/snippet.lua",
+                    "finish": [
+                        654,
+                        42
+                    ],
+                    "start": [
+                        654,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.snippet.ActiveFilter"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.snippet.ActiveFilter",
+    "origin": {
+        "location": {
+            "file": "lua/vim/snippet.lua",
+            "finish": [
+                653,
+                35
+            ],
+            "start": [
+                653,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

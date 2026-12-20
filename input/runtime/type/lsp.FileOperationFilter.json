@@ -1,67 +1,84 @@
 {
-    "name": "lsp.FileOperationFilter",
-    "documentation": [
-        "```lua",
-        "(class) lsp.FileOperationFilter",
-        "```",
-        "",
-        "---",
-        "",
-        "A filter to describe in which file operation requests or notifications",
-        "the server is interested in receiving.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "pattern",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.FileOperationFilter.pattern: lsp.FileOperationPattern",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A pattern to describe in which file operation requests or notifications",
-                    "the server is interested in receiving.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The actual file operation pattern."
-                ],
-                "meta": [],
+    "documentation": "A filter to describe in which file operation requests or notifications\nthe server is interested in receiving.\n",
+    "fields": [
+        {
+            "documentation": "\nThe actual file operation pattern.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.FileOperationPattern"
-                }
+                },
+                "view": "lsp.FileOperationPattern"
             },
-            {
-                "name": "scheme",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.FileOperationFilter.scheme: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A Uri scheme like `file` or `untitled`."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "pattern",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2034,
+                        42
+                    ],
+                    "start": [
+                        2034,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.FileOperationFilter"
+        },
+        {
+            "documentation": "\nA Uri scheme like `file` or `untitled`.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "scheme",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2031,
+                        24
+                    ],
+                    "start": [
+                        2031,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.FileOperationFilter",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2028,
+                33
+            ],
+            "start": [
+                2028,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

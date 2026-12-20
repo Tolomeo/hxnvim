@@ -1,74 +1,144 @@
 {
-    "name": "vim.SystemCompleted",
-    "documentation": [
-        "```lua",
-        "(class) vim.SystemCompleted",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "code",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.SystemCompleted.code: integer",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "signal",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.SystemCompleted.signal: integer",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "stderr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.SystemCompleted.stderr: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "stdout",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.SystemCompleted.stdout: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "code",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/system.lua",
+                    "finish": [
+                        42,
+                        23
+                    ],
+                    "start": [
+                        42,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.SystemCompleted"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "signal",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/system.lua",
+                    "finish": [
+                        43,
+                        25
+                    ],
+                    "start": [
+                        43,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "`nil` if stderr is disabled or has a custom handler.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "stderr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/system.lua",
+                    "finish": [
+                        45,
+                        25
+                    ],
+                    "start": [
+                        45,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "`nil` if stdout is disabled or has a custom handler.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "stdout",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/system.lua",
+                    "finish": [
+                        44,
+                        25
+                    ],
+                    "start": [
+                        44,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.SystemCompleted",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_core/system.lua",
+            "finish": [
+                41,
+                30
+            ],
+            "start": [
+                41,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

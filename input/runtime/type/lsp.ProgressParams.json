@@ -1,0 +1,84 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe progress token provided by the client or server.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ProgressToken"
+                },
+                "view": "lsp.ProgressToken"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "token",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1747,
+                        33
+                    ],
+                    "start": [
+                        1747,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe progress data.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.LSPAny"
+                },
+                "view": "lsp.LSPAny"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "value",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1750,
+                        26
+                    ],
+                    "start": [
+                        1750,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ProgressParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1744,
+                28
+            ],
+            "start": [
+                1744,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

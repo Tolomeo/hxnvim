@@ -1,0 +1,44 @@
+{
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "arguments": [
+                {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                {
+                    "kind": "builtin",
+                    "value": "string"
+                }
+            ],
+            "base": {
+                "kind": "builtin",
+                "value": "table"
+            },
+            "kind": "typegenericreference"
+        },
+        "view": "table<string, string>"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "nvim.TutorExtmarks",
+    "origin": {
+        "location": {
+            "file": "lua/nvim/tutor.lua",
+            "finish": [
+                3,
+                50
+            ],
+            "start": [
+                3,
+                10
+            ]
+        },
+        "type": "doc.alias"
+    }
+}

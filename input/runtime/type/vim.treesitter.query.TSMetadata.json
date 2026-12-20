@@ -1,115 +1,213 @@
 {
-    "name": "vim.treesitter.query.TSMetadata",
-    "documentation": [
-        "```lua",
-        "(class) vim.treesitter.query.TSMetadata",
-        "```"
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bo.commentstring",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        612,
+                        34
+                    ],
+                    "start": [
+                        612,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "conceal",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        611,
+                        25
+                    ],
+                    "start": [
+                        611,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "vim.treesitter.query.TSMetadata"
+                },
+                "view": "(vim.treesitter.query.TSMetadata)?"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "integer",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        613,
+                        52
+                    ],
+                    "start": [
+                        613,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "Range4"
+                },
+                "view": "Range4?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "offset",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        610,
+                        24
+                    ],
+                    "start": [
+                        610,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "Range"
+                },
+                "view": "Range?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "range",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        609,
+                        22
+                    ],
+                    "start": [
+                        609,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        }
+                    ]
+                },
+                "view": "(string|integer)?"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "string",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        614,
+                        34
+                    ],
+                    "start": [
+                        614,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
     ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "conceal",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.query.TSMetadata.conceal: string?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "range",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.treesitter.query.TSMetadata.range: (Range2|Range4|Range6)?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "Range"
-                    }
-                }
-            }
-        ],
-        "indexes": [
-            {
-                "key": {
-                    "kind": "builtin",
-                    "value": "string"
-                },
-                "value": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "integer"
-                            },
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "key": {
-                    "kind": "builtin",
-                    "value": "string"
-                },
-                "value": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "integer"
-                            },
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "key": {
-                    "kind": "builtin",
-                    "value": "string"
-                },
-                "value": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "integer"
-                            },
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            }
-                        ]
-                    }
-                }
-            }
-        ],
-        "kind": "table",
-        "name": "vim.treesitter.query.TSMetadata"
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.treesitter.query.TSMetadata",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/query.lua",
+            "finish": [
+                608,
+                41
+            ],
+            "start": [
+                608,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,95 +1,114 @@
 {
-    "name": "lsp.AnnotatedTextEdit",
-    "documentation": [
-        "```lua",
-        "(class) lsp.AnnotatedTextEdit",
-        "```",
-        "",
-        "---",
-        "",
-        "A special text edit with an additional change annotation.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "annotationId",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.AnnotatedTextEdit.annotationId: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "An identifier to refer to a change annotation stored with a workspace edit.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The actual identifier of the change annotation"
-                ],
-                "meta": [],
+    "documentation": "A special text edit with an additional change annotation.\n",
+    "fields": [
+        {
+            "documentation": "\nThe actual identifier of the change annotation",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.ChangeAnnotationIdentifier"
-                }
+                },
+                "view": "lsp.ChangeAnnotationIdentifier"
             },
-            {
-                "name": "newText",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.AnnotatedTextEdit.newText: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The string to be inserted. For delete operations use an",
-                    "empty string."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "annotationId",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3231,
+                        53
+                    ],
+                    "start": [
+                        3231,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe string to be inserted. For delete operations use an\nempty string.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "range",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.AnnotatedTextEdit.range: lsp.Range",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A range in a text document expressed as (zero-based) start and end positions.",
-                    "",
-                    "If you want to specify a range that contains a line including the line ending",
-                    "character(s) then use an end position denoting the start of the next line.",
-                    "For example:",
-                    "```ts",
-                    "{",
-                    "    start: { line: 5, character: 23 }",
-                    "    end : { line 6, character : 0 }",
-                    "}",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The range of the text document to be manipulated. To insert",
-                    "text into a document create a range where start === end."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "newText",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        960,
+                        24
+                    ],
+                    "start": [
+                        960,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe range of the text document to be manipulated. To insert\ntext into a document create a range where start === end.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.Range"
-                }
+                },
+                "view": "lsp.Range"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "range",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        956,
+                        25
+                    ],
+                    "start": [
+                        956,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.AnnotatedTextEdit"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.AnnotatedTextEdit",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3228,
+                45
+            ],
+            "start": [
+                3228,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

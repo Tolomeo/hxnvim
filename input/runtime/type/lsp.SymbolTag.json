@@ -1,27 +1,31 @@
 {
-    "name": "lsp.SymbolTag",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.SymbolTag Expand to 1",
-        "```",
-        "",
-        "---",
-        "",
-        "Symbol tags are extra annotations that tweak the rendering of a symbol.",
-        "",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- Symbol tags are extra annotations that tweak the rendering of a symbol.",
-        "-- ",
-        "lsp.SymbolTag:",
-        "    | 1 -- Deprecated",
-        "```"
+    "documentation": "```lua\n-- Symbol tags are extra annotations that tweak the rendering of a symbol.\n-- \nlsp.SymbolTag:\n    | 1 -- Deprecated\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "numericliteral",
+            "value": "1"
+        },
+        "view": "1"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "numericliteral",
-        "value": "1"
+    "name": "lsp.SymbolTag",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5278,
+                6
+            ],
+            "start": [
+                5277,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

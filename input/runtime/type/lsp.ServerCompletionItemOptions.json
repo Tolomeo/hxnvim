@@ -1,40 +1,54 @@
 {
-    "name": "lsp.ServerCompletionItemOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ServerCompletionItemOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "labelDetailsSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ServerCompletionItemOptions.labelDetailsSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The server has support for completion item label",
-                    "details (see also `CompletionItemLabelDetails`) when",
-                    "receiving a completion item in a resolve call.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe server has support for completion item label\ndetails (see also `CompletionItemLabelDetails`) when\nreceiving a completion item in a resolve call.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "labelDetailsSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3544,
+                        38
+                    ],
+                    "start": [
+                        3544,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ServerCompletionItemOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ServerCompletionItemOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3537,
+                41
+            ],
+            "start": [
+                3537,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

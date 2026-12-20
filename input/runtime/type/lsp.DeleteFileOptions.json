@@ -1,62 +1,84 @@
 {
-    "name": "lsp.DeleteFileOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DeleteFileOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Delete file options"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "ignoreIfNotExists",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DeleteFileOptions.ignoreIfNotExists: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Ignore the operation if the file doesn't exist."
-                ],
-                "meta": [],
+    "documentation": "Delete file options",
+    "fields": [
+        {
+            "documentation": "\nIgnore the operation if the file doesn't exist.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "recursive",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DeleteFileOptions.recursive: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Delete the content recursively if a folder is denoted."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ignoreIfNotExists",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3284,
+                        36
+                    ],
+                    "start": [
+                        3284,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DeleteFileOptions"
+        },
+        {
+            "documentation": "\nDelete the content recursively if a folder is denoted.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "recursive",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3281,
+                        28
+                    ],
+                    "start": [
+                        3281,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DeleteFileOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3278,
+                31
+            ],
+            "start": [
+                3278,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,40 +1,54 @@
 {
-    "name": "lsp.ShowDocumentClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ShowDocumentClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Client capabilities for the showDocument request.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "support",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ShowDocumentClientCapabilities.support: boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client has support for the showDocument",
-                    "request."
-                ],
-                "meta": [],
+    "documentation": "Client capabilities for the showDocument request.\n",
+    "fields": [
+        {
+            "documentation": "\nThe client has support for the showDocument\nrequest.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "boolean"
-                }
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "support",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4829,
+                        25
+                    ],
+                    "start": [
+                        4829,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ShowDocumentClientCapabilities"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ShowDocumentClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4825,
+                44
+            ],
+            "start": [
+                4825,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

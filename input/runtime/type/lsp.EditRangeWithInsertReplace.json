@@ -1,0 +1,84 @@
+{
+    "documentation": "Edit range variant that includes ranges for insert and replace operations.\n",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.Range"
+                },
+                "view": "lsp.Range"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "insert",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3532,
+                        26
+                    ],
+                    "start": [
+                        3532,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.Range"
+                },
+                "view": "lsp.Range"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "replace",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3534,
+                        27
+                    ],
+                    "start": [
+                        3534,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.EditRangeWithInsertReplace",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3530,
+                40
+            ],
+            "start": [
+                3530,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

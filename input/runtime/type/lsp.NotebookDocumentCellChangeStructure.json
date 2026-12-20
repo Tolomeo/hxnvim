@@ -1,0 +1,120 @@
+{
+    "documentation": "Structural changes to cells in a notebook document.\n",
+    "fields": [
+        {
+            "documentation": "\nThe change to the cell array.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.NotebookCellArrayChange"
+                },
+                "view": "lsp.NotebookCellArrayChange"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "array",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3642,
+                        43
+                    ],
+                    "start": [
+                        3642,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nAdditional closed cell text documents.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.TextDocumentIdentifier"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.TextDocumentIdentifier[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "didClose",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3648,
+                        48
+                    ],
+                    "start": [
+                        3648,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nAdditional opened cell text documents.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.TextDocumentItem"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.TextDocumentItem[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "didOpen",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3645,
+                        41
+                    ],
+                    "start": [
+                        3645,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.NotebookDocumentCellChangeStructure",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3639,
+                49
+            ],
+            "start": [
+                3639,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

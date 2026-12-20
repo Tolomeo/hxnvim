@@ -1,0 +1,54 @@
+{
+    "documentation": "Parameters for the `workspace/textDocumentContent` request.\n",
+    "fields": [
+        {
+            "documentation": "\nThe uri of the text document.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DocumentUri"
+                },
+                "view": "lsp.DocumentUri"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "uri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        784,
+                        29
+                    ],
+                    "start": [
+                        784,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentContentParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                781,
+                39
+            ],
+            "start": [
+                781,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

@@ -1,15 +1,23 @@
 {
-    "name": "vim.api.keyset.empty",
-    "documentation": [
-        "```lua",
-        "(class) vim.api.keyset.empty",
-        "```"
+    "documentation": "",
+    "fields": [],
+    "kind": "class",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "fields": [],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.api.keyset.empty"
+    "name": "vim.api.keyset.empty",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets.gen.lua",
+            "finish": [
+                251,
+                31
+            ],
+            "start": [
+                251,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

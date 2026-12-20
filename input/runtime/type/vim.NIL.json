@@ -1,15 +1,23 @@
 {
-    "name": "vim.NIL",
-    "documentation": [
-        "```lua",
-        "(class) vim.NIL",
-        "```"
+    "documentation": "",
+    "fields": [],
+    "kind": "class",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "fields": [],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.NIL"
+    "name": "vim.NIL",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/builtin.lua",
+            "finish": [
+                65,
+                17
+            ],
+            "start": [
+                65,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

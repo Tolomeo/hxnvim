@@ -1,30 +1,40 @@
 {
-    "name": "vim.snippet.Direction",
-    "documentation": [
-        "```lua",
-        "(alias) vim.snippet.Direction Expand to -1|1",
-        "```",
-        "",
-        "---",
-        "",
-        "```lua",
-        "vim.snippet.Direction:",
-        "    | -1",
-        "    | 1",
-        "```"
+    "documentation": "```lua\nvim.snippet.Direction:\n    | -1\n    | 1\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "-1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                }
+            ]
+        },
+        "view": "-1|1"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "numericliteral",
-                "value": "-1"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "1"
-            }
-        ]
+    "name": "vim.snippet.Direction",
+    "origin": {
+        "location": {
+            "file": "lua/vim/snippet.lua",
+            "finish": [
+                602,
+                39
+            ],
+            "start": [
+                602,
+                11
+            ]
+        },
+        "type": "doc.alias"
     }
 }

@@ -1,0 +1,126 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "predicate name",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "1",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        32,
+                        20
+                    ],
+                    "start": [
+                        32,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "should match",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "2",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        33,
+                        21
+                    ],
+                    "start": [
+                        33,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "the original predicate",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "union",
+                        "types": [
+                            {
+                                "kind": "builtin",
+                                "value": "string"
+                            },
+                            {
+                                "kind": "builtin",
+                                "value": "integer"
+                            }
+                        ]
+                    },
+                    "kind": "array"
+                },
+                "view": "(string|integer)[]"
+            },
+            "kind": "index",
+            "meta": [
+                "public"
+            ],
+            "name": "3",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/query.lua",
+                    "finish": [
+                        34,
+                        32
+                    ],
+                    "start": [
+                        34,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.treesitter.query.ProcessedPredicate",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/query.lua",
+            "finish": [
+                31,
+                49
+            ],
+            "start": [
+                31,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

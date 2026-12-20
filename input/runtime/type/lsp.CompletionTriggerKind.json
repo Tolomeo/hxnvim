@@ -1,40 +1,44 @@
 {
-    "name": "lsp.CompletionTriggerKind",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.CompletionTriggerKind Expand to 1|2|3",
-        "```",
-        "",
-        "---",
-        "",
-        "How a completion was triggered",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- How a completion was triggered",
-        "lsp.CompletionTriggerKind:",
-        "    | 1 -- Invoked",
-        "    | 2 -- TriggerCharacter",
-        "    | 3 -- TriggerForIncompleteCompletions",
-        "```"
+    "documentation": "```lua\n-- How a completion was triggered\nlsp.CompletionTriggerKind:\n    | 1 -- Invoked\n    | 2 -- TriggerCharacter\n    | 3 -- TriggerForIncompleteCompletions\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "2"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "3"
+                }
+            ]
+        },
+        "view": "1|2|3"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "numericliteral",
-                "value": "1"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "2"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "3"
-            }
-        ]
+    "name": "lsp.CompletionTriggerKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5525,
+                6
+            ],
+            "start": [
+                5522,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

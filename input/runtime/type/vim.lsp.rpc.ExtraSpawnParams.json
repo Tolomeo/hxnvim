@@ -1,93 +1,127 @@
 {
-    "name": "vim.lsp.rpc.ExtraSpawnParams",
-    "documentation": [
-        "```lua",
-        "(class) vim.lsp.rpc.ExtraSpawnParams",
-        "```",
-        "",
-        "---",
-        "",
-        " Additional context for the LSP server process."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "cwd",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.rpc.ExtraSpawnParams.cwd: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Working directory for the LSP server process"
-                ],
-                "meta": [],
+    "documentation": " Additional context for the LSP server process.",
+    "fields": [
+        {
+            "documentation": "Working directory for the LSP server process",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
             },
-            {
-                "name": "detached",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.rpc.ExtraSpawnParams.detached: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Detach the LSP server process from the current process"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "env",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.rpc.ExtraSpawnParams.env: table\u003cstring, string\u003e?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Additional environment variables for LSP server process. See |vim.system()|"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "fields": [],
-                        "indexes": [
-                            {
-                                "key": {
-                                    "kind": "builtin",
-                                    "value": "string"
-                                },
-                                "value": {
-                                    "kind": "builtin",
-                                    "value": "string"
-                                }
-                            }
-                        ],
-                        "kind": "table",
-                        "name": ""
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "cwd",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/rpc.lua",
+                    "finish": [
+                        650,
+                        22
+                    ],
+                    "start": [
+                        650,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.lsp.rpc.ExtraSpawnParams"
+        },
+        {
+            "documentation": "Detach the LSP server process from the current process",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "detached",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/rpc.lua",
+                    "finish": [
+                        651,
+                        28
+                    ],
+                    "start": [
+                        651,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "Additional environment variables for LSP server process. See |vim.system()|",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, string>?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "env",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/rpc.lua",
+                    "finish": [
+                        652,
+                        36
+                    ],
+                    "start": [
+                        652,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.rpc.ExtraSpawnParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/rpc.lua",
+            "finish": [
+                648,
+                39
+            ],
+            "start": [
+                648,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

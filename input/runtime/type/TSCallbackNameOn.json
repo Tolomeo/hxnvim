@@ -1,45 +1,52 @@
 {
-    "name": "TSCallbackNameOn",
-    "documentation": [
-        "```lua",
-        "(alias) TSCallbackNameOn Expand to 'on_bytes'|'on_changedtree'|'on_child_added'|'on_child_removed'|'on_detach'",
-        "```",
-        "",
-        "---",
-        "",
-        "```lua",
-        "TSCallbackNameOn:",
-        "    | 'on_changedtree'",
-        "    | 'on_bytes'",
-        "    | 'on_detach'",
-        "    | 'on_child_added'",
-        "    | 'on_child_removed'",
-        "```"
+    "documentation": "```lua\nTSCallbackNameOn:\n    | 'on_changedtree'\n    | 'on_bytes'\n    | 'on_detach'\n    | 'on_child_added'\n    | 'on_child_removed'\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "stringliteral",
+                    "value": "'on_bytes'"
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "'on_changedtree'"
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "'on_child_added'"
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "'on_child_removed'"
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "'on_detach'"
+                }
+            ]
+        },
+        "view": "'on_bytes'|'on_changedtree'|'on_child_added'|'on_child_removed'|'on_detach'"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "stringliteral",
-                "value": "'on_changedtree'"
-            },
-            {
-                "kind": "stringliteral",
-                "value": "'on_bytes'"
-            },
-            {
-                "kind": "stringliteral",
-                "value": "'on_detach'"
-            },
-            {
-                "kind": "stringliteral",
-                "value": "'on_child_added'"
-            },
-            {
-                "kind": "stringliteral",
-                "value": "'on_child_removed'"
-            }
-        ]
+    "name": "TSCallbackNameOn",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/languagetree.lua",
+            "finish": [
+                70,
+                23
+            ],
+            "start": [
+                65,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

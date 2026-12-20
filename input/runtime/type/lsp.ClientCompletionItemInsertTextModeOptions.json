@@ -1,32 +1,57 @@
 {
-    "name": "lsp.ClientCompletionItemInsertTextModeOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientCompletionItemInsertTextModeOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "valueSet",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientCompletionItemInsertTextModeOptions.valueSet: 1|2[]",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "typereference",
                         "value": "lsp.InsertTextMode"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.InsertTextMode[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "valueSet",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5135,
+                        39
+                    ],
+                    "start": [
+                        5135,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientCompletionItemInsertTextModeOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientCompletionItemInsertTextModeOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5133,
+                55
+            ],
+            "start": [
+                5133,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

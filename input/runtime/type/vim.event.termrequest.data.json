@@ -1,0 +1,117 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "builtin",
+                        "value": "integer"
+                    },
+                    "kind": "array"
+                },
+                "view": "integer[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "cursor",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/events.lua",
+                    "finish": [
+                        55,
+                        27
+                    ],
+                    "start": [
+                        55,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "sequence",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/events.lua",
+                    "finish": [
+                        53,
+                        26
+                    ],
+                    "start": [
+                        53,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "terminator",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/events.lua",
+                    "finish": [
+                        54,
+                        28
+                    ],
+                    "start": [
+                        54,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.event.termrequest.data",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/events.lua",
+            "finish": [
+                52,
+                37
+            ],
+            "start": [
+                52,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

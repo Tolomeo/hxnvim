@@ -1,0 +1,99 @@
+{
+    "documentation": "",
+    "infer": {
+        "optional": false,
+        "type": {
+            "fields": [
+                {
+                    "documentation": " Parses the given input into a snippet tree.",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        "view": "string"
+                                    },
+                                    "name": "input"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "arguments": [
+                                                {
+                                                    "kind": "typereference",
+                                                    "value": "vim.snippet.SnippetData"
+                                                }
+                                            ],
+                                            "base": {
+                                                "kind": "typereference",
+                                                "value": "vim.snippet.Node"
+                                            },
+                                            "kind": "typegenericreference"
+                                        },
+                                        "view": "vim.snippet.Node<vim.snippet.SnippetData|{ children: vim.snippet.Node<any>[] }>"
+                                    },
+                                    "name": ""
+                                }
+                            ]
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "parse",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp/_snippet_grammar.lua",
+                            "finish": [
+                                175,
+                                16
+                            ],
+                            "start": [
+                                175,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                }
+            ],
+            "kind": "table"
+        },
+        "view": "table"
+    },
+    "kind": "property",
+    "meta": [
+        "public"
+    ],
+    "name": "_snippet_grammar",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp.lua",
+            "finish": [
+                7,
+                18
+            ],
+            "start": [
+                7,
+                2
+            ]
+        },
+        "type": "tablefield"
+    }
+}

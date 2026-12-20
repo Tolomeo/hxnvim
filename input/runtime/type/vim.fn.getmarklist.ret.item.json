@@ -1,55 +1,167 @@
 {
-    "name": "vim.fn.getmarklist.ret.item",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.getmarklist.ret.item",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "file",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getmarklist.ret.item.file: string",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "mark",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getmarklist.ret.item.mark: string",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "string"
-                }
-            },
-            {
-                "name": "pos",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getmarklist.ret.item.pos: [integer, integer, integer, integer]",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "unknown",
-                    "documentation": []
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "file",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        43,
+                        22
+                    ],
+                    "start": [
+                        43,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fn.getmarklist.ret.item"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "mark",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        41,
+                        22
+                    ],
+                    "start": [
+                        41,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "fields": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "index",
+                            "name": "1"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "index",
+                            "name": "2"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "index",
+                            "name": "3"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "kind": "index",
+                            "name": "4"
+                        }
+                    ],
+                    "kind": "table"
+                },
+                "view": "[integer, integer, integer, integer]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "pos",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        42,
+                        51
+                    ],
+                    "start": [
+                        42,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.getmarklist.ret.item",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                40,
+                38
+            ],
+            "start": [
+                40,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

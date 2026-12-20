@@ -1,0 +1,87 @@
+{
+    "documentation": "The params sent in an open notebook document notification.\n",
+    "fields": [
+        {
+            "documentation": "\nThe text documents that represent the content\nof a notebook cell.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.TextDocumentItem"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.TextDocumentItem[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "cellTextDocuments",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        681,
+                        50
+                    ],
+                    "start": [
+                        681,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe notebook document that got opened.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.NotebookDocument"
+                },
+                "view": "lsp.NotebookDocument"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "notebookDocument",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        677,
+                        47
+                    ],
+                    "start": [
+                        677,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DidOpenNotebookDocumentParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                674,
+                43
+            ],
+            "start": [
+                674,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

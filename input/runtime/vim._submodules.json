@@ -1,0 +1,271 @@
+{
+    "documentation": "",
+    "infer": {
+        "optional": false,
+        "type": {
+            "fields": [
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "fs",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_init_packages.lua",
+                            "finish": [
+                                57,
+                                4
+                            ],
+                            "start": [
+                                57,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "glob",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_init_packages.lua",
+                            "finish": [
+                                58,
+                                6
+                            ],
+                            "start": [
+                                58,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "inspect",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_init_packages.lua",
+                            "finish": [
+                                55,
+                                9
+                            ],
+                            "start": [
+                                55,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "iter",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_init_packages.lua",
+                            "finish": [
+                                59,
+                                6
+                            ],
+                            "start": [
+                                59,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "provider",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_init_packages.lua",
+                            "finish": [
+                                62,
+                                10
+                            ],
+                            "start": [
+                                62,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "re",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_init_packages.lua",
+                            "finish": [
+                                60,
+                                4
+                            ],
+                            "start": [
+                                60,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "text",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_init_packages.lua",
+                            "finish": [
+                                61,
+                                6
+                            ],
+                            "start": [
+                                61,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        "view": "boolean"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "version",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_init_packages.lua",
+                            "finish": [
+                                56,
+                                9
+                            ],
+                            "start": [
+                                56,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                }
+            ],
+            "kind": "table"
+        },
+        "view": "table"
+    },
+    "kind": "property",
+    "meta": [
+        "public"
+    ],
+    "name": "_submodules",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_init_packages.lua",
+            "finish": [
+                54,
+                15
+            ],
+            "start": [
+                54,
+                0
+            ]
+        },
+        "type": "setfield"
+    }
+}

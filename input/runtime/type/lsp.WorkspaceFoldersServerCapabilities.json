@@ -1,73 +1,93 @@
 {
-    "name": "lsp.WorkspaceFoldersServerCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.WorkspaceFoldersServerCapabilities",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "changeNotifications",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WorkspaceFoldersServerCapabilities.changeNotifications: (boolean|string)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether the server wants to receive workspace folder",
-                    "change notifications.",
-                    "",
-                    "If a string is provided the string is treated as an ID",
-                    "under which the notification is registered on the client",
-                    "side. The ID can be used to unregister for these events",
-                    "using the `client/unregisterCapability` request."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nWhether the server wants to receive workspace folder\nchange notifications.\n\nIf a string is provided the string is treated as an ID\nunder which the notification is registered on the client\nside. The ID can be used to unregister for these events\nusing the `client/unregisterCapability` request.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "string"
-                            },
-                            {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            }
-                        ]
-                    }
-                }
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        }
+                    ]
+                },
+                "view": "(boolean|string)?"
             },
-            {
-                "name": "supported",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.WorkspaceFoldersServerCapabilities.supported: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The server has support for workspace folders"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "changeNotifications",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3960,
+                        45
+                    ],
+                    "start": [
+                        3960,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.WorkspaceFoldersServerCapabilities"
+        },
+        {
+            "documentation": "\nThe server has support for workspace folders",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "supported",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3951,
+                        28
+                    ],
+                    "start": [
+                        3951,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.WorkspaceFoldersServerCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3948,
+                48
+            ],
+            "start": [
+                3948,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

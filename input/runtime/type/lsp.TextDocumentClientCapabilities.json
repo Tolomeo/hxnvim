@@ -1,795 +1,984 @@
 {
-    "name": "lsp.TextDocumentClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.TextDocumentClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Text document specific client capabilities."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "callHierarchy",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.callHierarchy: (lsp.CallHierarchyClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the various call hierarchy requests.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "Text document specific client capabilities.",
+    "fields": [
+        {
+            "documentation": "\nCapabilities specific to the various call hierarchy requests.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.CallHierarchyClientCapabilities"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.CallHierarchyClientCapabilities"
+                },
+                "view": "(lsp.CallHierarchyClientCapabilities)?"
             },
-            {
-                "name": "codeAction",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.codeAction: (lsp.CodeActionClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "The Client Capabilities of a {@link CodeActionRequest}.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/codeAction` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.CodeActionClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "codeLens",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.codeLens: (lsp.CodeLensClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "The client capabilities  of a {@link CodeLensRequest}.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/codeLens` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.CodeLensClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "colorProvider",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.colorProvider: (lsp.DocumentColorClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/documentColor` and the",
-                    "`textDocument/colorPresentation` request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.DocumentColorClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "completion",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.completion: (lsp.CompletionClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Completion client capabilities",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/completion` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.CompletionClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "declaration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.declaration: (lsp.DeclarationClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/declaration` request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.DeclarationClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "definition",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.definition: (lsp.DefinitionClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client Capabilities for a {@link DefinitionRequest}.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/definition` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.DefinitionClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "diagnostic",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.diagnostic: (lsp.DiagnosticClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client capabilities specific to diagnostic pull requests.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the diagnostic pull model.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.DiagnosticClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "documentHighlight",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.documentHighlight: (lsp.DocumentHighlightClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client Capabilities for a {@link DocumentHighlightRequest}.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/documentHighlight` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.DocumentHighlightClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "documentLink",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.documentLink: (lsp.DocumentLinkClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "The client capabilities of a {@link DocumentLinkRequest}.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/documentLink` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.DocumentLinkClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "documentSymbol",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.documentSymbol: (lsp.DocumentSymbolClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client Capabilities for a {@link DocumentSymbolRequest}.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/documentSymbol` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.DocumentSymbolClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "filters",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.filters: (lsp.TextDocumentFilterClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Defines which filters the client supports.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.TextDocumentFilterClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "foldingRange",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.foldingRange: (lsp.FoldingRangeClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/foldingRange` request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.FoldingRangeClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "formatting",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.formatting: (lsp.DocumentFormattingClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client capabilities of a {@link DocumentFormattingRequest}.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/formatting` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.DocumentFormattingClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "hover",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.hover: (lsp.HoverClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/hover` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.HoverClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "implementation",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.implementation: (lsp.ImplementationClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/implementation` request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ImplementationClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "inlayHint",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.inlayHint: (lsp.InlayHintClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Inlay hint client capabilities.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/inlayHint` request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.InlayHintClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "inlineCompletion",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.inlineCompletion: (lsp.InlineCompletionClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client capabilities specific to inline completions.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Client capabilities specific to inline completions.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.InlineCompletionClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "inlineValue",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.inlineValue: (lsp.InlineValueClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client capabilities specific to inline values.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/inlineValue` request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.InlineValueClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "linkedEditingRange",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.linkedEditingRange: (lsp.LinkedEditingRangeClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client capabilities for the linked editing range request.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/linkedEditingRange` request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.LinkedEditingRangeClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "moniker",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.moniker: (lsp.MonikerClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client capabilities specific to the moniker request.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Client capabilities specific to the `textDocument/moniker` request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.MonikerClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "onTypeFormatting",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.onTypeFormatting: (lsp.DocumentOnTypeFormattingClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client capabilities of a {@link DocumentOnTypeFormattingRequest}.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/onTypeFormatting` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.DocumentOnTypeFormattingClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "publishDiagnostics",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.publishDiagnostics: (lsp.PublishDiagnosticsClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "The publish diagnostic client capabilities.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/publishDiagnostics` notification."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.PublishDiagnosticsClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "rangeFormatting",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.rangeFormatting: (lsp.DocumentRangeFormattingClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client capabilities of a {@link DocumentRangeFormattingRequest}.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/rangeFormatting` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.DocumentRangeFormattingClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "references",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.references: (lsp.ReferenceClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client Capabilities for a {@link ReferencesRequest}.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/references` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ReferenceClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "rename",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.rename: (lsp.RenameClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/rename` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.RenameClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "selectionRange",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.selectionRange: (lsp.SelectionRangeClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/selectionRange` request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.SelectionRangeClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "semanticTokens",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.semanticTokens: (lsp.SemanticTokensClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the various semantic token request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.SemanticTokensClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "signatureHelp",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.signatureHelp: (lsp.SignatureHelpClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Client Capabilities for a {@link SignatureHelpRequest}.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/signatureHelp` request."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.SignatureHelpClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "synchronization",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.synchronization: (lsp.TextDocumentSyncClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Defines which synchronization capabilities the client supports."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.TextDocumentSyncClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "typeDefinition",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.typeDefinition: (lsp.TypeDefinitionClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Since 3.6.0",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the `textDocument/typeDefinition` request.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.TypeDefinitionClientCapabilities"
-                    }
-                }
-            },
-            {
-                "name": "typeHierarchy",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentClientCapabilities.typeHierarchy: (lsp.TypeHierarchyClientCapabilities)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Capabilities specific to the various type hierarchy requests.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.TypeHierarchyClientCapabilities"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "callHierarchy",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3829,
+                        60
+                    ],
+                    "start": [
+                        3829,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.TextDocumentClientCapabilities"
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/codeAction` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.CodeActionClientCapabilities"
+                },
+                "view": "(lsp.CodeActionClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "codeAction",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3787,
+                        54
+                    ],
+                    "start": [
+                        3787,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/codeLens` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.CodeLensClientCapabilities"
+                },
+                "view": "(lsp.CodeLensClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "codeLens",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3790,
+                        50
+                    ],
+                    "start": [
+                        3790,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/documentColor` and the\n`textDocument/colorPresentation` request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DocumentColorClientCapabilities"
+                },
+                "view": "(lsp.DocumentColorClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "colorProvider",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3799,
+                        60
+                    ],
+                    "start": [
+                        3799,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/completion` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.CompletionClientCapabilities"
+                },
+                "view": "(lsp.CompletionClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "completion",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3751,
+                        54
+                    ],
+                    "start": [
+                        3751,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/declaration` request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DeclarationClientCapabilities"
+                },
+                "view": "(lsp.DeclarationClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "declaration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3762,
+                        56
+                    ],
+                    "start": [
+                        3762,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/definition` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DefinitionClientCapabilities"
+                },
+                "view": "(lsp.DefinitionClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "definition",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3765,
+                        54
+                    ],
+                    "start": [
+                        3765,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the diagnostic pull model.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DiagnosticClientCapabilities"
+                },
+                "view": "(lsp.DiagnosticClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "diagnostic",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3864,
+                        54
+                    ],
+                    "start": [
+                        3864,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/documentHighlight` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DocumentHighlightClientCapabilities"
+                },
+                "view": "(lsp.DocumentHighlightClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "documentHighlight",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3781,
+                        68
+                    ],
+                    "start": [
+                        3781,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/documentLink` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DocumentLinkClientCapabilities"
+                },
+                "view": "(lsp.DocumentLinkClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "documentLink",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3793,
+                        58
+                    ],
+                    "start": [
+                        3793,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/documentSymbol` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DocumentSymbolClientCapabilities"
+                },
+                "view": "(lsp.DocumentSymbolClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "documentSymbol",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3784,
+                        62
+                    ],
+                    "start": [
+                        3784,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nDefines which filters the client supports.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.TextDocumentFilterClientCapabilities"
+                },
+                "view": "(lsp.TextDocumentFilterClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "filters",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3748,
+                        59
+                    ],
+                    "start": [
+                        3748,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/foldingRange` request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.FoldingRangeClientCapabilities"
+                },
+                "view": "(lsp.FoldingRangeClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "foldingRange",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3816,
+                        58
+                    ],
+                    "start": [
+                        3816,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/formatting` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DocumentFormattingClientCapabilities"
+                },
+                "view": "(lsp.DocumentFormattingClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "formatting",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3802,
+                        62
+                    ],
+                    "start": [
+                        3802,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/hover` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.HoverClientCapabilities"
+                },
+                "view": "(lsp.HoverClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "hover",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3754,
+                        44
+                    ],
+                    "start": [
+                        3754,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/implementation` request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ImplementationClientCapabilities"
+                },
+                "view": "(lsp.ImplementationClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "implementation",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3775,
+                        62
+                    ],
+                    "start": [
+                        3775,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/inlayHint` request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.InlayHintClientCapabilities"
+                },
+                "view": "(lsp.InlayHintClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "inlayHint",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3859,
+                        52
+                    ],
+                    "start": [
+                        3859,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nClient capabilities specific to inline completions.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.InlineCompletionClientCapabilities"
+                },
+                "view": "(lsp.InlineCompletionClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "inlineCompletion",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3870,
+                        66
+                    ],
+                    "start": [
+                        3870,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/inlineValue` request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.InlineValueClientCapabilities"
+                },
+                "view": "(lsp.InlineValueClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "inlineValue",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3854,
+                        56
+                    ],
+                    "start": [
+                        3854,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/linkedEditingRange` request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.LinkedEditingRangeClientCapabilities"
+                },
+                "view": "(lsp.LinkedEditingRangeClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "linkedEditingRange",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3839,
+                        70
+                    ],
+                    "start": [
+                        3839,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nClient capabilities specific to the `textDocument/moniker` request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.MonikerClientCapabilities"
+                },
+                "view": "(lsp.MonikerClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "moniker",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3844,
+                        48
+                    ],
+                    "start": [
+                        3844,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/onTypeFormatting` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DocumentOnTypeFormattingClientCapabilities"
+                },
+                "view": "(lsp.DocumentOnTypeFormattingClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "onTypeFormatting",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3808,
+                        74
+                    ],
+                    "start": [
+                        3808,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/publishDiagnostics` notification.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.PublishDiagnosticsClientCapabilities"
+                },
+                "view": "(lsp.PublishDiagnosticsClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "publishDiagnostics",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3824,
+                        70
+                    ],
+                    "start": [
+                        3824,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/rangeFormatting` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DocumentRangeFormattingClientCapabilities"
+                },
+                "view": "(lsp.DocumentRangeFormattingClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "rangeFormatting",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3805,
+                        72
+                    ],
+                    "start": [
+                        3805,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/references` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ReferenceClientCapabilities"
+                },
+                "view": "(lsp.ReferenceClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "references",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3778,
+                        53
+                    ],
+                    "start": [
+                        3778,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/rename` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.RenameClientCapabilities"
+                },
+                "view": "(lsp.RenameClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "rename",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3811,
+                        46
+                    ],
+                    "start": [
+                        3811,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/selectionRange` request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.SelectionRangeClientCapabilities"
+                },
+                "view": "(lsp.SelectionRangeClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "selectionRange",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3821,
+                        62
+                    ],
+                    "start": [
+                        3821,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the various semantic token request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.SemanticTokensClientCapabilities"
+                },
+                "view": "(lsp.SemanticTokensClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "semanticTokens",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3834,
+                        62
+                    ],
+                    "start": [
+                        3834,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/signatureHelp` request.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.SignatureHelpClientCapabilities"
+                },
+                "view": "(lsp.SignatureHelpClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "signatureHelp",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3757,
+                        60
+                    ],
+                    "start": [
+                        3757,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nDefines which synchronization capabilities the client supports.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.TextDocumentSyncClientCapabilities"
+                },
+                "view": "(lsp.TextDocumentSyncClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "synchronization",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3743,
+                        65
+                    ],
+                    "start": [
+                        3743,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the `textDocument/typeDefinition` request.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.TypeDefinitionClientCapabilities"
+                },
+                "view": "(lsp.TypeDefinitionClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "typeDefinition",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3770,
+                        62
+                    ],
+                    "start": [
+                        3770,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nCapabilities specific to the various type hierarchy requests.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.TypeHierarchyClientCapabilities"
+                },
+                "view": "(lsp.TypeHierarchyClientCapabilities)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "typeHierarchy",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3849,
+                        60
+                    ],
+                    "start": [
+                        3849,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3740,
+                44
+            ],
+            "start": [
+                3740,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

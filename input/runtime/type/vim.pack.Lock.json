@@ -1,0 +1,67 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "Map from plugin name to its lock data.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "vim.pack.LockData"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, vim.pack.LockData>"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "plugins",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/pack.lua",
+                    "finish": [
+                        220,
+                        51
+                    ],
+                    "start": [
+                        220,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "private"
+    ],
+    "name": "vim.pack.Lock",
+    "origin": {
+        "location": {
+            "file": "lua/vim/pack.lua",
+            "finish": [
+                219,
+                34
+            ],
+            "start": [
+                219,
+                21
+            ]
+        },
+        "type": "doc.class"
+    }
+}

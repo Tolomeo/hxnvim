@@ -1,141 +1,234 @@
 {
-    "name": "vim.api.keyset.create_autocmd.callback_args",
-    "documentation": [
-        "```lua",
-        "(class) vim.api.keyset.create_autocmd.callback_args",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "buf",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_autocmd.callback_args.buf: integer",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "expanded value of \u003cabuf\u003e"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "expanded value of <abuf>",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "data",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_autocmd.callback_args.data: any",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "arbitrary data passed from |nvim_exec_autocmds()|                       *event-data*"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "any"
-                    }
-                }
-            },
-            {
-                "name": "event",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_autocmd.callback_args.event: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "name of the triggered event |autocmd-events|"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "string"
-                }
-            },
-            {
-                "name": "file",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_autocmd.callback_args.file: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "expanded value of \u003cafile\u003e"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "string"
-                }
-            },
-            {
-                "name": "group",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_autocmd.callback_args.group: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "autocommand group id, if any"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
-            },
-            {
-                "name": "id",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_autocmd.callback_args.id: integer",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "autocommand id"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "integer"
-                }
-            },
-            {
-                "name": "match",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.create_autocmd.callback_args.match: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "expanded value of \u003camatch\u003e"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "string"
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "buf",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        76,
+                        22
+                    ],
+                    "start": [
+                        76,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.api.keyset.create_autocmd.callback_args"
+        },
+        {
+            "documentation": "arbitrary data passed from |nvim_exec_autocmds()|",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "any"
+                },
+                "view": "any"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "data",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        78,
+                        20
+                    ],
+                    "start": [
+                        78,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "name of the triggered event |autocmd-events|",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "event",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        73,
+                        23
+                    ],
+                    "start": [
+                        73,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "expanded value of <afile>",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "file",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        77,
+                        22
+                    ],
+                    "start": [
+                        77,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "autocommand group id, if any",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "group",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        74,
+                        25
+                    ],
+                    "start": [
+                        74,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "autocommand id",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "id",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        72,
+                        21
+                    ],
+                    "start": [
+                        72,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "expanded value of <amatch>",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "match",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        75,
+                        23
+                    ],
+                    "start": [
+                        75,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.create_autocmd.callback_args",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets_extra.lua",
+            "finish": [
+                71,
+                54
+            ],
+            "start": [
+                71,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

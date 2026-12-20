@@ -1,0 +1,114 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "client_id",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/events.lua",
+                    "finish": [
+                        13,
+                        28
+                    ],
+                    "start": [
+                        13,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "method",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/events.lua",
+                    "finish": [
+                        14,
+                        24
+                    ],
+                    "start": [
+                        14,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "table"
+                },
+                "view": "table"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "params",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/events.lua",
+                    "finish": [
+                        15,
+                        23
+                    ],
+                    "start": [
+                        15,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.event.lspnotify.data",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/events.lua",
+            "finish": [
+                12,
+                35
+            ],
+            "start": [
+                12,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

@@ -1,0 +1,144 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nBuffer to save the response body to.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "outbuf",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/net.lua",
+                    "finish": [
+                        15,
+                        25
+                    ],
+                    "start": [
+                        15,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nFile path to save the response body to.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "outpath",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/net.lua",
+                    "finish": [
+                        12,
+                        25
+                    ],
+                    "start": [
+                        12,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nNumber of retries on transient failures (default: 3).",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "retry",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/net.lua",
+                    "finish": [
+                        9,
+                        24
+                    ],
+                    "start": [
+                        9,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nEnables verbose output.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "verbose",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/net.lua",
+                    "finish": [
+                        6,
+                        26
+                    ],
+                    "start": [
+                        6,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.net.request.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/net.lua",
+            "finish": [
+                2,
+                30
+            ],
+            "start": [
+                2,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

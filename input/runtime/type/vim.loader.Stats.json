@@ -1,0 +1,84 @@
+{
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "arguments": [
+                {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                {
+                    "fields": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "number"
+                                },
+                                "view": "number"
+                            },
+                            "kind": "property",
+                            "name": "total"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "number"
+                                },
+                                "view": "number"
+                            },
+                            "kind": "property",
+                            "name": "time"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": true,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "number"
+                                },
+                                "view": "number?"
+                            },
+                            "kind": "index",
+                            "name": "string"
+                        }
+                    ],
+                    "kind": "table"
+                }
+            ],
+            "base": {
+                "kind": "builtin",
+                "value": "table"
+            },
+            "kind": "typegenericreference"
+        },
+        "view": "table<string, { total: number, time: number, [string]: number? }?>"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.loader.Stats",
+    "origin": {
+        "location": {
+            "file": "lua/vim/loader.lua",
+            "finish": [
+                48,
+                89
+            ],
+            "start": [
+                48,
+                11
+            ]
+        },
+        "type": "doc.alias"
+    }
+}

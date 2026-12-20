@@ -1,86 +1,117 @@
 {
-    "name": "lsp.MarkdownClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.MarkdownClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Client capabilities specific to the used markdown parser.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "allowedTags",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.MarkdownClientCapabilities.allowedTags: string[]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A list of HTML tags that the client allows / supports in",
-                    "Markdown.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "Client capabilities specific to the used markdown parser.\n",
+    "fields": [
+        {
+            "documentation": "\nA list of HTML tags that the client allows / supports in\nMarkdown.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
-                            "kind": "builtin",
-                            "value": "string"
-                        }
-                    }
-                }
+                    "items": {
+                        "kind": "builtin",
+                        "value": "string"
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]?"
             },
-            {
-                "name": "parser",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.MarkdownClientCapabilities.parser: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The name of the parser."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "allowedTags",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4868,
+                        31
+                    ],
+                    "start": [
+                        4868,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe name of the parser.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "version",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.MarkdownClientCapabilities.version: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The version of the parser."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "parser",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4859,
+                        23
+                    ],
+                    "start": [
+                        4859,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.MarkdownClientCapabilities"
+        },
+        {
+            "documentation": "\nThe version of the parser.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "version",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4862,
+                        25
+                    ],
+                    "start": [
+                        4862,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.MarkdownClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4856,
+                40
+            ],
+            "start": [
+                4856,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

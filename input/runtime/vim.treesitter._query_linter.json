@@ -1,0 +1,237 @@
+{
+    "documentation": "",
+    "infer": {
+        "optional": false,
+        "type": {
+            "fields": [
+                {
+                    "documentation": "",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "integer"
+                                        },
+                                        "view": "integer"
+                                    },
+                                    "name": "buf"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": []
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "clear",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter/_query_linter.lua",
+                            "finish": [
+                                197,
+                                16
+                            ],
+                            "start": [
+                                197,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "@*param* `buf` — Buffer to lint\n\n@*param* `opts` — Options for linting",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "Buffer to lint",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "integer"
+                                        },
+                                        "view": "integer"
+                                    },
+                                    "name": "buf"
+                                },
+                                {
+                                    "documentation": "Options for linting",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "union",
+                                            "types": [
+                                                {
+                                                    "kind": "typereference",
+                                                    "value": "QueryLinterNormalizedOpts"
+                                                },
+                                                {
+                                                    "kind": "typereference",
+                                                    "value": "vim.treesitter.query.lint.Opts"
+                                                },
+                                                {
+                                                    "kind": "builtin",
+                                                    "value": "nil"
+                                                }
+                                            ]
+                                        },
+                                        "view": "QueryLinterNormalizedOpts|vim.treesitter.query.lint.Opts|nil"
+                                    },
+                                    "name": "opts"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": []
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "lint",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter/_query_linter.lua",
+                            "finish": [
+                                160,
+                                15
+                            ],
+                            "start": [
+                                160,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "```lua\nfindstart:\n    | 0\n    | 1\n```",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "union",
+                                            "types": [
+                                                {
+                                                    "kind": "numericliteral",
+                                                    "value": "0"
+                                                },
+                                                {
+                                                    "kind": "numericliteral",
+                                                    "value": "1"
+                                                }
+                                            ]
+                                        },
+                                        "view": "0|1"
+                                    },
+                                    "name": "findstart"
+                                },
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        "view": "string"
+                                    },
+                                    "name": "base"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": false,
+                                        "type": {
+                                            "kind": "union",
+                                            "types": [
+                                                {
+                                                    "kind": "builtin",
+                                                    "value": "integer"
+                                                },
+                                                {
+                                                    "kind": "builtin",
+                                                    "value": "table"
+                                                }
+                                            ]
+                                        },
+                                        "view": "integer|table"
+                                    },
+                                    "name": ""
+                                }
+                            ]
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "omnifunc",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter/_query_linter.lua",
+                            "finish": [
+                                203,
+                                19
+                            ],
+                            "start": [
+                                203,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                }
+            ],
+            "kind": "table"
+        },
+        "view": "table"
+    },
+    "kind": "property",
+    "meta": [
+        "public"
+    ],
+    "name": "_query_linter",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter.lua",
+            "finish": [
+                7,
+                15
+            ],
+            "start": [
+                7,
+                2
+            ]
+        },
+        "type": "tablefield"
+    }
+}

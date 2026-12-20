@@ -1,41 +1,54 @@
 {
-    "name": "lsp.ExecuteCommandClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ExecuteCommandClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "The client capabilities of a {@link ExecuteCommandRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ExecuteCommandClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Execute command supports dynamic registration."
-                ],
-                "meta": [],
+    "documentation": "The client capabilities of a {@link ExecuteCommandRequest}.",
+    "fields": [
+        {
+            "documentation": "\nExecute command supports dynamic registration.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4198,
+                        38
+                    ],
+                    "start": [
+                        4198,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ExecuteCommandClientCapabilities"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ExecuteCommandClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4195,
+                46
+            ],
+            "start": [
+                4195,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

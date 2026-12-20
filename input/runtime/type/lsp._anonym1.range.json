@@ -1,15 +1,23 @@
 {
-    "name": "lsp._anonym1.range",
-    "documentation": [
-        "```lua",
-        "(class) lsp._anonym1.range",
-        "```"
+    "documentation": "",
+    "fields": [],
+    "kind": "class",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "fields": [],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp._anonym1.range"
+    "name": "lsp._anonym1.range",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5728,
+                28
+            ],
+            "start": [
+                5728,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

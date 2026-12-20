@@ -1,0 +1,54 @@
+{
+    "documentation": "Additional data about a workspace edit.\n",
+    "fields": [
+        {
+            "documentation": "\nSignal to the editor that this edit is a refactoring.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "isRefactoring",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3196,
+                        32
+                    ],
+                    "start": [
+                        3196,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.WorkspaceEditMetadata",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3193,
+                35
+            ],
+            "start": [
+                3193,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

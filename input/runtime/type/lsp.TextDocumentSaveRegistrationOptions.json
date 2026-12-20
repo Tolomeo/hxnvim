@@ -1,0 +1,93 @@
+{
+    "documentation": "Save registration options.",
+    "fields": [
+        {
+            "documentation": "\nA document selector to identify the scope of the registration. If set to null\nthe document selector provided on the client side will be used.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "typereference",
+                            "value": "lsp.DocumentSelector"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "lsp.null"
+                        }
+                    ]
+                },
+                "view": "lsp.DocumentSelector|lsp.null"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "documentSelector",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        110,
+                        56
+                    ],
+                    "start": [
+                        110,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe client is supposed to include the content on save.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "includeText",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2671,
+                        30
+                    ],
+                    "start": [
+                        2671,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentSaveRegistrationOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                940,
+                103
+            ],
+            "start": [
+                940,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

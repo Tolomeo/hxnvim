@@ -1,0 +1,87 @@
+{
+    "documentation": "Represents an incoming call, e.g. a caller of a method or constructor.\n",
+    "fields": [
+        {
+            "documentation": "\nThe item that makes the call.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.CallHierarchyItem"
+                },
+                "view": "lsp.CallHierarchyItem"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "from",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        240,
+                        36
+                    ],
+                    "start": [
+                        240,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe ranges at which the calls appear. This is relative to the caller\ndenoted by {@link CallHierarchyIncomingCall.from `this.from`}.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.Range"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.Range[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "fromRanges",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        244,
+                        32
+                    ],
+                    "start": [
+                        244,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CallHierarchyIncomingCall",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                237,
+                39
+            ],
+            "start": [
+                237,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

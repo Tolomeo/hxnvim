@@ -1,0 +1,148 @@
+{
+    "documentation": "",
+    "infer": {
+        "optional": false,
+        "type": {
+            "fields": [
+                {
+                    "documentation": " @nodoc\n\n@*param* `lang` — language to open the query editor for.\n\n@*return* — `true` on success, `nil` on failure\n\n@*return* `error` — message, if applicable",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "language to open the query editor for.",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        "view": "string?"
+                                    },
+                                    "name": "lang"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": [
+                                {
+                                    "documentation": "`true` on success, `nil` on failure",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "boolean"
+                                        },
+                                        "view": "boolean?"
+                                    },
+                                    "name": ""
+                                },
+                                {
+                                    "documentation": "message, if applicable",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "builtin",
+                                            "value": "string"
+                                        },
+                                        "view": "string?"
+                                    },
+                                    "name": "error"
+                                }
+                            ]
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "edit_query",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter/dev.lua",
+                            "finish": [
+                                631,
+                                21
+                            ],
+                            "start": [
+                                631,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": " @nodoc",
+                    "infer": {
+                        "optional": false,
+                        "type": {
+                            "arguments": [
+                                {
+                                    "documentation": "",
+                                    "infer": {
+                                        "optional": true,
+                                        "type": {
+                                            "kind": "typereference",
+                                            "value": "vim.treesitter.dev.inspect_tree.Opts"
+                                        },
+                                        "view": "(vim.treesitter.dev.inspect_tree.Opts)?"
+                                    },
+                                    "name": "opts"
+                                }
+                            ],
+                            "generics": [],
+                            "kind": "function",
+                            "overloads": [],
+                            "returns": []
+                        },
+                        "view": "function"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "inspect_tree",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter/dev.lua",
+                            "finish": [
+                                342,
+                                23
+                            ],
+                            "start": [
+                                342,
+                                9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                }
+            ],
+            "kind": "table"
+        },
+        "view": "table"
+    },
+    "kind": "property",
+    "meta": [
+        "public"
+    ],
+    "name": "dev",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter.lua",
+            "finish": [
+                9,
+                5
+            ],
+            "start": [
+                9,
+                2
+            ]
+        },
+        "type": "tablefield"
+    }
+}

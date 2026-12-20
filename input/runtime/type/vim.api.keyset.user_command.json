@@ -1,208 +1,384 @@
 {
-    "name": "vim.api.keyset.user_command",
-    "documentation": [
-        "```lua",
-        "(class) vim.api.keyset.user_command",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "addr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.addr: any",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "any"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "any"
+                },
+                "view": "any"
             },
-            {
-                "name": "bang",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.bang: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "bar",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.bar: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "complete",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.complete: any",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "any"
-                    }
-                }
-            },
-            {
-                "name": "count",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.count: any",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "any"
-                    }
-                }
-            },
-            {
-                "name": "desc",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.desc: any",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "any"
-                    }
-                }
-            },
-            {
-                "name": "force",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.force: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "keepscript",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.keepscript: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "nargs",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.nargs: any",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "any"
-                    }
-                }
-            },
-            {
-                "name": "preview",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.preview: any",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "any"
-                    }
-                }
-            },
-            {
-                "name": "range",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.range: any",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "any"
-                    }
-                }
-            },
-            {
-                "name": "register",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.user_command.register: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "addr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        451,
+                        20
+                    ],
+                    "start": [
+                        451,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.api.keyset.user_command"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bang",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        452,
+                        24
+                    ],
+                    "start": [
+                        452,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bar",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        453,
+                        23
+                    ],
+                    "start": [
+                        453,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "any"
+                },
+                "view": "any"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "complete",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        454,
+                        24
+                    ],
+                    "start": [
+                        454,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "any"
+                },
+                "view": "any"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "count",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        455,
+                        21
+                    ],
+                    "start": [
+                        455,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "any"
+                },
+                "view": "any"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "desc",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        456,
+                        20
+                    ],
+                    "start": [
+                        456,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "force",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        457,
+                        25
+                    ],
+                    "start": [
+                        457,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "keepscript",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        458,
+                        30
+                    ],
+                    "start": [
+                        458,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "any"
+                },
+                "view": "any"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "nargs",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        459,
+                        21
+                    ],
+                    "start": [
+                        459,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "any"
+                },
+                "view": "any"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "preview",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        460,
+                        23
+                    ],
+                    "start": [
+                        460,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "any"
+                },
+                "view": "any"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "range",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        461,
+                        21
+                    ],
+                    "start": [
+                        461,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "register",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        462,
+                        28
+                    ],
+                    "start": [
+                        462,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.user_command",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets.gen.lua",
+            "finish": [
+                450,
+                38
+            ],
+            "start": [
+                450,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

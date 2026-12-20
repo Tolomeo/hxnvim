@@ -1,36 +1,54 @@
 {
-    "name": "vim.lsp.codelens.refresh.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.lsp.codelens.refresh.Opts",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "bufnr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.codelens.refresh.Opts.bufnr: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "filter by buffer. All buffers if nil, 0 for current buffer"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bufnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/codelens.lua",
+                    "finish": [
+                        547,
+                        24
+                    ],
+                    "start": [
+                        547,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.lsp.codelens.refresh.Opts"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.codelens.refresh.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/codelens.lua",
+            "finish": [
+                545,
+                39
+            ],
+            "start": [
+                545,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

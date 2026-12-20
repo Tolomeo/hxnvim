@@ -1,42 +1,84 @@
 {
-    "name": "uv.pipe.fds",
-    "documentation": [
-        "```lua",
-        "(class) uv.pipe.fds",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "read",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.pipe.fds.read: integer",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\n (file descriptor)",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "write",
-                "documentation": [
-                    "```lua",
-                    "(field) uv.pipe.fds.write: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "read",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        2293,
+                        23
+                    ],
+                    "start": [
+                        2293,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n (file descriptor)",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "write",
+            "origin": {
+                "location": {
+                    "file": "lua/uv/_meta.lua",
+                    "finish": [
+                        2296,
+                        24
+                    ],
+                    "start": [
+                        2296,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "uv.pipe.fds"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "uv.pipe.fds",
+    "origin": {
+        "location": {
+            "file": "lua/uv/_meta.lua",
+            "finish": [
+                2290,
+                22
+            ],
+            "start": [
+                2290,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

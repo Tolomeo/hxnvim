@@ -1,98 +1,144 @@
 {
-    "name": "lsp.DiagnosticOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DiagnosticOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Diagnostic options.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "identifier",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticOptions.identifier: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "An optional identifier under which the diagnostics are",
-                    "managed by the client."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "interFileDependencies",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticOptions.interFileDependencies: boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether the language has inter file dependencies meaning that",
-                    "editing code in one file can result in a different diagnostic",
-                    "set in another file. Inter file dependencies are common for",
-                    "most programming languages and typically uncommon for linters."
-                ],
-                "meta": [],
+    "documentation": "Diagnostic options.\n",
+    "fields": [
+        {
+            "documentation": "\nAn optional identifier under which the diagnostics are\nmanaged by the client.",
+            "infer": {
+                "optional": true,
                 "type": {
                     "kind": "builtin",
-                    "value": "boolean"
-                }
+                    "value": "string"
+                },
+                "view": "string?"
             },
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "workspaceDiagnostics",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DiagnosticOptions.workspaceDiagnostics: boolean",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The server provides support for workspace diagnostics as well."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "identifier",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2258,
+                        28
+                    ],
+                    "start": [
+                        2258,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DiagnosticOptions"
+        },
+        {
+            "documentation": "\nWhether the language has inter file dependencies meaning that\nediting code in one file can result in a different diagnostic\nset in another file. Inter file dependencies are common for\nmost programming languages and typically uncommon for linters.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "interFileDependencies",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2264,
+                        39
+                    ],
+                    "start": [
+                        2264,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe server provides support for workspace diagnostics as well.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workspaceDiagnostics",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2267,
+                        38
+                    ],
+                    "start": [
+                        2267,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DiagnosticOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2254,
+                60
+            ],
+            "start": [
+                2254,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

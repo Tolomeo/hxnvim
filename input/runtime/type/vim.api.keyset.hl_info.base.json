@@ -1,0 +1,444 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "altfont",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        144,
+                        24
+                    ],
+                    "start": [
+                        144,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bold",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        135,
+                        21
+                    ],
+                    "start": [
+                        135,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ctermbg",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        147,
+                        27
+                    ],
+                    "start": [
+                        147,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "ctermfg",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        146,
+                        27
+                    ],
+                    "start": [
+                        146,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "italic",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        136,
+                        23
+                    ],
+                    "start": [
+                        136,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "nocombine",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        145,
+                        26
+                    ],
+                    "start": [
+                        145,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "reverse",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        134,
+                        24
+                    ],
+                    "start": [
+                        134,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "standout",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        142,
+                        25
+                    ],
+                    "start": [
+                        142,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "strikethrough",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        143,
+                        30
+                    ],
+                    "start": [
+                        143,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "undercurl",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        138,
+                        26
+                    ],
+                    "start": [
+                        138,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "underdashed",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        141,
+                        28
+                    ],
+                    "start": [
+                        141,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "underdotted",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        140,
+                        28
+                    ],
+                    "start": [
+                        140,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "underdouble",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        139,
+                        28
+                    ],
+                    "start": [
+                        139,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "booleanliteral",
+                    "value": "true"
+                },
+                "view": "true?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "underline",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets_extra.lua",
+                    "finish": [
+                        137,
+                        26
+                    ],
+                    "start": [
+                        137,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.hl_info.base",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets_extra.lua",
+            "finish": [
+                133,
+                38
+            ],
+            "start": [
+                133,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

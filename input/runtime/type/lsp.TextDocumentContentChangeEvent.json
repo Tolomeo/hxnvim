@@ -1,0 +1,40 @@
+{
+    "documentation": "An event describing a change to a text document. If only a text is provided\nit is considered to be the full content of the document.",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "typereference",
+                    "value": "lsp.TextDocumentContentChangePartial"
+                },
+                {
+                    "kind": "typereference",
+                    "value": "lsp.TextDocumentContentChangeWholeDocument"
+                }
+            ]
+        },
+        "view": "lsp.TextDocumentContentChangePartial|lsp.TextDocumentContentChangeWholeDocument"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentContentChangeEvent",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5659,
+                124
+            ],
+            "start": [
+                5659,
+                10
+            ]
+        },
+        "type": "doc.alias"
+    }
+}

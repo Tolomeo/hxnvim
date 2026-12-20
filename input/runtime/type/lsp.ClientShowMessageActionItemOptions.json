@@ -1,39 +1,54 @@
 {
-    "name": "lsp.ClientShowMessageActionItemOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientShowMessageActionItemOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "additionalPropertiesSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientShowMessageActionItemOptions.additionalPropertiesSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether the client supports additional attributes which",
-                    "are preserved and send back to the server in the",
-                    "request's response."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nWhether the client supports additional attributes which\nare preserved and send back to the server in the\nrequest's response.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "additionalPropertiesSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5118,
+                        46
+                    ],
+                    "start": [
+                        5118,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientShowMessageActionItemOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientShowMessageActionItemOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5113,
+                48
+            ],
+            "start": [
+                5113,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

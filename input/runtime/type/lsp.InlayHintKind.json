@@ -1,37 +1,40 @@
 {
-    "name": "lsp.InlayHintKind",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.InlayHintKind Expand to 1|2",
-        "```",
-        "",
-        "---",
-        "",
-        "Inlay hint kinds.",
-        "",
-        "",
-        "---",
-        "",
-        "```lua",
-        "-- Inlay hint kinds.",
-        "-- ",
-        "lsp.InlayHintKind:",
-        "    | 1 -- Type",
-        "    | 2 -- Parameter",
-        "```"
+    "documentation": "```lua\n-- Inlay hint kinds.\n-- \nlsp.InlayHintKind:\n    | 1 -- Type\n    | 2 -- Parameter\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "numericliteral",
+                    "value": "1"
+                },
+                {
+                    "kind": "numericliteral",
+                    "value": "2"
+                }
+            ]
+        },
+        "view": "1|2"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "numericliteral",
-                "value": "1"
-            },
-            {
-                "kind": "numericliteral",
-                "value": "2"
-            }
-        ]
+    "name": "lsp.InlayHintKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5303,
+                6
+            ],
+            "start": [
+                5301,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

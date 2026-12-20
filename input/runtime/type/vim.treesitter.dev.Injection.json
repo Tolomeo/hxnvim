@@ -1,0 +1,84 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "Source language of this injection",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lang",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/dev.lua",
+                    "finish": [
+                        28,
+                        21
+                    ],
+                    "start": [
+                        28,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "Root node of the injection",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "TSNode"
+                },
+                "view": "TSNode"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "root",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/dev.lua",
+                    "finish": [
+                        29,
+                        21
+                    ],
+                    "start": [
+                        29,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "private"
+    ],
+    "name": "vim.treesitter.dev.Injection",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/dev.lua",
+            "finish": [
+                27,
+                48
+            ],
+            "start": [
+                27,
+                20
+            ]
+        },
+        "type": "doc.class"
+    }
+}

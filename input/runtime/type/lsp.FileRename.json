@@ -1,0 +1,84 @@
+{
+    "documentation": "Represents information on a file/folder rename.\n",
+    "fields": [
+        {
+            "documentation": "\nA file:// URI for the new location of the file/folder being renamed.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "newUri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2045,
+                        23
+                    ],
+                    "start": [
+                        2045,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nA file:// URI for the original location of the file/folder being renamed.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "oldUri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2042,
+                        23
+                    ],
+                    "start": [
+                        2042,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.FileRename",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2039,
+                24
+            ],
+            "start": [
+                2039,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

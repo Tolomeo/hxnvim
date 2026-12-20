@@ -1,260 +1,387 @@
 {
-    "name": "TSTree",
-    "documentation": [
-        "```lua",
-        "(class) TSTree",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "copy",
-                "documentation": [
-                    "```lua",
-                    "(method) TSTree:copy()",
-                    "  -\u003e TSTree",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " Returns a copy of the `TSTree`."
-                ],
-                "meta": [
-                    "method"
-                ],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": " Returns a copy of the `TSTree`.",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "function",
-                    "arguments": [],
-                    "generics": [],
-                    "name": "copy",
-                    "overloads": [],
-                    "returns": [
-                        {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "typereference",
-                                "value": "TSTree"
-                            }
-                        }
-                    ]
-                }
-            },
-            {
-                "name": "edit",
-                "documentation": [
-                    "```lua",
-                    "(method) TSTree:edit(start_byte: integer, end_byte_old: integer, end_byte_new: integer, start_row: integer, start_col: integer, end_row_old: integer, end_col_old: integer, end_row_new: integer, end_col_new: integer)",
-                    "  -\u003e TSTree",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " stylua: ignore"
-                ],
-                "meta": [
-                    "method"
-                ],
-                "type": {
-                    "kind": "function",
                     "arguments": [
                         {
-                            "documentation": [],
-                            "name": "start_byte",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            }
-                        },
-                        {
-                            "documentation": [],
-                            "name": "end_byte_old",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            }
-                        },
-                        {
-                            "documentation": [],
-                            "name": "end_byte_new",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            }
-                        },
-                        {
-                            "documentation": [],
-                            "name": "start_row",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            }
-                        },
-                        {
-                            "documentation": [],
-                            "name": "start_col",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            }
-                        },
-                        {
-                            "documentation": [],
-                            "name": "end_row_old",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            }
-                        },
-                        {
-                            "documentation": [],
-                            "name": "end_col_old",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            }
-                        },
-                        {
-                            "documentation": [],
-                            "name": "end_row_new",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            }
-                        },
-                        {
-                            "documentation": [],
-                            "name": "end_col_new",
-                            "optional": false,
-                            "type": {
-                                "kind": "builtin",
-                                "value": "integer"
-                            }
-                        }
-                    ],
-                    "generics": [],
-                    "name": "edit",
-                    "overloads": [],
-                    "returns": [
-                        {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "typereference",
-                                "value": "TSTree"
-                            }
-                        }
-                    ]
-                }
-            },
-            {
-                "name": "included_ranges",
-                "documentation": [
-                    "```lua",
-                    "(method) TSTree:included_ranges(include_bytes: true)",
-                    "  -\u003e Range6[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "include_bytes:",
-                    "    | true",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "(method) TSTree:included_ranges(include_bytes: false)",
-                    "  -\u003e Range4[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "include_bytes:",
-                    "    | false",
-                    "```"
-                ],
-                "meta": [
-                    "method"
-                ],
-                "type": {
-                    "kind": "function",
-                    "arguments": [
-                        {
-                            "documentation": [],
-                            "name": "include_bytes",
-                            "optional": false,
-                            "type": {
-                                "kind": "booleanliteral",
-                                "value": "true"
-                            }
-                        }
-                    ],
-                    "generics": [],
-                    "name": "included_ranges",
-                    "overloads": [],
-                    "returns": [
-                        {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "array",
-                                "items": {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
                                     "kind": "typereference",
-                                    "value": "Range6"
-                                }
-                            }
+                                    "value": "TSTree"
+                                },
+                                "view": "TSTree"
+                            },
+                            "name": "self"
                         }
-                    ]
-                }
-            },
-            {
-                "name": "root",
-                "documentation": [
-                    "```lua",
-                    "(method) TSTree:root()",
-                    "  -\u003e TSNode",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " Return the root node of this tree."
-                ],
-                "meta": [
-                    "method"
-                ],
-                "type": {
-                    "kind": "function",
-                    "arguments": [],
+                    ],
                     "generics": [],
-                    "name": "root",
+                    "kind": "function",
                     "overloads": [],
                     "returns": [
                         {
-                            "documentation": [],
-                            "name": "",
-                            "type": {
-                                "kind": "typereference",
-                                "value": "TSNode"
-                            }
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "TSTree"
+                                },
+                                "view": "TSTree"
+                            },
+                            "name": ""
                         }
                     ]
-                }
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "public"
+            ],
+            "name": "copy",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/tstree.lua",
+                    "finish": [
+                        34,
+                        20
+                    ],
+                    "start": [
+                        34,
+                        9
+                    ]
+                },
+                "type": "setmethod"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "TSTree"
+        },
+        {
+            "documentation": " stylua: ignore",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "TSTree"
+                                },
+                                "view": "TSTree"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "start_byte"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "end_byte_old"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "end_byte_new"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "start_row"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "start_col"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "end_row_old"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "end_col_old"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "end_row_new"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "end_col_new"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "TSTree"
+                                },
+                                "view": "TSTree"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "public"
+            ],
+            "name": "edit",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/tstree.lua",
+                    "finish": [
+                        30,
+                        20
+                    ],
+                    "start": [
+                        30,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "```lua\ninclude_bytes:\n    | true\n```",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "TSTree"
+                                },
+                                "view": "TSTree"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "booleanliteral",
+                                    "value": "false"
+                                },
+                                "view": "false"
+                            },
+                            "name": "include_bytes"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "items": {
+                                        "kind": "typereference",
+                                        "value": "Range4"
+                                    },
+                                    "kind": "array"
+                                },
+                                "view": "Range4[]"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "public"
+            ],
+            "name": "included_ranges",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/tstree.lua",
+                    "finish": [
+                        39,
+                        31
+                    ],
+                    "start": [
+                        39,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": " Return the root node of this tree.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "TSTree"
+                                },
+                                "view": "TSTree"
+                            },
+                            "name": "self"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "TSNode"
+                                },
+                                "view": "TSNode"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "public"
+            ],
+            "name": "root",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/tstree.lua",
+                    "finish": [
+                        16,
+                        20
+                    ],
+                    "start": [
+                        16,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "TSTree",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/_meta/tstree.lua",
+            "finish": [
+                11,
+                26
+            ],
+            "start": [
+                11,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

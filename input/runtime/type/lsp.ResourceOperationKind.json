@@ -1,35 +1,44 @@
 {
-    "name": "lsp.ResourceOperationKind",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.ResourceOperationKind Expand to \"create\"|\"delete\"|\"rename\"",
-        "```",
-        "",
-        "---",
-        "",
-        "```lua",
-        "lsp.ResourceOperationKind:",
-        "    | \"create\" -- Create",
-        "    | \"rename\" -- Rename",
-        "    | \"delete\" -- Delete",
-        "```"
+    "documentation": "```lua\nlsp.ResourceOperationKind:\n    | \"create\" -- Create\n    | \"rename\" -- Rename\n    | \"delete\" -- Delete\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "stringliteral",
+                    "value": "\"create\""
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "\"delete\""
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "\"rename\""
+                }
+            ]
+        },
+        "view": "\"create\"|\"delete\"|\"rename\""
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "union",
-        "types": [
-            {
-                "kind": "stringliteral",
-                "value": "\"create\""
-            },
-            {
-                "kind": "stringliteral",
-                "value": "\"rename\""
-            },
-            {
-                "kind": "stringliteral",
-                "value": "\"delete\""
-            }
-        ]
+    "name": "lsp.ResourceOperationKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5568,
+                13
+            ],
+            "start": [
+                5565,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

@@ -1,109 +1,147 @@
 {
-    "name": "lsp.ClientSignatureInformationOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientSignatureInformationOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "activeParameterSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientSignatureInformationOptions.activeParameterSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports the `activeParameter` property on `SignatureInformation`",
-                    "literal.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe client supports the `activeParameter` property on `SignatureInformation`\nliteral.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "documentationFormat",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientSignatureInformationOptions.documentationFormat: \"markdown\"|\"plaintext\"[]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Client supports the following content formats for the documentation",
-                    "property. The order describes the preferred format of the client."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
-                            "kind": "typereference",
-                            "value": "lsp.MarkupKind"
-                        }
-                    }
-                }
-            },
-            {
-                "name": "noActiveParameterSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientSignatureInformationOptions.noActiveParameterSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The client supports the `activeParameter` property on",
-                    "`SignatureHelp`/`SignatureInformation` being set to `null` to",
-                    "indicate that no parameter should be active.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "parameterInformation",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientSignatureInformationOptions.parameterInformation: (lsp.ClientSignatureParameterInformationOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Client capabilities specific to parameter information."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.ClientSignatureParameterInformationOptions"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "activeParameterSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5018,
+                        41
+                    ],
+                    "start": [
+                        5018,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientSignatureInformationOptions"
+        },
+        {
+            "documentation": "\nClient supports the following content formats for the documentation\nproperty. The order describes the preferred format of the client.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.MarkupKind"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.MarkupKind[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "documentationFormat",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5009,
+                        47
+                    ],
+                    "start": [
+                        5009,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe client supports the `activeParameter` property on\n`SignatureHelp`/`SignatureInformation` being set to `null` to\nindicate that no parameter should be active.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "noActiveParameterSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5026,
+                        43
+                    ],
+                    "start": [
+                        5026,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nClient capabilities specific to parameter information.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.ClientSignatureParameterInformationOptions"
+                },
+                "view": "(lsp.ClientSignatureParameterInformationOptions)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "parameterInformation",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5012,
+                        78
+                    ],
+                    "start": [
+                        5012,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientSignatureInformationOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5005,
+                47
+            ],
+            "start": [
+                5005,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

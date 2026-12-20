@@ -1,0 +1,44 @@
+{
+    "documentation": "```lua\n-- The moniker kind.\n-- \nlsp.MonikerKind:\n    | \"import\" -- import\n    | \"export\" -- export\n    | \"local\" -- local\n```",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "union",
+            "types": [
+                {
+                    "kind": "stringliteral",
+                    "value": "\"export\""
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "\"import\""
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "\"local\""
+                }
+            ]
+        },
+        "view": "\"export\"|\"import\"|\"local\""
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.MonikerKind",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5296,
+                12
+            ],
+            "start": [
+                5293,
+                10
+            ]
+        },
+        "type": "doc.alias"
+    }
+}

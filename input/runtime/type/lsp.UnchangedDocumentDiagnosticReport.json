@@ -1,62 +1,84 @@
 {
-    "name": "lsp.UnchangedDocumentDiagnosticReport",
-    "documentation": [
-        "```lua",
-        "(class) lsp.UnchangedDocumentDiagnosticReport",
-        "```",
-        "",
-        "---",
-        "",
-        "A diagnostic report indicating that the last returned",
-        "report is still accurate.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "kind",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.UnchangedDocumentDiagnosticReport.kind: \"unchanged\"",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A document diagnostic report indicating",
-                    "no changes to the last result. A server can",
-                    "only return `unchanged` if result ids are",
-                    "provided."
-                ],
-                "meta": [],
+    "documentation": "A diagnostic report indicating that the last returned\nreport is still accurate.\n",
+    "fields": [
+        {
+            "documentation": "\nA document diagnostic report indicating\nno changes to the last result. A server can\nonly return `unchanged` if result ids are\nprovided.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "stringliteral",
                     "value": "\"unchanged\""
-                }
+                },
+                "view": "\"unchanged\""
             },
-            {
-                "name": "resultId",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.UnchangedDocumentDiagnosticReport.resultId: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A result id which will be sent on the next",
-                    "diagnostic request for the same document."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "kind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2245,
+                        26
+                    ],
+                    "start": [
+                        2245,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nA result id which will be sent on the next\ndiagnostic request for the same document.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "resultId",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        2249,
+                        25
+                    ],
+                    "start": [
+                        2249,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.UnchangedDocumentDiagnosticReport"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.UnchangedDocumentDiagnosticReport",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                2239,
+                47
+            ],
+            "start": [
+                2239,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

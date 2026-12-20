@@ -1,35 +1,57 @@
 {
-    "name": "vim.api.keyset.ns_opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.api.keyset.ns_opts",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "wins",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.api.keyset.ns_opts.wins: any[]?",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
-                            "kind": "builtin",
-                            "value": "any"
-                        }
-                    }
-                }
+                    "items": {
+                        "kind": "builtin",
+                        "value": "any"
+                    },
+                    "kind": "array"
+                },
+                "view": "any[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "wins",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/api_keysets.gen.lua",
+                    "finish": [
+                        371,
+                        22
+                    ],
+                    "start": [
+                        371,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.api.keyset.ns_opts"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.api.keyset.ns_opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/api_keysets.gen.lua",
+            "finish": [
+                370,
+                33
+            ],
+            "start": [
+                370,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

@@ -1,0 +1,54 @@
+{
+    "documentation": "Parameters for the `workspace/textDocumentContent/refresh` request.\n",
+    "fields": [
+        {
+            "documentation": "\nThe uri of the text document to refresh.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.DocumentUri"
+                },
+                "view": "lsp.DocumentUri"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "uri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        811,
+                        29
+                    ],
+                    "start": [
+                        811,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentContentRefreshParams",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                808,
+                46
+            ],
+            "start": [
+                808,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

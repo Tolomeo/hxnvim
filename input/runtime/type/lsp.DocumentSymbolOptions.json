@@ -1,59 +1,84 @@
 {
-    "name": "lsp.DocumentSymbolOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DocumentSymbolOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Provider options for a {@link DocumentSymbolRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "label",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbolOptions.label: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A human-readable string that is shown when multiple outlines trees",
-                    "are shown for the same document.",
-                    ""
-                ],
-                "meta": [],
+    "documentation": "Provider options for a {@link DocumentSymbolRequest}.",
+    "fields": [
+        {
+            "documentation": "\nA human-readable string that is shown when multiple outlines trees\nare shown for the same document.\n",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
             },
-            {
-                "name": "workDoneProgress",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentSymbolOptions.workDoneProgress: boolean?",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "label",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3024,
+                        23
+                    ],
+                    "start": [
+                        3024,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DocumentSymbolOptions"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "workDoneProgress",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        103,
+                        35
+                    ],
+                    "start": [
+                        103,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DocumentSymbolOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3018,
+                64
+            ],
+            "start": [
+                3018,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

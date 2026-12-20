@@ -1,151 +1,204 @@
 {
-    "name": "vim.fs.find.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.fs.find.Opts",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "follow",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fs.find.Opts.follow: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Follow symbolic links.",
-                    " (default: `false`)"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\n Follow symbolic links.\n (default: `false`)",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "limit",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fs.find.Opts.limit: number?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Stop the search after finding this many matches.",
-                    " Use `math.huge` to place no limit on the number of matches.",
-                    " (default: `1`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "number"
-                    }
-                }
-            },
-            {
-                "name": "path",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fs.find.Opts.path: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " Path to begin searching from. If",
-                    " omitted, the |current-directory| is used."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "stop",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fs.find.Opts.stop: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Stop searching when this directory is reached.",
-                    " The directory itself is not searched."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "type",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fs.find.Opts.type: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Find only items of the given type.",
-                    " If omitted, all items that match {names} are included."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
-            },
-            {
-                "name": "upward",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fs.find.Opts.upward: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Search upward through parent directories.",
-                    " Otherwise, search through child directories (recursively).",
-                    " (default: `false`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "follow",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/fs.lua",
+                    "finish": [
+                        287,
+                        26
+                    ],
+                    "start": [
+                        287,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fs.find.Opts"
+        },
+        {
+            "documentation": "\n Stop searching after this many matches. Use `math.huge` for \"unlimited\".\n (default: `1`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "number"
+                },
+                "view": "number?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "limit",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/fs.lua",
+                    "finish": [
+                        283,
+                        24
+                    ],
+                    "start": [
+                        283,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": " @inlinedoc\n\n Path to begin searching from, defaults to |current-directory|. Not expanded.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "path",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/fs.lua",
+                    "finish": [
+                        269,
+                        23
+                    ],
+                    "start": [
+                        269,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Stop searching when this directory is reached. The directory itself is not searched.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "stop",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/fs.lua",
+                    "finish": [
+                        276,
+                        23
+                    ],
+                    "start": [
+                        276,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Find only items of the given type. If omitted, all items that match {names} are included.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "type",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/fs.lua",
+                    "finish": [
+                        279,
+                        23
+                    ],
+                    "start": [
+                        279,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Search upward through parent directories. Otherwise, search child directories (recursively).\n (default: `false`)",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "upward",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/fs.lua",
+                    "finish": [
+                        273,
+                        26
+                    ],
+                    "start": [
+                        273,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fs.find.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/fs.lua",
+            "finish": [
+                265,
+                27
+            ],
+            "start": [
+                265,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

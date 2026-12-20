@@ -1,0 +1,51 @@
+{
+    "documentation": "```lua\n{\n    Created: integer = 1,\n    Changed: integer = 2,\n    Deleted: integer = 3,\n}\n```",
+    "fields": [
+        {
+            "kind": "property",
+            "name": "Created",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "1"
+        },
+        {
+            "kind": "property",
+            "name": "Changed",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "2"
+        },
+        {
+            "kind": "property",
+            "name": "Deleted",
+            "type": {
+                "kind": "builtin",
+                "value": "integer"
+            },
+            "value": "3"
+        }
+    ],
+    "kind": "enum",
+    "meta": [
+        "public"
+    ],
+    "name": "vim._watch.FileChangeType",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_watch.lua",
+            "finish": [
+                4,
+                35
+            ],
+            "start": [
+                4,
+                10
+            ]
+        },
+        "type": "doc.enum"
+    }
+}

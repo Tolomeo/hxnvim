@@ -1,0 +1,196 @@
+{
+    "documentation": " @nodoc",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "any"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, any>?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bo",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/shared.lua",
+                    "finish": [
+                        1522,
+                        33
+                    ],
+                    "start": [
+                        1522,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "any"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, any>?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "env",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/shared.lua",
+                    "finish": [
+                        1523,
+                        34
+                    ],
+                    "start": [
+                        1523,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "any"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, any>?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "go",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/shared.lua",
+                    "finish": [
+                        1524,
+                        33
+                    ],
+                    "start": [
+                        1524,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "any"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, any>?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "wo",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_core/shared.lua",
+                    "finish": [
+                        1525,
+                        33
+                    ],
+                    "start": [
+                        1525,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.context.state",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_core/shared.lua",
+            "finish": [
+                1521,
+                28
+            ],
+            "start": [
+                1521,
+                11
+            ]
+        },
+        "type": "doc.class"
+    }
+}

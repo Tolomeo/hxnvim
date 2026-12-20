@@ -1,40 +1,57 @@
 {
-    "name": "lsp.ClientCodeActionKindOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientCodeActionKindOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "valueSet",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientCodeActionKindOptions.valueSet: \"\"|\"notebook\"|\"quickfix\"|\"refactor\"|\"refactor.extract\"|\"refactor.inline\"|\"refactor.move\"|\"refactor.rewrite\"|\"source\"|\"source.fixAll\"|\"source.organizeImports\"[]",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The code action kind values the client supports. When this",
-                    "property exists the client also guarantees that it will",
-                    "handle values outside its set gracefully and falls back",
-                    "to a default value when unknown."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe code action kind values the client supports. When this\nproperty exists the client also guarantees that it will\nhandle values outside its set gracefully and falls back\nto a default value when unknown.",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "typereference",
                         "value": "lsp.CodeActionKind"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.CodeActionKind[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "valueSet",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5153,
+                        39
+                    ],
+                    "start": [
+                        5153,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientCodeActionKindOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientCodeActionKindOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5147,
+                41
+            ],
+            "start": [
+                5147,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

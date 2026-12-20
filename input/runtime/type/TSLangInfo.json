@@ -1,150 +1,266 @@
 {
-    "name": "TSLangInfo",
-    "documentation": [
-        "```lua",
-        "(class) TSLangInfo",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "_wasm",
-                "documentation": [
-                    "```lua",
-                    "(field) TSLangInfo._wasm: boolean",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "boolean"
-                }
+                },
+                "view": "boolean"
             },
-            {
-                "name": "abi_version",
-                "documentation": [
-                    "```lua",
-                    "(field) TSLangInfo.abi_version: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "_wasm",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/misc.lua",
+                    "finish": [
+                        30,
+                        23
+                    ],
+                    "start": [
+                        30,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "fields",
-                "documentation": [
-                    "```lua",
-                    "(field) TSLangInfo.fields: string[]",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "abi_version",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/misc.lua",
+                    "finish": [
+                        24,
+                        29
+                    ],
+                    "start": [
+                        24,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "builtin",
                         "value": "string"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]"
             },
-            {
-                "name": "metadata",
-                "documentation": [
-                    "```lua",
-                    "(field) TSLangInfo.metadata: TSLangMetadata?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "ABI 15 only"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "fields",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/misc.lua",
+                    "finish": [
+                        27,
+                        25
+                    ],
+                    "start": [
+                        27,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "ABI 15 only",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "TSLangMetadata"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "TSLangMetadata"
+                },
+                "view": "TSLangMetadata?"
             },
-            {
-                "name": "state_count",
-                "documentation": [
-                    "```lua",
-                    "(field) TSLangInfo.state_count: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "metadata",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/misc.lua",
+                    "finish": [
+                        25,
+                        34
+                    ],
+                    "start": [
+                        25,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "supertypes",
-                "documentation": [
-                    "```lua",
-                    "(field) TSLangInfo.supertypes: table\u003cstring, string[]\u003e",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "fields": [],
-                    "indexes": [
-                        {
-                            "key": {
-                                "kind": "builtin",
-                                "value": "string"
-                            },
-                            "value": {
-                                "kind": "array",
-                                "items": {
-                                    "kind": "builtin",
-                                    "value": "string"
-                                }
-                            }
-                        }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "state_count",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/misc.lua",
+                    "finish": [
+                        26,
+                        29
                     ],
-                    "kind": "table",
-                    "name": ""
-                }
-            },
-            {
-                "name": "symbols",
-                "documentation": [
-                    "```lua",
-                    "(field) TSLangInfo.symbols: table\u003cstring, boolean\u003e",
-                    "```"
-                ],
-                "meta": [],
-                "type": {
-                    "fields": [],
-                    "indexes": [
-                        {
-                            "key": {
-                                "kind": "builtin",
-                                "value": "string"
-                            },
-                            "value": {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            }
-                        }
-                    ],
-                    "kind": "table",
-                    "name": ""
-                }
+                    "start": [
+                        26,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "TSLangInfo"
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "items": {
+                                "kind": "builtin",
+                                "value": "string"
+                            },
+                            "kind": "array"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, string[]>"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "supertypes",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/misc.lua",
+                    "finish": [
+                        29,
+                        43
+                    ],
+                    "start": [
+                        29,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, boolean>"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "symbols",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/treesitter/_meta/misc.lua",
+                    "finish": [
+                        28,
+                        39
+                    ],
+                    "start": [
+                        28,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "TSLangInfo",
+    "origin": {
+        "location": {
+            "file": "lua/vim/treesitter/_meta/misc.lua",
+            "finish": [
+                23,
+                20
+            ],
+            "start": [
+                23,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

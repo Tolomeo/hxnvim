@@ -1,20 +1,34 @@
 {
-    "name": "lsp.LSPArray",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.LSPArray Expand to boolean|string|number|table\u003cstring, lsp.LSPAny\u003e|table\u003cstring, lsp.LSPAny\u003e[]|nil[]",
-        "```",
-        "",
-        "---",
-        "",
-        "LSP arrays."
+    "documentation": "LSP arrays.",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "items": {
+                "kind": "typereference",
+                "value": "lsp.LSPAny"
+            },
+            "kind": "array"
+        },
+        "view": "lsp.LSPAny[]"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "array",
-        "items": {
-            "kind": "typereference",
-            "value": "lsp.LSPAny"
-        }
+    "name": "lsp.LSPArray",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5598,
+                35
+            ],
+            "start": [
+                5598,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

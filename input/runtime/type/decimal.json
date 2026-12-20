@@ -1,13 +1,31 @@
 {
-    "name": "decimal",
-    "documentation": [
-        "```lua",
-        "(alias) decimal Expand to number",
-        "```"
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "builtin",
+            "value": "number"
+        },
+        "view": "number"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "builtin",
-        "value": "number"
+    "name": "decimal",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                15,
+                24
+            ],
+            "start": [
+                15,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

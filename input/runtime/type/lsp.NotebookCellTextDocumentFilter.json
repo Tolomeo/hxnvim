@@ -1,81 +1,40 @@
 {
-    "name": "lsp.NotebookCellTextDocumentFilter",
-    "documentation": [
-        "```lua",
-        "(class) lsp.NotebookCellTextDocumentFilter",
-        "```",
-        "",
-        "---",
-        "",
-        "A notebook cell text document filter denotes a cell text",
-        "document by different properties.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "language",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.NotebookCellTextDocumentFilter.language: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A language id like `python`.",
-                    "",
-                    "Will be matched against the language id of the",
-                    "notebook cell document. '*' matches every language."
-                ],
-                "meta": [],
+    "documentation": "A notebook cell text document filter denotes a cell text\ndocument by different properties.\n",
+    "fields": [
+        {
+            "documentation": "\nA language id like `python`.\n\nWill be matched against the language id of the\nnotebook cell document. '*' matches every language.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
             },
-            {
-                "name": "notebook",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.NotebookCellTextDocumentFilter.notebook: string|lsp.NotebookDocumentFilterNotebookType|lsp.NotebookDocumentFilterPattern|lsp.NotebookDocumentFilterScheme",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A notebook document filter denotes a notebook document by",
-                    "different properties. The properties will be match",
-                    "against the notebook's URI (same as with documents)",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A filter that matches against the notebook",
-                    "containing the notebook cell. If a string",
-                    "value is provided it matches against the",
-                    "notebook type. '*' matches every notebook.",
-                    "",
-                    "---",
-                    "",
-                    "A notebook document filter where `notebookType` is required field.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "A notebook document filter where `scheme` is required field.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "A notebook document filter where `pattern` is required field.",
-                    ""
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "language",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3610,
+                        26
+                    ],
+                    "start": [
+                        3610,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nA filter that matches against the notebook\ncontaining the notebook cell. If a string\nvalue is provided it matches against the\nnotebook type. '*' matches every notebook.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -88,11 +47,47 @@
                             "value": "lsp.NotebookDocumentFilter"
                         }
                     ]
-                }
+                },
+                "view": "string|lsp.NotebookDocumentFilter"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "notebook",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3604,
+                        52
+                    ],
+                    "start": [
+                        3604,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.NotebookCellTextDocumentFilter"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.NotebookCellTextDocumentFilter",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3598,
+                44
+            ],
+            "start": [
+                3598,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

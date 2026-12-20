@@ -1,59 +1,84 @@
 {
-    "name": "vim.fs.rm.Opts",
-    "documentation": [
-        "```lua",
-        "(class) vim.fs.rm.Opts",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "force",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fs.rm.Opts.force: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Ignore nonexistent files and arguments"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\n Ignore nonexistent files and arguments.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "recursive",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fs.rm.Opts.recursive: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " Remove directories and their contents recursively"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "force",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/fs.lua",
+                    "finish": [
+                        780,
+                        25
+                    ],
+                    "start": [
+                        780,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fs.rm.Opts"
+        },
+        {
+            "documentation": " @inlinedoc\n\n Remove directory contents recursively.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "recursive",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/fs.lua",
+                    "finish": [
+                        777,
+                        29
+                    ],
+                    "start": [
+                        777,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fs.rm.Opts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/fs.lua",
+            "finish": [
+                773,
+                25
+            ],
+            "start": [
+                773,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

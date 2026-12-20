@@ -1,144 +1,144 @@
 {
-    "name": "lsp.LocationLink",
-    "documentation": [
-        "```lua",
-        "(class) lsp.LocationLink",
-        "```",
-        "",
-        "---",
-        "",
-        "Represents the connection of two locations. Provides additional metadata over normal {@link Location locations},",
-        "including an origin range."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "originSelectionRange",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.LocationLink.originSelectionRange: (lsp.Range)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A range in a text document expressed as (zero-based) start and end positions.",
-                    "",
-                    "If you want to specify a range that contains a line including the line ending",
-                    "character(s) then use an end position denoting the start of the next line.",
-                    "For example:",
-                    "```ts",
-                    "{",
-                    "    start: { line: 5, character: 23 }",
-                    "    end : { line 6, character : 0 }",
-                    "}",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Span of the origin of this link.",
-                    "",
-                    "Used as the underlined span for mouse interaction. Defaults to the word range at",
-                    "the definition position."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.Range"
-                    }
-                }
-            },
-            {
-                "name": "targetRange",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.LocationLink.targetRange: lsp.Range",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A range in a text document expressed as (zero-based) start and end positions.",
-                    "",
-                    "If you want to specify a range that contains a line including the line ending",
-                    "character(s) then use an end position denoting the start of the next line.",
-                    "For example:",
-                    "```ts",
-                    "{",
-                    "    start: { line: 5, character: 23 }",
-                    "    end : { line 6, character : 0 }",
-                    "}",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The full target range of this link. If the target for example is a symbol then target range is the",
-                    "range enclosing this symbol not including leading/trailing whitespace but everything else",
-                    "like comments. This information is typically used to highlight the range in the editor."
-                ],
-                "meta": [],
+    "documentation": "Represents the connection of two locations. Provides additional metadata over normal {@link Location locations},\nincluding an origin range.",
+    "fields": [
+        {
+            "documentation": "\nSpan of the origin of this link.\n\nUsed as the underlined span for mouse interaction. Defaults to the word range at\nthe definition position.",
+            "infer": {
+                "optional": true,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.Range"
-                }
+                },
+                "view": "(lsp.Range)?"
             },
-            {
-                "name": "targetSelectionRange",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.LocationLink.targetSelectionRange: lsp.Range",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A range in a text document expressed as (zero-based) start and end positions.",
-                    "",
-                    "If you want to specify a range that contains a line including the line ending",
-                    "character(s) then use an end position denoting the start of the next line.",
-                    "For example:",
-                    "```ts",
-                    "{",
-                    "    start: { line: 5, character: 23 }",
-                    "    end : { line 6, character : 0 }",
-                    "}",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The range that should be selected and revealed when this link is being followed, e.g the name of a function.",
-                    "Must be contained by the `targetRange`. See also `DocumentSymbol#range`"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "originSelectionRange",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1781,
+                        41
+                    ],
+                    "start": [
+                        1781,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe full target range of this link. If the target for example is a symbol then target range is the\nrange enclosing this symbol not including leading/trailing whitespace but everything else\nlike comments. This information is typically used to highlight the range in the editor.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.Range"
-                }
+                },
+                "view": "lsp.Range"
             },
-            {
-                "name": "targetUri",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.LocationLink.targetUri: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The target resource identifier of this link."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "targetRange",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1789,
+                        31
+                    ],
+                    "start": [
+                        1789,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe range that should be selected and revealed when this link is being followed, e.g the name of a function.\nMust be contained by the `targetRange`. See also `DocumentSymbol#range`",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.Range"
+                },
+                "view": "lsp.Range"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "targetSelectionRange",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1793,
+                        40
+                    ],
+                    "start": [
+                        1793,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe target resource identifier of this link.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.DocumentUri"
-                }
+                },
+                "view": "lsp.DocumentUri"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "targetUri",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1784,
+                        35
+                    ],
+                    "start": [
+                        1784,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.LocationLink"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.LocationLink",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1775,
+                26
+            ],
+            "start": [
+                1775,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

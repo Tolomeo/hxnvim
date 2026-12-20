@@ -1,34 +1,40 @@
 {
-    "name": "vim.fn.getbufinfo.ret.item",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.getbufinfo.ret.item",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "bufnr",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.bufnr: integer",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "changed",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.changed: 0|1",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bufnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        17,
+                        24
+                    ],
+                    "start": [
+                        17,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -41,29 +47,63 @@
                             "value": "1"
                         }
                     ]
-                }
+                },
+                "view": "0|1"
             },
-            {
-                "name": "changedtick",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.changedtick: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "changed",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        18,
+                        22
+                    ],
+                    "start": [
+                        18,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "hidden",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.hidden: 0|1",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "changedtick",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        19,
+                        30
+                    ],
+                    "start": [
+                        19,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -76,42 +116,93 @@
                             "value": "1"
                         }
                     ]
-                }
+                },
+                "view": "0|1"
             },
-            {
-                "name": "lastused",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.lastused: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "hidden",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        20,
+                        21
+                    ],
+                    "start": [
+                        20,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "linecount",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.linecount: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lastused",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        21,
+                        27
+                    ],
+                    "start": [
+                        21,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "listed",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.listed: 0|1",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "linecount",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        22,
+                        28
+                    ],
+                    "start": [
+                        22,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -124,29 +215,63 @@
                             "value": "1"
                         }
                     ]
-                }
+                },
+                "view": "0|1"
             },
-            {
-                "name": "lnum",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.lnum: integer",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "listed",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        23,
+                        21
+                    ],
+                    "start": [
+                        23,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer"
             },
-            {
-                "name": "loaded",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.loaded: 0|1",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lnum",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        24,
+                        23
+                    ],
+                    "start": [
+                        24,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "union",
                     "types": [
@@ -159,82 +284,186 @@
                             "value": "1"
                         }
                     ]
-                }
+                },
+                "view": "0|1"
             },
-            {
-                "name": "name",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.name: string",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "loaded",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        25,
+                        21
+                    ],
+                    "start": [
+                        25,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "signs",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.signs: vim.fn.sign[]",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        26,
+                        22
+                    ],
+                    "start": [
+                        26,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "typereference",
                         "value": "vim.fn.sign"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "vim.fn.sign[]"
             },
-            {
-                "name": "variables",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.variables: table\u003cstring, any\u003e",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "signs",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        27,
+                        30
+                    ],
+                    "start": [
+                        27,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "fields": [],
-                    "indexes": [
+                    "arguments": [
                         {
-                            "key": {
-                                "kind": "builtin",
-                                "value": "string"
-                            },
-                            "value": {
-                                "kind": "builtin",
-                                "value": "any"
-                            }
+                            "kind": "builtin",
+                            "value": "string"
+                        },
+                        {
+                            "kind": "builtin",
+                            "value": "any"
                         }
                     ],
-                    "kind": "table",
-                    "name": ""
-                }
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<string, any>"
             },
-            {
-                "name": "windows",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.fn.getbufinfo.ret.item.windows: integer[]",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "variables",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        28,
+                        38
+                    ],
+                    "start": [
+                        28,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
                 "type": {
-                    "kind": "array",
                     "items": {
                         "kind": "builtin",
                         "value": "integer"
-                    }
-                }
+                    },
+                    "kind": "array"
+                },
+                "view": "integer[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "windows",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/_meta/vimfn_types.lua",
+                    "finish": [
+                        29,
+                        28
+                    ],
+                    "start": [
+                        29,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fn.getbufinfo.ret.item"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.fn.getbufinfo.ret.item",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                16,
+                37
+            ],
+            "start": [
+                16,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

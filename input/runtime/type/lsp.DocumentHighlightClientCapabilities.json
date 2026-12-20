@@ -1,41 +1,54 @@
 {
-    "name": "lsp.DocumentHighlightClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DocumentHighlightClientCapabilities",
-        "```",
-        "",
-        "---",
-        "",
-        "Client Capabilities for a {@link DocumentHighlightRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentHighlightClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether document highlight supports dynamic registration."
-                ],
-                "meta": [],
+    "documentation": "Client Capabilities for a {@link DocumentHighlightRequest}.",
+    "fields": [
+        {
+            "documentation": "\nWhether document highlight supports dynamic registration.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4459,
+                        38
+                    ],
+                    "start": [
+                        4459,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DocumentHighlightClientCapabilities"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DocumentHighlightClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4456,
+                49
+            ],
+            "start": [
+                4456,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

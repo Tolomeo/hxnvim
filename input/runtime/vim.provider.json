@@ -1,0 +1,30 @@
+{
+    "documentation": "",
+    "infer": {
+        "optional": false,
+        "type": {
+            "fields": [],
+            "kind": "table"
+        },
+        "view": "table"
+    },
+    "kind": "property",
+    "meta": [
+        "public"
+    ],
+    "name": "provider",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta.lua",
+            "finish": [
+                43,
+                12
+            ],
+            "start": [
+                43,
+                0
+            ]
+        },
+        "type": "setfield"
+    }
+}

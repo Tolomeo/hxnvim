@@ -1,92 +1,84 @@
 {
-    "name": "lsp.CodeActionKindDocumentation",
-    "documentation": [
-        "```lua",
-        "(class) lsp.CodeActionKindDocumentation",
-        "```",
-        "",
-        "---",
-        "",
-        "Documentation for a class of code actions.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "command",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CodeActionKindDocumentation.command: lsp.Command",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Represents a reference to a command. Provides a title which",
-                    "will be used to represent a command in the UI and, optionally,",
-                    "an array of arguments which will be passed to the command handler",
-                    "function when invoked.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Command that is ued to display the documentation to the user.",
-                    "",
-                    "The title of this documentation code action is taken from {@linkcode Command.title}"
-                ],
-                "meta": [],
+    "documentation": "Documentation for a class of code actions.\n",
+    "fields": [
+        {
+            "documentation": "\nCommand that is ued to display the documentation to the user.\n\nThe title of this documentation code action is taken from {@linkcode Command.title}",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.Command"
-                }
+                },
+                "view": "lsp.Command"
             },
-            {
-                "name": "kind",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CodeActionKindDocumentation.kind: \"\"|\"notebook\"|\"quickfix\"|\"refactor\"|\"refactor.extract\"|\"refactor.inline\"|\"refactor.move\"|\"refactor.rewrite\"|\"source\"|\"source.fixAll\"|\"source.organizeImports\"",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "A set of predefined code action kinds",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The kind of the code action being documented.",
-                    "",
-                    "If the kind is generic, such as `CodeActionKind.Refactor`, the documentation will be shown whenever any",
-                    "refactorings are returned. If the kind if more specific, such as `CodeActionKind.RefactorExtract`, the",
-                    "documentation will only be shown when extract refactoring code actions are returned.",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "-- A set of predefined code action kinds",
-                    "lsp.CodeActionKind:",
-                    "    | \"\" -- Empty",
-                    "    | \"quickfix\" -- QuickFix",
-                    "    | \"refactor\" -- Refactor",
-                    "    | \"refactor.extract\" -- RefactorExtract",
-                    "    | \"refactor.inline\" -- RefactorInline",
-                    "    | \"refactor.move\" -- RefactorMove",
-                    "    | \"refactor.rewrite\" -- RefactorRewrite",
-                    "    | \"source\" -- Source",
-                    "    | \"source.organizeImports\" -- SourceOrganizeImports",
-                    "    | \"source.fixAll\" -- SourceFixAll",
-                    "    | \"notebook\" -- Notebook",
-                    "```"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "command",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3592,
+                        29
+                    ],
+                    "start": [
+                        3592,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe kind of the code action being documented.\n\nIf the kind is generic, such as `CodeActionKind.Refactor`, the documentation will be shown whenever any\nrefactorings are returned. If the kind if more specific, such as `CodeActionKind.RefactorExtract`, the\ndocumentation will only be shown when extract refactoring code actions are returned.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.CodeActionKind"
-                }
+                },
+                "view": "lsp.CodeActionKind"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "kind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3587,
+                        33
+                    ],
+                    "start": [
+                        3587,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.CodeActionKindDocumentation"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CodeActionKindDocumentation",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3580,
+                41
+            ],
+            "start": [
+                3580,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

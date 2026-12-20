@@ -1,39 +1,54 @@
 {
-    "name": "lsp.CodeDescription",
-    "documentation": [
-        "```lua",
-        "(class) lsp.CodeDescription",
-        "```",
-        "",
-        "---",
-        "",
-        "Structure to capture a description for an error code.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "href",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.CodeDescription.href: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "An URI to open with more information about the diagnostic error."
-                ],
-                "meta": [],
+    "documentation": "Structure to capture a description for an error code.\n",
+    "fields": [
+        {
+            "documentation": "\nAn URI to open with more information about the diagnostic error.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.URI"
-                }
+                },
+                "view": "lsp.URI"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "href",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3514,
+                        22
+                    ],
+                    "start": [
+                        3514,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.CodeDescription"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.CodeDescription",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3511,
+                29
+            ],
+            "start": [
+                3511,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

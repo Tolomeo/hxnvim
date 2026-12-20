@@ -1,62 +1,87 @@
 {
-    "name": "lsp.DocumentOnTypeFormattingOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DocumentOnTypeFormattingOptions",
-        "```",
-        "",
-        "---",
-        "",
-        "Provider options for a {@link DocumentOnTypeFormattingRequest}."
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "firstTriggerCharacter",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentOnTypeFormattingOptions.firstTriggerCharacter: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A character on which formatting should be triggered, like `{`."
-                ],
-                "meta": [],
+    "documentation": "Provider options for a {@link DocumentOnTypeFormattingRequest}.",
+    "fields": [
+        {
+            "documentation": "\nA character on which formatting should be triggered, like `{`.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "moreTriggerCharacter",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DocumentOnTypeFormattingOptions.moreTriggerCharacter: string[]?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "More trigger characters."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "array",
-                        "items": {
-                            "kind": "builtin",
-                            "value": "string"
-                        }
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "firstTriggerCharacter",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3158,
+                        38
+                    ],
+                    "start": [
+                        3158,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DocumentOnTypeFormattingOptions"
+        },
+        {
+            "documentation": "\nMore trigger characters.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "builtin",
+                        "value": "string"
+                    },
+                    "kind": "array"
+                },
+                "view": "string[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "moreTriggerCharacter",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3161,
+                        40
+                    ],
+                    "start": [
+                        3161,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DocumentOnTypeFormattingOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3155,
+                45
+            ],
+            "start": [
+                3155,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

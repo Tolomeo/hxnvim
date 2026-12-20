@@ -1,35 +1,54 @@
 {
-    "name": "lsp.ClientCodeActionLiteralOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.ClientCodeActionLiteralOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "codeActionKind",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.ClientCodeActionLiteralOptions.codeActionKind: lsp.ClientCodeActionKindOptions",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "The code action kind is support with the following value",
-                    "set."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe code action kind is support with the following value\nset.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "lsp.ClientCodeActionKindOptions"
-                }
+                },
+                "view": "lsp.ClientCodeActionKindOptions"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "codeActionKind",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        5033,
+                        56
+                    ],
+                    "start": [
+                        5033,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.ClientCodeActionLiteralOptions"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.ClientCodeActionLiteralOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                5029,
+                44
+            ],
+            "start": [
+                5029,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

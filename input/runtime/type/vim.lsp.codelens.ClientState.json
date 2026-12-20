@@ -1,0 +1,100 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "namespace",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/codelens.lua",
+                    "finish": [
+                        9,
+                        27
+                    ],
+                    "start": [
+                        9,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "row -> lens",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        },
+                        {
+                            "items": {
+                                "kind": "typereference",
+                                "value": "lsp.CodeLens"
+                            },
+                            "kind": "array"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<integer, lsp.CodeLens[]?>"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "row_lenses",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/codelens.lua",
+                    "finish": [
+                        8,
+                        52
+                    ],
+                    "start": [
+                        8,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "private"
+    ],
+    "name": "vim.lsp.codelens.ClientState",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/codelens.lua",
+            "finish": [
+                7,
+                48
+            ],
+            "start": [
+                7,
+                20
+            ]
+        },
+        "type": "doc.class"
+    }
+}

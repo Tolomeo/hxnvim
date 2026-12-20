@@ -1,0 +1,57 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "uinteger"
+                    },
+                    "kind": "array"
+                },
+                "view": "uinteger[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "data",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        287,
+                        25
+                    ],
+                    "start": [
+                        287,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.SemanticTokensPartialResult",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                285,
+                41
+            ],
+            "start": [
+                285,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

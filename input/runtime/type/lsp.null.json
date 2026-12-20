@@ -1,13 +1,31 @@
 {
-    "name": "lsp.null",
-    "documentation": [
-        "```lua",
-        "(alias) lsp.null Expand to nil",
-        "```"
+    "documentation": "",
+    "generics": [],
+    "infer": {
+        "optional": false,
+        "type": {
+            "kind": "typereference",
+            "value": "vim.NIL"
+        },
+        "view": "vim.NIL"
+    },
+    "kind": "alias",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "kind": "builtin",
-        "value": "nil"
+    "name": "lsp.null",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                13,
+                26
+            ],
+            "start": [
+                13,
+                10
+            ]
+        },
+        "type": "doc.alias"
     }
 }

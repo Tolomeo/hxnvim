@@ -1,107 +1,114 @@
 {
-    "name": "lsp.TextDocumentFilterLanguage",
-    "documentation": [
-        "```lua",
-        "(class) lsp.TextDocumentFilterLanguage",
-        "```",
-        "",
-        "---",
-        "",
-        "A document filter where `language` is required field.",
-        ""
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "language",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentFilterLanguage.language: string",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A language id, like `typescript`."
-                ],
-                "meta": [],
+    "documentation": "A document filter where `language` is required field.\n",
+    "fields": [
+        {
+            "documentation": "\nA language id, like `typescript`.",
+            "infer": {
+                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "string"
-                }
+                },
+                "view": "string"
             },
-            {
-                "name": "pattern",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentFilterLanguage.pattern: (string|lsp.RelativePattern)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "The glob pattern. Either a string pattern or a relative pattern.",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A glob pattern, like **/*.{ts,js}. See TextDocumentFilter for examples.",
-                    "",
-                    "relative patterns depends on the client capability",
-                    "`textDocuments.filters.relativePatternSupport`.",
-                    "",
-                    "---",
-                    "",
-                    "The glob pattern to watch relative to the base path. Glob patterns can have the following syntax:",
-                    "- `*` to match one or more characters in a path segment",
-                    "- `?` to match on one character in a path segment",
-                    "- `**` to match any number of path segments, including none",
-                    "- `{}` to group conditions (e.g. `**/*.{ts,js}` matches all TypeScript and JavaScript files)",
-                    "- `[]` to declare a range of characters to match in a path segment (e.g., `example.[0-9]` to match on `example.0`, `example.1`, …)",
-                    "- `[!...]` to negate a range of characters to match in a path segment (e.g., `example.[!0-9]` to match on `example.a`, `example.b`, but not `example.0`)",
-                    "",
-                    "",
-                    "---",
-                    "",
-                    "A relative pattern is a helper to construct glob patterns that are matched",
-                    "relatively to a base URI. The common value for a `baseUri` is a workspace",
-                    "folder root, but it can be another absolute URI as well.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.GlobPattern"
-                    }
-                }
-            },
-            {
-                "name": "scheme",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentFilterLanguage.scheme: string?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "A Uri {@link Uri.scheme scheme}, like `file` or `untitled`."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "string"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "language",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4005,
+                        25
+                    ],
+                    "start": [
+                        4005,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.TextDocumentFilterLanguage"
+        },
+        {
+            "documentation": "\nA glob pattern, like **/*.{ts,js}. See TextDocumentFilter for examples.\n\nrelative patterns depends on the client capability\n`textDocuments.filters.relativePatternSupport`.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "lsp.GlobPattern"
+                },
+                "view": "(lsp.GlobPattern)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "pattern",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4015,
+                        34
+                    ],
+                    "start": [
+                        4015,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nA Uri {@link Uri.scheme scheme}, like `file` or `untitled`.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "scheme",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4008,
+                        24
+                    ],
+                    "start": [
+                        4008,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentFilterLanguage",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4002,
+                40
+            ],
+            "start": [
+                4002,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

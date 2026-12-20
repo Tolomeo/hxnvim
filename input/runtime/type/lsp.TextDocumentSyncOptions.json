@@ -1,155 +1,183 @@
 {
-    "name": "lsp.TextDocumentSyncOptions",
-    "documentation": [
-        "```lua",
-        "(class) lsp.TextDocumentSyncOptions",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "change",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentSyncOptions.change: (0|1|2)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Defines how the host (editor) should sync",
-                    "document changes to the language server.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Change notifications are sent to the server. See TextDocumentSyncKind.None, TextDocumentSyncKind.Full",
-                    "and TextDocumentSyncKind.Incremental. If omitted it defaults to TextDocumentSyncKind.None.",
-                    "",
-                    "---",
-                    "",
-                    "```lua",
-                    "-- Defines how the host (editor) should sync",
-                    "-- document changes to the language server.",
-                    "lsp.TextDocumentSyncKind:",
-                    "    | 0 -- None",
-                    "    | 1 -- Full",
-                    "    | 2 -- Incremental",
-                    "```"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nChange notifications are sent to the server. See TextDocumentSyncKind.None, TextDocumentSyncKind.Full\nand TextDocumentSyncKind.Incremental. If omitted it defaults to TextDocumentSyncKind.None.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "lsp.TextDocumentSyncKind"
-                    }
-                }
+                    "kind": "typereference",
+                    "value": "lsp.TextDocumentSyncKind"
+                },
+                "view": "(lsp.TextDocumentSyncKind)?"
             },
-            {
-                "name": "openClose",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentSyncOptions.openClose: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Open and close notifications are sent to the server. If omitted open close notification should not",
-                    "be sent."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "save",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentSyncOptions.save: (boolean|lsp.SaveOptions)?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "Save options.",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "If present save notifications are sent to the server. If omitted the notification should not be",
-                    "sent."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "builtin",
-                                "value": "boolean"
-                            },
-                            {
-                                "kind": "typereference",
-                                "value": "lsp.SaveOptions"
-                            }
-                        ]
-                    }
-                }
-            },
-            {
-                "name": "willSave",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentSyncOptions.willSave: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "If present will save notifications are sent to the server. If omitted the notification should not be",
-                    "sent."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
-            },
-            {
-                "name": "willSaveWaitUntil",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.TextDocumentSyncOptions.willSaveWaitUntil: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "If present will save wait until requests are sent to the server. If omitted the request should not be",
-                    "sent."
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "change",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3453,
+                        42
+                    ],
+                    "start": [
+                        3453,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.TextDocumentSyncOptions"
+        },
+        {
+            "documentation": "\nOpen and close notifications are sent to the server. If omitted open close notification should not\nbe sent.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "openClose",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3449,
+                        28
+                    ],
+                    "start": [
+                        3449,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nIf present save notifications are sent to the server. If omitted the notification should not be\nsent.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "boolean"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "lsp.SaveOptions"
+                        }
+                    ]
+                },
+                "view": "(boolean|lsp.SaveOptions)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "save",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3465,
+                        39
+                    ],
+                    "start": [
+                        3465,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nIf present will save notifications are sent to the server. If omitted the notification should not be\nsent.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "willSave",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3457,
+                        27
+                    ],
+                    "start": [
+                        3457,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nIf present will save wait until requests are sent to the server. If omitted the request should not be\nsent.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "willSaveWaitUntil",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        3461,
+                        36
+                    ],
+                    "start": [
+                        3461,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.TextDocumentSyncOptions",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                3445,
+                37
+            ],
+            "start": [
+                3445,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

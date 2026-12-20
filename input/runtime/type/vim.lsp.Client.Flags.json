@@ -1,89 +1,84 @@
 {
-    "name": "vim.lsp.Client.Flags",
-    "documentation": [
-        "```lua",
-        "(class) vim.lsp.Client.Flags",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "allow_incremental_sync",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.Client.Flags.allow_incremental_sync: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " @inlinedoc",
-                    "",
-                    " Allow using incremental sync for buffer edits",
-                    " (default: `true`)"
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": " @inlinedoc\n\n Allow using incremental sync for buffer edits\n (default: `true`)",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "debounce_text_changes",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.Client.Flags.debounce_text_changes: integer",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Debounce `didChange` notifications to the server by the given number in milliseconds.",
-                    " No debounce occurs if `nil`.",
-                    " (default: `150`)"
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "allow_incremental_sync",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/client.lua",
+                    "finish": [
+                        21,
+                        42
+                    ],
+                    "start": [
+                        21,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Debounce `didChange` notifications to the server by the given number in milliseconds.\n (default: `150`)",
+            "infer": {
+                "optional": true,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
-                }
+                },
+                "view": "integer?"
             },
-            {
-                "name": "exit_timeout",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.lsp.Client.Flags.exit_timeout: integer|false",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Milliseconds to wait for server to exit cleanly after sending the",
-                    " \"shutdown\" request before sending kill -15. If set to false, nvim exits",
-                    " immediately after sending the \"shutdown\" request to the server.",
-                    " (default: `false`)"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "builtin",
-                            "value": "integer"
-                        },
-                        {
-                            "kind": "booleanliteral",
-                            "value": "false"
-                        }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "debounce_text_changes",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/client.lua",
+                    "finish": [
+                        25,
+                        41
+                    ],
+                    "start": [
+                        25,
+                        11
                     ]
-                }
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.lsp.Client.Flags"
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.lsp.Client.Flags",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/client.lua",
+            "finish": [
+                16,
+                31
+            ],
+            "start": [
+                16,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

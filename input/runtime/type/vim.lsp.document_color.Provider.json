@@ -1,0 +1,855 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "vim.lsp.document_color.Provider"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<integer, (vim.lsp.document_color.Provider)?>"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "active",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/document_color.lua",
+                    "finish": [
+                        94,
+                        66
+                    ],
+                    "start": [
+                        94,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "typereference",
+                            "value": "vim.lsp.capability.Name"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "vim.lsp.Capability"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<vim.lsp.capability.Name, vim.lsp.Capability>"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "all",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_capability.lua",
+                    "finish": [
+                        213,
+                        5
+                    ],
+                    "start": [
+                        213,
+                        0
+                    ]
+                },
+                "type": "setfield"
+            }
+        },
+        {
+            "documentation": "\n The augroup owned by this instance, which will be cleared upon destruction.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "augroup",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_capability.lua",
+                    "finish": [
+                        36,
+                        25
+                    ],
+                    "start": [
+                        36,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Buffer number it associated with.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "bufnr",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_capability.lua",
+                    "finish": [
+                        33,
+                        23
+                    ],
+                    "start": [
+                        33,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.document_color.Provider"
+                                },
+                                "view": "vim.lsp.document_color.Provider"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "client_id"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "package"
+            ],
+            "name": "clear",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/document_color.lua",
+                    "finish": [
+                        230,
+                        23
+                    ],
+                    "start": [
+                        230,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        },
+                        {
+                            "kind": "typereference",
+                            "value": "vim.lsp.document_color.ClientState"
+                        }
+                    ],
+                    "base": {
+                        "kind": "builtin",
+                        "value": "table"
+                    },
+                    "kind": "typegenericreference"
+                },
+                "view": "table<integer, (vim.lsp.document_color.ClientState)?>"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "client_state",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/document_color.lua",
+                    "finish": [
+                        95,
+                        75
+                    ],
+                    "start": [
+                        95,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.Capability"
+                                },
+                                "view": "vim.lsp.Capability"
+                            },
+                            "name": "self"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "public"
+            ],
+            "name": "destroy",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_capability.lua",
+                    "finish": [
+                        72,
+                        18
+                    ],
+                    "start": [
+                        72,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "```lua\nname:\n    | 'codelens'\n    | 'document_color'\n    | 'semantic_tokens'\n    | 'folding_range'\n    | 'linked_editing_range'\n    | 'inline_completion'\n```",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.capability.Name"
+                                },
+                                "view": "vim.lsp.capability.Name"
+                            },
+                            "name": "name"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": true,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "boolean"
+                                },
+                                "view": "boolean?"
+                            },
+                            "name": "enable"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": true,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.capability.enable.Filter"
+                                },
+                                "view": "(vim.lsp.capability.enable.Filter)?"
+                            },
+                            "name": "filter"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "enable",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_capability.lua",
+                    "finish": [
+                        117,
+                        17
+                    ],
+                    "start": [
+                        117,
+                        9
+                    ]
+                },
+                "type": "setfield"
+            }
+        },
+        {
+            "documentation": " |lsp-handler| for the `textDocument/documentColor` method.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.document_color.Provider"
+                                },
+                                "view": "vim.lsp.document_color.Provider"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": true,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "lsp.ResponseError"
+                                },
+                                "view": "(lsp.ResponseError)?"
+                            },
+                            "name": "err"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": true,
+                                "type": {
+                                    "items": {
+                                        "kind": "typereference",
+                                        "value": "lsp.ColorInformation"
+                                    },
+                                    "kind": "array"
+                                },
+                                "view": "lsp.ColorInformation[]?"
+                            },
+                            "name": "result"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "lsp.HandlerContext"
+                                },
+                                "view": "lsp.HandlerContext"
+                            },
+                            "name": "ctx"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "package"
+            ],
+            "name": "handler",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/document_color.lua",
+                    "finish": [
+                        173,
+                        25
+                    ],
+                    "start": [
+                        173,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "```lua\nname:\n    | 'codelens'\n    | 'document_color'\n    | 'semantic_tokens'\n    | 'folding_range'\n    | 'linked_editing_range'\n    | 'inline_completion'\n```",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.capability.Name"
+                                },
+                                "view": "vim.lsp.capability.Name"
+                            },
+                            "name": "name"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": true,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.capability.enable.Filter"
+                                },
+                                "view": "(vim.lsp.capability.enable.Filter)?"
+                            },
+                            "name": "filter"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "false"
+                                },
+                                "view": "false"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "is_enabled",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_capability.lua",
+                    "finish": [
+                        195,
+                        21
+                    ],
+                    "start": [
+                        195,
+                        9
+                    ]
+                },
+                "type": "setfield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "method",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/document_color.lua",
+                    "finish": [
+                        98,
+                        8
+                    ],
+                    "start": [
+                        98,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "builtin",
+                    "value": "string"
+                },
+                "view": "string"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "name",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/document_color.lua",
+                    "finish": [
+                        97,
+                        6
+                    ],
+                    "start": [
+                        97,
+                        2
+                    ]
+                },
+                "type": "tablefield"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.document_color.Provider"
+                                },
+                                "view": "vim.lsp.document_color.Provider"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "bufnr"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.document_color.Provider"
+                                },
+                                "view": "vim.lsp.document_color.Provider"
+                            },
+                            "name": ""
+                        }
+                    ]
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "package"
+            ],
+            "name": "new",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/document_color.lua",
+                    "finish": [
+                        108,
+                        21
+                    ],
+                    "start": [
+                        108,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.document_color.Provider"
+                                },
+                                "view": "vim.lsp.document_color.Provider"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "client_id"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "package"
+            ],
+            "name": "on_attach",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/document_color.lua",
+                    "finish": [
+                        149,
+                        27
+                    ],
+                    "start": [
+                        149,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.document_color.Provider"
+                                },
+                                "view": "vim.lsp.document_color.Provider"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "client_id"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "package"
+            ],
+            "name": "on_detach",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/document_color.lua",
+                    "finish": [
+                        159,
+                        27
+                    ],
+                    "start": [
+                        159,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        },
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "arguments": [
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "typereference",
+                                    "value": "vim.lsp.document_color.Provider"
+                                },
+                                "view": "vim.lsp.document_color.Provider"
+                            },
+                            "name": "self"
+                        },
+                        {
+                            "documentation": "",
+                            "infer": {
+                                "optional": false,
+                                "type": {
+                                    "kind": "builtin",
+                                    "value": "integer"
+                                },
+                                "view": "integer"
+                            },
+                            "name": "client_id"
+                        }
+                    ],
+                    "generics": [],
+                    "kind": "function",
+                    "overloads": [],
+                    "returns": []
+                },
+                "view": "function"
+            },
+            "kind": "property",
+            "meta": [
+                "method",
+                "package"
+            ],
+            "name": "request",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/document_color.lua",
+                    "finish": [
+                        216,
+                        25
+                    ],
+                    "start": [
+                        216,
+                        9
+                    ]
+                },
+                "type": "setmethod"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "private"
+    ],
+    "name": "vim.lsp.document_color.Provider",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/document_color.lua",
+            "finish": [
+                93,
+                73
+            ],
+            "start": [
+                93,
+                21
+            ]
+        },
+        "type": "doc.class"
+    }
+}

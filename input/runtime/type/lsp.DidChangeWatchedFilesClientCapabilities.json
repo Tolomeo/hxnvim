@@ -1,62 +1,84 @@
 {
-    "name": "lsp.DidChangeWatchedFilesClientCapabilities",
-    "documentation": [
-        "```lua",
-        "(class) lsp.DidChangeWatchedFilesClientCapabilities",
-        "```"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "dynamicRegistration",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DidChangeWatchedFilesClientCapabilities.dynamicRegistration: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Did change watched files notification supports dynamic registration. Please note",
-                    "that the current protocol doesn't support static configuration for file changes",
-                    "from the server side."
-                ],
-                "meta": [],
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nDid change watched files notification supports dynamic registration. Please note\nthat the current protocol doesn't support static configuration for file changes\nfrom the server side.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "relativePatternSupport",
-                "documentation": [
-                    "```lua",
-                    "(field) lsp.DidChangeWatchedFilesClientCapabilities.relativePatternSupport: boolean?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    "Whether the client has support for {@link  RelativePattern relative pattern}",
-                    "or not.",
-                    ""
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "boolean"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "dynamicRegistration",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4164,
+                        38
+                    ],
+                    "start": [
+                        4164,
+                        10
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "lsp.DidChangeWatchedFilesClientCapabilities"
+        },
+        {
+            "documentation": "\nWhether the client has support for {@link  RelativePattern relative pattern}\nor not.\n",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "relativePatternSupport",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        4170,
+                        41
+                    ],
+                    "start": [
+                        4170,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.DidChangeWatchedFilesClientCapabilities",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                4159,
+                53
+            ],
+            "start": [
+                4159,
+                10
+            ]
+        },
+        "type": "doc.class"
     }
 }

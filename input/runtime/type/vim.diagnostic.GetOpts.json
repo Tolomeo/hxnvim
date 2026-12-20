@@ -1,103 +1,156 @@
 {
-    "name": "vim.diagnostic.GetOpts",
-    "documentation": [
-        "```lua",
-        "(class) vim.diagnostic.GetOpts",
-        "```",
-        "",
-        "---",
-        "",
-        " A table with the following keys:"
-    ],
-    "meta": [],
-    "type": {
-        "fields": [
-            {
-                "name": "lnum",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.GetOpts.lnum: integer?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Limit diagnostics to those spanning the specified line number."
-                ],
-                "meta": [],
+    "documentation": " A table with the following keys:",
+    "fields": [
+        {
+            "documentation": "\n Limit diagnostics to only enabled or disabled. If nil, enablement is ignored.\n See |vim.diagnostic.enable()|\n (default: `nil`)",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "builtin",
-                        "value": "integer"
-                    }
-                }
+                    "kind": "builtin",
+                    "value": "boolean"
+                },
+                "view": "boolean?"
             },
-            {
-                "name": "namespace",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.GetOpts.namespace: (integer|integer[])?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " Limit diagnostics to one or more namespaces."
-                ],
-                "meta": [],
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "enabled",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        1612,
+                        27
+                    ],
+                    "start": [
+                        1612,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Limit diagnostics to those spanning the specified line number.",
+            "infer": {
+                "optional": true,
                 "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "union",
-                        "types": [
-                            {
-                                "kind": "array",
-                                "items": {
-                                    "kind": "builtin",
-                                    "value": "integer"
-                                }
-                            },
-                            {
+                    "kind": "builtin",
+                    "value": "integer"
+                },
+                "view": "integer?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "lnum",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        1604,
+                        24
+                    ],
+                    "start": [
+                        1604,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\n Limit diagnostics to one or more namespaces.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "union",
+                    "types": [
+                        {
+                            "kind": "builtin",
+                            "value": "integer"
+                        },
+                        {
+                            "items": {
                                 "kind": "builtin",
                                 "value": "integer"
-                            }
-                        ]
-                    }
-                }
+                            },
+                            "kind": "array"
+                        }
+                    ]
+                },
+                "view": "(integer|integer[])?"
             },
-            {
-                "name": "severity",
-                "documentation": [
-                    "```lua",
-                    "(field) vim.diagnostic.GetOpts.severity: (vim.diagnostic.Severity|vim.diagnostic.Severity[]|{ min: vim.diagnostic.Severity, max: vim.diagnostic.Severity })?",
-                    "```",
-                    "",
-                    "---",
-                    "",
-                    " See |diagnostic-severity| and |vim.diagnostic.get()|",
-                    "",
-                    "---",
-                    "",
-                    "",
-                    " See |diagnostic-severity|.",
-                    "",
-                    "---",
-                    "",
-                    " @nodoc"
-                ],
-                "meta": [],
-                "type": {
-                    "kind": "optional",
-                    "type": {
-                        "kind": "typereference",
-                        "value": "vim.diagnostic.SeverityFilter"
-                    }
-                }
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "namespace",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        1601,
+                        39
+                    ],
+                    "start": [
+                        1601,
+                        11
+                    ]
+                },
+                "type": "doc.field"
             }
-        ],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.diagnostic.GetOpts"
+        },
+        {
+            "documentation": "\n See |diagnostic-severity|.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "kind": "typereference",
+                    "value": "vim.diagnostic.SeverityFilter"
+                },
+                "view": "(vim.diagnostic.SeverityFilter)?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "severity",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/diagnostic.lua",
+                    "finish": [
+                        1607,
+                        50
+                    ],
+                    "start": [
+                        1607,
+                        11
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "vim.diagnostic.GetOpts",
+    "origin": {
+        "location": {
+            "file": "lua/vim/diagnostic.lua",
+            "finish": [
+                1598,
+                33
+            ],
+            "start": [
+                1598,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

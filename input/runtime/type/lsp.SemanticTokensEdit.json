@@ -1,0 +1,117 @@
+{
+    "documentation": "",
+    "fields": [
+        {
+            "documentation": "\nThe elements to insert.",
+            "infer": {
+                "optional": true,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "uinteger"
+                    },
+                    "kind": "array"
+                },
+                "view": "uinteger[]?"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "data",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1938,
+                        26
+                    ],
+                    "start": [
+                        1938,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe count of elements to remove.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "uinteger"
+                },
+                "view": "uinteger"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "deleteCount",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1935,
+                        30
+                    ],
+                    "start": [
+                        1935,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        },
+        {
+            "documentation": "\nThe start offset of the edit.",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "kind": "typereference",
+                    "value": "uinteger"
+                },
+                "view": "uinteger"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "start",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        1932,
+                        24
+                    ],
+                    "start": [
+                        1932,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.SemanticTokensEdit",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                1929,
+                32
+            ],
+            "start": [
+                1929,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}

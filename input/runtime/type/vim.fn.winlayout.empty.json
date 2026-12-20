@@ -1,15 +1,23 @@
 {
-    "name": "vim.fn.winlayout.empty",
-    "documentation": [
-        "```lua",
-        "(class) vim.fn.winlayout.empty",
-        "```"
+    "documentation": "",
+    "fields": [],
+    "kind": "class",
+    "meta": [
+        "public"
     ],
-    "meta": [],
-    "type": {
-        "fields": [],
-        "indexes": [],
-        "kind": "table",
-        "name": "vim.fn.winlayout.empty"
+    "name": "vim.fn.winlayout.empty",
+    "origin": {
+        "location": {
+            "file": "lua/vim/_meta/vimfn_types.lua",
+            "finish": [
+                321,
+                33
+            ],
+            "start": [
+                321,
+                11
+            ]
+        },
+        "type": "doc.class"
     }
 }

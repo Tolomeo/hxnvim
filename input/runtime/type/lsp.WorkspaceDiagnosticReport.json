@@ -1,0 +1,57 @@
+{
+    "documentation": "A workspace diagnostic report.\n",
+    "fields": [
+        {
+            "documentation": "",
+            "infer": {
+                "optional": false,
+                "type": {
+                    "items": {
+                        "kind": "typereference",
+                        "value": "lsp.WorkspaceDocumentDiagnosticReport"
+                    },
+                    "kind": "array"
+                },
+                "view": "lsp.WorkspaceDocumentDiagnosticReport[]"
+            },
+            "kind": "property",
+            "meta": [
+                "public"
+            ],
+            "name": "items",
+            "origin": {
+                "location": {
+                    "file": "lua/vim/lsp/_meta/protocol.lua",
+                    "finish": [
+                        662,
+                        55
+                    ],
+                    "start": [
+                        662,
+                        10
+                    ]
+                },
+                "type": "doc.field"
+            }
+        }
+    ],
+    "kind": "class",
+    "meta": [
+        "public"
+    ],
+    "name": "lsp.WorkspaceDiagnosticReport",
+    "origin": {
+        "location": {
+            "file": "lua/vim/lsp/_meta/protocol.lua",
+            "finish": [
+                660,
+                39
+            ],
+            "start": [
+                660,
+                10
+            ]
+        },
+        "type": "doc.class"
+    }
+}
