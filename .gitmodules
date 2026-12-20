@@ -1,3 +1,4 @@
 [submodule "external/anydev.nvim"]
 	path = external/anydev.nvim
 	url = https://github.com/Tolomeo/anydev.nvim.git
+	branch = Feat/lua-ls-export-3
