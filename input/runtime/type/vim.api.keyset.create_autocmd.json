@@ -4,10 +4,12 @@
         {
             "documentation": "",
             "infer": {
-                "optional": true,
                 "type": {
-                    "kind": "builtin",
-                    "value": "integer"
+                    "kind": "optional",
+                    "type": {
+                        "kind": "builtin",
+                        "value": "integer"
+                    }
                 },
                 "view": "integer?"
             },
@@ -34,10 +36,12 @@
         {
             "documentation": "",
             "infer": {
-                "optional": true,
                 "type": {
-                    "kind": "builtin",
-                    "value": "integer"
+                    "kind": "optional",
+                    "type": {
+                        "kind": "builtin",
+                        "value": "integer"
+                    }
                 },
                 "view": "integer?"
             },
@@ -64,45 +68,49 @@
         {
             "documentation": "",
             "infer": {
-                "optional": true,
                 "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "builtin",
-                            "value": "string"
-                        },
-                        {
-                            "arguments": [
-                                {
-                                    "infer": {
-                                        "optional": false,
-                                        "type": {
-                                            "kind": "typereference",
-                                            "value": "vim.api.keyset.create_autocmd.callback_args"
+                    "kind": "optional",
+                    "type": {
+                        "kind": "union",
+                        "types": [
+                            {
+                                "kind": "builtin",
+                                "value": "string"
+                            },
+                            {
+                                "arguments": [
+                                    {
+                                        "infer": {
+                                            "type": {
+                                                "kind": "typereference",
+                                                "value": "vim.api.keyset.create_autocmd.callback_args"
+                                            },
+                                            "view": "vim.api.keyset.create_autocmd.callback_args"
                                         },
-                                        "view": "vim.api.keyset.create_autocmd.callback_args"
-                                    },
-                                    "name": "args"
-                                }
-                            ],
-                            "generics": [],
-                            "kind": "function",
-                            "returns": [
-                                {
-                                    "infer": {
-                                        "optional": true,
-                                        "type": {
-                                            "kind": "builtin",
-                                            "value": "boolean"
+                                        "name": "args"
+                                    }
+                                ],
+                                "generics": [],
+                                "kind": "function",
+                                "overloads": [],
+                                "returns": [
+                                    {
+                                        "infer": {
+                                            "type": {
+                                                "kind": "optional",
+                                                "type": {
+                                                    "kind": "builtin",
+                                                    "value": "boolean"
+                                                }
+                                            },
+                                            "view": "boolean?"
                                         },
-                                        "view": "boolean?"
-                                    },
-                                    "name": ""
-                                }
-                            ]
-                        }
-                    ]
+                                        "name": ""
+                                    }
+                                ]
+                            }
+                        ]
+                    }
                 },
                 "view": "(string|fun(args: vim.api.keyset.create_autocmd.callback_args):boolean?)?"
             },
@@ -129,10 +137,12 @@
         {
             "documentation": "",
             "infer": {
-                "optional": true,
                 "type": {
-                    "kind": "builtin",
-                    "value": "string"
+                    "kind": "optional",
+                    "type": {
+                        "kind": "builtin",
+                        "value": "string"
+                    }
                 },
                 "view": "string?"
             },
@@ -159,10 +169,12 @@
         {
             "documentation": "",
             "infer": {
-                "optional": true,
                 "type": {
-                    "kind": "builtin",
-                    "value": "string"
+                    "kind": "optional",
+                    "type": {
+                        "kind": "builtin",
+                        "value": "string"
+                    }
                 },
                 "view": "string?"
             },
@@ -189,19 +201,21 @@
         {
             "documentation": "",
             "infer": {
-                "optional": true,
                 "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "builtin",
-                            "value": "string"
-                        },
-                        {
-                            "kind": "builtin",
-                            "value": "integer"
-                        }
-                    ]
+                    "kind": "optional",
+                    "type": {
+                        "kind": "union",
+                        "types": [
+                            {
+                                "kind": "builtin",
+                                "value": "string"
+                            },
+                            {
+                                "kind": "builtin",
+                                "value": "integer"
+                            }
+                        ]
+                    }
                 },
                 "view": "(string|integer)?"
             },
@@ -228,10 +242,12 @@
         {
             "documentation": "",
             "infer": {
-                "optional": true,
                 "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
+                    "kind": "optional",
+                    "type": {
+                        "kind": "builtin",
+                        "value": "boolean"
+                    }
                 },
                 "view": "boolean?"
             },
@@ -258,10 +274,12 @@
         {
             "documentation": "",
             "infer": {
-                "optional": true,
                 "type": {
-                    "kind": "builtin",
-                    "value": "boolean"
+                    "kind": "optional",
+                    "type": {
+                        "kind": "builtin",
+                        "value": "boolean"
+                    }
                 },
                 "view": "boolean?"
             },
@@ -288,22 +306,24 @@
         {
             "documentation": "",
             "infer": {
-                "optional": true,
                 "type": {
-                    "kind": "union",
-                    "types": [
-                        {
-                            "kind": "builtin",
-                            "value": "string"
-                        },
-                        {
-                            "items": {
+                    "kind": "optional",
+                    "type": {
+                        "kind": "union",
+                        "types": [
+                            {
                                 "kind": "builtin",
                                 "value": "string"
                             },
-                            "kind": "array"
-                        }
-                    ]
+                            {
+                                "items": {
+                                    "kind": "builtin",
+                                    "value": "string"
+                                },
+                                "kind": "array"
+                            }
+                        ]
+                    }
                 },
                 "view": "(string|string[])?"
             },

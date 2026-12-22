@@ -2,12 +2,10 @@
     "documentation": "",
     "generics": [],
     "infer": {
-        "optional": false,
         "type": {
             "arguments": [
                 {
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "builtin",
                             "value": "string"
@@ -18,7 +16,6 @@
                 },
                 {
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "builtin",
                             "value": "integer"
@@ -29,7 +26,6 @@
                 },
                 {
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "builtin",
                             "value": "any"
@@ -41,13 +37,16 @@
             ],
             "generics": [],
             "kind": "function",
+            "overloads": [],
             "returns": [
                 {
                     "infer": {
-                        "optional": true,
                         "type": {
-                            "kind": "builtin",
-                            "value": "string"
+                            "kind": "optional",
+                            "type": {
+                                "kind": "builtin",
+                                "value": "string"
+                            }
                         },
                         "view": "string?"
                     },
@@ -55,24 +54,26 @@
                 },
                 {
                     "infer": {
-                        "optional": true,
                         "type": {
-                            "arguments": [
-                                {
-                                    "infer": {
-                                        "optional": false,
-                                        "type": {
-                                            "kind": "builtin",
-                                            "value": "integer"
+                            "kind": "optional",
+                            "type": {
+                                "arguments": [
+                                    {
+                                        "infer": {
+                                            "type": {
+                                                "kind": "builtin",
+                                                "value": "integer"
+                                            },
+                                            "view": "integer"
                                         },
-                                        "view": "integer"
-                                    },
-                                    "name": "b"
-                                }
-                            ],
-                            "generics": [],
-                            "kind": "function",
-                            "returns": []
+                                        "name": "b"
+                                    }
+                                ],
+                                "generics": [],
+                                "kind": "function",
+                                "overloads": [],
+                                "returns": []
+                            }
                         },
                         "view": "fun(b: integer)?"
                     },

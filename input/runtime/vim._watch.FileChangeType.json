@@ -1,12 +1,11 @@
 {
     "documentation": " Types of events watchers will emit.",
     "infer": {
-        "optional": false,
         "type": {
             "fields": [
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim._watch.FileChangeType"
@@ -20,8 +19,8 @@
                     "name": "Created"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim._watch.FileChangeType"
@@ -35,8 +34,8 @@
                     "name": "Changed"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim._watch.FileChangeType"

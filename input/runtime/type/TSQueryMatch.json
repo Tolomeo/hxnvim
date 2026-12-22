@@ -4,12 +4,10 @@
         {
             "documentation": "",
             "infer": {
-                "optional": false,
                 "type": {
                     "arguments": [
                         {
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "typereference",
                                     "value": "TSQueryMatch"
@@ -21,10 +19,10 @@
                     ],
                     "generics": [],
                     "kind": "function",
+                    "overloads": [],
                     "returns": [
                         {
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "arguments": [
                                         {
@@ -76,13 +74,11 @@
         {
             "documentation": "",
             "infer": {
-                "optional": false,
                 "type": {
                     "arguments": [
                         {
                             "documentation": "",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "typereference",
                                     "value": "TSQueryMatch"
@@ -99,7 +95,6 @@
                         {
                             "documentation": "",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
@@ -111,7 +106,6 @@
                         {
                             "documentation": "",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"

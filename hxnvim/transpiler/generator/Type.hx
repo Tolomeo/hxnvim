@@ -182,8 +182,12 @@ class LiteralTypeGenerator {
 	}
 
 	function generateMultireturn(types:Array<LiteralType>) {
-		if (types.length > 6) {
+		// TODO: support for more returned types
+		/* if (types.length > 6) {
 			throw new Exception('Error generating multireturn type: too many values in ${types}, the maximum allowed is currently 6');
+		}*/
+		if (types.length > 6) {
+			types.resize(6);
 		}
 
 		final nothing = ComplexType.TPath({

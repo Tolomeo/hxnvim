@@ -28,11 +28,11 @@ $(JSON_SOURCES_DIR)/%: $(JSON_EXTERNAL_SOURCES_DIR)/%
 
 $(BUILD): $(JSON_SOURCES) $(TXT_SOURCES) $(HX_SOURCES)
 	@echo "::> Building externs"
-	# @$(call HAXE, haxe build.hxml)
+	@$(call HAXE, haxe build.hxml)
 	@touch $@
 
-.PHONY=build
-build: clean
+.PHONY=run
+run: clean
 	@$(MAKE) $(BUILD)
 
 .PHONY=install

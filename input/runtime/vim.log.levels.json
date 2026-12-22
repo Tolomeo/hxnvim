@@ -1,12 +1,11 @@
 {
     "documentation": "",
     "infer": {
-        "optional": false,
         "type": {
             "fields": [
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.log.levels"
@@ -20,8 +19,8 @@
                     "name": "TRACE"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.log.levels"
@@ -35,8 +34,8 @@
                     "name": "DEBUG"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.log.levels"
@@ -50,8 +49,8 @@
                     "name": "INFO"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.log.levels"
@@ -65,8 +64,8 @@
                     "name": "WARN"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.log.levels"
@@ -80,8 +79,8 @@
                     "name": "ERROR"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.log.levels"

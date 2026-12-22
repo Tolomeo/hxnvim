@@ -1,19 +1,16 @@
 {
     "documentation": "",
     "infer": {
-        "optional": false,
         "type": {
             "fields": [
                 {
                     "documentation": " Returns the first argument which is not nil.\n\n If all arguments are nil, returns nil.\n\n Examples:\n\n ```lua\n local a = nil\n local b = nil\n local c = 42\n local d = true\n assert(vim.F.if_nil(a, b, c, d) == 42)\n ```",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "genericreference",
                                             "value": "T"
@@ -35,7 +32,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "genericreference",
                                             "value": "T"
@@ -71,13 +67,11 @@
                 {
                     "documentation": " Wrap a function to return nil if it fails, otherwise the value",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "any"
@@ -94,13 +88,11 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "arguments": [
                                                 {
                                                     "documentation": "",
                                                     "infer": {
-                                                        "optional": false,
                                                         "type": {
                                                             "kind": "builtin",
                                                             "value": "unknown"
@@ -117,7 +109,6 @@
                                                 {
                                                     "documentation": "",
                                                     "infer": {
-                                                        "optional": false,
                                                         "type": {
                                                             "kind": "builtin",
                                                             "value": "unknown"
@@ -159,18 +150,15 @@
                 {
                     "documentation": " Nil pcall.",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "arguments": [
                                                 {
                                                     "infer": {
-                                                        "optional": false,
                                                         "type": {
                                                             "kind": "builtin",
                                                             "value": "any"
@@ -182,10 +170,10 @@
                                             ],
                                             "generics": [],
                                             "kind": "function",
+                                            "overloads": [],
                                             "returns": [
                                                 {
                                                     "infer": {
-                                                        "optional": false,
                                                         "type": {
                                                             "kind": "genericreference",
                                                             "value": "T"
@@ -203,10 +191,12 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": true,
                                         "type": {
-                                            "kind": "genericreference",
-                                            "value": "T"
+                                            "kind": "optional",
+                                            "type": {
+                                                "kind": "genericreference",
+                                                "value": "T"
+                                            }
                                         },
                                         "view": "<T>?"
                                     },
@@ -225,7 +215,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "genericreference",
                                             "value": "T"
@@ -261,13 +250,11 @@
                 {
                     "documentation": " Use in combination with pcall",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "any"
@@ -279,7 +266,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"
@@ -296,7 +282,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "union",
                                             "types": [
@@ -341,13 +326,11 @@
                 {
                     "documentation": " like {...} except preserve the length explicitly",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"
@@ -364,7 +347,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "table"
@@ -400,13 +382,11 @@
                 {
                     "documentation": " like unpack() but use the length set by F.pack_len if present",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "any"
@@ -423,7 +403,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"
@@ -435,7 +414,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"
@@ -447,7 +425,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"
@@ -459,7 +436,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"
@@ -471,7 +447,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"
@@ -483,7 +458,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"
@@ -495,7 +469,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"
@@ -507,7 +480,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"
@@ -519,7 +491,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"
@@ -531,7 +502,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "unknown"

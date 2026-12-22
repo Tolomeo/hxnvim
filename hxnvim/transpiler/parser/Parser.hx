@@ -27,13 +27,13 @@ abstract class Parser {
 	public function parse() {
 		final symbol = this.symbol;
 		final name = State.consume(v -> v.output.name);
-		final doc = symbol.select('documentation').array().map(line -> line.string()).toDoc();
+		final doc = symbol.select('documentation').string().split("\n").toDoc();
 
 		final metaParser = new MetaParser(symbol.select('meta'));
 		final access = metaParser.parseAccess();
 		final meta = metaParser.parseMeta();
 
-		final type = symbol.select('type');
+		final type = symbol.select('infer', 'type');
 
 		return switch (type.select('kind').string()) {
 			case "table":
@@ -44,9 +44,9 @@ abstract class Parser {
 				final symbol = new AliasSymbolParser(name, doc, meta, access, type).parse();
 				return Symbol.AliasSymbol(symbol);
 
-			case "enumerator":
+			/* case "enumerator":
 				final symbol = new EnumeratorSymbolParser(name, doc, meta, access, type).parse();
-				return Symbol.EnumeratorSymbol(symbol);
+				return Symbol.EnumeratorSymbol(symbol); */
 
 			case u: throw new Exception('Error parsing ${name}: ${u} not implemented');
 		}

@@ -58,8 +58,8 @@ class HxNvim {
 
 		HxNvim.processHelpers();
 		HxNvim.processNamespaces();
-		HxNvim.processModules();
-		HxNvim.processAnnotations();
+		// HxNvim.processModules();
+		// HxNvim.processAnnotations();
 	}
 
 	static function processHelpers() {
@@ -105,7 +105,7 @@ class HxNvim {
 		}
 	}
 
-	static function processModules() {
+	/* static function processModules() {
 		Logger.info('Processing modules');
 
 		final modules = HxNvim.source(Path.join([runtimeSourcesPath, 'module']), runtimeSourcesPath);
@@ -126,9 +126,9 @@ class HxNvim {
 
 			target.file.write(transpiled);
 		}
-	}
+	} */
 
-	static function processAnnotations() {
+	/* static function processAnnotations() {
 		Logger.info('Processing annotations');
 
 		final annotations = HxNvim.source(Path.join([runtimeSourcesPath, 'type']), runtimeSourcesPath);
@@ -149,5 +149,5 @@ class HxNvim {
 
 			target.file.write(transpiled);
 		}
-	}
+	} */
 }

@@ -4,13 +4,11 @@
         {
             "documentation": " Write the contents of this View into {bufnr}.\n\n Calling this function computes the text that is displayed for each node.\n\n@*param* `buf` — Buffer number to write into.",
             "infer": {
-                "optional": false,
                 "type": {
                     "arguments": [
                         {
                             "documentation": "",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "typereference",
                                     "value": "vim.treesitter.dev.TSTreeView"
@@ -22,7 +20,6 @@
                         {
                             "documentation": "Buffer number to write into.",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
@@ -63,13 +60,11 @@
         {
             "documentation": " Get node {i} from this View.\n\n The node number is dependent on whether or not anonymous nodes are displayed.\n\n@*param* `i` — Node number to get",
             "infer": {
-                "optional": false,
                 "type": {
                     "arguments": [
                         {
                             "documentation": "",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "typereference",
                                     "value": "vim.treesitter.dev.TSTreeView"
@@ -81,7 +76,6 @@
                         {
                             "documentation": "Node number to get",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
@@ -98,10 +92,12 @@
                         {
                             "documentation": "",
                             "infer": {
-                                "optional": true,
                                 "type": {
-                                    "kind": "typereference",
-                                    "value": "vim.treesitter.dev.Node"
+                                    "kind": "optional",
+                                    "type": {
+                                        "kind": "typereference",
+                                        "value": "vim.treesitter.dev.Node"
+                                    }
                                 },
                                 "view": "(vim.treesitter.dev.Node)?"
                             },
@@ -135,13 +131,11 @@
         {
             "documentation": " Iterate over all of the nodes in this View.\n\n@*return* `Iterator` — over all nodes in this View\n\n@*return*\n\n@*return*",
             "infer": {
-                "optional": false,
                 "type": {
                     "arguments": [
                         {
                             "documentation": "",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "typereference",
                                     "value": "vim.treesitter.dev.TSTreeView"
@@ -158,15 +152,14 @@
                         {
                             "documentation": "over all nodes in this View",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "arguments": [],
                                     "generics": [],
                                     "kind": "function",
+                                    "overloads": [],
                                     "returns": [
                                         {
                                             "infer": {
-                                                "optional": false,
                                                 "type": {
                                                     "kind": "builtin",
                                                     "value": "integer"
@@ -177,7 +170,6 @@
                                         },
                                         {
                                             "infer": {
-                                                "optional": false,
                                                 "type": {
                                                     "kind": "typereference",
                                                     "value": "vim.treesitter.dev.Node"
@@ -195,7 +187,6 @@
                         {
                             "documentation": "",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "table"
@@ -207,7 +198,6 @@
                         {
                             "documentation": "",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
@@ -244,7 +234,6 @@
         {
             "documentation": "",
             "infer": {
-                "optional": false,
                 "type": {
                     "items": {
                         "kind": "typereference",
@@ -277,13 +266,11 @@
         {
             "documentation": " Create a new treesitter view.\n\n@*param* `buf` — Source buffer number\n\n@*param* `lang` — Language of source buffer\n\n\n@*return*\n\n@*return* `Error` — message, if any",
             "infer": {
-                "optional": false,
                 "type": {
                     "arguments": [
                         {
                             "documentation": "",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "typereference",
                                     "value": "vim.treesitter.dev.TSTreeView"
@@ -295,7 +282,6 @@
                         {
                             "documentation": "Source buffer number",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "builtin",
                                     "value": "integer"
@@ -307,7 +293,6 @@
                         {
                             "documentation": "Language of source buffer",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "union",
                                     "types": [
@@ -333,7 +318,6 @@
                         {
                             "documentation": "",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "union",
                                     "types": [
@@ -354,7 +338,6 @@
                         {
                             "documentation": "message, if any",
                             "infer": {
-                                "optional": false,
                                 "type": {
                                     "kind": "union",
                                     "types": [
@@ -400,7 +383,6 @@
         {
             "documentation": "",
             "infer": {
-                "optional": false,
                 "type": {
                     "items": {
                         "kind": "typereference",
@@ -433,7 +415,6 @@
         {
             "documentation": "API namespace",
             "infer": {
-                "optional": false,
                 "type": {
                     "kind": "builtin",
                     "value": "integer"
@@ -463,7 +444,6 @@
         {
             "documentation": "",
             "infer": {
-                "optional": false,
                 "type": {
                     "kind": "typereference",
                     "value": "vim.treesitter.dev.TSTreeViewOpts"

@@ -1,12 +1,11 @@
 {
     "documentation": "",
     "infer": {
-        "optional": false,
         "type": {
             "fields": [
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.snippet.Type"
@@ -20,8 +19,8 @@
                     "name": "Tabstop"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.snippet.Type"
@@ -35,8 +34,8 @@
                     "name": "Placeholder"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.snippet.Type"
@@ -50,8 +49,8 @@
                     "name": "Choice"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.snippet.Type"
@@ -65,8 +64,8 @@
                     "name": "Variable"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.snippet.Type"
@@ -80,8 +79,8 @@
                     "name": "Format"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.snippet.Type"
@@ -95,8 +94,8 @@
                     "name": "Text"
                 },
                 {
+                    "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "typereference",
                             "value": "vim.snippet.Type"

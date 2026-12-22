@@ -22,7 +22,7 @@ class FunctionTypeParser {
 	function parseArguments(arguments:Array<Json>) {
 		final args = arguments.map(argument -> {
 			final name = argument.select('name').string();
-			final type = new LiteralTypeParser(argument.select('type'), this.params).parse();
+			final type = new LiteralTypeParser(argument.select('infer', 'type'), this.params).parse();
 
 			return switch (name) {
 				case '...': ({
@@ -30,11 +30,19 @@ class FunctionTypeParser {
 						type: LiteralType.Rest(type),
 						opt: false
 					});
-				case n: ({
-						name: n.toIdentifierName(),
-						type: type,
-						opt: argument.select('optional').boolean()
-					});
+				case n:
+					switch (type) {
+						case LiteralType.Optional(t): ({
+								name: n.toIdentifierName(),
+								type: t,
+								opt: true
+							});
+						case t: ({
+								name: n.toIdentifierName(),
+								type: t,
+								opt: false
+							});
+					}
 			}
 		});
 
@@ -59,9 +67,9 @@ class FunctionTypeParser {
 	function parseReturns(returns:Array<Json>) {
 		return switch (returns) {
 			case []: LiteralType.Unknown;
-			case [r]: new LiteralTypeParser(r.select('type'), this.params).parse();
+			case [r]: new LiteralTypeParser(r.select('infer', 'type'), this.params).parse();
 			case rs:
-				LiteralType.Multireturn(rs.map(r -> new LiteralTypeParser(r.select("type"), this.params).parse()));
+				LiteralType.Multireturn(rs.map(r -> new LiteralTypeParser(r.select("infer", "type"), this.params).parse()));
 		}
 	}
 
@@ -95,15 +103,19 @@ class TableTypeParser {
 	function parseTableStructure(fields:Array<Json>) {
 		return fields.map(field -> ({
 			name: field.select('name').string(),
-			type: new LiteralTypeParser(field.select('type'), this.params).parse()
+			type: new LiteralTypeParser(field.select('infer', 'type'), this.params).parse()
 		}));
 	}
 
 	public function parse() {
-		final indexes = this.origin.select('indexes').array();
 		final fields = this.origin.select('fields').array();
 
-		return switch ({
+		return switch (fields) {
+			case []: LiteralType.Table(LiteralType.Any, LiteralType.Any);
+			case flds: LiteralType.TableStructure(this.parseTableStructure(flds));
+		}
+
+		/* return switch ({
 			fields:fields, indexes:indexes}) {
 			case {fields: [], indexes: []}: LiteralType.Table(LiteralType.Any, LiteralType.Any);
 			case {fields: [], indexes: [index]}:
@@ -112,7 +124,7 @@ class TableTypeParser {
 			case {fields: [], indexes: idxs}: throw new Exception('Error parsing table type: unimplemented table with multiple indexes');
 			case {fields: flds, indexes: []}: LiteralType.TableStructure(this.parseTableStructure(flds));
 			case _: throw new Exception('Error parsing table type: unimplemented table structure with indexes');
-		}
+		}*/
 	}
 }
 
@@ -127,9 +139,9 @@ class LiteralTypeParser {
 
 	public function parse():LiteralType {
 		return switch (this.type.select('kind').string()) {
-			case "unknown": LiteralType.Unknown;
 			case "builtin": switch (this.type.select('value').string()) {
 					case "any": LiteralType.Any;
+					case "unknown": LiteralType.Unknown;
 					case "boolean": LiteralType.Boolean;
 					case "function": LiteralType.AnyFunction;
 					case "integer": LiteralType.Integer;
@@ -157,12 +169,12 @@ class LiteralTypeParser {
 			case "numericliteral": LiteralType.NumericLiteral(this.type.select('value').string());
 			case "stringliteral": LiteralType.StringLiteral(this.type.select('value').string().trimChars("'", "\""));
 			case "booleanliteral": LiteralType.BooleanLiteral(this.type.select('value').string());
-			case "typereference": switch (this.type.select('value').string()) {
-					case paramTypeReference if (this.params.exists(param -> param.name == paramTypeReference)):
-						LiteralType.GenericTypeReference(paramTypeReference);
-					case typereference: LiteralType.AnnotationReference(typereference);
-				}
-			case "modulereference": LiteralType.ModuleReference(this.type.select('value').string());
+			case "genericreference": LiteralType.GenericTypeReference(this.type.select('value').string());
+			case "typereference": LiteralType.AnnotationReference(this.type.select('value').string());
+			// TODO: implement typegenericreference symbol
+			case "typegenericreference": new LiteralTypeParser(this.type.select('base'), this.params).parse();
+			// TODO: REMOVE
+			// case "modulereference": LiteralType.ModuleReference(this.type.select('value').string());
 			case kind: throw new Exception('Error parsing literal type: unimplemented "${kind}" kind');
 		}
 	}

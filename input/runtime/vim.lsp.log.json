@@ -1,19 +1,16 @@
 {
     "documentation": "",
     "infer": {
-        "optional": false,
         "type": {
             "fields": [
                 {
                     "documentation": " Convert LSP MessageType to vim.log.levels\n\n\n```lua\n-- The message type\nmessage_type:\n    | 1 -- Error\n    | 2 -- Warning\n    | 3 -- Info\n    | 4 -- Log\n    | 5 -- Debug\n```",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "typereference",
                                             "value": "lsp.MessageType"
@@ -30,7 +27,6 @@
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "integer"
@@ -66,13 +62,11 @@
                 {
                     "documentation": "",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "documentation": "",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "string"
@@ -112,12 +106,10 @@
                 {
                     "documentation": " @nodoc",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "any"
@@ -129,13 +121,16 @@
                             ],
                             "generics": [],
                             "kind": "function",
+                            "overloads": [],
                             "returns": [
                                 {
                                     "infer": {
-                                        "optional": true,
                                         "type": {
-                                            "kind": "builtin",
-                                            "value": "boolean"
+                                            "kind": "optional",
+                                            "type": {
+                                                "kind": "builtin",
+                                                "value": "boolean"
+                                            }
                                         },
                                         "view": "boolean?"
                                     },
@@ -168,12 +163,10 @@
                 {
                     "documentation": " @nodoc",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "any"
@@ -185,13 +178,16 @@
                             ],
                             "generics": [],
                             "kind": "function",
+                            "overloads": [],
                             "returns": [
                                 {
                                     "infer": {
-                                        "optional": true,
                                         "type": {
-                                            "kind": "builtin",
-                                            "value": "boolean"
+                                            "kind": "optional",
+                                            "type": {
+                                                "kind": "builtin",
+                                                "value": "boolean"
+                                            }
                                         },
                                         "view": "boolean?"
                                     },
@@ -224,7 +220,6 @@
                 {
                     "documentation": " Returns the log filename.\n\n@*return* `log` — filename",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [],
                             "generics": [],
@@ -234,7 +229,6 @@
                                 {
                                     "documentation": "filename",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "string"
@@ -270,7 +264,6 @@
                 {
                     "documentation": " Gets the current log level.\n\n@*return* `current` — log level",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [],
                             "generics": [],
@@ -280,7 +273,6 @@
                                 {
                                     "documentation": "log level",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "integer"
@@ -316,12 +308,10 @@
                 {
                     "documentation": " @nodoc",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "any"
@@ -333,13 +323,16 @@
                             ],
                             "generics": [],
                             "kind": "function",
+                            "overloads": [],
                             "returns": [
                                 {
                                     "infer": {
-                                        "optional": true,
                                         "type": {
-                                            "kind": "builtin",
-                                            "value": "boolean"
+                                            "kind": "optional",
+                                            "type": {
+                                                "kind": "builtin",
+                                                "value": "boolean"
+                                            }
                                         },
                                         "view": "boolean?"
                                     },
@@ -372,7 +365,6 @@
                 {
                     "documentation": " Log level dictionary with reverse lookup as well.\n\n Can be used to lookup the number from the name or the name from the number.\n Levels by name: \"TRACE\", \"DEBUG\", \"INFO\", \"WARN\", \"ERROR\", \"OFF\"\n Level numbers begin with \"TRACE\" at 0\n @nodoc",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "kind": "union",
                             "types": [
@@ -437,18 +429,15 @@
                 {
                     "documentation": " Sets the formatting function used to format logs. If the formatting function returns nil, the entry won't\n be written to the log file.\n\n@*param* `handle` — Function to apply to log entries. The default will log the level,\n\ndate, source and line number of the caller, followed by the arguments.",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "documentation": "Function to apply to log entries. The default will log the level,",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "arguments": [
                                                 {
                                                     "infer": {
-                                                        "optional": false,
                                                         "type": {
                                                             "kind": "builtin",
                                                             "value": "string"
@@ -459,7 +448,6 @@
                                                 },
                                                 {
                                                     "infer": {
-                                                        "optional": false,
                                                         "type": {
                                                             "kind": "builtin",
                                                             "value": "any"
@@ -471,13 +459,16 @@
                                             ],
                                             "generics": [],
                                             "kind": "function",
+                                            "overloads": [],
                                             "returns": [
                                                 {
                                                     "infer": {
-                                                        "optional": true,
                                                         "type": {
-                                                            "kind": "builtin",
-                                                            "value": "string"
+                                                            "kind": "optional",
+                                                            "type": {
+                                                                "kind": "builtin",
+                                                                "value": "string"
+                                                            }
                                                         },
                                                         "view": "string?"
                                                     },
@@ -520,13 +511,11 @@
                 {
                     "documentation": " Sets the current log level.\n\n@*param* `level` — One of |vim.log.levels|",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "documentation": "One of |vim.log.levels|",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "union",
                                             "types": [
@@ -575,13 +564,11 @@
                 {
                     "documentation": " Checks whether the level is sufficient for logging.\n\n@*param* `level` — log level\n\n@*return* — : true if would log, false if not",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "documentation": "log level",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "integer"
@@ -598,7 +585,6 @@
                                 {
                                     "documentation": ": true if would log, false if not",
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "boolean"
@@ -635,12 +621,10 @@
                 {
                     "documentation": " @nodoc",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "any"
@@ -652,13 +636,16 @@
                             ],
                             "generics": [],
                             "kind": "function",
+                            "overloads": [],
                             "returns": [
                                 {
                                     "infer": {
-                                        "optional": true,
                                         "type": {
-                                            "kind": "builtin",
-                                            "value": "boolean"
+                                            "kind": "optional",
+                                            "type": {
+                                                "kind": "builtin",
+                                                "value": "boolean"
+                                            }
                                         },
                                         "view": "boolean?"
                                     },
@@ -691,12 +678,10 @@
                 {
                     "documentation": " @nodoc",
                     "infer": {
-                        "optional": false,
                         "type": {
                             "arguments": [
                                 {
                                     "infer": {
-                                        "optional": false,
                                         "type": {
                                             "kind": "builtin",
                                             "value": "any"
@@ -708,13 +693,16 @@
                             ],
                             "generics": [],
                             "kind": "function",
+                            "overloads": [],
                             "returns": [
                                 {
                                     "infer": {
-                                        "optional": true,
                                         "type": {
-                                            "kind": "builtin",
-                                            "value": "boolean"
+                                            "kind": "optional",
+                                            "type": {
+                                                "kind": "builtin",
+                                                "value": "boolean"
+                                            }
                                         },
                                         "view": "boolean?"
                                     },

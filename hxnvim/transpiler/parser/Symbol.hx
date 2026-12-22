@@ -31,15 +31,15 @@ private class SymbolParser {
 }
 
 class FunctionSymbolParser extends SymbolParser {
+	// TODO: support for generic values referencing previous generics?
 	function parseParams(params:Array<Json>) {
 		return params.map(param -> {
 			final name = param.select('name').string();
-			final type = param.select('type');
-			final constraints = switch (type.value) {
+			/* final constraints = switch (type.value) {
 				case JsonValue.JNull: [];
-				// TODO: support for generic values referencing previous generics
 				case _: [new LiteralTypeParser(type).parse()];
-			}
+			}*/
+			final constraints = param.select('constraints').array().map(constraintJson -> new LiteralTypeParser(constraintJson.select("type")).parse());
 
 			return {
 				name: name,
@@ -55,7 +55,7 @@ class FunctionSymbolParser extends SymbolParser {
 			});
 			final overloadFile = '${o.pos.file}:${o.pos.min}-${o.pos.max}';
 			final overloadJson = Json.fromDynamic(overloadType, overloadFile);
-			final functionType = new FunctionTypeParser(overloadJson, params).parse();
+			final functionType = new FunctionTypeParser(overloadJson.select('type'), params).parse();
 
 			return {
 				params: [],
@@ -88,10 +88,10 @@ class FunctionSymbolParser extends SymbolParser {
 class AliasSymbolParser extends SymbolParser {
 	public function parse() {
 		return {
-			name: name,
-			doc: doc,
-			meta: meta,
-			access: access,
+			name: this.name,
+			doc: this.doc,
+			meta: this.meta,
+			access: this.access,
 			type: new LiteralTypeParser(this.origin).parse()
 		}
 	}
@@ -135,7 +135,7 @@ class TableSymbolParser extends SymbolParser {
 	}
 
 	function parseField(name:String, doc:String, meta:Array<SymbolMeta>, access:Array<SymbolAccess>, field:Json) {
-		final type = field.select('type');
+		final type = field.select('infer', 'type');
 
 		return switch (type.select('kind').string()) {
 			case 'function':
@@ -144,6 +144,13 @@ class TableSymbolParser extends SymbolParser {
 
 			case 'unknown', 'modulereference', 'typereference', 'builtin', 'union', 'optional', 'array', 'booleanliteral', 'numericliteral', 'stringliteral':
 				final symbol = new AliasSymbolParser(name, doc, meta, access, type).parse();
+				final opt = symbol.type.isNullable();
+
+				TableField.Property(symbol, opt);
+
+			// TODO: implement typegenericreference
+			case "typegenericreference":
+				final symbol = new AliasSymbolParser(name, doc, meta, access, type.select("base")).parse();
 				final opt = symbol.type.isNullable();
 
 				TableField.Property(symbol, opt);
@@ -190,7 +197,7 @@ class TableSymbolParser extends SymbolParser {
 
 			final fieldName = field.select('name').string();
 
-			final fieldDoc = field.select('documentation').array().map(line -> line.string()).toDoc();
+			final fieldDoc = field.select('documentation').string().split("\n").toDoc();
 
 			final metaParser = new MetaParser(field.select('meta'));
 
