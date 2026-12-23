@@ -77,13 +77,16 @@ class LiteralTypeGenerator {
 	}
 
 	function generateAnyTable() {
+		final params = this.params.map(param -> TypeParam.TPType(new LiteralTypeGenerator(param).generate()));
+		final sub = switch (this.params) {
+			case []: "AnyTable";
+			case _: null;
+		};
+
 		return ComplexType.TPath({
 			name: "Table",
-			params: this.params.map(param -> TypeParam.TPType(new LiteralTypeGenerator(param).generate())),
-			sub: switch (this.params) {
-				case []: "AnyTable";
-				case _: null;
-			},
+			params: params,
+			sub: sub,
 			pack: ["lua"]
 		});
 	}
@@ -257,7 +260,7 @@ class LiteralTypeGenerator {
 
 		return ComplexType.TPath({
 			name: name,
-			params: [],
+			params: this.params.map(p -> TypeParam.TPType(new LiteralTypeGenerator(p).generate())),
 			pack: annotationPack.concat(pack)
 		});
 	}
@@ -274,11 +277,11 @@ class LiteralTypeGenerator {
 			pack: modulePack.concat(pack)
 		});
 	}*/
-	function generateHelperReference(name:String, ?params:Array<LiteralType>, ?sub:String) {
+	function generateHelperReference(name:String, ?helperParams:Array<LiteralType>, ?sub:String) {
 		return ComplexType.TPath({
 			name: name,
 			pack: Target.helperPack(),
-			params: params.or([]).map(p -> TypeParam.TPType(new LiteralTypeGenerator(p).generate())),
+			params: helperParams.or([]).map(p -> TypeParam.TPType(new LiteralTypeGenerator(p).generate())),
 			sub: sub
 		});
 	}

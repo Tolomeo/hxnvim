@@ -4,6 +4,6 @@ package nvim.vim.lsp;
 	/**
 		 Parses the given input into a snippet tree.
 	**/
-	static function parse(input:String):nvim.type.vim.snippet.Node;
+	static function parse(input:String):nvim.type.vim.snippet.Node<nvim.type.vim.snippet.SnippetData>;
 
 }
