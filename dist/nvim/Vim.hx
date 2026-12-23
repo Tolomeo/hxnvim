@@ -1029,7 +1029,7 @@ var match_limit : Null<Int>; }> = opts;
 	}
 
 	@:native("spairs")
-	private static function __spairs<T:(lua.Table.AnyTable), K, V>(t:T):nvim.helper.Multireturn<(table:lua.Table.AnyTable, ?index:K) -> nvim.helper.Multireturn<K, V, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, T, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private static function __spairs<T:(lua.Table.AnyTable), K, V>(t:T):nvim.helper.Multireturn<(table:lua.Table<K, V>, ?index:K) -> nvim.helper.Multireturn<K, V, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, T, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Enumerates key-value pairs of a table, ordered by key.
@@ -1043,7 +1043,7 @@ var match_limit : Null<Int>; }> = opts;
 		
 		See: ~Based~ on https://github.com/premake/premake-core/blob/master/src/base/table.lua
 	**/
-	inline static function spairs<T:(lua.Table.AnyTable), K, V>(t:T):nvim.helper.Multireturn.Return2<(table:lua.Table.AnyTable, ?index:K) -> nvim.helper.Multireturn<K, V, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, T> {
+	inline static function spairs<T:(lua.Table.AnyTable), K, V>(t:T):nvim.helper.Multireturn.Return2<(table:lua.Table<K, V>, ?index:K) -> nvim.helper.Multireturn<K, V, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, T> {
 		return __spairs(t);
 	}
 
@@ -1412,9 +1412,6 @@ var match_limit : Null<Int>; }> = opts;
 	**/
 	static function tbl_extend(behavior:haxe.extern.EitherType<String, (key:Any, ?prev_value:Any, value:Any) -> Any>, ___:haxe.Rest<lua.Table.AnyTable>):lua.Table.AnyTable;
 
-	@:native("tbl_filter")
-	private static function __tbl_filter<T>(fn:(value:T) -> Bool, t:lua.Table.AnyTable):lua.Table<Int, T>;
-
 	/**
 		 Filter a table using a predicate function
 		
@@ -1424,10 +1421,7 @@ var match_limit : Null<Int>; }> = opts;
 		
 		@*return* — : Table of filtered values
 	**/
-	inline static function tbl_filter<T>(fn:(value:T) -> Bool, t:lua.Table.AnyTable):lua.Table<Int, T> {
-		final t:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = t;
-		return __tbl_filter(fn, t);
-	}
+	static function tbl_filter<T>(fn:(value:T) -> Bool, t:lua.Table<Any, T>):lua.Table<Int, T>;
 
 	@:native("tbl_flatten")
 	private static function __tbl_flatten(t:lua.Table.AnyTable):lua.Table.AnyTable;
@@ -1499,9 +1493,6 @@ var match_limit : Null<Int>; }> = opts;
 	@:deprecated
 	static function tbl_islist(t:Any):Bool;
 
-	@:native("tbl_keys")
-	private static function __tbl_keys<T>(t:lua.Table.AnyTable):lua.Table<Int, T>;
-
 	/**
 		 Return a list of all keys used in a table.
 		 However, the order of the return table of keys is not guaranteed.
@@ -1513,13 +1504,7 @@ var match_limit : Null<Int>; }> = opts;
 		
 		See: ~From~ https://github.com/premake/premake-core/blob/master/src/base/table.lua
 	**/
-	inline static function tbl_keys<T>(t:lua.Table.AnyTable):lua.Table<Int, T> {
-		final t:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = t;
-		return __tbl_keys(t);
-	}
-
-	@:native("tbl_map")
-	private static function __tbl_map<T>(fn:(value:T) -> Any, t:lua.Table.AnyTable):lua.Table.AnyTable;
+	static function tbl_keys<T>(t:lua.Table<T, Any>):lua.Table<Int, T>;
 
 	/**
 		 Applies function `fn` to all values of table `t`, in `pairs()` iteration order (which is not
@@ -1531,13 +1516,7 @@ var match_limit : Null<Int>; }> = opts;
 		
 		@*return* — : Table of transformed values
 	**/
-	inline static function tbl_map<T>(fn:(value:T) -> Any, t:lua.Table.AnyTable):lua.Table.AnyTable {
-		final t:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = t;
-		return __tbl_map(fn, t);
-	}
-
-	@:native("tbl_values")
-	private static function __tbl_values<T>(t:lua.Table.AnyTable):lua.Table<Int, T>;
+	static function tbl_map<T>(fn:(value:T) -> Any, t:lua.Table<Any, T>):lua.Table.AnyTable;
 
 	/**
 		 Return a list of all values used in a table.
@@ -1547,10 +1526,7 @@ var match_limit : Null<Int>; }> = opts;
 		
 		@*return* — : List of values
 	**/
-	inline static function tbl_values<T>(t:lua.Table.AnyTable):lua.Table<Int, T> {
-		final t:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = t;
-		return __tbl_values(t);
-	}
+	static function tbl_values<T>(t:lua.Table<Any, T>):lua.Table<Int, T>;
 
 	/**
 		 Trim whitespace (Lua pattern "%s") from both sides of a string.
@@ -1562,9 +1538,6 @@ var match_limit : Null<Int>; }> = opts;
 		See: ~https~ ://www.lua.org/pil/20.2.html
 	**/
 	static function trim(s:String):String;
-
-	@:native("ui_attach")
-	private static function __ui_attach(ns:Int, opts:lua.Table.AnyTable, callback:(event:String, ___:haxe.Rest<Any>) -> Any):Dynamic;
 
 	/**
 		 Subscribe to |ui-events|, similar to |nvim_ui_attach()| but receive events in a Lua callback.
@@ -1619,10 +1592,7 @@ var match_limit : Null<Int>; }> = opts;
 		                 A truthy return value signals to Nvim that the event is handled,
 		                 in which case it is not propagated to remote UIs.
 	**/
-	inline static function ui_attach(ns:Int, opts:lua.Table.AnyTable, callback:(event:String, ___:haxe.Rest<Any>) -> Any):Dynamic {
-		final opts:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = opts;
-		return __ui_attach(ns, opts, callback);
-	}
+	static function ui_attach(ns:Int, opts:lua.Table<String, Any>, callback:(event:String, ___:haxe.Rest<Any>) -> Any):Dynamic;
 
 	/**
 		 Detach a callback previously attached with |vim.ui_attach()| for the
@@ -1646,7 +1616,7 @@ var match_limit : Null<Int>; }> = opts;
 
 	@:native("validate")
 	@:overload(function (name:String, val:Any, validator:nvim.type.vim.validate.Validator, message:String) : Dynamic {})
-	@:overload(function (spec:lua.Table.AnyTable) : Dynamic {})
+	@:overload(function (spec:lua.Table<String, { var 1 : Any; var 2 : nvim.type.vim.validate.Validator; var 3 : haxe.extern.EitherType<Bool, String>; }>) : Dynamic {})
 	private static function __validate(name:String, value:Any, validator:nvim.type.vim.validate.Validator, ?optional:Bool, ?message:String):Dynamic;
 
 	/**
@@ -1965,8 +1935,7 @@ var match_limit : Null<Int>; }> = opts;
 		    | 'callable'
 		```
 	**/
-	overload inline static function validate(spec:lua.Table.AnyTable):Dynamic {
-		final spec:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = spec;
+	overload inline static function validate(spec:lua.Table<String, { var 1 : Any; var 2 : nvim.type.vim.validate.Validator; var 3 : haxe.extern.EitherType<Bool, String>; }>):Dynamic {
 		return __validate(spec);
 	}
 

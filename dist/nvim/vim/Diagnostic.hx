@@ -2,7 +2,7 @@ package nvim.vim;
 
 @:native("vim.diagnostic") extern class Diagnostic {
 	@:native("_get_virt_text_chunks")
-	private static function ___get_virt_text_chunks(line_diags:lua.Table.AnyTable, opts:nvim.type.vim.diagnostic.opts.VirtualText):Null<lua.Table.AnyTable>;
+	private static function ___get_virt_text_chunks(line_diags:lua.Table<Int, nvim.type.vim.Diagnostic>, opts:nvim.type.vim.diagnostic.opts.VirtualText):Null<lua.Table.AnyTable>;
 
 	/**
 		 Get virtual text chunks to display using |nvim_buf_set_extmark()|.
@@ -11,8 +11,7 @@ package nvim.vim;
 		 vim.lsp.diagnostic.get_virtual_text_chunks_for_line(). When that function is eventually removed,
 		 this can be made local.
 	**/
-	inline static private function _get_virt_text_chunks(line_diags:lua.Table.AnyTable, opts:nvim.type.vim.diagnostic.opts.VirtualText):Null<lua.Table.AnyTable> {
-		final line_diags:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = line_diags;
+	inline static private function _get_virt_text_chunks(line_diags:lua.Table<Int, nvim.type.vim.Diagnostic>, opts:nvim.type.vim.diagnostic.opts.VirtualText):Null<lua.Table.AnyTable> {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.diagnostic.opts.VirtualText> = opts;
 		return ___get_virt_text_chunks(line_diags, opts);
 	}
@@ -59,7 +58,7 @@ package nvim.vim;
 	}
 
 	@:native("count")
-	private static function __count(?bufnr:Int, ?opts:nvim.type.vim.diagnostic.GetOpts):lua.Table.AnyTable;
+	private static function __count(?bufnr:Int, ?opts:nvim.type.vim.diagnostic.GetOpts):lua.Table<Int, Int>;
 
 	/**
 		 Get current diagnostics count.
@@ -72,7 +71,7 @@ package nvim.vim;
 		
 		                (see |diagnostic-severity|) and integer counts as values.
 	**/
-	inline static function count(?bufnr:Int, ?opts:nvim.type.vim.diagnostic.GetOpts):lua.Table.AnyTable {
+	inline static function count(?bufnr:Int, ?opts:nvim.type.vim.diagnostic.GetOpts):lua.Table<Int, Int> {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.diagnostic.GetOpts> = opts;
 		return __count(bufnr, opts);
 	}
@@ -146,7 +145,7 @@ package nvim.vim;
 		
 		@*return* — : List of active diagnostic namespaces |vim.diagnostic|.
 	**/
-	static function get_namespaces():lua.Table.AnyTable;
+	static function get_namespaces():lua.Table<Int, nvim.type.vim.diagnostic.NS>;
 
 	@:native("get_next")
 	private static function __get_next(?opts:nvim.type.vim.diagnostic.JumpOpts):Null<nvim.type.vim.Diagnostic>;

@@ -2,7 +2,7 @@ package nvim.vim.treesitter;
 
 @:native("vim.treesitter.query") extern class Query {
 	@:native("add_directive")
-	private static function __add_directive(name:String, handler:(match:lua.Table.AnyTable, pattern:Int, source:haxe.extern.EitherType<String, Int>, predicate:lua.Table<Int, Any>, metadata:nvim.type.vim.treesitter.query.TSMetadata) -> Dynamic, opts:nvim.type.vim.treesitter.query.add_predicate.Opts):Dynamic;
+	private static function __add_directive(name:String, handler:(match:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, pattern:Int, source:haxe.extern.EitherType<String, Int>, predicate:lua.Table<Int, Any>, metadata:nvim.type.vim.treesitter.query.TSMetadata) -> Dynamic, opts:nvim.type.vim.treesitter.query.add_predicate.Opts):Dynamic;
 
 	/**
 		 Adds a new directive to be used in queries
@@ -21,13 +21,13 @@ package nvim.vim.treesitter;
 		   - predicate: list of strings containing the full directive being called, e.g.
 		     `(node (#set! conceal "-"))` would get the predicate `{ "#set!", "conceal", "-" }`
 	**/
-	inline static function add_directive(name:String, handler:(match:lua.Table.AnyTable, pattern:Int, source:haxe.extern.EitherType<String, Int>, predicate:lua.Table<Int, Any>, metadata:nvim.type.vim.treesitter.query.TSMetadata) -> Dynamic, opts:nvim.type.vim.treesitter.query.add_predicate.Opts):Dynamic {
+	inline static function add_directive(name:String, handler:(match:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, pattern:Int, source:haxe.extern.EitherType<String, Int>, predicate:lua.Table<Int, Any>, metadata:nvim.type.vim.treesitter.query.TSMetadata) -> Dynamic, opts:nvim.type.vim.treesitter.query.add_predicate.Opts):Dynamic {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.query.add_predicate.Opts> = opts;
 		return __add_directive(name, handler, opts);
 	}
 
 	@:native("add_predicate")
-	private static function __add_predicate(name:String, handler:(match:lua.Table.AnyTable, pattern:Int, source:haxe.extern.EitherType<String, Int>, predicate:lua.Table<Int, Any>, metadata:nvim.type.vim.treesitter.query.TSMetadata) -> Null<Bool>, ?opts:nvim.type.vim.treesitter.query.add_predicate.Opts):Dynamic;
+	private static function __add_predicate(name:String, handler:(match:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, pattern:Int, source:haxe.extern.EitherType<String, Int>, predicate:lua.Table<Int, Any>, metadata:nvim.type.vim.treesitter.query.TSMetadata) -> Null<Bool>, ?opts:nvim.type.vim.treesitter.query.add_predicate.Opts):Dynamic;
 
 	/**
 		 Adds a new predicate to be used in queries
@@ -38,7 +38,7 @@ package nvim.vim.treesitter;
 		
 		   - see |vim.treesitter.query.add_directive()| for argument meanings
 	**/
-	inline static function add_predicate(name:String, handler:(match:lua.Table.AnyTable, pattern:Int, source:haxe.extern.EitherType<String, Int>, predicate:lua.Table<Int, Any>, metadata:nvim.type.vim.treesitter.query.TSMetadata) -> Null<Bool>, ?opts:nvim.type.vim.treesitter.query.add_predicate.Opts):Dynamic {
+	inline static function add_predicate(name:String, handler:(match:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, pattern:Int, source:haxe.extern.EitherType<String, Int>, predicate:lua.Table<Int, Any>, metadata:nvim.type.vim.treesitter.query.TSMetadata) -> Null<Bool>, ?opts:nvim.type.vim.treesitter.query.add_predicate.Opts):Dynamic {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.query.add_predicate.Opts> = opts;
 		return __add_predicate(name, handler, opts);
 	}

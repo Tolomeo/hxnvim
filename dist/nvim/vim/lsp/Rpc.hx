@@ -4,7 +4,7 @@ package nvim.vim.lsp;
 	/**
 		 @nodoc
 	**/
-	static var client_errors : lua.Table.AnyTable;
+	static var client_errors : haxe.extern.EitherType<lua.Table<Int, String>, lua.Table<String, Int>>;
 
 	/**
 		 Create a LSP RPC client factory that connects to either:

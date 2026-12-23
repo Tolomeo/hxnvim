@@ -161,9 +161,12 @@ class LiteralTypeParser {
 			case "genericreference": LiteralType.TypeParamReference(this.type.select('value').string());
 			case "typereference": LiteralType.TypeReference(this.type.select('value').string());
 			// TODO: implement typegenericreference symbol
-			case "typegenericreference": new LiteralTypeParser(this.type.select('base'), this.params).parse();
-			// TODO: REMOVE
-			// case "modulereference": LiteralType.ModuleReference(this.type.select('value').string());
+			case "typegenericreference": LiteralType.TypeGenericReference(new LiteralTypeParser(this.type.select('base')).parse(), this.type.select('arguments')
+					.array()
+					.map(typeArgumentJson -> new LiteralTypeParser(typeArgumentJson).parse()));
+					// case "typegenericreference": new LiteralTypeParser(this.type.select('base'), this.params).parse();
+					// TODO: REMOVE
+					// case "modulereference": LiteralType.ModuleReference(this.type.select('value').string());
 			case kind: throw new Exception('Error parsing literal type: unimplemented "${kind}" kind');
 		}
 	}

@@ -23,7 +23,7 @@ package nvim.vim;
 		 - `getcompletion()`
 		 - `vim.filetype` internal registry
 	**/
-	static function _get_known_filetypes():lua.Table.AnyTable;
+	static function _get_known_filetypes():lua.Table<String, Bool>;
 
 	/**
 		 Get a single line from the buffer.
@@ -199,7 +199,7 @@ package nvim.vim;
 		 `pattern` table is in an internal format optimized for fast lookup. Prefer |vim.filetype.match()|
 		 for checking the detected filetype for a given pattern.
 	**/
-	static function inspect():lua.Table.AnyTable;
+	static function inspect():lua.Table<String, lua.Table<String, haxe.extern.EitherType<nvim.type.vim.filetype.Mapping, lua.Table<String, nvim.type.vim.filetype.Mapping>>>>;
 
 	@:native("match")
 	private static function __match(args:nvim.type.vim.filetype.match.Args):nvim.helper.Multireturn<Null<String>, Null<haxe.Constraints.Function>, Null<Bool>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;

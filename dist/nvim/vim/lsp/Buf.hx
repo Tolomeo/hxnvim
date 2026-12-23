@@ -28,7 +28,7 @@ package nvim.vim.lsp;
 	}
 
 	@:native("completion")
-	private static function __completion(context:lua.Table.AnyTable):nvim.helper.Multireturn<lua.Table.AnyTable, haxe.Constraints.Function, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private static function __completion(context:lua.Table.AnyTable):nvim.helper.Multireturn<lua.Table<Int, Int>, haxe.Constraints.Function, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Retrieves the completion items at the current cursor position. Can only be
@@ -42,7 +42,7 @@ package nvim.vim.lsp;
 		See: [vim.lsp.protocol.CompletionTriggerKind](file:///usr/local/share/nvim/runtime/lua/vim/lsp/protocol.lua#89#2)
 	**/
 	@:deprecated
-	inline static function completion(context:lua.Table.AnyTable):nvim.helper.Multireturn.Return2<lua.Table.AnyTable, haxe.Constraints.Function> {
+	inline static function completion(context:lua.Table.AnyTable):nvim.helper.Multireturn.Return2<lua.Table<Int, Int>, haxe.Constraints.Function> {
 		final context:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = context;
 		return __completion(context);
 	}

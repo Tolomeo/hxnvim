@@ -16,13 +16,19 @@ import hxnvim.transpiler.symbol.Symbol;
 
 class LiteralTypeGenerator {
 	private final origin:LiteralType;
+	private final params:Array<LiteralType>;
 
-	public function new(origin:LiteralType) {
+	public function new(origin:LiteralType, ?params:Array<LiteralType>) {
 		this.origin = origin;
+		this.params = params.or([]);
 	}
 
 	function generateDynamic() {
-		return ComplexType.TPath({name: "Dynamic", params: [], pack: []});
+		return ComplexType.TPath({
+			name: "Dynamic",
+			params: this.params.map(param -> TypeParam.TPType(new LiteralTypeGenerator(param).generate())),
+			pack: []
+		});
 	}
 
 	function generateAny() {
@@ -73,8 +79,11 @@ class LiteralTypeGenerator {
 	function generateAnyTable() {
 		return ComplexType.TPath({
 			name: "Table",
-			params: [],
-			sub: "AnyTable",
+			params: this.params.map(param -> TypeParam.TPType(new LiteralTypeGenerator(param).generate())),
+			sub: switch (this.params) {
+				case []: "AnyTable";
+				case _: null;
+			},
 			pack: ["lua"]
 		});
 	}
@@ -253,7 +262,7 @@ class LiteralTypeGenerator {
 		});
 	}
 
-	public function generateModuleReference(reference:String) {
+	/* public function generateModuleReference(reference:String) {
 		final modulePack = Target.modulePack();
 		final referencePath = reference.split(".");
 		final pack = referencePath.initial().map(p -> p.toLowerCase().toIdentifierName());
@@ -264,8 +273,7 @@ class LiteralTypeGenerator {
 			params: [],
 			pack: modulePack.concat(pack)
 		});
-	}
-
+	}*/
 	function generateHelperReference(name:String, ?params:Array<LiteralType>, ?sub:String) {
 		return ComplexType.TPath({
 			name: name,
@@ -323,6 +331,8 @@ class LiteralTypeGenerator {
 				this.generateAnonymousStructure(fields);
 			case LiteralType.TypeParamReference(name):
 				this.generateTypeParamReference(name);
+			case LiteralType.TypeGenericReference(type, params):
+				new LiteralTypeGenerator(type, params).generate();
 			case LiteralType.TypeReference(name):
 				this.generateTypeReference(name);
 			// TODO: remove

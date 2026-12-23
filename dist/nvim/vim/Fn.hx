@@ -1039,7 +1039,7 @@ package nvim.vim;
 		 if there was only one candidate and it was fully completed, or
 		 if an error occurred.
 	**/
-	static function cmdcomplete_info():lua.Table.AnyTable;
+	static function cmdcomplete_info():lua.Table<String, Any>;
 
 	/**
 		 Returns the byte index of the column position given with
@@ -1621,9 +1621,6 @@ package nvim.vim;
 	**/
 	static function digraph_set(chars:String, digraph:String):Any;
 
-	@:native("digraph_setlist")
-	private static function __digraph_setlist(digraphlist:lua.Table.AnyTable):Any;
-
 	/**
 		 Similar to |digraph_set()| but this function can add multiple
 		 digraphs at once.  {digraphlist} is a list composed of lists,
@@ -1639,10 +1636,7 @@ package nvim.vim;
 		 <Except that the function returns after the first error,
 		 following digraphs will not be added.
 	**/
-	inline static function digraph_setlist(digraphlist:lua.Table.AnyTable):Any {
-		final digraphlist:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = digraphlist;
-		return __digraph_setlist(digraphlist);
-	}
+	static function digraph_setlist(digraphlist:lua.Table<Int, lua.Table<Int, String>>):Any;
 
 	/**
 		 Return the Number 1 if {expr} is empty, zero otherwise.
@@ -5451,7 +5445,7 @@ var eol : Null<Bool>; }> = opts;
 		    | false
 		```
 	**/
-	static function maparg(name:String, mode:String, abbr:Bool, dict:Bool):lua.Table.AnyTable;
+	static function maparg(name:String, mode:String, abbr:Bool, dict:Bool):lua.Table<String, Any>;
 
 	/**
 		 Check if there is a mapping that matches with {name} in mode
@@ -5537,13 +5531,7 @@ var eol : Null<Bool>; }> = opts;
 	**/
 	static function mapnew(expr1:Any, expr2:Any):Any;
 
-	@:native("mapset")
-	private static function __mapset(dict:lua.Table.AnyTable):Any;
-
-	inline static function mapset(dict:lua.Table.AnyTable):Any {
-		final dict:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = dict;
-		return __mapset(dict);
-	}
+	static function mapset(dict:lua.Table<String, Any>):Any;
 
 	/**
 		 When {expr} is a |List| then this returns the index of the

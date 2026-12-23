@@ -97,7 +97,7 @@ package nvim.vim.lsp;
 	}
 
 	@:native("apply_text_document_edit")
-	private static function __apply_text_document_edit(text_document_edit:nvim.type.lsp.TextDocumentEdit, ?index:Int, ?position_encoding:String, ?change_annotations:lua.Table.AnyTable):Dynamic;
+	private static function __apply_text_document_edit(text_document_edit:nvim.type.lsp.TextDocumentEdit, ?index:Int, ?position_encoding:String, ?change_annotations:lua.Table<String, nvim.type.lsp.ChangeAnnotation>):Dynamic;
 
 	/**
 		 Applies a `TextDocumentEdit`, which is a list of changes to a single
@@ -114,14 +114,13 @@ package nvim.vim.lsp;
 		
 		See: ~https~ ://microsoft.github.io/language-server-protocol/specifications/specification-current/#textDocumentEdit
 	**/
-	inline static function apply_text_document_edit(text_document_edit:nvim.type.lsp.TextDocumentEdit, ?index:Int, ?position_encoding:String, ?change_annotations:lua.Table.AnyTable):Dynamic {
+	inline static function apply_text_document_edit(text_document_edit:nvim.type.lsp.TextDocumentEdit, ?index:Int, ?position_encoding:String, ?change_annotations:lua.Table<String, nvim.type.lsp.ChangeAnnotation>):Dynamic {
 		final text_document_edit:nvim.helper.Native.LuaObject<nvim.type.lsp.TextDocumentEdit> = text_document_edit;
-		final change_annotations:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = change_annotations;
 		return __apply_text_document_edit(text_document_edit, index, position_encoding, change_annotations);
 	}
 
 	@:native("apply_text_edits")
-	private static function __apply_text_edits(text_edits:lua.Table<Int, haxe.extern.EitherType<nvim.type.lsp.AnnotatedTextEdit, nvim.type.lsp.TextEdit>>, bufnr:Int, position_encoding:String, ?change_annotations:lua.Table.AnyTable):Dynamic;
+	private static function __apply_text_edits(text_edits:lua.Table<Int, haxe.extern.EitherType<nvim.type.lsp.AnnotatedTextEdit, nvim.type.lsp.TextEdit>>, bufnr:Int, position_encoding:String, ?change_annotations:lua.Table<String, nvim.type.lsp.ChangeAnnotation>):Dynamic;
 
 	/**
 		 Applies a list of text edits to a buffer. Note: this mutates `text_edits` (sorts in-place and
@@ -138,9 +137,8 @@ package nvim.vim.lsp;
 		
 		See: ~https~ ://microsoft.github.io/language-server-protocol/specifications/specification-current/#textEdit
 	**/
-	inline static function apply_text_edits(text_edits:Array<haxe.extern.EitherType<nvim.type.lsp.AnnotatedTextEdit, nvim.type.lsp.TextEdit>>, bufnr:Int, position_encoding:String, ?change_annotations:lua.Table.AnyTable):Dynamic {
+	inline static function apply_text_edits(text_edits:Array<haxe.extern.EitherType<nvim.type.lsp.AnnotatedTextEdit, nvim.type.lsp.TextEdit>>, bufnr:Int, position_encoding:String, ?change_annotations:lua.Table<String, nvim.type.lsp.ChangeAnnotation>):Dynamic {
 		final text_edits:nvim.helper.Native.LuaArray<haxe.extern.EitherType<nvim.type.lsp.AnnotatedTextEdit, nvim.type.lsp.TextEdit>> = text_edits;
-		final change_annotations:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = change_annotations;
 		return __apply_text_edits(text_edits, bufnr, position_encoding, change_annotations);
 	}
 

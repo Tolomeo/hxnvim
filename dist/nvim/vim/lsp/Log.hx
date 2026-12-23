@@ -62,7 +62,7 @@ package nvim.vim.lsp;
 		 Level numbers begin with "TRACE" at 0
 		 @nodoc
 	**/
-	static var levels : lua.Table.AnyTable;
+	static var levels : haxe.extern.EitherType<lua.Table<Int, String>, lua.Table<String, Int>>;
 
 	/**
 		 Sets the formatting function used to format logs. If the formatting function returns nil, the entry won't

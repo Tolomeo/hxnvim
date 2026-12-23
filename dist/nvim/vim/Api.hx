@@ -9,10 +9,10 @@ package nvim.vim;
 	/**
 		 WARNING: This feature is experimental/unstable.
 	**/
-	static function nvim__buf_stats(buf:Int):lua.Table.AnyTable;
+	static function nvim__buf_stats(buf:Int):lua.Table<String, Any>;
 
 	@:native("nvim__complete_set")
-	private static function __nvim__complete_set(index:Int, opts:nvim.type.vim.api.keyset.CompleteSet):lua.Table.AnyTable;
+	private static function __nvim__complete_set(index:Int, opts:nvim.type.vim.api.keyset.CompleteSet):lua.Table<String, Float>;
 
 	/**
 		 WARNING: This feature is experimental/unstable.
@@ -31,7 +31,7 @@ package nvim.vim;
 		 - winid: (number) floating window id
 		 - bufnr: (number) buffer id in floating window
 	**/
-	inline static function nvim__complete_set(index:Int, opts:nvim.type.vim.api.keyset.CompleteSet):lua.Table.AnyTable {
+	inline static function nvim__complete_set(index:Int, opts:nvim.type.vim.api.keyset.CompleteSet):lua.Table<String, Float> {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.api.keyset.CompleteSet> = opts;
 		return __nvim__complete_set(index, opts);
 	}
@@ -97,9 +97,6 @@ package nvim.vim;
 		return __nvim__id_array(arr);
 	}
 
-	@:native("nvim__id_dict")
-	private static function __nvim__id_dict(dct:lua.Table.AnyTable):lua.Table.AnyTable;
-
 	/**
 		 WARNING: This feature is experimental/unstable.
 		
@@ -112,10 +109,7 @@ package nvim.vim;
 		
 		@*return* — its argument.
 	**/
-	inline static function nvim__id_dict(dct:lua.Table.AnyTable):lua.Table.AnyTable {
-		final dct:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = dct;
-		return __nvim__id_dict(dct);
-	}
+	static function nvim__id_dict(dct:lua.Table<String, Any>):lua.Table<String, Any>;
 
 	/**
 		 WARNING: This feature is experimental/unstable.
@@ -230,7 +224,7 @@ package nvim.vim;
 		
 		@*return* — Map of various internal stats.
 	**/
-	static function nvim__stats():lua.Table.AnyTable;
+	static function nvim__stats():lua.Table<String, Any>;
 
 	/**
 		 WARNING: This feature is experimental/unstable.
@@ -1755,7 +1749,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 	static function nvim_exec(src:String, output:Bool):String;
 
 	@:native("nvim_exec2")
-	private static function __nvim_exec2(src:String, opts:nvim.type.vim.api.keyset.ExecOpts):lua.Table.AnyTable;
+	private static function __nvim_exec2(src:String, opts:nvim.type.vim.api.keyset.ExecOpts):lua.Table<String, Any>;
 
 	/**
 		 Executes Vimscript (multiline block of Ex commands), like anonymous
@@ -1783,7 +1777,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		  * [vim.api.nvim_command](file:///usr/local/share/nvim/runtime/lua/vim/_meta/api.gen.lua#918#9)
 		  * [vim.api.nvim_cmd](file:///usr/local/share/nvim/runtime/lua/vim/_meta/api.gen.lua#908#9)
 	**/
-	inline static function nvim_exec2(src:String, opts:nvim.type.vim.api.keyset.ExecOpts):lua.Table.AnyTable {
+	inline static function nvim_exec2(src:String, opts:nvim.type.vim.api.keyset.ExecOpts):lua.Table<String, Any> {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.api.keyset.ExecOpts> = opts;
 		return __nvim_exec2(src, opts);
 	}
@@ -2002,7 +1996,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		
 		See: [vim.api.nvim_get_commands](file:///usr/local/share/nvim/runtime/lua/vim/_meta/api.gen.lua#1373#9)
 	**/
-	static function nvim_get_all_options_info():lua.Table.AnyTable;
+	static function nvim_get_all_options_info():lua.Table<String, Any>;
 
 	@:native("nvim_get_autocmds")
 	private static function __nvim_get_autocmds(opts:nvim.type.vim.api.keyset.GetAutocmds):lua.Table<Int, nvim.type.vim.api.keyset.get_autocmds.Ret>;
@@ -2086,7 +2080,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		              by |nvim_set_client_info()|.
 		 - "exitcode" (optional) Exit code of the |terminal| process.
 	**/
-	static function nvim_get_chan_info(chan:Int):lua.Table.AnyTable;
+	static function nvim_get_chan_info(chan:Int):lua.Table<String, Any>;
 
 	/**
 		 Returns the 24-bit RGB value of a `nvim_get_color_map()` color name or
@@ -2113,10 +2107,10 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		
 		@*return* — Map of color names and RGB values.
 	**/
-	static function nvim_get_color_map():lua.Table.AnyTable;
+	static function nvim_get_color_map():lua.Table<String, Int>;
 
 	@:native("nvim_get_commands")
-	private static function __nvim_get_commands(opts:nvim.type.vim.api.keyset.GetCommands):lua.Table.AnyTable;
+	private static function __nvim_get_commands(opts:nvim.type.vim.api.keyset.GetCommands):lua.Table<String, nvim.type.vim.api.keyset.CommandInfo>;
 
 	/**
 		 Gets a map of global (non-buffer-local) Ex commands.
@@ -2132,13 +2126,13 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		
 		See: [vim.api.nvim_get_all_options_info](file:///usr/local/share/nvim/runtime/lua/vim/_meta/api.gen.lua#1270#9)
 	**/
-	inline static function nvim_get_commands(opts:nvim.type.vim.api.keyset.GetCommands):lua.Table.AnyTable {
+	inline static function nvim_get_commands(opts:nvim.type.vim.api.keyset.GetCommands):lua.Table<String, nvim.type.vim.api.keyset.CommandInfo> {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.api.keyset.GetCommands> = opts;
 		return __nvim_get_commands(opts);
 	}
 
 	@:native("nvim_get_context")
-	private static function __nvim_get_context(opts:nvim.type.vim.api.keyset.Context):lua.Table.AnyTable;
+	private static function __nvim_get_context(opts:nvim.type.vim.api.keyset.Context):lua.Table<String, Any>;
 
 	/**
 		 Gets a map of the current editor state.
@@ -2150,7 +2144,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		
 		@*return* — map of global |context|.
 	**/
-	inline static function nvim_get_context(opts:nvim.type.vim.api.keyset.Context):lua.Table.AnyTable {
+	inline static function nvim_get_context(opts:nvim.type.vim.api.keyset.Context):lua.Table<String, Any> {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.api.keyset.Context> = opts;
 		return __nvim_get_context(opts);
 	}
@@ -2218,13 +2212,13 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		See: [vim.api.nvim_get_hl_by_name](file:///usr/local/share/nvim/runtime/lua/vim/_meta/api.gen.lua#1433#9)
 	**/
 	@:deprecated
-	static function nvim_get_hl_by_id(hl_id:Int, rgb:Bool):lua.Table.AnyTable;
+	static function nvim_get_hl_by_id(hl_id:Int, rgb:Bool):lua.Table<String, Any>;
 
 	/**
 		See: [vim.api.nvim_get_hl_by_id](file:///usr/local/share/nvim/runtime/lua/vim/_meta/api.gen.lua#1426#9)
 	**/
 	@:deprecated
-	static function nvim_get_hl_by_name(name:String, rgb:Bool):lua.Table.AnyTable;
+	static function nvim_get_hl_by_name(name:String, rgb:Bool):lua.Table<String, Any>;
 
 	/**
 		 Gets a highlight group by name
@@ -2306,7 +2300,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		
 		@*return* — dict that maps from names to namespace ids.
 	**/
-	static function nvim_get_namespaces():lua.Table.AnyTable;
+	static function nvim_get_namespaces():lua.Table<String, Int>;
 
 	@:deprecated
 	static function nvim_get_option(name:String):Any;
@@ -2518,7 +2512,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		
 		 the format specified at |nvim_get_chan_info()|.
 	**/
-	static function nvim_list_chans():lua.Table<Int, lua.Table.AnyTable>;
+	static function nvim_list_chans():lua.Table<Int, lua.Table<String, Any>>;
 
 	/**
 		 Gets the paths contained in `runtime-search-path`.
@@ -2553,7 +2547,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		 - "ext_..." Requested UI extensions, see |ui-option|
 		 - "chan"    |channel-id| of remote UI
 	**/
-	static function nvim_list_uis():lua.Table<Int, lua.Table.AnyTable>;
+	static function nvim_list_uis():lua.Table<Int, lua.Table<String, Any>>;
 
 	/**
 		 Gets the current list of all `window-ID`s in all tabpages.
@@ -2562,27 +2556,15 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 	**/
 	static function nvim_list_wins():lua.Table<Int, Int>;
 
-	@:native("nvim_load_context")
-	private static function __nvim_load_context(dict:lua.Table.AnyTable):Any;
-
 	/**
 		 Sets the current editor state from the given `context` map.
 		
 		@*param* `dict` — `Context` map.
 	**/
-	inline static function nvim_load_context(dict:lua.Table.AnyTable):Any {
-		final dict:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = dict;
-		return __nvim_load_context(dict);
-	}
-
-	@:native("nvim_notify")
-	private static function __nvim_notify(msg:String, log_level:Int, opts:lua.Table.AnyTable):Any;
+	static function nvim_load_context(dict:lua.Table<String, Any>):Any;
 
 	@:deprecated
-	inline static function nvim_notify(msg:String, log_level:Int, opts:lua.Table.AnyTable):Any {
-		final opts:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = opts;
-		return __nvim_notify(msg, log_level, opts);
-	}
+	static function nvim_notify(msg:String, log_level:Int, opts:lua.Table<String, Any>):Any;
 
 	@:native("nvim_open_tabpage")
 	private static function __nvim_open_tabpage(buf:Int, enter:Bool, config:nvim.type.vim.api.keyset.TabpageConfig):Int;
@@ -2976,7 +2958,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		   - "svalue": String, value for "SingleQuotedString" and
 		               "DoubleQuotedString" nodes.
 	**/
-	static function nvim_parse_expression(expr:String, flags:String, hl:Bool):lua.Table.AnyTable;
+	static function nvim_parse_expression(expr:String, flags:String, hl:Bool):lua.Table<String, Any>;
 
 	/**
 		 Pastes at cursor (in any mode), and sets "redo" so dot (`.`) will repeat the input. UIs call

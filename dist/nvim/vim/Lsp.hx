@@ -224,7 +224,7 @@ package nvim.vim;
 	}
 
 	@:native("buf_request")
-	private static function __buf_request(bufnr:Int, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:haxe.extern.EitherType<lua.Table.AnyTable, (client:nvim.type.vim.lsp.Client, bufnr:Int) -> Null<lua.Table.AnyTable>>, ?handler:nvim.type.lsp.Handler, ?on_unsupported:() -> Dynamic):nvim.helper.Multireturn<lua.Table.AnyTable, haxe.Constraints.Function, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private static function __buf_request(bufnr:Int, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:haxe.extern.EitherType<lua.Table.AnyTable, (client:nvim.type.vim.lsp.Client, bufnr:Int) -> Null<lua.Table.AnyTable>>, ?handler:nvim.type.lsp.Handler, ?on_unsupported:() -> Dynamic):nvim.helper.Multireturn<lua.Table<Int, Int>, haxe.Constraints.Function, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Sends an async request for all active clients attached to the
@@ -310,7 +310,7 @@ package nvim.vim;
 		    | 'workspace/willRenameFiles'
 		```
 	**/
-	inline static function buf_request(bufnr:Int, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:haxe.extern.EitherType<lua.Table.AnyTable, (client:nvim.type.vim.lsp.Client, bufnr:Int) -> Null<lua.Table.AnyTable>>, ?handler:nvim.type.lsp.Handler, ?on_unsupported:() -> Dynamic):nvim.helper.Multireturn.Return2<lua.Table.AnyTable, haxe.Constraints.Function> {
+	inline static function buf_request(bufnr:Int, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:haxe.extern.EitherType<lua.Table.AnyTable, (client:nvim.type.vim.lsp.Client, bufnr:Int) -> Null<lua.Table.AnyTable>>, ?handler:nvim.type.lsp.Handler, ?on_unsupported:() -> Dynamic):nvim.helper.Multireturn.Return2<lua.Table<Int, Int>, haxe.Constraints.Function> {
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.method.clienttoserver.Request> = method;
 		final handler:nvim.helper.Native.LuaObject<nvim.type.lsp.Handler> = handler;
 		return __buf_request(bufnr, method, params, handler, on_unsupported);
@@ -407,7 +407,8 @@ package nvim.vim;
 	}
 
 	@:native("buf_request_sync")
-	private static function __buf_request_sync(bufnr:Int, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:haxe.extern.EitherType<lua.Table.AnyTable, (client:nvim.type.vim.lsp.Client, bufnr:Int) -> Null<lua.Table.AnyTable>>, ?timeout_ms:Int):nvim.helper.Multireturn<Null<lua.Table.AnyTable>, Null<String>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private static function __buf_request_sync(bufnr:Int, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:haxe.extern.EitherType<lua.Table.AnyTable, (client:nvim.type.vim.lsp.Client, bufnr:Int) -> Null<lua.Table.AnyTable>>, ?timeout_ms:Int):nvim.helper.Multireturn<Null<lua.Table<Int, { @:optional
+	var error : Null<nvim.type.lsp.ResponseError>; var result : Any; }>>, Null<String>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Sends a request to all server and waits for the response of all of them.
@@ -494,7 +495,8 @@ package nvim.vim;
 		    | 'workspace/willRenameFiles'
 		```
 	**/
-	inline static function buf_request_sync(bufnr:Int, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:haxe.extern.EitherType<lua.Table.AnyTable, (client:nvim.type.vim.lsp.Client, bufnr:Int) -> Null<lua.Table.AnyTable>>, ?timeout_ms:Int):nvim.helper.Multireturn.Return2<Null<lua.Table.AnyTable>, Null<String>> {
+	inline static function buf_request_sync(bufnr:Int, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:haxe.extern.EitherType<lua.Table.AnyTable, (client:nvim.type.vim.lsp.Client, bufnr:Int) -> Null<lua.Table.AnyTable>>, ?timeout_ms:Int):nvim.helper.Multireturn.Return2<Null<lua.Table<Int, { @:optional
+	var error : Null<nvim.type.lsp.ResponseError>; var result : Any; }>>, Null<String>> {
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.method.clienttoserver.Request> = method;
 		return __buf_request_sync(bufnr, method, params, timeout_ms);
 	}
@@ -791,7 +793,7 @@ package nvim.vim;
 		 Level numbers begin with "TRACE" at 0
 		 @nodoc
 	**/
-	static var log_levels : lua.Table.AnyTable;
+	static var log_levels : haxe.extern.EitherType<lua.Table<Int, String>, lua.Table<String, Int>>;
 
 	/**
 		 Implements 'omnifunc' compatible LSP completion.
