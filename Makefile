@@ -2,8 +2,10 @@ SRC_DIR=input
 DIST_DIR=dist
 
 JSON_EXTERNAL_SOURCES_DIR:=external/anydev.nvim/out/export2
-JSON_EXTERNAL_SOURCES=$(shell find $(JSON_EXTERNAL_SOURCES_DIR) -type f -name "*.json")
-JSON_SOURCES_DIR=$(SRC_DIR)/runtime
+JSON_EXTERNAL_SOURCES_DIRS:=$(shell find $(JSON_EXTERNAL_SOURCES_DIR) -type d)
+JSON_EXTERNAL_SOURCES:=$(shell find $(JSON_EXTERNAL_SOURCES_DIR) -type f -name "*.json")
+
+JSON_SOURCES_DIR:=$(SRC_DIR)/runtime
 JSON_SOURCES:=$(patsubst $(JSON_EXTERNAL_SOURCES_DIR)/%, $(JSON_SOURCES_DIR)/%, $(JSON_EXTERNAL_SOURCES))
 
 TXT_SOURCES:=$(shell find $(SRC_DIR)/helper -type f -name "*.txt")
@@ -21,18 +23,23 @@ endef
 
 all: install
 
-$(JSON_SOURCES_DIR)/%: $(JSON_EXTERNAL_SOURCES_DIR)/%
+$(JSON_SOURCES_DIR): $(JSON_EXTERNAL_SOURCES_DIRS) $(JSON_EXTERNAL_SOURCES)
 	@echo "::> Copying json file sources"
+	@rm -rf $@
+	@mkdir $@
+	@$(MAKE) $(JSON_SOURCES)
+
+$(JSON_SOURCES_DIR)/%: $(JSON_EXTERNAL_SOURCES_DIR)/%
 	@mkdir -p $(dir $@)
 	cp $< $@
 
-$(BUILD): $(JSON_SOURCES) $(TXT_SOURCES) $(HX_SOURCES)
+$(BUILD): $(JSON_SOURCES_DIR) $(TXT_SOURCES) $(HX_SOURCES)
 	@echo "::> Building externs"
 	@$(call HAXE, haxe build.hxml)
 	@touch $@
 
 .PHONY=run
-run: clean
+run:
 	@$(MAKE) $(BUILD)
 
 .PHONY=install
