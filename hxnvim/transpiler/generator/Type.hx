@@ -232,7 +232,7 @@ class LiteralTypeGenerator {
 		return ComplexType.TAnonymous(structureFields);
 	}
 
-	public function generateTypeReference(name:String) {
+	public function generateTypeParamReference(name:String) {
 		return ComplexType.TPath({
 			name: name,
 			params: [],
@@ -240,7 +240,7 @@ class LiteralTypeGenerator {
 		});
 	}
 
-	public function generateAnnotationReference(reference:String) {
+	public function generateTypeReference(reference:String) {
 		final annotationPack = Target.annotationPack();
 		final referencePath = reference.split(".");
 		final pack = referencePath.initial().map(p -> p.toLowerCase().toIdentifierName());
@@ -321,12 +321,13 @@ class LiteralTypeGenerator {
 				this.generateTable(key, value);
 			case LiteralType.TableStructure(fields):
 				this.generateAnonymousStructure(fields);
-			case LiteralType.GenericTypeReference(name):
+			case LiteralType.TypeParamReference(name):
+				this.generateTypeParamReference(name);
+			case LiteralType.TypeReference(name):
 				this.generateTypeReference(name);
-			case LiteralType.AnnotationReference(name):
-				this.generateAnnotationReference(name);
-			case LiteralType.ModuleReference(name):
-				this.generateModuleReference(name);
+			// TODO: remove
+			/* case LiteralType.ModuleReference(name):
+				this.generateModuleReference(name); */
 			case LiteralType.HelperReference(name, params, sub):
 				this.generateHelperReference(name, params, sub);
 			case _: throw new Exception('Error generating type string: unimplemented type ${this.origin}');

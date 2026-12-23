@@ -111,20 +111,9 @@ class TableTypeParser {
 		final fields = this.origin.select('fields').array();
 
 		return switch (fields) {
-			case []: LiteralType.Table(LiteralType.Any, LiteralType.Any);
+			case []: LiteralType.AnyTable;
 			case flds: LiteralType.TableStructure(this.parseTableStructure(flds));
 		}
-
-		/* return switch ({
-			fields:fields, indexes:indexes}) {
-			case {fields: [], indexes: []}: LiteralType.Table(LiteralType.Any, LiteralType.Any);
-			case {fields: [], indexes: [index]}:
-				final table = this.parseTable(index.select('key'), index.select('value'));
-				LiteralType.Table(table.key, table.value);
-			case {fields: [], indexes: idxs}: throw new Exception('Error parsing table type: unimplemented table with multiple indexes');
-			case {fields: flds, indexes: []}: LiteralType.TableStructure(this.parseTableStructure(flds));
-			case _: throw new Exception('Error parsing table type: unimplemented table structure with indexes');
-		}*/
 	}
 }
 
@@ -169,8 +158,8 @@ class LiteralTypeParser {
 			case "numericliteral": LiteralType.NumericLiteral(this.type.select('value').string());
 			case "stringliteral": LiteralType.StringLiteral(this.type.select('value').string().trimChars("'", "\""));
 			case "booleanliteral": LiteralType.BooleanLiteral(this.type.select('value').string());
-			case "genericreference": LiteralType.GenericTypeReference(this.type.select('value').string());
-			case "typereference": LiteralType.AnnotationReference(this.type.select('value').string());
+			case "genericreference": LiteralType.TypeParamReference(this.type.select('value').string());
+			case "typereference": LiteralType.TypeReference(this.type.select('value').string());
 			// TODO: implement typegenericreference symbol
 			case "typegenericreference": new LiteralTypeParser(this.type.select('base'), this.params).parse();
 			// TODO: REMOVE

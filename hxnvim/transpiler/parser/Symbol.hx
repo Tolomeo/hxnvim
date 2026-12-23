@@ -163,7 +163,7 @@ class TableSymbolParser extends SymbolParser {
 					doc: doc,
 					meta: meta,
 					access: access,
-					type: LiteralType.GenericTypeReference(name.toTypeName())
+					type: LiteralType.TypeParamReference(name.toTypeName())
 				}
 				final opt = false; // TODO: calculate
 

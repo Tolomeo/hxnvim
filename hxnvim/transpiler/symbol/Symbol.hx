@@ -23,9 +23,10 @@ enum LiteralType {
 	NumericLiteral(value:String);
 	StringLiteral(value:String);
 	BooleanLiteral(value:String);
-	GenericTypeReference(name:String);
-	AnnotationReference(name:String);
-	ModuleReference(name:String);
+	TypeParamReference(name:String);
+	TypeReference(name:String);
+	// TODO: REMOVE
+	// ModuleReference(name:String);
 	HelperReference(name:String, ?params:Array<LiteralType>, ?sub:String);
 	Rest(type:LiteralType);
 }
