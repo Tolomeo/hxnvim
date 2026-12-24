@@ -93,15 +93,13 @@ class TableTypeParser {
 		this.params = params.or([]);
 	}
 
-	function parseTable(key:Json, value:Json) {
-		return {
-			key: new LiteralTypeParser(key, this.params).parse(),
-			value: new LiteralTypeParser(value, this.params).parse()
-		}
-	}
-
 	function parseTableStructure(fields:Array<Json>) {
-		return fields.map(field -> ({
+		// TODO: SUPPORT INDEXES
+		return fields.filter(field -> switch (field.select('kind').string()) {
+			case "property": true;
+			case "index": false;
+			case k: throw new Exception('Unsupported field kind <${k}> received');
+		}).map(field -> ({
 			name: field.select('name').string(),
 			type: new LiteralTypeParser(field.select('infer', 'type'), this.params).parse()
 		}));
@@ -111,7 +109,7 @@ class TableTypeParser {
 		final fields = this.origin.select('fields').array();
 
 		return switch (fields) {
-			case []: LiteralType.Table(LiteralType.Unknown, LiteralType.Unknown);
+			case []: LiteralType.AnyTable;
 			case flds: LiteralType.TableStructure(this.parseTableStructure(flds));
 		}
 	}

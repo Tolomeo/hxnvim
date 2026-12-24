@@ -3177,7 +3177,7 @@ package nvim.vim;
 		 <Note that this only works within the window.  See
 		 |winrestview()| for restoring more state.
 	**/
-	static function getcurpos(?winid:Int):{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; var 5 : Int; };
+	static function getcurpos(?winid:Int):lua.Table.AnyTable;
 
 	/**
 		 Same as |getcurpos()| but the column number in the returned
@@ -3558,7 +3558,7 @@ package nvim.vim;
 		 <
 		 Also see |getcharpos()|, |getcurpos()| and |setpos()|.
 	**/
-	static function getpos(expr:String):{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; };
+	static function getpos(expr:String):lua.Table.AnyTable;
 
 	@:native("getqflist")
 	private static function __getqflist(?what:lua.Table.AnyTable):Any;
@@ -3731,7 +3731,7 @@ package nvim.vim;
 	static function getreginfo(?regname:String):lua.Table.AnyTable;
 
 	@:native("getregion")
-	private static function __getregion(pos1:{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }, pos2:{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }, ?opts:{ @:optional
+	private static function __getregion(pos1:lua.Table.AnyTable, pos2:lua.Table.AnyTable, ?opts:{ @:optional
 	var type : Null<String>; @:optional
 	var exclusive : Null<Bool>; }):lua.Table<Int, String>;
 
@@ -3790,11 +3790,11 @@ package nvim.vim;
 		   \ getpos('v'), getpos('.'), #{ type: mode() })<CR>
 		 <
 	**/
-	inline static function getregion(pos1:{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }, pos2:{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }, ?opts:{ @:optional
+	inline static function getregion(pos1:lua.Table.AnyTable, pos2:lua.Table.AnyTable, ?opts:{ @:optional
 	var type : Null<String>; @:optional
 	var exclusive : Null<Bool>; }):lua.Table<Int, String> {
-		final pos1:nvim.helper.Native.LuaObject<{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }> = pos1;
-		final pos2:nvim.helper.Native.LuaObject<{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }> = pos2;
+		final pos1:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = pos1;
+		final pos2:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = pos2;
 		final opts:nvim.helper.Native.LuaObject<{ @:optional
 var type : Null<String>; @:optional
 var exclusive : Null<Bool>; }> = opts;
@@ -3802,10 +3802,10 @@ var exclusive : Null<Bool>; }> = opts;
 	}
 
 	@:native("getregionpos")
-	private static function __getregionpos(pos1:{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }, pos2:{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }, ?opts:{ @:optional
+	private static function __getregionpos(pos1:lua.Table.AnyTable, pos2:lua.Table.AnyTable, ?opts:{ @:optional
 	var type : Null<String>; @:optional
 	var exclusive : Null<Bool>; @:optional
-	var eol : Null<Bool>; }):lua.Table<Int, { var 1 : { var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }; var 2 : { var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }; }>;
+	var eol : Null<Bool>; }):lua.Table<Int, lua.Table.AnyTable>;
 
 	/**
 		 Same as |getregion()|, but returns a list of positions
@@ -3845,12 +3845,12 @@ var exclusive : Null<Bool>; }> = opts;
 		       value of 0 is used for both positions.
 		       (default: |FALSE|)
 	**/
-	inline static function getregionpos(pos1:{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }, pos2:{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }, ?opts:{ @:optional
+	inline static function getregionpos(pos1:lua.Table.AnyTable, pos2:lua.Table.AnyTable, ?opts:{ @:optional
 	var type : Null<String>; @:optional
 	var exclusive : Null<Bool>; @:optional
-	var eol : Null<Bool>; }):lua.Table<Int, { var 1 : { var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }; var 2 : { var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }; }> {
-		final pos1:nvim.helper.Native.LuaObject<{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }> = pos1;
-		final pos2:nvim.helper.Native.LuaObject<{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : Int; }> = pos2;
+	var eol : Null<Bool>; }):lua.Table<Int, lua.Table.AnyTable> {
+		final pos1:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = pos1;
+		final pos2:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = pos2;
 		final opts:nvim.helper.Native.LuaObject<{ @:optional
 var type : Null<String>; @:optional
 var exclusive : Null<Bool>; @:optional
@@ -7698,7 +7698,7 @@ var eol : Null<Bool>; }> = opts;
 		 <
 		 See |match-parens| for a bigger and more useful example.
 	**/
-	static function searchpairpos(start:String, middle:String, end_:String, ?flags:String, ?skip:haxe.extern.EitherType<String, haxe.Constraints.Function>, ?stopline:Int, ?timeout:Int):{ var 1 : Int; var 2 : Int; };
+	static function searchpairpos(start:String, middle:String, end_:String, ?flags:String, ?skip:haxe.extern.EitherType<String, haxe.Constraints.Function>, ?stopline:Int, ?timeout:Int):lua.Table.AnyTable;
 
 	/**
 		 Same as |search()|, but returns a |List| with the line and
@@ -7715,8 +7715,7 @@ var eol : Null<Bool>; }> = opts;
 		 <In this example "submatch" is 2 when a lowercase letter is
 		 found |/\l|, 3 when an uppercase letter is found |/\u|.
 	**/
-	static function searchpos(pattern:String, ?flags:String, ?stopline:Int, ?timeout:Int, ?skip:haxe.extern.EitherType<String, haxe.Constraints.Function>):{ var 1 : Int; var 2 : Int; @:optional
-	var 3 : Null<Int>; };
+	static function searchpos(pattern:String, ?flags:String, ?stopline:Int, ?timeout:Int, ?skip:haxe.extern.EitherType<String, haxe.Constraints.Function>):lua.Table.AnyTable;
 
 	@:native("serverlist")
 	private static function __serverlist(?opts:lua.Table.AnyTable):lua.Table<Int, String>;
@@ -9818,7 +9817,7 @@ var until : Null<Int>; }> = dict;
 		 since syntax and matching highlighting are two different
 		 mechanisms |syntax-vs-match|.
 	**/
-	static function synconcealed(lnum:haxe.extern.EitherType<String, Int>, col:Int):{ var 1 : Int; var 2 : String; var 3 : Int; };
+	static function synconcealed(lnum:haxe.extern.EitherType<String, Int>, col:Int):lua.Table.AnyTable;
 
 	/**
 		 Return a |List|, which is the stack of syntax items at the
@@ -10425,7 +10424,7 @@ var until : Null<Int>; }> = dict;
 		     echo max(map(range(1, line('$')), "virtcol([v:val, '$'])"))
 		 <
 	**/
-	static function virtcol(expr:haxe.extern.EitherType<String, lua.Table<Int, Any>>, ?list:Bool, ?winid:Int):haxe.extern.EitherType<Int, { var 1 : Int; var 2 : Int; }>;
+	static function virtcol(expr:haxe.extern.EitherType<String, lua.Table<Int, Any>>, ?list:Bool, ?winid:Int):haxe.extern.EitherType<Int, lua.Table.AnyTable>;
 
 	/**
 		 Converts a virtual column to a byte index.  Returns the byte

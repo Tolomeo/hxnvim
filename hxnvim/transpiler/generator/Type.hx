@@ -226,16 +226,20 @@ class LiteralTypeGenerator {
 	}
 
 	function generateAnonymousStructure(fields:Array<{name:String, type:LiteralType}>) {
-		final structureFields = fields.map(field -> ({
-			name: field.name,
-			doc: "",
-			kind: FieldType.FVar(new LiteralTypeGenerator(field.type).generate(), null),
-			access: [],
-			meta: field.type.isNullable() ? [new MetaGenerator("optional").generate()] : [],
-			pos: null
-		}));
-
-		return ComplexType.TAnonymous(structureFields);
+		return switch (fields) {
+			case []:
+				this.generateAnyTable();
+			case _:
+				final structureFields = fields.map(field -> ({
+					name: field.name,
+					doc: "",
+					kind: FieldType.FVar(new LiteralTypeGenerator(field.type).generate(), null),
+					access: [],
+					meta: field.type.isNullable() ? [new MetaGenerator("optional").generate()] : [],
+					pos: null
+				}));
+				ComplexType.TAnonymous(structureFields);
+		}
 	}
 
 	public function generateTypeParamReference(name:String) {

@@ -494,8 +494,7 @@ package nvim.vim;
 	}
 
 	@:native("nvim_buf_get_extmark_by_id")
-	private static function __nvim_buf_get_extmark_by_id(buf:Int, ns_id:Int, id:Int, opts:nvim.type.vim.api.keyset.GetExtmark):{ var 1 : Int; var 2 : Int; @:optional
-	var 3 : Null<nvim.type.vim.api.keyset.ExtmarkDetails>; };
+	private static function __nvim_buf_get_extmark_by_id(buf:Int, ns_id:Int, id:Int, opts:nvim.type.vim.api.keyset.GetExtmark):lua.Table.AnyTable;
 
 	/**
 		 Gets the position (0-indexed) of an `extmark`.
@@ -520,8 +519,7 @@ package nvim.vim;
 		 - invalid: boolean that indicates whether the mark is hidden because the entirety of
 		 text span range is deleted. See also the key `invalidate` in |nvim_buf_set_extmark()|.
 	**/
-	inline static function nvim_buf_get_extmark_by_id(buf:Int, ns_id:Int, id:Int, opts:nvim.type.vim.api.keyset.GetExtmark):{ var 1 : Int; var 2 : Int; @:optional
-	var 3 : Null<nvim.type.vim.api.keyset.ExtmarkDetails>; } {
+	inline static function nvim_buf_get_extmark_by_id(buf:Int, ns_id:Int, id:Int, opts:nvim.type.vim.api.keyset.GetExtmark):lua.Table.AnyTable {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.api.keyset.GetExtmark> = opts;
 		return __nvim_buf_get_extmark_by_id(buf, ns_id, id, opts);
 	}
@@ -659,7 +657,7 @@ package nvim.vim;
 		  * [vim.api.nvim_buf_set_mark](file:///usr/local/share/nvim/runtime/lua/vim/_meta/api.gen.lua#774#9)
 		  * [vim.api.nvim_buf_del_mark](file:///usr/local/share/nvim/runtime/lua/vim/_meta/api.gen.lua#337#9)
 	**/
-	static function nvim_buf_get_mark(buf:Int, name:String):{ var 1 : Int; var 2 : Int; };
+	static function nvim_buf_get_mark(buf:Int, name:String):lua.Table.AnyTable;
 
 	/**
 		 Gets the full file name for the buffer
@@ -1643,8 +1641,7 @@ package nvim.vim;
 	static function nvim_del_var(name:String):Dynamic;
 
 	@:native("nvim_echo")
-	private static function __nvim_echo(chunks:lua.Table<Int, { var 1 : String; @:optional
-	var 2 : Null<haxe.extern.EitherType<String, Int>>; }>, history:Bool, opts:nvim.type.vim.api.keyset.EchoOpts):haxe.extern.EitherType<String, Int>;
+	private static function __nvim_echo(chunks:lua.Table<Int, lua.Table.AnyTable>, history:Bool, opts:nvim.type.vim.api.keyset.EchoOpts):haxe.extern.EitherType<String, Int>;
 
 	/**
 		 Prints a message given by a list of `[text, hl_group]` "chunks". Emits a `Progress` event if
@@ -1689,10 +1686,8 @@ package nvim.vim;
 		
 		@*return* — Message-id, or -1 if message wasn't shown.
 	**/
-	inline static function nvim_echo(chunks:Array<{ var 1 : String; @:optional
-	var 2 : Null<haxe.extern.EitherType<String, Int>>; }>, history:Bool, opts:nvim.type.vim.api.keyset.EchoOpts):haxe.extern.EitherType<String, Int> {
-		final chunks:nvim.helper.Native.LuaArray<{ var 1 : String; @:optional
-var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
+	inline static function nvim_echo(chunks:Array<lua.Table.AnyTable>, history:Bool, opts:nvim.type.vim.api.keyset.EchoOpts):haxe.extern.EitherType<String, Int> {
+		final chunks:nvim.helper.Native.LuaArray<lua.Table.AnyTable> = chunks;
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.api.keyset.EchoOpts> = opts;
 		return __nvim_echo(chunks, history, opts);
 	}
@@ -2259,7 +2254,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 	static function nvim_get_keymap(mode:String):lua.Table<Int, nvim.type.vim.api.keyset.GetKeymap>;
 
 	@:native("nvim_get_mark")
-	private static function __nvim_get_mark(name:String, opts:nvim.type.vim.api.keyset.Empty):{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : String; };
+	private static function __nvim_get_mark(name:String, opts:nvim.type.vim.api.keyset.Empty):lua.Table.AnyTable;
 
 	/**
 		 Returns a `(row, col, buffer, buffername)` tuple representing the position
@@ -2282,7 +2277,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		  * [vim.api.nvim_buf_set_mark](file:///usr/local/share/nvim/runtime/lua/vim/_meta/api.gen.lua#774#9)
 		  * [vim.api.nvim_del_mark](file:///usr/local/share/nvim/runtime/lua/vim/_meta/api.gen.lua#1108#9)
 	**/
-	inline static function nvim_get_mark(name:String, opts:nvim.type.vim.api.keyset.Empty):{ var 1 : Int; var 2 : Int; var 3 : Int; var 4 : String; } {
+	inline static function nvim_get_mark(name:String, opts:nvim.type.vim.api.keyset.Empty):lua.Table.AnyTable {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.api.keyset.Empty> = opts;
 		return __nvim_get_mark(name, opts);
 	}
@@ -3540,7 +3535,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		
 		@*return* — (row, col) tuple
 	**/
-	static function nvim_win_get_cursor(win:Int):{ var 1 : Int; var 2 : Int; };
+	static function nvim_win_get_cursor(win:Int):lua.Table.AnyTable;
 
 	/**
 		 Gets the window height
@@ -3570,7 +3565,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		
 		@*return* — (row, col) tuple with the window position
 	**/
-	static function nvim_win_get_position(win:Int):{ var 1 : Int; var 2 : Int; };
+	static function nvim_win_get_position(win:Int):lua.Table.AnyTable;
 
 	/**
 		 Gets the window tabpage
@@ -3664,7 +3659,7 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 	}
 
 	@:native("nvim_win_set_cursor")
-	private static function __nvim_win_set_cursor(win:Int, pos:{ var 1 : Int; var 2 : Int; }):Dynamic;
+	private static function __nvim_win_set_cursor(win:Int, pos:lua.Table.AnyTable):Dynamic;
 
 	/**
 		 Sets the (1,0)-indexed cursor position (byte offset) in the window. `api-indexing`
@@ -3674,8 +3669,8 @@ var 2 : Null<haxe.extern.EitherType<String, Int>>; }> = chunks;
 		
 		@*param* `pos` — (row, col) tuple representing the new position
 	**/
-	inline static function nvim_win_set_cursor(win:Int, pos:{ var 1 : Int; var 2 : Int; }):Dynamic {
-		final pos:nvim.helper.Native.LuaObject<{ var 1 : Int; var 2 : Int; }> = pos;
+	inline static function nvim_win_set_cursor(win:Int, pos:lua.Table.AnyTable):Dynamic {
+		final pos:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = pos;
 		return __nvim_win_set_cursor(win, pos);
 	}
 

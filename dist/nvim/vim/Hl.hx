@@ -22,7 +22,7 @@ package nvim.vim;
 	static function on_yank(?opts:Null<lua.Table.AnyTable>):Dynamic;
 
 	@:native("range")
-	private static function __range(buf:Int, ns:Int, higroup:String, start:haxe.extern.EitherType<String, { var 1 : Int; var 2 : Int; }>, finish:haxe.extern.EitherType<String, { var 1 : Int; var 2 : Int; }>, ?opts:nvim.type.vim.hl.range.Opts):nvim.helper.Multireturn<Null<nvim.type.uv.UvTimerT>, Null<() -> Dynamic>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private static function __range(buf:Int, ns:Int, higroup:String, start:haxe.extern.EitherType<String, lua.Table.AnyTable>, finish:haxe.extern.EitherType<String, lua.Table.AnyTable>, ?opts:nvim.type.vim.hl.range.Opts):nvim.helper.Multireturn<Null<nvim.type.uv.UvTimerT>, Null<() -> Dynamic>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Apply highlight group to range of text.
@@ -45,7 +45,7 @@ package nvim.vim;
 		
 		 nil is returned if timeout is not specified
 	**/
-	inline static function range(buf:Int, ns:Int, higroup:String, start:haxe.extern.EitherType<String, { var 1 : Int; var 2 : Int; }>, finish:haxe.extern.EitherType<String, { var 1 : Int; var 2 : Int; }>, ?opts:nvim.type.vim.hl.range.Opts):nvim.helper.Multireturn.Return2<Null<nvim.type.uv.UvTimerT>, Null<() -> Dynamic>> {
+	inline static function range(buf:Int, ns:Int, higroup:String, start:haxe.extern.EitherType<String, lua.Table.AnyTable>, finish:haxe.extern.EitherType<String, lua.Table.AnyTable>, ?opts:nvim.type.vim.hl.range.Opts):nvim.helper.Multireturn.Return2<Null<nvim.type.uv.UvTimerT>, Null<() -> Dynamic>> {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.hl.range.Opts> = opts;
 		return __range(buf, ns, higroup, start, finish, opts);
 	}

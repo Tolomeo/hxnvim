@@ -365,7 +365,7 @@ package nvim.vim.lsp;
 	}
 
 	@:native("make_given_range_params")
-	private static function __make_given_range_params(?start_pos:{ var 1 : Int; var 2 : Int; }, ?end_pos:{ var 1 : Int; var 2 : Int; }, ?bufnr:Int, position_encoding:String):{ var textDocument : { var uri : nvim.type.lsp.DocumentUri; }; var range : nvim.type.lsp.Range; };
+	private static function __make_given_range_params(?start_pos:lua.Table.AnyTable, ?end_pos:lua.Table.AnyTable, ?bufnr:Int, position_encoding:String):{ var textDocument : { var uri : nvim.type.lsp.DocumentUri; }; var range : nvim.type.lsp.Range; };
 
 	/**
 		 Using the given range in the current buffer, creates an object that
@@ -388,9 +388,9 @@ package nvim.vim.lsp;
 		    | 'utf-32'
 		```
 	**/
-	inline static function make_given_range_params(?start_pos:{ var 1 : Int; var 2 : Int; }, ?end_pos:{ var 1 : Int; var 2 : Int; }, ?bufnr:Int, position_encoding:String):{ var textDocument : { var uri : nvim.type.lsp.DocumentUri; }; var range : nvim.type.lsp.Range; } {
-		final start_pos:nvim.helper.Native.LuaObject<{ var 1 : Int; var 2 : Int; }> = start_pos;
-		final end_pos:nvim.helper.Native.LuaObject<{ var 1 : Int; var 2 : Int; }> = end_pos;
+	inline static function make_given_range_params(?start_pos:lua.Table.AnyTable, ?end_pos:lua.Table.AnyTable, ?bufnr:Int, position_encoding:String):{ var textDocument : { var uri : nvim.type.lsp.DocumentUri; }; var range : nvim.type.lsp.Range; } {
+		final start_pos:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = start_pos;
+		final end_pos:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = end_pos;
 		return __make_given_range_params(start_pos, end_pos, bufnr, position_encoding);
 	}
 
@@ -512,7 +512,7 @@ package nvim.vim.lsp;
 	}
 
 	@:native("set_lines")
-	private static function __set_lines(lines:lua.Table<Int, String>, A:{ var 1 : Int; var 2 : Int; }, B:{ var 1 : Int; var 2 : Int; }, new_lines:lua.Table<Int, String>):lua.Table<Int, String>;
+	private static function __set_lines(lines:lua.Table<Int, String>, A:lua.Table.AnyTable, B:lua.Table.AnyTable, new_lines:lua.Table<Int, String>):lua.Table<Int, String>;
 
 	/**
 		 Replaces text in a range with new text.
@@ -530,10 +530,10 @@ package nvim.vim.lsp;
 		@*return* `The` — modified {lines} object
 	**/
 	@:deprecated
-	inline static function set_lines(lines:Array<String>, A:{ var 1 : Int; var 2 : Int; }, B:{ var 1 : Int; var 2 : Int; }, new_lines:Array<String>):lua.Table<Int, String> {
+	inline static function set_lines(lines:Array<String>, A:lua.Table.AnyTable, B:lua.Table.AnyTable, new_lines:Array<String>):lua.Table<Int, String> {
 		final lines:nvim.helper.Native.LuaArray<String> = lines;
-		final A:nvim.helper.Native.LuaObject<{ var 1 : Int; var 2 : Int; }> = A;
-		final B:nvim.helper.Native.LuaObject<{ var 1 : Int; var 2 : Int; }> = B;
+		final A:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = A;
+		final B:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = B;
 		final new_lines:nvim.helper.Native.LuaArray<String> = new_lines;
 		return __set_lines(lines, A, B, new_lines);
 	}
