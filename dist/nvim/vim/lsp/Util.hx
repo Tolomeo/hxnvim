@@ -195,7 +195,7 @@ package nvim.vim.lsp;
 		return __buf_highlight_references(bufnr, references, position_encoding);
 	}
 
-	static var buf_versions : lua.Table.AnyTable;
+	static var buf_versions : lua.Table<Int, Int>;
 
 	/**
 		 Returns the UTF-32 and UTF-16 offsets for a position in a certain buffer.

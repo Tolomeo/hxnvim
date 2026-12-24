@@ -142,15 +142,9 @@ class TableSymbolParser extends SymbolParser {
 				final symbol = new FunctionSymbolParser(name, doc, meta, access, type).parse();
 				TableField.Method(symbol, false);
 
-			case 'unknown', 'modulereference', 'typereference', 'builtin', 'union', 'optional', 'array', 'booleanliteral', 'numericliteral', 'stringliteral':
+			case 'unknown', 'modulereference', 'typegenericreference', 'typereference', 'builtin', 'union', 'optional', 'array', 'booleanliteral',
+				'numericliteral', 'stringliteral':
 				final symbol = new AliasSymbolParser(name, doc, meta, access, type).parse();
-				final opt = symbol.type.isNullable();
-
-				TableField.Property(symbol, opt);
-
-			// TODO: implement typegenericreference
-			case "typegenericreference":
-				final symbol = new AliasSymbolParser(name, doc, meta, access, type.select("base")).parse();
 				final opt = symbol.type.isNullable();
 
 				TableField.Property(symbol, opt);

@@ -20,7 +20,8 @@ package nvim.vim;
 	**/
 	static var _capability : nvim.type.vim.lsp.Capability;
 
-	static var _enabled_configs : lua.Table.AnyTable;
+	static var _enabled_configs : lua.Table<String, { @:optional
+	var resolved_config : Null<nvim.type.vim.lsp.Config>; }>;
 
 	static function _get_workspace_folders(?workspace_folders:haxe.extern.EitherType<String, lua.Table<Int, nvim.type.lsp.WorkspaceFolder>>):Null<lua.Table<Int, nvim.type.lsp.WorkspaceFolder>>;
 
@@ -552,7 +553,7 @@ package nvim.vim;
 		 ```
 		
 	**/
-	static var commands : lua.Table.AnyTable;
+	static var commands : lua.Table<String, (command:nvim.type.lsp.Command, ctx:lua.Table.AnyTable) -> Dynamic>;
 
 	/**
 		 @nodoc
@@ -773,7 +774,7 @@ package nvim.vim;
 	@:deprecated
 	static function get_log_path():String;
 
-	static var handlers : lua.Table.AnyTable;
+	static var handlers : lua.Table<String, nvim.type.lsp.Handler>;
 
 	/**
 		 Checks if the given LSP config is enabled (globally, not per-buffer).

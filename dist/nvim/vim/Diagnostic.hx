@@ -242,7 +242,7 @@ package nvim.vim;
 	/**
 		 @nodoc
 	**/
-	static var handlers : lua.Table.AnyTable;
+	static var handlers : lua.Table<String, nvim.type.vim.diagnostic.Handler>;
 
 	/**
 		 Hide currently displayed diagnostics.
