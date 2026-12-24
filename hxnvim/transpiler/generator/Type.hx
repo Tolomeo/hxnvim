@@ -310,8 +310,8 @@ class LiteralTypeGenerator {
 				this.generateString();
 			case LiteralType.Array(type):
 				this.generateArray(type);
-			case LiteralType.AnyTable:
-				this.generateAnyTable();
+			/* case LiteralType.AnyTable:
+				this.generateAnyTable(); */
 			case LiteralType.NumericLiteral(value):
 				this.generateNumericLiteral(value);
 			case LiteralType.StringLiteral(_):

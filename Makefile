@@ -38,8 +38,10 @@ $(BUILD): $(JSON_SOURCES_DIR) $(TXT_SOURCES) $(HX_SOURCES)
 	@$(call HAXE, haxe build.hxml)
 	@touch $@
 
-.PHONY=run
-build: $(BUILD)
+.PHONY=build
+build:
+	@rm -rf $(dir $(BUILD))
+	@$(MAKE) $(BUILD)
 
 .PHONY=install
 install:

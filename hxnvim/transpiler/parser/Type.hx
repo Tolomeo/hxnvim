@@ -111,7 +111,7 @@ class TableTypeParser {
 		final fields = this.origin.select('fields').array();
 
 		return switch (fields) {
-			case []: LiteralType.AnyTable;
+			case []: LiteralType.Table(LiteralType.Unknown, LiteralType.Unknown);
 			case flds: LiteralType.TableStructure(this.parseTableStructure(flds));
 		}
 	}
@@ -138,7 +138,7 @@ class LiteralTypeParser {
 					case "void": LiteralType.Void;
 					case "number": LiteralType.Number;
 					case "string": LiteralType.Str;
-					case "table": LiteralType.AnyTable;
+					case "table": LiteralType.Table(LiteralType.Unknown, LiteralType.Unknown);
 					case "userdata": LiteralType.UserData;
 					case "lightuserdata": LiteralType.UserData; // NB: didn't find exactly lightuserdata in haxe.lua
 					case "thread": throw new Exception('Unsupported builtin type value "thread" received');
@@ -161,12 +161,11 @@ class LiteralTypeParser {
 			case "genericreference": LiteralType.TypeParamReference(this.type.select('value').string());
 			case "typereference": LiteralType.TypeReference(this.type.select('value').string());
 			// TODO: implement typegenericreference symbol
-			case "typegenericreference": LiteralType.TypeGenericReference(new LiteralTypeParser(this.type.select('base')).parse(), this.type.select('arguments')
-					.array()
-					.map(typeArgumentJson -> new LiteralTypeParser(typeArgumentJson).parse()));
-					// case "typegenericreference": new LiteralTypeParser(this.type.select('base'), this.params).parse();
-					// TODO: REMOVE
-					// case "modulereference": LiteralType.ModuleReference(this.type.select('value').string());
+			case "typegenericreference": LiteralType.TypeGenericReference(new LiteralTypeParser(this.type.select('base')).parse(),
+					this.type.select('arguments').array().map(typeArgumentJson -> new LiteralTypeParser(typeArgumentJson).parse()));
+			// case "typegenericreference": new LiteralTypeParser(this.type.select('base'), this.params).parse();
+			// TODO: REMOVE
+			// case "modulereference": LiteralType.ModuleReference(this.type.select('value').string());
 			case kind: throw new Exception('Error parsing literal type: unimplemented "${kind}" kind');
 		}
 	}
