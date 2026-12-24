@@ -1,5 +1,5 @@
-SRC_DIR=input
-DIST_DIR=dist
+SRC_DIR:=input
+DIST_DIR:=dist
 
 JSON_EXTERNAL_SOURCES_DIR:=external/anydev.nvim/out/export2
 JSON_EXTERNAL_SOURCES_DIRS:=$(shell find $(JSON_EXTERNAL_SOURCES_DIR) -type d)
@@ -39,8 +39,7 @@ $(BUILD): $(JSON_SOURCES_DIR) $(TXT_SOURCES) $(HX_SOURCES)
 	@touch $@
 
 .PHONY=run
-run:
-	@$(MAKE) $(BUILD)
+build: $(BUILD)
 
 .PHONY=install
 install:
@@ -53,6 +52,4 @@ install:
 clean:
 	@echo "::> Cleaning output files"
 	rm -rf $(JSON_SOURCES_DIR)
-	mkdir $(JSON_SOURCES_DIR)
-	rm -rf $(shell dirname $(BUILD))
-	mkdir $(shell dirname $(BUILD))
+	rm -rf $(dir $(BUILD))
