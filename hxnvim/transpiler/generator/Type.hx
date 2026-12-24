@@ -77,16 +77,10 @@ class LiteralTypeGenerator {
 	}
 
 	function generateAnyTable() {
-		final params = this.params.map(param -> TypeParam.TPType(new LiteralTypeGenerator(param).generate()));
-		final sub = switch (this.params) {
-			case []: "AnyTable";
-			case _: null;
-		};
-
 		return ComplexType.TPath({
 			name: "Table",
-			params: params,
-			sub: sub,
+			params: [],
+			sub: "AnyTable",
 			pack: ["lua"]
 		});
 	}
@@ -221,13 +215,15 @@ class LiteralTypeGenerator {
 	}
 
 	function generateTable(key:LiteralType, value:LiteralType) {
+		final params = [
+			TypeParam.TPType(new LiteralTypeGenerator(key).generate()),
+			TypeParam.TPType(new LiteralTypeGenerator(value).generate()),
+		];
+
 		return ComplexType.TPath({
 			name: "Table",
 			pack: ["lua"],
-			params: [
-				TypeParam.TPType(new LiteralTypeGenerator(key).generate()),
-				TypeParam.TPType(new LiteralTypeGenerator(value).generate()),
-			]
+			params: params
 		});
 	}
 
@@ -252,7 +248,21 @@ class LiteralTypeGenerator {
 		});
 	}
 
-	public function generateTypeReference(reference:String) {
+	public function generateTypeGenericReference(type:LiteralType, arguments:Array<LiteralType>) {
+		trace(type);
+		trace(params);
+
+		return switch (type) {
+			case LiteralType.AnyTable:
+				return this.generateTable(arguments[0], arguments[1]);
+			case LiteralType.TypeReference(name):
+				return this.generateTypeReference(name, ...arguments);
+			case t:
+				throw new Exception('Error generating generic type reference: unsupported base type received <${type}>');
+		}
+	}
+
+	public function generateTypeReference(reference:String, ...params:LiteralType) {
 		final annotationPack = Target.annotationPack();
 		final referencePath = reference.split(".");
 		final pack = referencePath.initial().map(p -> p.toLowerCase().toIdentifierName());
@@ -260,7 +270,7 @@ class LiteralTypeGenerator {
 
 		return ComplexType.TPath({
 			name: name,
-			params: this.params.map(p -> TypeParam.TPType(new LiteralTypeGenerator(p).generate())),
+			params: params.toArray().map(p -> TypeParam.TPType(new LiteralTypeGenerator(p).generate())),
 			pack: annotationPack.concat(pack)
 		});
 	}
@@ -308,10 +318,10 @@ class LiteralTypeGenerator {
 				this.generateFloat();
 			case LiteralType.Str:
 				this.generateString();
+			case LiteralType.AnyTable:
+				this.generateAnyTable();
 			case LiteralType.Array(type):
 				this.generateArray(type);
-			/* case LiteralType.AnyTable:
-				this.generateAnyTable(); */
 			case LiteralType.NumericLiteral(value):
 				this.generateNumericLiteral(value);
 			case LiteralType.StringLiteral(_):
@@ -335,7 +345,9 @@ class LiteralTypeGenerator {
 			case LiteralType.TypeParamReference(name):
 				this.generateTypeParamReference(name);
 			case LiteralType.TypeGenericReference(type, params):
-				new LiteralTypeGenerator(type, params).generate();
+				this.generateTypeGenericReference(type, params);
+
+			// new LiteralTypeGenerator(type, params).generate();
 			case LiteralType.TypeReference(name):
 				this.generateTypeReference(name);
 			// TODO: remove

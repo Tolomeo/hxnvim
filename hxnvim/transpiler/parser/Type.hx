@@ -138,7 +138,7 @@ class LiteralTypeParser {
 					case "void": LiteralType.Void;
 					case "number": LiteralType.Number;
 					case "string": LiteralType.Str;
-					case "table": LiteralType.Table(LiteralType.Unknown, LiteralType.Unknown);
+					case "table": LiteralType.AnyTable;
 					case "userdata": LiteralType.UserData;
 					case "lightuserdata": LiteralType.UserData; // NB: didn't find exactly lightuserdata in haxe.lua
 					case "thread": throw new Exception('Unsupported builtin type value "thread" received');
