@@ -35,10 +35,6 @@ class FunctionSymbolParser extends SymbolParser {
 	function parseParams(params:Array<Json>) {
 		return params.map(param -> {
 			final name = param.select('name').string();
-			/* final constraints = switch (type.value) {
-				case JsonValue.JNull: [];
-				case _: [new LiteralTypeParser(type).parse()];
-			}*/
 			final constraints = param.select('constraints').array().map(constraintJson -> new LiteralTypeParser(constraintJson.select("type")).parse());
 
 			return {
