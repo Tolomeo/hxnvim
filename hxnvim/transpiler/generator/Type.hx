@@ -16,17 +16,15 @@ import hxnvim.transpiler.symbol.Symbol;
 
 class LiteralTypeGenerator {
 	private final origin:LiteralType;
-	private final params:Array<LiteralType>;
 
-	public function new(origin:LiteralType, ?params:Array<LiteralType>) {
+	public function new(origin:LiteralType) {
 		this.origin = origin;
-		this.params = params.or([]);
 	}
 
 	function generateDynamic() {
 		return ComplexType.TPath({
 			name: "Dynamic",
-			params: this.params.map(param -> TypeParam.TPType(new LiteralTypeGenerator(param).generate())),
+			params: [],
 			pack: []
 		});
 	}
@@ -249,14 +247,13 @@ class LiteralTypeGenerator {
 	}
 
 	public function generateTypeGenericReference(type:LiteralType, arguments:Array<LiteralType>) {
-		trace(type);
-		trace(params);
-
 		return switch (type) {
 			case LiteralType.AnyTable:
-				return this.generateTable(arguments[0], arguments[1]);
+				final key = arguments[0].or(LiteralType.Unknown);
+				final value = arguments[1].or(LiteralType.Unknown);
+				this.generateTable(key, value);
 			case LiteralType.TypeReference(name):
-				return this.generateTypeReference(name, ...arguments);
+				this.generateTypeReference(name, ...arguments);
 			case t:
 				throw new Exception('Error generating generic type reference: unsupported base type received <${type}>');
 		}
@@ -346,11 +343,9 @@ class LiteralTypeGenerator {
 				this.generateTypeParamReference(name);
 			case LiteralType.TypeGenericReference(type, params):
 				this.generateTypeGenericReference(type, params);
-
-			// new LiteralTypeGenerator(type, params).generate();
 			case LiteralType.TypeReference(name):
 				this.generateTypeReference(name);
-			// TODO: remove
+			// TODO: remove?
 			/* case LiteralType.ModuleReference(name):
 				this.generateModuleReference(name); */
 			case LiteralType.HelperReference(name, params, sub):
