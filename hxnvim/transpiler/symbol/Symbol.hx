@@ -97,7 +97,8 @@ typedef Table = {
 
 typedef Alias = {
 	name:String,
-	type:LiteralType
+	type:LiteralType,
+	params:Array<Param>,
 }
 
 typedef Enumerator = {

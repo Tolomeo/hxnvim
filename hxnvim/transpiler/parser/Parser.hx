@@ -33,22 +33,36 @@ abstract class Parser {
 		final access = metaParser.parseAccess();
 		final meta = metaParser.parseMeta();
 
-		final type = symbol.select('infer', 'type');
+		final kind = symbol.select('kind').string();
 
-		return switch (type.select('kind').string()) {
-			case "table":
-				final symbol = new TableSymbolParser(name, doc, meta, access, type, this.transpileChild).parse();
+		return switch (kind) {
+			case "class":
+				final symbol = new TableSymbolParser(name, doc, meta, access, symbol, this.transpileChild).parse();
 				return Symbol.TableSymbol(symbol);
 
-			case "typereference", "union", "unknown", "function", "builtin", "stringliteral", "numericliteral", "array":
-				final symbol = new AliasSymbolParser(name, doc, meta, access, type).parse();
-				return Symbol.AliasSymbol(symbol);
+			case "alias":
+				final aliasType = symbol.select('infer', 'type');
+				final alias = new AliasSymbolParser(name, doc, meta, access, aliasType).parse();
+				return Symbol.AliasSymbol(alias);
 
-			/* case "enumerator":
-				final symbol = new EnumeratorSymbolParser(name, doc, meta, access, type).parse();
-				return Symbol.EnumeratorSymbol(symbol); */
+			case "enumerator":
+				final enumerator = new EnumeratorSymbolParser(name, doc, meta, access, symbol).parse();
+				return Symbol.EnumeratorSymbol(enumerator);
 
-			case u: throw new Exception('Error parsing ${name}: ${u} not implemented');
+			case k:
+				final type = symbol.select('infer', 'type');
+
+				return switch (type.select('kind').string()) {
+					case "table":
+						final symbol = new TableSymbolParser(name, doc, meta, access, type, this.transpileChild).parse();
+						return Symbol.TableSymbol(symbol);
+
+					case "typereference", "union", "unknown", "function", "builtin", "stringliteral", "numericliteral", "array":
+						final symbol = new AliasSymbolParser(name, doc, meta, access, type).parse();
+						return Symbol.AliasSymbol(symbol);
+
+					case u: throw new Exception('Error parsing ${name}: ${u} not implemented');
+				}
 		}
 	}
 }

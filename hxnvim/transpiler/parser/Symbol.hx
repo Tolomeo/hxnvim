@@ -3,8 +3,9 @@ package hxnvim.transpiler.parser;
 import haxe.Exception;
 
 using hxnvim.common.ArrayTools;
-using hxnvim.common.StringTools;
 using hxnvim.common.DynamicTools;
+using hxnvim.common.NullTools;
+using hxnvim.common.StringTools;
 using hxnvim.transpiler.symbol.SymbolTools;
 
 import hxnvim.common.Json;
@@ -82,12 +83,20 @@ class FunctionSymbolParser extends SymbolParser {
 }
 
 class AliasSymbolParser extends SymbolParser {
+	private final params:Array<Param>;
+
+	override public function new(name:String, doc:String, meta:Array<SymbolMeta>, access:Array<SymbolAccess>, origin:Json, ?params:Array<Param>) {
+		super(name, doc, meta, access, origin);
+		this.params = params.or([]);
+	}
+
 	public function parse() {
 		return {
 			name: this.name,
 			doc: this.doc,
 			meta: this.meta,
 			access: this.access,
+			params: this.params,
 			type: new LiteralTypeParser(this.origin).parse()
 		}
 	}
@@ -98,14 +107,16 @@ class EnumeratorSymbolParser extends SymbolParser {
 		final fieldsJson = this.origin.select('fields').array();
 		final type = switch (fieldsJson) {
 			case []: throw new Exception('Error parsing enumerator "${name}": empty fields');
-			case _: new LiteralTypeParser((fieldsJson[0].select('value'))).parse();
+			case _: new LiteralTypeParser((fieldsJson[0].select('type'))).parse();
 		}
 		final fields = fieldsJson.fold((field:Json, _fields:Map<String, String>) -> {
 			final fieldName = field.select('name').string().toTypeName();
-			final fieldValue = switch (field.select('value')) {
+			final fieldValue = field.select('value').string();
+			// TODO: verify enumerators integrity
+			/* final fieldValue = switch (field.select('value')) {
 				case v if (new LiteralTypeParser(v).parse().matches(type)): v.select('value').string();
 				case _: throw new Exception('Error parsing "${fieldName}" member of "${name}" enumerator in ${field.getValue()}: field type does not match enumerator type');
-			}
+			}*/
 
 			_fields.set(fieldName, fieldValue);
 
@@ -134,17 +145,6 @@ class TableSymbolParser extends SymbolParser {
 		final type = field.select('infer', 'type');
 
 		return switch (type.select('kind').string()) {
-			case 'function':
-				final symbol = new FunctionSymbolParser(name, doc, meta, access, type).parse();
-				TableField.Method(symbol, false);
-
-			case 'unknown', 'modulereference', 'typegenericreference', 'typereference', 'builtin', 'union', 'optional', 'array', 'booleanliteral',
-				'numericliteral', 'stringliteral':
-				final symbol = new AliasSymbolParser(name, doc, meta, access, type).parse();
-				final opt = symbol.type.isNullable();
-
-				TableField.Property(symbol, opt);
-
 			case "table":
 				this.transpileChild(name, field);
 
@@ -156,6 +156,17 @@ class TableSymbolParser extends SymbolParser {
 					type: LiteralType.TypeParamReference(name.toTypeName())
 				}
 				final opt = false; // TODO: calculate
+
+				TableField.Property(symbol, opt);
+
+			case 'function':
+				final symbol = new FunctionSymbolParser(name, doc, meta, access, type).parse();
+				TableField.Method(symbol, false);
+
+			case 'unknown', 'modulereference', 'typegenericreference', 'typereference', 'builtin', 'union', 'optional', 'array', 'booleanliteral',
+				'numericliteral', 'stringliteral':
+				final symbol = new AliasSymbolParser(name, doc, meta, access, type).parse();
+				final opt = symbol.type.isNullable();
 
 				TableField.Property(symbol, opt);
 

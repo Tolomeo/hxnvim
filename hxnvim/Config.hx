@@ -7,7 +7,7 @@ import Reflect;
 typedef Override = DynamicAccess<String>
 
 class Config {
-	public static var logLevel:Int = 3;
+	public static var logLevel:Int = 5;
 	public static var outputDir:String = "";
 	public static var outputPack:String = "";
 	public static var overrides:DynamicAccess<Override> = {

@@ -47,16 +47,22 @@ class PropertyGenerator extends FieldGenerator {
 	}
 
 	function generateMeta(propertyMeta:Array<SymbolMeta>) {
-		return propertyMeta.map(m -> switch (m) {
+		final propertyMetas = new Array();
+
+		//TODO: check why Symbol.Method reaches here
+		propertyMeta.iter(m -> switch (m) {
 			case SymbolMeta.Deprecated:
-				new MetaGenerator("deprecated").generate();
+				propertyMetas.push(new MetaGenerator("deprecated").generate());
 			case SymbolMeta.Native(native):
-				new MetaGenerator("native", [macro $v{native}]).generate();
+				propertyMetas.push(new MetaGenerator("native", [macro $v{native}]).generate());
 			case SymbolMeta.Optional:
-				new MetaGenerator("optional").generate();
+				propertyMetas.push(new MetaGenerator("optional").generate());
+			case SymbolMeta.Method: // it is left to overrides to decide what to do with this
 			case _:
 				throw new Exception('Invalid meta for property: ${m}');
 		});
+
+		return propertyMetas;
 	}
 
 	public function generate() {
@@ -321,6 +327,11 @@ class AnnotationMethodGenerator extends MethodGenerator {
 		if (!methodMeta.contains(SymbolMeta.Method)) {
 			dataClassMethodMeta.push(new MetaGenerator("luaDotMethod").generate());
 		}
+
+		methodMeta = methodMeta.filter(m -> switch (m) {
+			case SymbolMeta.Method: false;
+			case _: true;
+		});
 
 		return dataClassMethodMeta.concat(super.generateMeta(methodMeta, overloads));
 	}
