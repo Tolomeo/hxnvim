@@ -22,7 +22,7 @@ class FunctionTypeParser {
 	function parseArguments(arguments:Array<Json>) {
 		final args = arguments.map(argument -> {
 			final name = argument.select('name').string();
-			final type = new LiteralTypeParser(argument.select('infer', 'type'), this.params).parse();
+			final type = new LiteralTypeParser(argument.select('infer', 'type')).parse();
 
 			return switch (name) {
 				case '...': ({
@@ -67,9 +67,9 @@ class FunctionTypeParser {
 	function parseReturns(returns:Array<Json>) {
 		return switch (returns) {
 			case []: LiteralType.Unknown;
-			case [r]: new LiteralTypeParser(r.select('infer', 'type'), this.params).parse();
+			case [r]: new LiteralTypeParser(r.select('infer', 'type')).parse();
 			case rs:
-				LiteralType.Multireturn(rs.map(r -> new LiteralTypeParser(r.select("infer", "type"), this.params).parse()));
+				LiteralType.Multireturn(rs.map(r -> new LiteralTypeParser(r.select("infer", "type")).parse()));
 		}
 	}
 
@@ -101,7 +101,7 @@ class TableTypeParser {
 			case k: throw new Exception('Unsupported field kind <${k}> received');
 		}).map(field -> ({
 			name: field.select('name').string(),
-			type: new LiteralTypeParser(field.select('infer', 'type'), this.params).parse()
+			type: new LiteralTypeParser(field.select('infer', 'type')).parse()
 		}));
 	}
 
@@ -117,11 +117,9 @@ class TableTypeParser {
 
 class LiteralTypeParser {
 	private final type:Json;
-	private final params:Array<Param>;
 
-	public function new(type:Json, ?params:Array<Param>) {
+	public function new(type:Json) {
 		this.type = type;
-		this.params = params.or([]);
 	}
 
 	public function parse():LiteralType {
@@ -142,17 +140,17 @@ class LiteralTypeParser {
 					case "thread": throw new Exception('Unsupported builtin type value "thread" received');
 					case v: throw new Exception('Error parsing builtin type: unimplemented "${v}"');
 				};
-			case "optional": LiteralType.Optional(new LiteralTypeParser(this.type.select('type'), this.params).parse());
-			case "union": LiteralType.Union(this.type.select('types').array().map(t -> new LiteralTypeParser(t, this.params).parse()));
-			case "array": LiteralType.Table(LiteralType.Integer, new LiteralTypeParser(this.type.select('items'), this.params).parse());
+			case "optional": LiteralType.Optional(new LiteralTypeParser(this.type.select('type')).parse());
+			case "union": LiteralType.Union(this.type.select('types').array().map(t -> new LiteralTypeParser(t).parse()));
+			case "array": LiteralType.Table(LiteralType.Integer, new LiteralTypeParser(this.type.select('items')).parse());
 			case "function":
-				final functionType = new FunctionTypeParser(this.type, this.params).parse();
+				final functionType = new FunctionTypeParser(this.type).parse();
 				LiteralType.Function({
 					params: [],
 					args: functionType.args,
 					ret: functionType.ret
 				});
-			case "table": new TableTypeParser(this.type, this.params).parse();
+			case "table": new TableTypeParser(this.type).parse();
 			case "numericliteral": LiteralType.NumericLiteral(this.type.select('value').string());
 			case "stringliteral": LiteralType.StringLiteral(this.type.select('value').string().trimChars("'", "\""));
 			case "booleanliteral": LiteralType.BooleanLiteral(this.type.select('value').string());
@@ -160,8 +158,8 @@ class LiteralTypeParser {
 			case "typereference": LiteralType.TypeReference(this.type.select('value').string());
 			case "typegenericreference":
 				final type = new LiteralTypeParser(this.type.select('base')).parse();
-				final arguments = this.type.select('arguments').array().map(typeArgumentJson -> new LiteralTypeParser(typeArgumentJson).parse());
-				LiteralType.TypeGenericReference(type, arguments);
+				final params = this.type.select('arguments').array().map(typeArgumentJson -> new LiteralTypeParser(typeArgumentJson).parse());
+				LiteralType.TypeGenericReference(type, params);
 			// TODO: REMOVE
 			// case "modulereference": LiteralType.ModuleReference(this.type.select('value').string());
 			case kind: throw new Exception('Error parsing literal type: unimplemented "${kind}" kind');
