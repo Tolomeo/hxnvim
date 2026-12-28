@@ -4,15 +4,6 @@ package nvim.type;
 	 Special case implementations for iterators on list tables.
 **/
 @:structInit class ArrayIter {
-	@:native("__call")
-	@:luaDotMethod
-	private extern function ____call(self:nvim.type.ArrayIter):nvim.helper.Multireturn<Dynamic, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>>;
-
-	inline public function __call(self:nvim.type.ArrayIter):nvim.helper.Multireturn.Return6<Dynamic, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return ____call(self);
-	}
-
 	/**
 		Index to the front of a table iterator
 	**/

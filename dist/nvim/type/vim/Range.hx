@@ -55,36 +55,6 @@ package nvim.type.vim;
 	**/
 	extern private var 5 : Int;
 
-	@:native("__eq")
-	@:luaDotMethod
-	private extern function ____eq(r1:nvim.type.vim.Range, r2:nvim.type.vim.Range):Bool;
-
-	inline private function __eq(r1:nvim.type.vim.Range, r2:nvim.type.vim.Range):Bool {
-		final r1:nvim.helper.Native.LuaObject<nvim.type.vim.Range> = r1;
-		final r2:nvim.helper.Native.LuaObject<nvim.type.vim.Range> = r2;
-		return ____eq(r1, r2);
-	}
-
-	@:native("__le")
-	@:luaDotMethod
-	private extern function ____le(r1:nvim.type.vim.Range, r2:nvim.type.vim.Range):Bool;
-
-	inline private function __le(r1:nvim.type.vim.Range, r2:nvim.type.vim.Range):Bool {
-		final r1:nvim.helper.Native.LuaObject<nvim.type.vim.Range> = r1;
-		final r2:nvim.helper.Native.LuaObject<nvim.type.vim.Range> = r2;
-		return ____le(r1, r2);
-	}
-
-	@:native("__lt")
-	@:luaDotMethod
-	private extern function ____lt(r1:nvim.type.vim.Range, r2:nvim.type.vim.Range):Bool;
-
-	inline private function __lt(r1:nvim.type.vim.Range, r2:nvim.type.vim.Range):Bool {
-		final r1:nvim.helper.Native.LuaObject<nvim.type.vim.Range> = r1;
-		final r2:nvim.helper.Native.LuaObject<nvim.type.vim.Range> = r2;
-		return ____lt(r1, r2);
-	}
-
 	/**
 		Optional buffer handle.
 	**/

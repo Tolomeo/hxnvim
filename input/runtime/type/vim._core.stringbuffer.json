@@ -2,62 +2,6 @@
     "documentation": "",
     "fields": [
         {
-            "documentation": "",
-            "infer": {
-                "type": {
-                    "arguments": [
-                        {
-                            "documentation": "",
-                            "infer": {
-                                "type": {
-                                    "kind": "typereference",
-                                    "value": "vim._core.stringbuffer"
-                                },
-                                "view": "vim._core.stringbuffer"
-                            },
-                            "name": "self"
-                        }
-                    ],
-                    "generics": [],
-                    "kind": "function",
-                    "overloads": [],
-                    "returns": [
-                        {
-                            "documentation": "",
-                            "infer": {
-                                "type": {
-                                    "kind": "builtin",
-                                    "value": "string"
-                                },
-                                "view": "string"
-                            },
-                            "name": ""
-                        }
-                    ]
-                },
-                "view": "function"
-            },
-            "kind": "property",
-            "meta": [
-                "public"
-            ],
-            "name": "__tostring",
-            "origin": {
-                "location": {
-                    "file": "lua/vim/_core/stringbuffer.lua",
-                    "finish": [
-                        52,
-                        20
-                    ],
-                    "start": [
-                        52,
-                        0
-                    ]
-                },
-                "type": "setfield"
-            }
-        },
-        {
             "documentation": " Efficiently peak at the first `n` characters of the buffer.",
             "infer": {
                 "type": {

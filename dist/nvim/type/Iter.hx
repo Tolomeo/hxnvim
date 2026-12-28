@@ -1,15 +1,6 @@
 package nvim.type;
 
 @:structInit class Iter {
-	@:native("__call")
-	@:luaDotMethod
-	private extern function ____call(self:nvim.type.Iter):Dynamic;
-
-	inline public function __call(self:nvim.type.Iter):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.Iter> = self;
-		return ____call(self);
-	}
-
 	/**
 		The underlying function that returns the next value(s) from the source.
 	**/

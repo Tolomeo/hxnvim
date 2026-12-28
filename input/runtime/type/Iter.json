@@ -2,62 +2,6 @@
     "documentation": "",
     "fields": [
         {
-            "documentation": "",
-            "infer": {
-                "type": {
-                    "arguments": [
-                        {
-                            "documentation": "",
-                            "infer": {
-                                "type": {
-                                    "kind": "typereference",
-                                    "value": "Iter"
-                                },
-                                "view": "Iter"
-                            },
-                            "name": "self"
-                        }
-                    ],
-                    "generics": [],
-                    "kind": "function",
-                    "overloads": [],
-                    "returns": [
-                        {
-                            "documentation": "",
-                            "infer": {
-                                "type": {
-                                    "kind": "builtin",
-                                    "value": "unknown"
-                                },
-                                "view": "unknown"
-                            },
-                            "name": ""
-                        }
-                    ]
-                },
-                "view": "function"
-            },
-            "kind": "property",
-            "meta": [
-                "public"
-            ],
-            "name": "__call",
-            "origin": {
-                "location": {
-                    "file": "lua/vim/iter.lua",
-                    "finish": [
-                        81,
-                        11
-                    ],
-                    "start": [
-                        81,
-                        0
-                    ]
-                },
-                "type": "setfield"
-            }
-        },
-        {
             "documentation": "The underlying function that returns the next value(s) from the source.",
             "infer": {
                 "type": {

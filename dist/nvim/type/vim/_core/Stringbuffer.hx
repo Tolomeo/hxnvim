@@ -1,15 +1,6 @@
 package nvim.type.vim._core;
 
 @:structInit class Stringbuffer {
-	@:native("__tostring")
-	@:luaDotMethod
-	private extern function ____tostring(self:nvim.type.vim._core.Stringbuffer):String;
-
-	inline public function __tostring(self:nvim.type.vim._core.Stringbuffer):String {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim._core.Stringbuffer> = self;
-		return ____tostring(self);
-	}
-
 	@:native("_peak")
 	private extern function ___peak(self:nvim.type.vim._core.Stringbuffer, n:Int):String;
 

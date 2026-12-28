@@ -41,15 +41,6 @@ package nvim.type.vim;
 	**/
 	extern private var 3 : Int;
 
-	@:luaDotMethod
-	extern private function __eq(___:haxe.Rest<Dynamic>):Bool;
-
-	@:luaDotMethod
-	extern private function __le(___:haxe.Rest<Dynamic>):Bool;
-
-	@:luaDotMethod
-	extern private function __lt(___:haxe.Rest<Dynamic>):Bool;
-
 	/**
 		buffer handle.
 	**/
