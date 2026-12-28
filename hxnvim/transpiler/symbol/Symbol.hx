@@ -101,12 +101,17 @@ typedef Alias = {
 	params:Array<Param>,
 }
 
+typedef EnumeratorField = {
+	doc:String,
+	value:String,
+}
+
 typedef Enumerator = {
 	name:String,
 	doc:String,
 	meta:Array<SymbolMeta>,
 	type:LiteralType,
-	fields:Map<String, String>
+	fields:Map<String, EnumeratorField>
 }
 
 enum Symbol {

@@ -112,11 +112,12 @@ class EnumeratorSymbolParser extends SymbolParser {
 			case []: throw new Exception('Error parsing enumerator "${name}": empty fields');
 			case _: new LiteralTypeParser((fieldsJson[0].select('type'))).parse();
 		}
-		final fields = fieldsJson.fold((field:Json, _fields:Map<String, String>) -> {
+		final fields = fieldsJson.fold((field:Json, _fields:Map<String, EnumeratorField>) -> {
 			final fieldName = field.select('name').string().toTypeName();
+			final fieldDoc = field.select('documentation').string().split("\n").toDoc();
 			final fieldValue = field.select('value').string();
 
-			_fields.set(fieldName, fieldValue);
+			_fields.set(fieldName, {doc: fieldDoc, value: fieldValue});
 
 			return _fields;
 		}, []);

@@ -31,10 +31,11 @@ class EnumeratorGenerator {
 
 		final fields = new Array<Field>();
 
-		for (fieldName => fieldValue in enumerator.fields.keyValueIterator()) {
+		for (fieldName => field in enumerator.fields.keyValueIterator()) {
 			fields.push({
 				name: fieldName,
-				kind: FVar(null, macro $i{fieldValue}),
+				doc: field.doc,
+				kind: FVar(null, macro $i{field.value}),
 				pos: null
 			});
 		}
