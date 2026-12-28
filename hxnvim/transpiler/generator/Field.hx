@@ -32,11 +32,9 @@ abstract class FieldGenerator {
 
 class PropertyGenerator extends FieldGenerator {
 	final property:Variable;
-	final opt:Bool;
 
-	public function new(property:Variable, opt:Bool) {
+	public function new(property:Variable) {
 		this.property = property;
-		this.opt = opt;
 	}
 
 	function generateAccess(propertyAccess:Array<SymbolAccess>) {
@@ -85,11 +83,9 @@ class PropertyGenerator extends FieldGenerator {
 
 class MethodGenerator extends FieldGenerator {
 	final method:Function;
-	final opt:Bool;
 
-	public function new(method:Function, opt:Bool) {
+	public function new(method:Function) {
 		this.method = method;
-		this.opt = opt;
 	}
 
 	function generateAccess(methodAccess:Array<SymbolAccess>) {
@@ -108,8 +104,6 @@ class MethodGenerator extends FieldGenerator {
 				methodMetas.push(new MetaGenerator("deprecated").generate());
 			case SymbolMeta.Native(native):
 				methodMetas.push(new MetaGenerator("native", [macro $v{native}]).generate());
-			/* case SymbolMeta.Optional:
-				methodMetas.push(new MetaGenerator("optional").generate()); */
 			case SymbolMeta.Method: // it is left to overrides to decide what to do with this
 			case _:
 				throw new Exception('Invalid meta for method: ${m}');

@@ -83,8 +83,8 @@ typedef Function = {
 }
 
 enum TableField {
-	Property(symbol:Variable, opt:Bool);
-	Method(symbol:Function, opt:Bool);
+	Property(symbol:Variable);
+	Method(symbol:Function);
 }
 
 typedef Table = {

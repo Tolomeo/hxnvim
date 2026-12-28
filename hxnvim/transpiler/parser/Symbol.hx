@@ -154,20 +154,16 @@ class TableSymbolParser extends SymbolParser {
 					access: access,
 					type: LiteralType.TypeParamReference(name.toTypeName())
 				}
-				final opt = false; // TODO: calculate
-
-				TableField.Property(symbol, opt);
+				TableField.Property(symbol);
 
 			case 'function':
 				final symbol = new FunctionSymbolParser(name, doc, meta, access, type).parse();
-				TableField.Method(symbol, false);
+				TableField.Method(symbol);
 
 			case 'unknown', 'modulereference', 'typegenericreference', 'typereference', 'builtin', 'union', 'optional', 'array', 'booleanliteral',
 				'numericliteral', 'stringliteral':
 				final symbol = new AliasSymbolParser(name, doc, meta, access, type, []).parse();
-				final opt = symbol.type.isNullable();
-
-				TableField.Property(symbol, opt);
+				TableField.Property(symbol);
 
 			case k:
 				throw new Exception('Unexpected kind "${k}" received for table "${this.name}" in field "${name}" of type ${type.getValue()}');

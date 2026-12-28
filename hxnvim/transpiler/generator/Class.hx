@@ -21,18 +21,18 @@ private abstract class ClassGenerator {
 		this.table = table;
 	}
 
-	function generateProperty(property:Variable, opt:Bool) {
-		return new PropertyGenerator(property, opt).generate();
+	function generateProperty(property:Variable) {
+		return new PropertyGenerator(property).generate();
 	}
 
-	function generateMethod(method:Function, opt:Bool) {
-		return new MethodGenerator(method, opt).generate();
+	function generateMethod(method:Function) {
+		return new MethodGenerator(method).generate();
 	}
 
 	function generateFields(fields:Array<TableField>):Array<Field> {
 		return fields.flatMap(field -> {
 			return switch (field) {
-				case TableField.Method(func, opt): this.generateMethod(func, opt);
+				case TableField.Method(func): this.generateMethod(func);
 				/* case TableField.Method(func, opt):
 					final needsFacade = func.type.args.exists(arg -> arg.type.isOneOf("AnyTable", "Table", "TableStructure", "TypeReference"));
 
@@ -43,7 +43,7 @@ private abstract class ClassGenerator {
 						final method = this.generateMethod(func, opt);
 						[method];
 				}*/
-				case TableField.Property(prop, opt): [this.generateProperty(prop, opt)];
+				case TableField.Property(prop): [this.generateProperty(prop)];
 				case s: throw new Exception('Unexpected ${s} table field received');
 			}
 		});
@@ -94,12 +94,12 @@ private abstract class ClassGenerator {
 }
 
 class AnnotationClassGenerator extends ClassGenerator {
-	override function generateMethod(method:Function, opt:Bool) {
-		return new AnnotationMethodGenerator(method, opt).generate();
+	override function generateMethod(method:Function) {
+		return new AnnotationMethodGenerator(method).generate();
 	}
 
-	override function generateProperty(property:Variable, opt:Bool) {
-		return new AnnotationPropertyGenerator(property, opt).generate();
+	override function generateProperty(property:Variable) {
+		return new AnnotationPropertyGenerator(property).generate();
 	}
 
 	override function generateDefinition(name:String, doc:String, meta:Array<MetadataEntry>, fields:Array<Field>):TypeDefinition {
@@ -112,18 +112,18 @@ class AnnotationClassGenerator extends ClassGenerator {
 }
 
 class ModuleClassGenerator extends ClassGenerator {
-	override function generateMethod(method:Function, opt:Bool) {
-		return new ModuleMethodGenerator(method, opt).generate();
+	override function generateMethod(method:Function) {
+		return new ModuleMethodGenerator(method).generate();
 	}
 }
 
 // TODO: detect when a function is treated as a method, and automatically add the first self argument
 class NamespaceClassGenerator extends ClassGenerator {
-	override function generateMethod(method:Function, opt:Bool) {
-		return new NamespaceMethodGenerator(method, opt).generate();
+	override function generateMethod(method:Function) {
+		return new NamespaceMethodGenerator(method).generate();
 	}
 
-	override function generateProperty(property:Variable, opt:Bool) {
-		return new NamespacePropertyGenerator(property, opt).generate();
+	override function generateProperty(property:Variable) {
+		return new NamespacePropertyGenerator(property).generate();
 	}
 }
