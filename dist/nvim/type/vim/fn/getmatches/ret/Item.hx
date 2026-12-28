@@ -1,17 +1,5 @@
 package nvim.type.vim.fn.getmatches.ret;
 
-/**
-	all strings of format 'pos%d'
-**/
-@:structInit class String {
-	extern public var 1 : Int;
-
-	extern public var 2 : Int;
-
-	extern public var 3 : Int;
-
-}
-
 @:structInit class Item {
 	extern public var conceal : Null<String>;
 
@@ -22,10 +10,5 @@ package nvim.type.vim.fn.getmatches.ret;
 	extern public var pattern : Null<String>;
 
 	extern public var priority : Int;
-
-	/**
-		all strings of format 'pos%d'
-	**/
-	extern public var string : String;
 
 }

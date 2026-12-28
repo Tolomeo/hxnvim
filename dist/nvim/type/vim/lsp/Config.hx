@@ -6,6 +6,4 @@ package nvim.type.vim.lsp;
 @:structInit class Config {
 	extern private var _configs : lua.Table<String, nvim.type.vim.lsp.Config>;
 
-	extern public var string : Null<nvim.type.vim.lsp.Config>;
-
 }

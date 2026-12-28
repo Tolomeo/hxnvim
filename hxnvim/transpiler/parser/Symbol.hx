@@ -183,7 +183,11 @@ class TableSymbolParser extends SymbolParser {
 			fields: [],
 		}
 
-		final fields = this.origin.select('fields').array();
+		final fields = this.origin.select('fields').array().filter(fieldJson -> switch (fieldJson.select('kind').string()) {
+			case "property": true;
+			case "index": false;
+			case k: throw new Exception('Unsupported field kind <${k}> received');
+		});
 
 		for (fieldJson in fields) {
 			final field = switch (State.consume(t -> t.overrides).get(fieldJson.select('name').string())) {

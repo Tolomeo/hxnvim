@@ -27,21 +27,6 @@ package nvim.type.vim;
 **/
 @:structInit class Pos {
 	/**
-		underlying representation of row
-	**/
-	extern private var 1 : Int;
-
-	/**
-		underlying representation of col
-	**/
-	extern private var 2 : Int;
-
-	/**
-		underlying representation of buf
-	**/
-	extern private var 3 : Int;
-
-	/**
 		buffer handle.
 	**/
 	extern public var buf : Int;

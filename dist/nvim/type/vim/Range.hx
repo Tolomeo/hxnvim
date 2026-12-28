@@ -31,31 +31,6 @@ package nvim.type.vim;
 **/
 @:structInit class Range {
 	/**
-		underlying representation of start_row
-	**/
-	extern private var 1 : Int;
-
-	/**
-		underlying representation of start_col
-	**/
-	extern private var 2 : Int;
-
-	/**
-		underlying representation of end_row
-	**/
-	extern private var 3 : Int;
-
-	/**
-		underlying representation of end_col
-	**/
-	extern private var 4 : Int;
-
-	/**
-		underlying representation of buf
-	**/
-	extern private var 5 : Int;
-
-	/**
 		Optional buffer handle.
 	**/
 	extern public var buf : Int;

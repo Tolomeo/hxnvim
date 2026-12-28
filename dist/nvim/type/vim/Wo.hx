@@ -91,8 +91,6 @@ package nvim.type.vim;
 
 	extern public var foldtext : String;
 
-	extern public var integer : nvim.type.vim.Wo;
-
 	extern public var lbr : Bool;
 
 	extern public var lcs : String;

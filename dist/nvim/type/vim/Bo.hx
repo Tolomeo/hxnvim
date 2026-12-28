@@ -195,8 +195,6 @@ package nvim.type.vim;
 
 	extern public var infercase : Bool;
 
-	extern public var integer : nvim.type.vim.Bo;
-
 	extern public var isk : String;
 
 	extern public var iskeyword : String;

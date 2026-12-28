@@ -53,7 +53,6 @@ package nvim.type.vim._core.ui2;
 	Table of mark IDs.
 **/
 @:structInit class Ids {
-	extern public var 'bot'|'last'|'msg'|'top' : Null<Int>;
 
 }
 
