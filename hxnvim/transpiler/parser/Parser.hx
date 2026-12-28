@@ -59,7 +59,7 @@ abstract class Parser {
 						return Symbol.TableSymbol(symbol);
 
 					case "typereference", "union", "unknown", "function", "builtin", "stringliteral", "numericliteral", "array":
-						final symbol = new AliasSymbolParser(name, doc, meta, access, type).parse();
+						final symbol = new AliasSymbolParser(name, doc, meta, access, type, []).parse();
 						return Symbol.AliasSymbol(symbol);
 
 					case u: throw new Exception('Error parsing ${name}: ${u} not implemented');

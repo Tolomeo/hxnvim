@@ -85,9 +85,9 @@ class FunctionSymbolParser extends SymbolParser {
 class AliasSymbolParser extends SymbolParser {
 	private final params:Array<Json>;
 
-	override public function new(name:String, doc:String, meta:Array<SymbolMeta>, access:Array<SymbolAccess>, origin:Json, ?params:Array<Json>) {
+	override public function new(name:String, doc:String, meta:Array<SymbolMeta>, access:Array<SymbolAccess>, origin:Json, params:Array<Json>) {
 		super(name, doc, meta, access, origin);
-		this.params = params.or([]);
+		this.params = params;
 	}
 
 	public function parse() {
@@ -163,7 +163,7 @@ class TableSymbolParser extends SymbolParser {
 
 			case 'unknown', 'modulereference', 'typegenericreference', 'typereference', 'builtin', 'union', 'optional', 'array', 'booleanliteral',
 				'numericliteral', 'stringliteral':
-				final symbol = new AliasSymbolParser(name, doc, meta, access, type).parse();
+				final symbol = new AliasSymbolParser(name, doc, meta, access, type, []).parse();
 				final opt = symbol.type.isNullable();
 
 				TableField.Property(symbol, opt);
