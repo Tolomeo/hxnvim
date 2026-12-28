@@ -16,7 +16,6 @@ package nvim.type.lsp;
 		presented in the user interface for example on an undo
 		stack to undo the workspace edit.
 	**/
-	@:optional
 	extern public var label : Null<String>;
 
 	/**
@@ -24,7 +23,6 @@ package nvim.type.lsp;
 		Additional data about the edit.
 		
 	**/
-	@:optional
 	extern public var metadata : Null<nvim.type.lsp.WorkspaceEditMetadata>;
 
 }

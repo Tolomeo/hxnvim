@@ -19,7 +19,6 @@ package nvim.type.lsp;
 		`SignatureHelp.activeParameter`.
 		
 	**/
-	@:optional
 	extern public var activeParameter : Null<haxe.extern.EitherType<nvim.type.lsp.Null, nvim.type.Uinteger>>;
 
 	/**
@@ -27,7 +26,6 @@ package nvim.type.lsp;
 		The human-readable doc-comment of this signature. Will be shown
 		in the UI but can be omitted.
 	**/
-	@:optional
 	extern public var documentation : Null<haxe.extern.EitherType<String, nvim.type.lsp.MarkupContent>>;
 
 	/**
@@ -41,7 +39,6 @@ package nvim.type.lsp;
 		
 		The parameters of this signature.
 	**/
-	@:optional
 	extern public var parameters : Null<lua.Table<Int, nvim.type.lsp.ParameterInformation>>;
 
 }

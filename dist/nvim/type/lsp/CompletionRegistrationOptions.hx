@@ -14,7 +14,6 @@ package nvim.type.lsp;
 		completion item the ones on the completion item win.
 		
 	**/
-	@:optional
 	extern public var allCommitCharacters : Null<lua.Table<Int, String>>;
 
 	/**
@@ -23,7 +22,6 @@ package nvim.type.lsp;
 		capabilities.
 		
 	**/
-	@:optional
 	extern public var completionItem : Null<nvim.type.lsp.ServerCompletionItemOptions>;
 
 	/**
@@ -38,7 +36,6 @@ package nvim.type.lsp;
 		The server provides support to resolve additional
 		information for a completion item.
 	**/
-	@:optional
 	extern public var resolveProvider : Null<Bool>;
 
 	/**
@@ -52,10 +49,8 @@ package nvim.type.lsp;
 		If code complete should automatically be trigger on characters not being valid inside
 		an identifier (for example `.` in JavaScript) list them in `triggerCharacters`.
 	**/
-	@:optional
 	extern public var triggerCharacters : Null<lua.Table<Int, String>>;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

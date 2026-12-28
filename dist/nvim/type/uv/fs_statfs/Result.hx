@@ -13,7 +13,6 @@ package nvim.type.uv.fs_statfs;
 
 	extern public var files : Int;
 
-	@:optional
 	extern public var frsize : Null<Int>;
 
 	extern public var type : Int;

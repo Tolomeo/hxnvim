@@ -10,7 +10,6 @@ package nvim.type.vim.diagnostic.setqflist;
 		 If the return value is nil, the diagnostic is not displayed in the quickfix list.
 		 Else the output text is used to display the diagnostic.
 	**/
-	@:optional
 	extern public var format : Null<(diagnostic:nvim.type.vim.Diagnostic) -> Null<String>>;
 
 	/**
@@ -18,7 +17,6 @@ package nvim.type.vim.diagnostic.setqflist;
 		
 		 Only add diagnostics from the given namespace(s).
 	**/
-	@:optional
 	extern public var namespace : Null<haxe.extern.EitherType<Int, lua.Table<Int, Int>>>;
 
 	/**
@@ -26,14 +24,12 @@ package nvim.type.vim.diagnostic.setqflist;
 		 Open quickfix list after setting.
 		 (default: `true`)
 	**/
-	@:optional
 	extern public var open : Null<Bool>;
 
 	/**
 		
 		 See |diagnostic-severity|.
 	**/
-	@:optional
 	extern public var severity : Null<nvim.type.vim.diagnostic.SeverityFilter>;
 
 	/**
@@ -41,7 +37,6 @@ package nvim.type.vim.diagnostic.setqflist;
 		 Title of quickfix list. Defaults to "Diagnostics". If there's already a quickfix list with this
 		 title, it's updated. If not, a new quickfix list is created.
 	**/
-	@:optional
 	extern public var title : Null<String>;
 
 }

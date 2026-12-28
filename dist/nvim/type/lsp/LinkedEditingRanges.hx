@@ -18,7 +18,6 @@ package nvim.type.lsp;
 		the given ranges. If no pattern is provided, the client configuration's word
 		pattern will be used.
 	**/
-	@:optional
 	extern public var wordPattern : Null<String>;
 
 }

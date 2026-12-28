@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		Text document content provider supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 }

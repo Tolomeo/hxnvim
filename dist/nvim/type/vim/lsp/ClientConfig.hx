@@ -17,7 +17,6 @@ package nvim.type.vim.lsp;
 		 end
 		 ```
 	**/
-	@:optional
 	extern public var before_init : Null<(params:nvim.type.lsp.InitializeParams, config:nvim.type.vim.lsp.ClientConfig) -> Dynamic>;
 
 	/**
@@ -27,7 +26,6 @@ package nvim.type.vim.lsp;
 		 - Note: To send an empty dictionary use |vim.empty_dict()|, else it will be encoded as an
 		   array.
 	**/
-	@:optional
 	extern public var capabilities : Null<nvim.type.lsp.ClientCapabilities>;
 
 	/**
@@ -46,7 +44,6 @@ package nvim.type.vim.lsp;
 		 Directory to launch the `cmd` process. Not related to `root_dir`.
 		 (default: cwd)
 	**/
-	@:optional
 	extern public var cmd_cwd : Null<String>;
 
 	/**
@@ -58,14 +55,12 @@ package nvim.type.vim.lsp;
 		 { PORT = 8080, HOST = '0.0.0.0' }
 		 ```
 	**/
-	@:optional
 	extern public var cmd_env : Null<lua.Table.AnyTable>;
 
 	/**
 		
 		 Map of client-defined commands overriding the global |vim.lsp.commands|.
 	**/
-	@:optional
 	extern public var commands : Null<lua.Table<String, (command:nvim.type.lsp.Command, ctx:lua.Table.AnyTable) -> Dynamic>>;
 
 	/**
@@ -75,7 +70,6 @@ package nvim.type.vim.lsp;
 		 behind orphaned server processes.
 		 (default: `true`)
 	**/
-	@:optional
 	extern public var detached : Null<Bool>;
 
 	/**
@@ -87,28 +81,24 @@ package nvim.type.vim.lsp;
 		 - `number`: Nvim will wait up to `exit_timeout` milliseconds before performing force-stop.
 		 (default: `false`)
 	**/
-	@:optional
 	extern public var exit_timeout : Null<haxe.extern.EitherType<Bool, Int>>;
 
 	/**
 		
 		 Experimental client flags:
 	**/
-	@:optional
 	extern public var flags : Null<nvim.type.vim.lsp.client.Flags>;
 
 	/**
 		
 		 Language ID as string. Defaults to the buffer filetype.
 	**/
-	@:optional
 	extern public var get_language_id : Null<(bufnr:Int, filetype:String) -> String>;
 
 	/**
 		
 		 Map of LSP method names to |lsp-handler|s.
 	**/
-	@:optional
 	extern public var handlers : Null<lua.Table<String, haxe.Constraints.Function>>;
 
 	/**
@@ -116,7 +106,6 @@ package nvim.type.vim.lsp;
 		 Values to pass in the initialization request as `initializationOptions`. See `initialize` in
 		 the LSP spec.
 	**/
-	@:optional
 	extern public var init_options : Null<nvim.type.lsp.LSPObject>;
 
 	/**
@@ -124,7 +113,6 @@ package nvim.type.vim.lsp;
 		 Name in logs and user messages.
 		 (default: client-id)
 	**/
-	@:optional
 	extern public var name : Null<String>;
 
 	/**
@@ -132,14 +120,12 @@ package nvim.type.vim.lsp;
 		 Called "position encoding" in LSP spec. The encoding that the LSP server expects, used for
 		 communication. Not validated. Can be modified in `on_init` before text is sent to the server.
 	**/
-	@:optional
 	extern public var offset_encoding : Null<String>;
 
 	/**
 		
 		 Callback invoked when client attaches to a buffer.
 	**/
-	@:optional
 	extern public var on_attach : Null<nvim.type.ElemOrList<(client:nvim.type.vim.lsp.Client, bufnr:Int) -> Dynamic>>;
 
 	/**
@@ -148,7 +134,6 @@ package nvim.type.vim.lsp;
 		 Other arguments may be passed depending on the error kind.  See `vim.lsp.rpc.client_errors`
 		 for possible errors. Use `vim.lsp.rpc.client_errors[code]` to get human-friendly name.
 	**/
-	@:optional
 	extern public var on_error : Null<(code:Int, err:String) -> Dynamic>;
 
 	/**
@@ -157,7 +142,6 @@ package nvim.type.vim.lsp;
 		   - signal: number describing the signal used to terminate (if any)
 		   - client_id: client handle
 	**/
-	@:optional
 	extern public var on_exit : Null<nvim.type.ElemOrList<(code:Int, signal:Int, client_id:Int) -> Dynamic>>;
 
 	/**
@@ -167,14 +151,12 @@ package nvim.type.vim.lsp;
 		 `capabilities.offsetEncoding` was sent to it. You can only modify the `client.offset_encoding`
 		 here before any notifications are sent.
 	**/
-	@:optional
 	extern public var on_init : Null<nvim.type.ElemOrList<(client:nvim.type.vim.lsp.Client, init_result:nvim.type.lsp.InitializeResult) -> Dynamic>>;
 
 	/**
 		
 		 Directory where the LSP server will base its workspaceFolders, rootUri, and rootPath on initialization.
 	**/
-	@:optional
 	extern public var root_dir : Null<String>;
 
 	/**
@@ -182,7 +164,6 @@ package nvim.type.vim.lsp;
 		 Map of language server-specific settings, decided by the client. Sent to the LS if requested via
 		 `workspace/configuration`. Keys are case-sensitive.
 	**/
-	@:optional
 	extern public var settings : Null<nvim.type.lsp.LSPObject>;
 
 	/**
@@ -190,7 +171,6 @@ package nvim.type.vim.lsp;
 		 Passed directly to the language server in the initialize request. Invalid/empty values will
 		 (default: "off")
 	**/
-	@:optional
 	extern public var trace : Null<String>;
 
 	/**
@@ -199,7 +179,6 @@ package nvim.type.vim.lsp;
 		 rootPath are derived from the first workspace folder in this list. Can be `null` if the client
 		 supports workspace folders but none are configured. See `workspaceFolders` in LSP spec.
 	**/
-	@:optional
 	extern public var workspace_folders : Null<lua.Table<Int, nvim.type.lsp.WorkspaceFolder>>;
 
 	/**
@@ -209,7 +188,6 @@ package nvim.type.vim.lsp;
 		 language server, even if the server doesn't require a workspace.
 		 (default: `false`)
 	**/
-	@:optional
 	extern public var workspace_required : Null<Bool>;
 
 }

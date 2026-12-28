@@ -7,7 +7,6 @@ package nvim.type.vim.fn.undotree;
 		 blocks.  Each item may again have an "alt"
 		 item.
 	**/
-	@:optional
 	extern public var alt : Null<lua.Table<Int, nvim.type.vim.fn.undotree.Entry>>;
 
 	/**
@@ -19,7 +18,6 @@ package nvim.type.vim.fn.undotree;
 		 undone after the last change this item will
 		 not appear anywhere.
 	**/
-	@:optional
 	extern public var curhead : Null<Int>;
 
 	/**
@@ -28,7 +26,6 @@ package nvim.type.vim.fn.undotree;
 		 that was added.  This marks the last change
 		 and where further changes will be added.
 	**/
-	@:optional
 	extern public var newhead : Null<Int>;
 
 	/**
@@ -38,7 +35,6 @@ package nvim.type.vim.fn.undotree;
 		 first write has number 1, the last one the
 		 "save_last" mentioned above.
 	**/
-	@:optional
 	extern public var save : Null<Int>;
 
 	/**

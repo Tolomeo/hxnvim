@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		A language id, like `typescript`.
 	**/
-	@:optional
 	extern public var language : Null<String>;
 
 	/**
@@ -25,7 +24,6 @@ package nvim.type.lsp;
 		
 		A Uri {@link Uri.scheme scheme}, like `file` or `untitled`.
 	**/
-	@:optional
 	extern public var scheme : Null<String>;
 
 }

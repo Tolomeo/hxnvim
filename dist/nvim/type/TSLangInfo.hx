@@ -10,7 +10,6 @@ package nvim.type;
 	/**
 		ABI 15 only
 	**/
-	@:optional
 	extern public var metadata : Null<nvim.type.TSLangMetadata>;
 
 	extern public var state_count : Int;

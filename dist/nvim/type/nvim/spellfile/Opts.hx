@@ -9,7 +9,6 @@ package nvim.type.nvim.spellfile;
 		 Whether to ask user to confirm download.
 		 (default: `true`)
 	**/
-	@:optional
 	extern public var confirm : Null<Bool>;
 
 	/**
@@ -17,7 +16,6 @@ package nvim.type.nvim.spellfile;
 		 Number of milliseconds after which the [vim.net.request()] times out.
 		 (default: 15000)
 	**/
-	@:optional
 	extern public var timeout_ms : Null<Int>;
 
 	/**
@@ -25,7 +23,6 @@ package nvim.type.nvim.spellfile;
 		 The base URL from where the spellfiles are downloaded. Uses `g:spellfile_URL`
 		 if it's set, otherwise https://ftp.nluug.nl/pub/vim/runtime/spell.
 	**/
-	@:optional
 	extern public var url : Null<String>;
 
 }

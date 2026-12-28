@@ -19,7 +19,6 @@ package nvim.type.lsp;
 		defined in `CompletionList.applyKind`.
 		
 	**/
-	@:optional
 	extern public var applyKindSupport : Null<Bool>;
 
 	/**
@@ -32,7 +31,6 @@ package nvim.type.lsp;
 		no properties are supported.
 		
 	**/
-	@:optional
 	extern public var itemDefaults : Null<lua.Table<Int, String>>;
 
 }

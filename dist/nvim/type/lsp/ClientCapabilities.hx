@@ -8,7 +8,6 @@ package nvim.type.lsp;
 		
 		Experimental client capabilities.
 	**/
-	@:optional
 	extern public var experimental : Null<nvim.type.lsp.LSPAny>;
 
 	/**
@@ -16,7 +15,6 @@ package nvim.type.lsp;
 		General client capabilities.
 		
 	**/
-	@:optional
 	extern public var general : Null<nvim.type.lsp.GeneralClientCapabilities>;
 
 	/**
@@ -24,28 +22,24 @@ package nvim.type.lsp;
 		Capabilities specific to the notebook document support.
 		
 	**/
-	@:optional
 	extern public var notebookDocument : Null<nvim.type.lsp.NotebookDocumentClientCapabilities>;
 
 	/**
 		
 		Text document specific client capabilities.
 	**/
-	@:optional
 	extern public var textDocument : Null<nvim.type.lsp.TextDocumentClientCapabilities>;
 
 	/**
 		
 		Window specific client capabilities.
 	**/
-	@:optional
 	extern public var window : Null<nvim.type.lsp.WindowClientCapabilities>;
 
 	/**
 		
 		Workspace specific client capabilities.
 	**/
-	@:optional
 	extern public var workspace : Null<nvim.type.lsp.WorkspaceClientCapabilities>;
 
 }

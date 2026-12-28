@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		The actual identifier of the snippet edit.
 	**/
-	@:optional
 	extern public var annotationId : Null<nvim.type.lsp.ChangeAnnotationIdentifier>;
 
 	/**

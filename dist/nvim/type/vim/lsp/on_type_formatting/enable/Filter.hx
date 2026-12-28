@@ -8,7 +8,6 @@ package nvim.type.vim.lsp.on_type_formatting.enable;
 	/**
 		Client ID, or `nil` for all.
 	**/
-	@:optional
 	extern public var client_id : Null<Int>;
 
 }

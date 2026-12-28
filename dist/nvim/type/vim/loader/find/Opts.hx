@@ -6,7 +6,6 @@ package nvim.type.vim.loader.find;
 		 Search for all matches.
 		 (default: `false`)
 	**/
-	@:optional
 	extern public var all : Null<Bool>;
 
 	/**
@@ -14,7 +13,6 @@ package nvim.type.vim.loader.find;
 		 Extra paths to search for modname
 		 (default: `{}`)
 	**/
-	@:optional
 	extern public var paths : Null<lua.Table<Int, String>>;
 
 	/**
@@ -23,7 +21,6 @@ package nvim.type.vim.loader.find;
 		 A pattern is a string added to the basename of the Lua module being searched.
 		 (default: `{"/init.lua", ".lua"}`)
 	**/
-	@:optional
 	extern public var patterns : Null<lua.Table<Int, String>>;
 
 	/**
@@ -32,7 +29,6 @@ package nvim.type.vim.loader.find;
 		 Search for modname in the runtime path.
 		 (default: `true`)
 	**/
-	@:optional
 	extern public var rtp : Null<Bool>;
 
 }

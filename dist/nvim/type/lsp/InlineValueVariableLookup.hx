@@ -24,7 +24,6 @@ package nvim.type.lsp;
 		
 		If specified the name of the variable to look up.
 	**/
-	@:optional
 	extern public var variableName : Null<String>;
 
 }

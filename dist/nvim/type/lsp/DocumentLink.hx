@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		A data entry field that is preserved on a document link between a
 		DocumentLinkRequest and a DocumentLinkResolveRequest.
 	**/
-	@:optional
 	extern public var data : Null<nvim.type.lsp.LSPAny>;
 
 	/**
@@ -23,7 +22,6 @@ package nvim.type.lsp;
 		
 		The uri this link points to. If missing a resolve request is sent later.
 	**/
-	@:optional
 	extern public var target : Null<nvim.type.lsp.URI>;
 
 	/**
@@ -35,7 +33,6 @@ package nvim.type.lsp;
 		user settings, and localization.
 		
 	**/
-	@:optional
 	extern public var tooltip : Null<String>;
 
 }

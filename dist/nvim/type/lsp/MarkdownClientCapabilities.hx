@@ -11,7 +11,6 @@ package nvim.type.lsp;
 		Markdown.
 		
 	**/
-	@:optional
 	extern public var allowedTags : Null<lua.Table<Int, String>>;
 
 	/**
@@ -24,7 +23,6 @@ package nvim.type.lsp;
 		
 		The version of the parser.
 	**/
-	@:optional
 	extern public var version : Null<String>;
 
 }

@@ -9,14 +9,12 @@ package nvim.type.lsp;
 		
 		The type of the enclosing notebook.
 	**/
-	@:optional
 	extern public var notebookType : Null<String>;
 
 	/**
 		
 		A glob pattern.
 	**/
-	@:optional
 	extern public var pattern : Null<nvim.type.lsp.GlobPattern>;
 
 	/**

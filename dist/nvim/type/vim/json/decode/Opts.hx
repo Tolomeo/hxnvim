@@ -7,7 +7,6 @@ package nvim.type.vim.json.decode;
 		 Convert `null` in JSON objects and/or arrays to Lua `nil` instead of |vim.NIL|.
 		 (default: `nil`)
 	**/
-	@:optional
 	extern public var luanil : Null<{ @:optional
 	var object : Null<Bool>; @:optional
 	var array : Null<Bool>; }>;
@@ -19,7 +18,6 @@ package nvim.type.vim.json.decode;
 		 and block comments enclosed with '/*' and '*\/'.
 		 (default: `false`)
 	**/
-	@:optional
 	extern public var skip_comments : Null<Bool>;
 
 }

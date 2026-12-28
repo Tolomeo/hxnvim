@@ -15,12 +15,10 @@ package nvim.type.vim.lsp.completion;
 		return __cancel_pending(self);
 	}
 
-	@:optional
 	extern public var cursor : Null<lua.Table.AnyTable>;
 
 	extern public var isIncomplete : Bool;
 
-	@:optional
 	extern public var last_request_time : Null<Int>;
 
 	extern public var pending_requests : lua.Table<Int, haxe.Constraints.Function>;
@@ -39,7 +37,6 @@ package nvim.type.vim.lsp.completion;
 	/**
 		 Handles "completionItem/resolve".
 	**/
-	@:optional
 	extern public var resolve_handler : Null<nvim.type.CompletionResolver>;
 
 }

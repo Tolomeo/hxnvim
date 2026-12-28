@@ -12,49 +12,42 @@ package nvim.type.lsp;
 		
 		The client has support for sending didCreateFiles notifications.
 	**/
-	@:optional
 	extern public var didCreate : Null<Bool>;
 
 	/**
 		
 		The client has support for sending didDeleteFiles notifications.
 	**/
-	@:optional
 	extern public var didDelete : Null<Bool>;
 
 	/**
 		
 		The client has support for sending didRenameFiles notifications.
 	**/
-	@:optional
 	extern public var didRename : Null<Bool>;
 
 	/**
 		
 		Whether the client supports dynamic registration for file requests/notifications.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
 		
 		The client has support for sending willCreateFiles requests.
 	**/
-	@:optional
 	extern public var willCreate : Null<Bool>;
 
 	/**
 		
 		The client has support for sending willDeleteFiles requests.
 	**/
-	@:optional
 	extern public var willDelete : Null<Bool>;
 
 	/**
 		
 		The client has support for sending willRenameFiles requests.
 	**/
-	@:optional
 	extern public var willRename : Null<Bool>;
 
 }

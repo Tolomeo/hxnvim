@@ -17,7 +17,6 @@ package nvim.type.lsp;
 		The id used to register the request. The id can be used to deregister
 		the request again. See also Registration#id.
 	**/
-	@:optional
 	extern public var id : Null<String>;
 
 	/**
@@ -25,10 +24,8 @@ package nvim.type.lsp;
 		The server provides support to resolve additional
 		information for an inlay hint item.
 	**/
-	@:optional
 	extern public var resolveProvider : Null<Bool>;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

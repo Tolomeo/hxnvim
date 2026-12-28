@@ -146,10 +146,8 @@ package nvim.type.vim.treesitter;
 		[View documents](command:extension.lua.doc?["en-us/51/manual.html/pdf-file"])
 		
 	**/
-	@:optional
 	extern private var _logfile : Null<nvim.type.File*>;
 
-	@:optional
 	extern private var _logger : Null<(logtype:String, msg:String) -> Dynamic>;
 
 	/**
@@ -194,7 +192,6 @@ package nvim.type.vim.treesitter;
 	/**
 		Parent LanguageTree
 	**/
-	@:optional
 	extern private var _parent : Null<nvim.type.vim.treesitter.LanguageTree>;
 
 	@:native("_parse")
@@ -223,7 +220,6 @@ package nvim.type.vim.treesitter;
 	/**
 		Range for which injections have been processed
 	**/
-	@:optional
 	extern private var _processed_injection_region : Null<lua.Table<Int, nvim.type.Range>>;
 
 	@:native("_push_async_callback")
@@ -239,7 +235,6 @@ package nvim.type.vim.treesitter;
 	**/
 	extern private var _ranges_being_parsed : lua.Table<String, Bool>;
 
-	@:optional
 	extern private var _regions : Null<lua.Table<Int, lua.Table<Int, nvim.type.Range6>>>;
 
 	@:native("_run_async_callbacks")

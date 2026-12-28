@@ -1,7 +1,6 @@
 package nvim.type.vim.diagnostic.opts;
 
 @:structInit class Float {
-	@:optional
 	extern public var _update_win : Null<Int>;
 
 	/**
@@ -14,13 +13,11 @@ package nvim.type.vim.diagnostic.opts;
 		   to display the full window height.
 		 (default: `'auto'`)
 	**/
-	@:optional
 	extern public var anchor_bias : Null<String>;
 
 	/**
 		override `border`
 	**/
-	@:optional
 	extern public var border : Null<haxe.extern.EitherType<String, lua.Table<Int, haxe.extern.EitherType<String, lua.Table.AnyTable>>>>;
 
 	/**
@@ -28,14 +25,12 @@ package nvim.type.vim.diagnostic.opts;
 		 Buffer number to show diagnostics from.
 		 (default: current buffer)
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 	/**
 		
 		 List of events that closes the floating window
 	**/
-	@:optional
 	extern public var close_events : Null<lua.Table.AnyTable>;
 
 	/**
@@ -44,14 +39,12 @@ package nvim.type.vim.diagnostic.opts;
 		 window with the same {focus_id}
 		 (default: `true`)
 	**/
-	@:optional
 	extern public var focus : Null<Bool>;
 
 	/**
 		
 		 If a popup with this id is opened, then focus it
 	**/
-	@:optional
 	extern public var focus_id : Null<String>;
 
 	/**
@@ -59,7 +52,6 @@ package nvim.type.vim.diagnostic.opts;
 		 Make float focusable.
 		 (default: `true`)
 	**/
-	@:optional
 	extern public var focusable : Null<Bool>;
 
 	/**
@@ -69,7 +61,6 @@ package nvim.type.vim.diagnostic.opts;
 		 Else the output text is used to display the diagnostic.
 		 Overrides the setting from |vim.diagnostic.config()|.
 	**/
-	@:optional
 	extern public var format : Null<(diagnostic:nvim.type.vim.Diagnostic) -> Null<String>>;
 
 	/**
@@ -78,49 +69,42 @@ package nvim.type.vim.diagnostic.opts;
 		 interpreted as a `[text, hl_group]` tuple.
 		 Overrides the setting from |vim.diagnostic.config()|.
 	**/
-	@:optional
 	extern public var header : Null<haxe.extern.EitherType<String, lua.Table.AnyTable>>;
 
 	/**
 		
 		 Height of floating window
 	**/
-	@:optional
 	extern public var height : Null<Int>;
 
 	/**
 		
 		 Maximal height of floating window
 	**/
-	@:optional
 	extern public var max_height : Null<Int>;
 
 	/**
 		
 		 Maximal width of floating window
 	**/
-	@:optional
 	extern public var max_width : Null<Int>;
 
 	/**
 		
 		 Limit diagnostics to the given namespace(s).
 	**/
-	@:optional
 	extern public var namespace : Null<haxe.extern.EitherType<Int, lua.Table<Int, Int>>>;
 
 	/**
 		
 		 offset to add to `col`
 	**/
-	@:optional
 	extern public var offset_x : Null<Int>;
 
 	/**
 		
 		 offset to add to `row`
 	**/
-	@:optional
 	extern public var offset_y : Null<Int>;
 
 	/**
@@ -129,7 +113,6 @@ package nvim.type.vim.diagnostic.opts;
 		 position. If a number, interpreted as a line number; otherwise, a
 		 (row, col) tuple.
 	**/
-	@:optional
 	extern public var pos : Null<haxe.extern.EitherType<Int, lua.Table.AnyTable>>;
 
 	/**
@@ -146,14 +129,12 @@ package nvim.type.vim.diagnostic.opts;
 		   highlight.
 		 Overrides the setting from |vim.diagnostic.config()|.
 	**/
-	@:optional
 	extern public var prefix : Null<haxe.extern.EitherType<String, haxe.extern.EitherType<lua.Table.AnyTable, (diagnostic:nvim.type.vim.Diagnostic, i:Int, total:Int) -> nvim.helper.Multireturn<String, String, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>>>>;
 
 	/**
 		
 		 (default: `'cursor'`)
 	**/
-	@:optional
 	extern public var relative : Null<String>;
 
 	/**
@@ -163,7 +144,6 @@ package nvim.type.vim.diagnostic.opts;
 		 are also accepted (`c` for `cursor`, `l` for `line`, `b` for `buffer`).
 		 (default: `line`)
 	**/
-	@:optional
 	extern public var scope : Null<String>;
 
 	/**
@@ -171,7 +151,6 @@ package nvim.type.vim.diagnostic.opts;
 		 See |diagnostic-severity|.
 		 Overrides the setting from |vim.diagnostic.config()|.
 	**/
-	@:optional
 	extern public var severity : Null<nvim.type.vim.diagnostic.SeverityFilter>;
 
 	/**
@@ -180,7 +159,6 @@ package nvim.type.vim.diagnostic.opts;
 		 Overrides the setting from |vim.diagnostic.config()|.
 		 (default: `false`)
 	**/
-	@:optional
 	extern public var severity_sort : Null<haxe.extern.EitherType<Bool, { @:optional
 	var reverse : Null<Bool>; }>>;
 
@@ -192,7 +170,6 @@ package nvim.type.vim.diagnostic.opts;
 		 the diagnostic source.
 		 Overrides the setting from |vim.diagnostic.config()|.
 	**/
-	@:optional
 	extern public var source : Null<haxe.extern.EitherType<Bool, String>>;
 
 	/**
@@ -201,20 +178,16 @@ package nvim.type.vim.diagnostic.opts;
 		 prepending it.
 		 Overrides the setting from |vim.diagnostic.config()|.
 	**/
-	@:optional
 	extern public var suffix : Null<haxe.extern.EitherType<String, haxe.extern.EitherType<lua.Table.AnyTable, (diagnostic:nvim.type.vim.Diagnostic, i:Int, total:Int) -> nvim.helper.Multireturn<String, String, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>>>>;
 
-	@:optional
 	extern public var title : Null<haxe.extern.EitherType<String, lua.Table<Int, lua.Table.AnyTable>>>;
 
-	@:optional
 	extern public var title_pos : Null<String>;
 
 	/**
 		
 		 Width of floating window
 	**/
-	@:optional
 	extern public var width : Null<Int>;
 
 	/**
@@ -222,20 +195,17 @@ package nvim.type.vim.diagnostic.opts;
 		 Wrap long lines
 		 (default: `true`)
 	**/
-	@:optional
 	extern public var wrap : Null<Bool>;
 
 	/**
 		
 		 Character to wrap at for computing height when wrap is enabled
 	**/
-	@:optional
 	extern public var wrap_at : Null<Int>;
 
 	/**
 		override `zindex`, defaults to 50
 	**/
-	@:optional
 	extern public var zindex : Null<Int>;
 
 }

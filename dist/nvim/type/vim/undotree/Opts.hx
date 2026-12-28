@@ -6,7 +6,6 @@ package nvim.type.vim.undotree;
 		
 		 Buffer to draw the tree into. If omitted, a new buffer is created.
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 	/**
@@ -14,7 +13,6 @@ package nvim.type.vim.undotree;
 		 Vimscript command to create the window. Default value is "30vnew".
 		 Only used when {winid} is nil.
 	**/
-	@:optional
 	extern public var command : Null<String>;
 
 	/**
@@ -22,7 +20,6 @@ package nvim.type.vim.undotree;
 		 Title of the window. If a function, it accepts the buffer number of the
 		 source buffer as its only argument and should return a string.
 	**/
-	@:optional
 	extern public var title : Null<haxe.extern.EitherType<String, (bufnr:Int) -> Null<String>>>;
 
 	/**
@@ -30,7 +27,6 @@ package nvim.type.vim.undotree;
 		 Window id to display the tree buffer in. If omitted, a new window is
 		 created with {command}.
 	**/
-	@:optional
 	extern public var winid : Null<Int>;
 
 }

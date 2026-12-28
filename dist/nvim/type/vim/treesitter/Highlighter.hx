@@ -3,7 +3,6 @@ package nvim.type.vim.treesitter;
 @:structInit class Highlighter {
 	extern public var _conceal_checked : lua.Table<Int, Bool>;
 
-	@:optional
 	extern public var _conceal_line : Null<Bool>;
 
 	/**

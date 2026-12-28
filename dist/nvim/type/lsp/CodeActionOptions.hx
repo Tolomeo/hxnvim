@@ -11,7 +11,6 @@ package nvim.type.lsp;
 		The list of kinds may be generic, such as `CodeActionKind.Refactor`, or the server
 		may list out every specific kind they provide.
 	**/
-	@:optional
 	extern public var codeActionKinds : Null<lua.Table<Int, nvim.type.lsp.CodeActionKind>>;
 
 	/**
@@ -30,7 +29,6 @@ package nvim.type.lsp;
 		At most one documentation entry should be shown per provider.
 		
 	**/
-	@:optional
 	extern public var documentation : Null<lua.Table<Int, nvim.type.lsp.CodeActionKindDocumentation>>;
 
 	/**
@@ -39,10 +37,8 @@ package nvim.type.lsp;
 		information for a code action.
 		
 	**/
-	@:optional
 	extern public var resolveProvider : Null<Bool>;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

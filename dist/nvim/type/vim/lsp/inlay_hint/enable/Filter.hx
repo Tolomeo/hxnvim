@@ -8,7 +8,6 @@ package nvim.type.vim.lsp.inlay_hint.enable;
 		 @inlinedoc
 		 Buffer number, or 0 for current buffer, or nil for all.
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 }

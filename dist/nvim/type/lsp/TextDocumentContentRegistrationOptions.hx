@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		The id used to register the request. The id can be used to deregister
 		the request again. See also Registration#id.
 	**/
-	@:optional
 	extern public var id : Null<String>;
 
 	/**

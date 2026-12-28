@@ -8,14 +8,12 @@ package nvim.type.lsp;
 		type hierarchy in the server, helping improve the performance on
 		resolving supertypes and subtypes.
 	**/
-	@:optional
 	extern public var data : Null<nvim.type.lsp.LSPAny>;
 
 	/**
 		
 		More detail for this item, e.g. the signature of a function.
 	**/
-	@:optional
 	extern public var detail : Null<String>;
 
 	/**
@@ -49,7 +47,6 @@ package nvim.type.lsp;
 		
 		Tags for this item.
 	**/
-	@:optional
 	extern public var tags : Null<lua.Table<Int, nvim.type.lsp.SymbolTag>>;
 
 	/**

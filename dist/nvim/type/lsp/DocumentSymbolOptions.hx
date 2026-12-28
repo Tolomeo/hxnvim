@@ -10,10 +10,8 @@ package nvim.type.lsp;
 		are shown for the same document.
 		
 	**/
-	@:optional
 	extern public var label : Null<String>;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

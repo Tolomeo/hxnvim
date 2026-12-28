@@ -14,7 +14,6 @@ package nvim.type.lsp;
 		A server can then instead of computing all semantic tokens again simply
 		send a delta.
 	**/
-	@:optional
 	extern public var resultId : Null<String>;
 
 }

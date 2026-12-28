@@ -7,7 +7,6 @@ package nvim.type.lsp;
 		that the current protocol doesn't support static configuration for file changes
 		from the server side.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -16,7 +15,6 @@ package nvim.type.lsp;
 		or not.
 		
 	**/
-	@:optional
 	extern public var relativePatternSupport : Null<Bool>;
 
 }

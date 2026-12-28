@@ -8,7 +8,6 @@ package nvim.type.vim.lsp;
 		 vim.lsp.buf.references(nil, { loclist = false })
 		 ```
 	**/
-	@:optional
 	extern public var loclist : Null<Bool>;
 
 	/**
@@ -26,14 +25,12 @@ package nvim.type.vim.lsp;
 		 vim.lsp.buf.references(nil, { on_list = on_list })
 		 ```
 	**/
-	@:optional
 	extern public var on_list : Null<(t:nvim.type.vim.lsp.locationopts.OnList) -> Dynamic>;
 
 	/**
 		
 		 Jump to existing window if buffer is already open.
 	**/
-	@:optional
 	extern public var reuse_win : Null<Bool>;
 
 }

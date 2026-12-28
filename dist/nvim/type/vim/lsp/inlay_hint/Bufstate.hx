@@ -9,7 +9,6 @@ package nvim.type.vim.lsp.inlay_hint;
 	/**
 		client_id -> (lnum -> hints)
 	**/
-	@:optional
 	extern public var client_hints : Null<lua.Table<Int, lua.Table<Int, lua.Table<Int, nvim.type.lsp.InlayHint>>>>;
 
 	/**
@@ -17,7 +16,6 @@ package nvim.type.vim.lsp.inlay_hint;
 	**/
 	extern public var enabled : Bool;
 
-	@:optional
 	extern public var version : Null<Int>;
 
 }

@@ -15,7 +15,6 @@ package nvim.type.lsp;
 		
 		The server's version as defined by the server.
 	**/
-	@:optional
 	extern public var version : Null<String>;
 
 }

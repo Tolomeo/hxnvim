@@ -3,7 +3,6 @@ package nvim.type.vim.snippet;
 @:structInit class Tabstop {
 	extern public var bufnr : Int;
 
-	@:optional
 	extern public var choices : Null<lua.Table<Int, String>>;
 
 	extern public var extmark_id : Int;

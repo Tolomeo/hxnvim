@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		Client supports a codeDescription property
 		
 	**/
-	@:optional
 	extern public var codeDescriptionSupport : Null<Bool>;
 
 	/**
@@ -19,14 +18,12 @@ package nvim.type.lsp;
 		`textDocument/codeAction` request.
 		
 	**/
-	@:optional
 	extern public var dataSupport : Null<Bool>;
 
 	/**
 		
 		Whether the clients accepts diagnostics with related information.
 	**/
-	@:optional
 	extern public var relatedInformation : Null<Bool>;
 
 	/**
@@ -35,7 +32,6 @@ package nvim.type.lsp;
 		Clients supporting tags have to handle unknown tags gracefully.
 		
 	**/
-	@:optional
 	extern public var tagSupport : Null<nvim.type.lsp.ClientDiagnosticsTagOptions>;
 
 }

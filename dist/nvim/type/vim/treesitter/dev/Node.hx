@@ -9,7 +9,6 @@ package nvim.type.vim.treesitter.dev;
 	/**
 		Node field
 	**/
-	@:optional
 	extern public var field : Null<String>;
 
 	/**
@@ -25,7 +24,6 @@ package nvim.type.vim.treesitter.dev;
 	/**
 		Text displayed in the inspector for this node. Not computed until the
 	**/
-	@:optional
 	extern public var text : Null<String>;
 
 }

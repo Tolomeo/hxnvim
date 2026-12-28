@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		A data entry field that is preserved on an inlay hint between
 		a `textDocument/inlayHint` and a `inlayHint/resolve` request.
 	**/
-	@:optional
 	extern public var data : Null<nvim.type.lsp.LSPAny>;
 
 	/**
@@ -18,7 +17,6 @@ package nvim.type.lsp;
 		The kind of this hint. Can be omitted in which case the client
 		should fall back to a reasonable default.
 	**/
-	@:optional
 	extern public var kind : Null<nvim.type.lsp.InlayHintKind>;
 
 	/**
@@ -38,7 +36,6 @@ package nvim.type.lsp;
 		background color of the hint itself. That means padding can be used
 		to visually align/separate an inlay hint.
 	**/
-	@:optional
 	extern public var paddingLeft : Null<Bool>;
 
 	/**
@@ -49,7 +46,6 @@ package nvim.type.lsp;
 		background color of the hint itself. That means padding can be used
 		to visually align/separate an inlay hint.
 	**/
-	@:optional
 	extern public var paddingRight : Null<Bool>;
 
 	/**
@@ -69,14 +65,12 @@ package nvim.type.lsp;
 		hint (or its nearest variant) is now part of the document and the inlay
 		hint itself is now obsolete.
 	**/
-	@:optional
 	extern public var textEdits : Null<lua.Table<Int, nvim.type.lsp.TextEdit>>;
 
 	/**
 		
 		The tooltip text when you hover over this item.
 	**/
-	@:optional
 	extern public var tooltip : Null<haxe.extern.EitherType<String, nvim.type.lsp.MarkupContent>>;
 
 }

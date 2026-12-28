@@ -12,7 +12,6 @@ package nvim.type.lsp;
 		Arguments that the command handler should be
 		invoked with.
 	**/
-	@:optional
 	extern public var arguments : Null<lua.Table<Int, nvim.type.lsp.LSPAny>>;
 
 	/**
@@ -32,7 +31,6 @@ package nvim.type.lsp;
 		An optional tooltip.
 		
 	**/
-	@:optional
 	extern public var tooltip : Null<String>;
 
 }

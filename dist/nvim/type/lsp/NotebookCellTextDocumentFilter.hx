@@ -13,7 +13,6 @@ package nvim.type.lsp;
 		Will be matched against the language id of the
 		notebook cell document. '*' matches every language.
 	**/
-	@:optional
 	extern public var language : Null<String>;
 
 	/**

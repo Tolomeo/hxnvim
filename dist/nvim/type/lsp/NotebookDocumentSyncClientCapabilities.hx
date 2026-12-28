@@ -12,14 +12,12 @@ package nvim.type.lsp;
 		`(TextDocumentRegistrationOptions & StaticRegistrationOptions)`
 		return value for the corresponding server capability as well.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
 		
 		The client supports sending execution summary data per cell.
 	**/
-	@:optional
 	extern public var executionSummarySupport : Null<Bool>;
 
 }

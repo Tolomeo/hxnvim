@@ -4,7 +4,6 @@ package nvim.type.vim.lsp;
 	/**
 		uv.hrtime of the last flush/didChange-notification
 	**/
-	@:optional
 	extern public var last_flush : Null<Float>;
 
 	/**
@@ -37,7 +36,6 @@ package nvim.type.vim.lsp;
 	/**
 		uv_timer
 	**/
-	@:optional
 	extern public var timer : Null<nvim.type.uv.UvTimerT>;
 
 }

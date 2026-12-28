@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		configured.
 		
 	**/
-	@:optional
 	extern public var workspaceFolders : Null<haxe.extern.EitherType<lua.Table<Int, nvim.type.lsp.WorkspaceFolder>, nvim.type.lsp.Null>>;
 
 }

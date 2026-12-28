@@ -24,7 +24,6 @@ package nvim.type.lsp;
 		capability.
 		
 	**/
-	@:optional
 	extern public var applyKind : Null<nvim.type.lsp.CompletionItemApplyKinds>;
 
 	/**
@@ -53,7 +52,6 @@ package nvim.type.lsp;
 		capability.
 		
 	**/
-	@:optional
 	extern public var itemDefaults : Null<nvim.type.lsp.CompletionItemDefaults>;
 
 	/**

@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		A human-readable string which is rendered less prominent in
 		the user interface.
 	**/
-	@:optional
 	extern public var description : Null<String>;
 
 	/**
@@ -25,7 +24,6 @@ package nvim.type.lsp;
 		A flag which indicates that user confirmation is needed
 		before applying the change.
 	**/
-	@:optional
 	extern public var needsConfirmation : Null<Bool>;
 
 }

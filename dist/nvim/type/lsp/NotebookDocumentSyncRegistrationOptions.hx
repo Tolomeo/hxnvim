@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		The id used to register the request. The id can be used to deregister
 		the request again. See also Registration#id.
 	**/
-	@:optional
 	extern public var id : Null<String>;
 
 	/**
@@ -24,7 +23,6 @@ package nvim.type.lsp;
 		Whether save notification should be forwarded to
 		the server. Will only be honored if mode === `notebook`.
 	**/
-	@:optional
 	extern public var save : Null<Bool>;
 
 }

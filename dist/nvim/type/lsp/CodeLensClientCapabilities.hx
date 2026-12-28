@@ -8,7 +8,6 @@ package nvim.type.lsp;
 		
 		Whether code lens supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -17,7 +16,6 @@ package nvim.type.lsp;
 		properties via a separate `codeLens/resolve` request.
 		
 	**/
-	@:optional
 	extern public var resolveSupport : Null<nvim.type.lsp.ClientCodeLensResolveOptions>;
 
 }

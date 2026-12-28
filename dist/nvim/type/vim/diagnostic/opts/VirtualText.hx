@@ -8,7 +8,6 @@ package nvim.type.vim.diagnostic.opts;
 		 cursor line.  If `nil`, all diagnostics are shown.
 		 (default `nil`)
 	**/
-	@:optional
 	extern public var current_line : Null<Bool>;
 
 	/**
@@ -24,14 +23,12 @@ package nvim.type.vim.diagnostic.opts;
 		 ```
 		 If the return value is nil, the diagnostic is not displayed by the handler.
 	**/
-	@:optional
 	extern public var format : Null<(diagnostic:nvim.type.vim.Diagnostic) -> Null<String>>;
 
 	/**
 		
 		 See |nvim_buf_set_extmark()|.
 	**/
-	@:optional
 	extern public var hl_mode : Null<String>;
 
 	/**
@@ -41,7 +38,6 @@ package nvim.type.vim.diagnostic.opts;
 		 diagnostics for the line. This can be used to render diagnostic symbols
 		 or error codes.
 	**/
-	@:optional
 	extern public var prefix : Null<haxe.extern.EitherType<String, (diagnostic:nvim.type.vim.Diagnostic, i:Int, total:Int) -> String>>;
 
 	/**
@@ -49,7 +45,6 @@ package nvim.type.vim.diagnostic.opts;
 		 Only show virtual text for diagnostics matching the given
 		 severity |diagnostic-severity|
 	**/
-	@:optional
 	extern public var severity : Null<nvim.type.vim.diagnostic.SeverityFilter>;
 
 	/**
@@ -58,14 +53,12 @@ package nvim.type.vim.diagnostic.opts;
 		 show sources if there is more than one diagnostic source in the buffer.
 		 Otherwise, any truthy value means to always show the diagnostic source.
 	**/
-	@:optional
 	extern public var source : Null<haxe.extern.EitherType<Bool, String>>;
 
 	/**
 		
 		 Amount of empty spaces inserted at the beginning of the virtual text.
 	**/
-	@:optional
 	extern public var spacing : Null<Int>;
 
 	/**
@@ -73,35 +66,30 @@ package nvim.type.vim.diagnostic.opts;
 		 Append diagnostic message with suffix.
 		 This can be used to render an LSP diagnostic error code.
 	**/
-	@:optional
 	extern public var suffix : Null<haxe.extern.EitherType<String, (diagnostic:nvim.type.vim.Diagnostic) -> String>>;
 
 	/**
 		
 		 See |nvim_buf_set_extmark()|.
 	**/
-	@:optional
 	extern public var virt_text : Null<lua.Table<Int, lua.Table.AnyTable>>;
 
 	/**
 		
 		 See |nvim_buf_set_extmark()|.
 	**/
-	@:optional
 	extern public var virt_text_hide : Null<Bool>;
 
 	/**
 		
 		 See |nvim_buf_set_extmark()|.
 	**/
-	@:optional
 	extern public var virt_text_pos : Null<String>;
 
 	/**
 		
 		 See |nvim_buf_set_extmark()|.
 	**/
-	@:optional
 	extern public var virt_text_win_col : Null<Int>;
 
 }

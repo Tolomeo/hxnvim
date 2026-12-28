@@ -8,7 +8,6 @@ package nvim.type.lsp;
 		
 		Whether document link supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -16,7 +15,6 @@ package nvim.type.lsp;
 		Whether the client supports the `tooltip` property on `DocumentLink`.
 		
 	**/
-	@:optional
 	extern public var tooltipSupport : Null<Bool>;
 
 }

@@ -12,14 +12,12 @@ package nvim.type.lsp;
 		will be chosen by the client.
 		
 	**/
-	@:optional
 	extern public var collapsedText : Null<String>;
 
 	/**
 		
 		The zero-based character offset before the folded range ends. If not defined, defaults to the length of the end line.
 	**/
-	@:optional
 	extern public var endCharacter : Null<nvim.type.Uinteger>;
 
 	/**
@@ -35,14 +33,12 @@ package nvim.type.lsp;
 		is used to categorize folding ranges and used by commands like 'Fold all comments'.
 		See {@link FoldingRangeKind} for an enumeration of standardized kinds.
 	**/
-	@:optional
 	extern public var kind : Null<nvim.type.lsp.FoldingRangeKind>;
 
 	/**
 		
 		The zero-based character offset from where the folded range starts. If not defined, defaults to the length of the start line.
 	**/
-	@:optional
 	extern public var startCharacter : Null<nvim.type.Uinteger>;
 
 	/**

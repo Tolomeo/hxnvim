@@ -6,7 +6,6 @@ package nvim.type.vim.keymap.del;
 		
 		 Remove a mapping from the given buffer. `0` for current.
 	**/
-	@:optional
 	extern public var buf : Null<Int>;
 
 }

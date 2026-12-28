@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		Client capabilities specific to the client's markdown parser.
 		
 	**/
-	@:optional
 	extern public var markdown : Null<nvim.type.lsp.MarkdownClientCapabilities>;
 
 	/**
@@ -33,7 +32,6 @@ package nvim.type.lsp;
 		side.
 		
 	**/
-	@:optional
 	extern public var positionEncodings : Null<lua.Table<Int, nvim.type.lsp.PositionEncodingKind>>;
 
 	/**
@@ -41,7 +39,6 @@ package nvim.type.lsp;
 		Client capabilities specific to regular expressions.
 		
 	**/
-	@:optional
 	extern public var regularExpressions : Null<nvim.type.lsp.RegularExpressionsClientCapabilities>;
 
 	/**
@@ -52,7 +49,6 @@ package nvim.type.lsp;
 		anymore since the information is outdated).
 		
 	**/
-	@:optional
 	extern public var staleRequestSupport : Null<nvim.type.lsp.StaleRequestSupportOptions>;
 
 }

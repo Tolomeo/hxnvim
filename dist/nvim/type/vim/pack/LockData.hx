@@ -14,7 +14,6 @@ package nvim.type.vim.pack;
 	/**
 		Plugin `version`, as supplied in `spec`.
 	**/
-	@:optional
 	extern public var version : Null<haxe.extern.EitherType<String, nvim.type.vim.VersionRange>>;
 
 }

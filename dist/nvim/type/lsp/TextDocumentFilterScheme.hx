@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		A language id, like `typescript`.
 	**/
-	@:optional
 	extern public var language : Null<String>;
 
 	/**
@@ -19,7 +18,6 @@ package nvim.type.lsp;
 		relative patterns depends on the client capability
 		`textDocuments.filters.relativePatternSupport`.
 	**/
-	@:optional
 	extern public var pattern : Null<nvim.type.lsp.GlobPattern>;
 
 	/**

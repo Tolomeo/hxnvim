@@ -11,7 +11,6 @@ package nvim.type.lsp;
 		
 		Children of this symbol, e.g. properties of a class.
 	**/
-	@:optional
 	extern public var children : Null<lua.Table<Int, nvim.type.lsp.DocumentSymbol>>;
 
 	/**
@@ -19,14 +18,12 @@ package nvim.type.lsp;
 		Indicates if this symbol is deprecated.
 		
 	**/
-	@:optional
 	extern public var deprecated : Null<Bool>;
 
 	/**
 		
 		More detail for this symbol, e.g the signature of a function.
 	**/
-	@:optional
 	extern public var detail : Null<String>;
 
 	/**
@@ -62,7 +59,6 @@ package nvim.type.lsp;
 		Tags for this document symbol.
 		
 	**/
-	@:optional
 	extern public var tags : Null<lua.Table<Int, nvim.type.lsp.SymbolTag>>;
 
 }

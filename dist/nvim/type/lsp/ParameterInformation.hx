@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		The human-readable doc-comment of this parameter. Will be shown
 		in the UI but can be omitted.
 	**/
-	@:optional
 	extern public var documentation : Null<haxe.extern.EitherType<String, nvim.type.lsp.MarkupContent>>;
 
 	/**

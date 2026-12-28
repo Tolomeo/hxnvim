@@ -17,7 +17,6 @@ package nvim.type.vim.validate;
 	/**
 		Optional flag or error message
 	**/
-	@:optional
 	extern public var 3 : Null<haxe.extern.EitherType<Bool, String>>;
 
 }

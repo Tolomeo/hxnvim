@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		The server supports deltas for full documents.
 	**/
-	@:optional
 	extern public var delta : Null<Bool>;
 
 }

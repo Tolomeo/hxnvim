@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		The parent selection range containing this range. Therefore `parent.range` must contain `this.range`.
 	**/
-	@:optional
 	extern public var parent : Null<nvim.type.lsp.SelectionRange>;
 
 	/**

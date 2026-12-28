@@ -5,7 +5,6 @@ package nvim.type.lsp;
 	
 **/
 @:structInit class InlineValueOptions {
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

@@ -34,7 +34,6 @@ package nvim.type.vim;
 		return __has(self, version);
 	}
 
-	@:optional
 	extern public var to : Null<nvim.type.vim.Version>;
 
 }

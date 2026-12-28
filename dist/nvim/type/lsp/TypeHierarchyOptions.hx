@@ -5,7 +5,6 @@ package nvim.type.lsp;
 	
 **/
 @:structInit class TypeHierarchyOptions {
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

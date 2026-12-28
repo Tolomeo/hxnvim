@@ -16,7 +16,6 @@ package nvim.type.vim.diagnostic;
 	**/
 	extern public var 3 : Int;
 
-	@:optional
 	extern public var 4 : Null<nvim.type.vim.api.keyset.ExtmarkDetails>;
 
 }

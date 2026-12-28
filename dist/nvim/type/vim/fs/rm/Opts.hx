@@ -5,7 +5,6 @@ package nvim.type.vim.fs.rm;
 		
 		 Ignore nonexistent files and arguments.
 	**/
-	@:optional
 	extern public var force : Null<Bool>;
 
 	/**
@@ -13,7 +12,6 @@ package nvim.type.vim.fs.rm;
 		
 		 Remove directory contents recursively.
 	**/
-	@:optional
 	extern public var recursive : Null<Bool>;
 
 }

@@ -9,10 +9,8 @@ package nvim.type.lsp;
 		The client supports the following `CompletionItem` specific
 		capabilities.
 	**/
-	@:optional
 	extern public var completionItem : Null<nvim.type.lsp.ClientCompletionItemOptions>;
 
-	@:optional
 	extern public var completionItemKind : Null<nvim.type.lsp.ClientCompletionItemOptionsKind>;
 
 	/**
@@ -21,7 +19,6 @@ package nvim.type.lsp;
 		capabilities.
 		
 	**/
-	@:optional
 	extern public var completionList : Null<nvim.type.lsp.CompletionListCapabilities>;
 
 	/**
@@ -29,14 +26,12 @@ package nvim.type.lsp;
 		The client supports to send additional context information for a
 		`textDocument/completion` request.
 	**/
-	@:optional
 	extern public var contextSupport : Null<Bool>;
 
 	/**
 		
 		Whether completion supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -46,7 +41,6 @@ package nvim.type.lsp;
 		text in either `insertText` or `textEdit`.
 		
 	**/
-	@:optional
 	extern public var insertTextMode : Null<nvim.type.lsp.InsertTextMode>;
 
 }

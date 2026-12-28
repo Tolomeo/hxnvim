@@ -9,14 +9,12 @@ package nvim.type.vim.ui.input;
 		command using the "-complete=" argument.
 		See |:command-completion|
 	**/
-	@:optional
 	extern public var completion : Null<String>;
 
 	/**
 		
 		Default reply to the input
 	**/
-	@:optional
 	@:native("default")
 	extern public var default_ : Null<String>;
 
@@ -25,14 +23,12 @@ package nvim.type.vim.ui.input;
 		Function that will be used for highlighting
 		user inputs.
 	**/
-	@:optional
 	extern public var highlight : Null<haxe.Constraints.Function>;
 
 	/**
 		
 		Text of the prompt
 	**/
-	@:optional
 	extern public var prompt : Null<String>;
 
 	/**
@@ -42,7 +38,6 @@ package nvim.type.vim.ui.input;
 		For example, the input may adjust the floating window position: near the cursor if
 		`cursor`, in window corner if `buffer` or `window`, etc.
 	**/
-	@:optional
 	extern public var scope : Null<String>;
 
 }

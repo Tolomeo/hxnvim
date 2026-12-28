@@ -15,7 +15,6 @@ package nvim.type.lsp;
 		(for example adding an import statement at the top of the file if the completion item will
 		insert an unqualified type).
 	**/
-	@:optional
 	extern public var additionalTextEdits : Null<lua.Table<Int, nvim.type.lsp.TextEdit>>;
 
 	/**
@@ -24,7 +23,6 @@ package nvim.type.lsp;
 		additional modifications to the current document should be described with the
 		{@link CompletionItem.additionalTextEdits additionalTextEdits}-property.
 	**/
-	@:optional
 	extern public var command : Null<nvim.type.lsp.Command>;
 
 	/**
@@ -33,7 +31,6 @@ package nvim.type.lsp;
 		then type that character. *Note* that all commit characters should have `length=1` and that superfluous
 		characters will be ignored.
 	**/
-	@:optional
 	extern public var commitCharacters : Null<lua.Table<Int, String>>;
 
 	/**
@@ -41,14 +38,12 @@ package nvim.type.lsp;
 		A data entry field that is preserved on a completion item between a
 		{@link CompletionRequest} and a {@link CompletionResolveRequest}.
 	**/
-	@:optional
 	extern public var data : Null<nvim.type.lsp.LSPAny>;
 
 	/**
 		
 		Indicates if this item is deprecated.
 	**/
-	@:optional
 	extern public var deprecated : Null<Bool>;
 
 	/**
@@ -56,14 +51,12 @@ package nvim.type.lsp;
 		A human-readable string with additional information
 		about this item, like type or symbol information.
 	**/
-	@:optional
 	extern public var detail : Null<String>;
 
 	/**
 		
 		A human-readable string that represents a doc-comment.
 	**/
-	@:optional
 	extern public var documentation : Null<haxe.extern.EitherType<String, nvim.type.lsp.MarkupContent>>;
 
 	/**
@@ -72,7 +65,6 @@ package nvim.type.lsp;
 		completion items. When `falsy` the {@link CompletionItem.label label}
 		is used.
 	**/
-	@:optional
 	extern public var filterText : Null<String>;
 
 	/**
@@ -89,7 +81,6 @@ package nvim.type.lsp;
 		recommended to use `textEdit` instead since it avoids additional client
 		side interpretation.
 	**/
-	@:optional
 	extern public var insertText : Null<String>;
 
 	/**
@@ -101,7 +92,6 @@ package nvim.type.lsp;
 		Please note that the insertTextFormat doesn't apply to
 		`additionalTextEdits`.
 	**/
-	@:optional
 	extern public var insertTextFormat : Null<nvim.type.lsp.InsertTextFormat>;
 
 	/**
@@ -111,7 +101,6 @@ package nvim.type.lsp;
 		the `textDocument.completion.insertTextMode` client capability.
 		
 	**/
-	@:optional
 	extern public var insertTextMode : Null<nvim.type.lsp.InsertTextMode>;
 
 	/**
@@ -119,7 +108,6 @@ package nvim.type.lsp;
 		The kind of this completion item. Based of the kind
 		an icon is chosen by the editor.
 	**/
-	@:optional
 	extern public var kind : Null<nvim.type.lsp.CompletionItemKind>;
 
 	/**
@@ -139,7 +127,6 @@ package nvim.type.lsp;
 		Additional details for the label
 		
 	**/
-	@:optional
 	extern public var labelDetails : Null<nvim.type.lsp.CompletionItemLabelDetails>;
 
 	/**
@@ -150,7 +137,6 @@ package nvim.type.lsp;
 		tool / client decides which item that is. The rule is that the *first*
 		item of those that match best is selected.
 	**/
-	@:optional
 	extern public var preselect : Null<Bool>;
 
 	/**
@@ -159,7 +145,6 @@ package nvim.type.lsp;
 		with other items. When `falsy` the {@link CompletionItem.label label}
 		is used.
 	**/
-	@:optional
 	extern public var sortText : Null<String>;
 
 	/**
@@ -167,7 +152,6 @@ package nvim.type.lsp;
 		Tags for this completion item.
 		
 	**/
-	@:optional
 	extern public var tags : Null<lua.Table<Int, nvim.type.lsp.CompletionItemTag>>;
 
 	/**
@@ -192,7 +176,6 @@ package nvim.type.lsp;
 		contained and starting at the same position.
 		
 	**/
-	@:optional
 	extern public var textEdit : Null<haxe.extern.EitherType<nvim.type.lsp.InsertReplaceEdit, nvim.type.lsp.TextEdit>>;
 
 	/**
@@ -207,7 +190,6 @@ package nvim.type.lsp;
 		property is used as a text.
 		
 	**/
-	@:optional
 	extern public var textEditText : Null<String>;
 
 }

@@ -12,13 +12,11 @@ package nvim.type;
 	/**
 		Current `lang` of the targeted parser
 	**/
-	@:optional
 	extern public var lang : Null<String>;
 
 	/**
 		Parser info returned by vim.treesitter.language.inspect
 	**/
-	@:optional
 	extern public var parser_info : Null<lua.Table.AnyTable>;
 
 }

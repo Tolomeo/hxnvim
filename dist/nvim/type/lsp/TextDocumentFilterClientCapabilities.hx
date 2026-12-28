@@ -6,7 +6,6 @@ package nvim.type.lsp;
 		The client supports Relative Patterns.
 		
 	**/
-	@:optional
 	extern public var relativePatternSupport : Null<Bool>;
 
 }

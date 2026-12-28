@@ -24,14 +24,12 @@ package nvim.type.lsp;
 		
 		Matches both if undefined.
 	**/
-	@:optional
 	extern public var matches : Null<nvim.type.lsp.FileOperationPatternKind>;
 
 	/**
 		
 		Additional options used during matching.
 	**/
-	@:optional
 	extern public var options : Null<nvim.type.lsp.FileOperationPatternOptions>;
 
 }

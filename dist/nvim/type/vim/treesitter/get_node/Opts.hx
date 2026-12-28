@@ -9,7 +9,6 @@ package nvim.type.vim.treesitter.get_node;
 		
 		 Buffer number (nil or 0 for current buffer)
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 	/**
@@ -17,7 +16,6 @@ package nvim.type.vim.treesitter.get_node;
 		 Ignore injected languages
 		 (default: true)
 	**/
-	@:optional
 	extern public var ignore_injections : Null<Bool>;
 
 	/**
@@ -25,7 +23,6 @@ package nvim.type.vim.treesitter.get_node;
 		 Include anonymous nodes
 		 (default: false)
 	**/
-	@:optional
 	extern public var include_anonymous : Null<Bool>;
 
 	/**
@@ -33,7 +30,6 @@ package nvim.type.vim.treesitter.get_node;
 		 Parser language.
 		 (default: from 'filetype')
 	**/
-	@:optional
 	extern public var lang : Null<String>;
 
 	/**
@@ -41,7 +37,6 @@ package nvim.type.vim.treesitter.get_node;
 		 0-indexed (row, col) tuple. Required if {bufnr} is not the current buffer
 		 (default: window-local cursor)
 	**/
-	@:optional
 	extern public var pos : Null<lua.Table.AnyTable>;
 
 }

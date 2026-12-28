@@ -5,7 +5,6 @@ package nvim.type.lsp;
 		
 		The cells of the matching notebook to be synced.
 	**/
-	@:optional
 	extern public var cells : Null<lua.Table<Int, nvim.type.lsp.NotebookCellLanguage>>;
 
 	/**

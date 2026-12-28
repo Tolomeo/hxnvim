@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		An optional annotation identifier describing the operation.
 		
 	**/
-	@:optional
 	extern public var annotationId : Null<nvim.type.lsp.ChangeAnnotationIdentifier>;
 
 	/**
@@ -34,7 +33,6 @@ package nvim.type.lsp;
 		
 		Rename options.
 	**/
-	@:optional
 	extern public var options : Null<nvim.type.lsp.RenameFileOptions>;
 
 }

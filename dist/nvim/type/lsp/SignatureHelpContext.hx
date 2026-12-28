@@ -12,7 +12,6 @@ package nvim.type.lsp;
 		The `activeSignatureHelp` has its `SignatureHelp.activeSignature` field updated based on
 		the user navigating through available signatures.
 	**/
-	@:optional
 	extern public var activeSignatureHelp : Null<nvim.type.lsp.SignatureHelp>;
 
 	/**
@@ -30,7 +29,6 @@ package nvim.type.lsp;
 		
 		This is undefined when `triggerKind !== SignatureHelpTriggerKind.TriggerCharacter`
 	**/
-	@:optional
 	extern public var triggerCharacter : Null<String>;
 
 	/**

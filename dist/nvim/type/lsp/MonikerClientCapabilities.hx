@@ -11,7 +11,6 @@ package nvim.type.lsp;
 		the client supports the new `MonikerRegistrationOptions` return value
 		for the corresponding server capability as well.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 }

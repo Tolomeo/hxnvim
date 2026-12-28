@@ -9,7 +9,6 @@ package nvim.type.vim.lsp.capability.enable;
 		 Buffer number, or 0 for current buffer, or nil for all.
 		 (default: all)
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 	/**
@@ -17,7 +16,6 @@ package nvim.type.vim.lsp.capability.enable;
 		 Client ID, or nil for all.
 		 (default: all)
 	**/
-	@:optional
 	extern public var client_id : Null<Int>;
 
 }

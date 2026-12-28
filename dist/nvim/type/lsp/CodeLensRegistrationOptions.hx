@@ -15,10 +15,8 @@ package nvim.type.lsp;
 		
 		Code lens has a resolve provider as well.
 	**/
-	@:optional
 	extern public var resolveProvider : Null<Bool>;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

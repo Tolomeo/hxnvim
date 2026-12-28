@@ -8,7 +8,6 @@ package nvim.type.vim.lsp.linked_editing_range.enable;
 	/**
 		Client ID, or `nil` for all.
 	**/
-	@:optional
 	extern public var client_id : Null<Int>;
 
 }

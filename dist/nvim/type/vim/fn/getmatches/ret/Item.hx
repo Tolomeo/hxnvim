@@ -13,14 +13,12 @@ package nvim.type.vim.fn.getmatches.ret;
 }
 
 @:structInit class Item {
-	@:optional
 	extern public var conceal : Null<String>;
 
 	extern public var group : String;
 
 	extern public var id : Int;
 
-	@:optional
 	extern public var pattern : Null<String>;
 
 	extern public var priority : Int;

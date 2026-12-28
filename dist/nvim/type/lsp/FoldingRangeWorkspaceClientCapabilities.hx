@@ -16,7 +16,6 @@ package nvim.type.lsp;
 		change that requires such a calculation.
 		
 	**/
-	@:optional
 	extern public var refreshSupport : Null<Bool>;
 
 }

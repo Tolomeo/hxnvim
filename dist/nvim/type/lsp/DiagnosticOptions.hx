@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		An optional identifier under which the diagnostics are
 		managed by the client.
 	**/
-	@:optional
 	extern public var identifier : Null<String>;
 
 	/**
@@ -22,7 +21,6 @@ package nvim.type.lsp;
 	**/
 	extern public var interFileDependencies : Bool;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 	/**

@@ -17,7 +17,6 @@ package nvim.type.lsp;
 		contain the index of the change that failed. This property is only available
 		if the client signals a `failureHandlingStrategy` in its client capabilities.
 	**/
-	@:optional
 	extern public var failedChange : Null<nvim.type.Uinteger>;
 
 	/**
@@ -26,7 +25,6 @@ package nvim.type.lsp;
 		This may be used by the server for diagnostic logging or to provide
 		a suitable error for a request that triggered the edit.
 	**/
-	@:optional
 	extern public var failureReason : Null<String>;
 
 }

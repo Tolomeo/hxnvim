@@ -5,7 +5,6 @@ package nvim.type.lsp;
 		
 		Whether rename supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -17,7 +16,6 @@ package nvim.type.lsp;
 		for confirmation.
 		
 	**/
-	@:optional
 	extern public var honorsChangeAnnotations : Null<Bool>;
 
 	/**
@@ -26,7 +24,6 @@ package nvim.type.lsp;
 		before execution.
 		
 	**/
-	@:optional
 	extern public var prepareSupport : Null<Bool>;
 
 	/**
@@ -37,7 +34,6 @@ package nvim.type.lsp;
 		client.
 		
 	**/
-	@:optional
 	extern public var prepareSupportDefaultBehavior : Null<nvim.type.lsp.PrepareSupportDefaultBehavior>;
 
 }

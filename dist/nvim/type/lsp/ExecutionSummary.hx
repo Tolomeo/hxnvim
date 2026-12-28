@@ -14,7 +14,6 @@ package nvim.type.lsp;
 		Whether the execution was successful or
 		not if known by the client.
 	**/
-	@:optional
 	extern public var success : Null<Bool>;
 
 }

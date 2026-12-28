@@ -10,14 +10,12 @@ package nvim.type.vim.lsp.get_configs;
 		 If true, only return enabled configs. If false, only return configs that
 		 aren't enabled.
 	**/
-	@:optional
 	extern public var enabled : Null<Bool>;
 
 	/**
 		
 		 Only return configs which attach to the given filetype.
 	**/
-	@:optional
 	extern public var filetype : Null<String>;
 
 }

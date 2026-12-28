@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		Signal to the editor that this edit is a refactoring.
 	**/
-	@:optional
 	extern public var isRefactoring : Null<Bool>;
 
 }

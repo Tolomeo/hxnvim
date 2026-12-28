@@ -10,7 +10,6 @@ package nvim.type.vim.list.bisect;
 		     where inserting {val} keeps the list sorted..
 		 (default: `'lower'`)
 	**/
-	@:optional
 	extern public var bound : Null<String>;
 
 	/**
@@ -18,14 +17,12 @@ package nvim.type.vim.list.bisect;
 		 End index of the list, exclusive.
 		 (default: `#t + 1`)
 	**/
-	@:optional
 	extern public var hi : Null<Int>;
 
 	/**
 		
 		 Optional, compare the return value instead of the {val} itself if provided.
 	**/
-	@:optional
 	extern public var key : Null<(val:Any) -> Any>;
 
 	/**
@@ -33,7 +30,6 @@ package nvim.type.vim.list.bisect;
 		 Start index of the list.
 		 (default: `1`)
 	**/
-	@:optional
 	extern public var lo : Null<Int>;
 
 }

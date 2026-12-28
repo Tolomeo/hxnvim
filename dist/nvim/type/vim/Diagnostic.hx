@@ -7,10 +7,8 @@ package nvim.type.vim;
 	 rows and columns). |api-indexing|
 **/
 @:structInit class Diagnostic {
-	@:optional
 	extern public var _extmark_id : Null<Int>;
 
-	@:optional
 	extern public var _tags : Null<{ var deprecated : Bool; var unnecessary : Bool; }>;
 
 	/**
@@ -22,7 +20,6 @@ package nvim.type.vim;
 		
 		 The diagnostic code
 	**/
-	@:optional
 	extern public var code : Null<haxe.extern.EitherType<String, Int>>;
 
 	/**
@@ -52,7 +49,6 @@ package nvim.type.vim;
 	**/
 	extern public var message : String;
 
-	@:optional
 	extern public var namespace : Null<Int>;
 
 	/**
@@ -64,13 +60,11 @@ package nvim.type.vim;
 		
 		 The source of the diagnostic
 	**/
-	@:optional
 	extern public var source : Null<String>;
 
 	/**
 		arbitrary data plugins can add
 	**/
-	@:optional
 	extern public var user_data : Null<Any>;
 
 }

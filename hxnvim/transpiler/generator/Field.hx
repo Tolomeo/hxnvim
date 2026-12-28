@@ -49,14 +49,12 @@ class PropertyGenerator extends FieldGenerator {
 	function generateMeta(propertyMeta:Array<SymbolMeta>) {
 		final propertyMetas = new Array();
 
-		//TODO: check why Symbol.Method reaches here
+		// TODO: check why Symbol.Method reaches here
 		propertyMeta.iter(m -> switch (m) {
 			case SymbolMeta.Deprecated:
 				propertyMetas.push(new MetaGenerator("deprecated").generate());
 			case SymbolMeta.Native(native):
 				propertyMetas.push(new MetaGenerator("native", [macro $v{native}]).generate());
-			case SymbolMeta.Optional:
-				propertyMetas.push(new MetaGenerator("optional").generate());
 			case SymbolMeta.Method: // it is left to overrides to decide what to do with this
 			case _:
 				throw new Exception('Invalid meta for property: ${m}');
@@ -73,9 +71,6 @@ class PropertyGenerator extends FieldGenerator {
 		final propertyMeta = this.property.meta.copy();
 		if (name != this.property.name) {
 			propertyMeta.unshift(SymbolMeta.Native(this.property.name));
-		}
-		if (this.opt) {
-			propertyMeta.unshift(SymbolMeta.Optional);
 		}
 
 		final meta = this.generateMeta(propertyMeta);
@@ -113,8 +108,8 @@ class MethodGenerator extends FieldGenerator {
 				methodMetas.push(new MetaGenerator("deprecated").generate());
 			case SymbolMeta.Native(native):
 				methodMetas.push(new MetaGenerator("native", [macro $v{native}]).generate());
-			case SymbolMeta.Optional:
-				methodMetas.push(new MetaGenerator("optional").generate());
+			/* case SymbolMeta.Optional:
+				methodMetas.push(new MetaGenerator("optional").generate()); */
 			case SymbolMeta.Method: // it is left to overrides to decide what to do with this
 			case _:
 				throw new Exception('Invalid meta for method: ${m}');
@@ -273,9 +268,6 @@ class MethodGenerator extends FieldGenerator {
 		final methodMeta = this.method.meta.copy();
 		if (name != this.method.name) {
 			methodMeta.unshift(SymbolMeta.Native(this.method.name));
-		}
-		if (this.opt) {
-			methodMeta.unshift(SymbolMeta.Optional);
 		}
 		final meta = this.generateMeta(methodMeta, this.method.overloads);
 

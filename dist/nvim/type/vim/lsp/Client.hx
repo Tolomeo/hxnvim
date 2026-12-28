@@ -17,7 +17,6 @@ package nvim.type.vim.lsp;
 	**/
 	extern public var _all : lua.Table<Int, nvim.type.vim.lsp.Client>;
 
-	@:optional
 	extern private var _before_init_cb : Null<nvim.type.vim.lsp.client.BeforeInitCb>;
 
 	extern public var _enabled_capabilities : lua.Table<nvim.type.vim.lsp.capability.Name, Bool>;
@@ -43,7 +42,6 @@ package nvim.type.vim.lsp;
 		 Track this so that we can escalate automatically if we've already tried a
 		 graceful shutdown
 	**/
-	@:optional
 	extern private var _graceful_shutdown_failed : Null<Bool>;
 
 	extern private var _log_prefix : String;
@@ -109,7 +107,6 @@ package nvim.type.vim.lsp;
 		return ___on_error(self, code, err);
 	}
 
-	@:optional
 	extern private var _on_error_cb : Null<(code:Int, err:String) -> Dynamic>;
 
 	@:native("_on_exit")
@@ -135,7 +132,6 @@ package nvim.type.vim.lsp;
 		
 		 Whether on-type formatting is enabled for this client.
 	**/
-	@:optional
 	extern public var _otf_enabled : Null<Bool>;
 
 	@:native("_process_request")
@@ -749,7 +745,6 @@ package nvim.type.vim.lsp;
 		
 		 Timer for stop() with timeout.
 	**/
-	@:optional
 	extern private var _shutdown_timer : Null<nvim.type.uv.UvTimerT>;
 
 	@:native("_supports_registration")
@@ -1049,7 +1044,6 @@ var bufnr : Null<Int>; }> = context;
 		return __initialize(self);
 	}
 
-	@:optional
 	extern public var initialized : Null<Bool>;
 
 	@:native("is_stopped")
@@ -1357,7 +1351,6 @@ var bufnr : Null<Int>; }> = context;
 		
 		 See [vim.lsp.ClientConfig].
 	**/
-	@:optional
 	extern public var root_dir : Null<String>;
 
 	/**
@@ -1371,14 +1364,12 @@ var bufnr : Null<Int>; }> = context;
 		
 		 Response from the server sent on `initialize` describing the server's capabilities.
 	**/
-	@:optional
 	extern public var server_capabilities : Null<nvim.type.lsp.ServerCapabilities>;
 
 	/**
 		
 		 Response from the server sent on `initialize` describing server information (e.g. version).
 	**/
-	@:optional
 	extern public var server_info : Null<nvim.type.lsp.ServerInfo>;
 
 	/**
@@ -1518,7 +1509,6 @@ var bufnr : Null<Int>; }> = context;
 		
 		 See [vim.lsp.ClientConfig].
 	**/
-	@:optional
 	extern public var workspace_folders : Null<lua.Table<Int, nvim.type.lsp.WorkspaceFolder>>;
 
 	@:native("write_error")

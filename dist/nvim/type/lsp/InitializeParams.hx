@@ -15,14 +15,12 @@ package nvim.type.lsp;
 		Information about the client
 		
 	**/
-	@:optional
 	extern public var clientInfo : Null<nvim.type.lsp.ClientInfo>;
 
 	/**
 		
 		User provided initialization options.
 	**/
-	@:optional
 	extern public var initializationOptions : Null<nvim.type.lsp.LSPAny>;
 
 	/**
@@ -35,7 +33,6 @@ package nvim.type.lsp;
 		(See https://en.wikipedia.org/wiki/IETF_language_tag)
 		
 	**/
-	@:optional
 	extern public var locale : Null<String>;
 
 	/**
@@ -54,7 +51,6 @@ package nvim.type.lsp;
 		if no folder is open.
 		
 	**/
-	@:optional
 	extern public var rootPath : Null<haxe.extern.EitherType<String, nvim.type.lsp.Null>>;
 
 	/**
@@ -70,14 +66,12 @@ package nvim.type.lsp;
 		
 		The initial trace setting. If omitted trace is disabled ('off').
 	**/
-	@:optional
 	extern public var trace : Null<nvim.type.lsp.TraceValue>;
 
 	/**
 		
 		An optional token that a server can use to report work done progress.
 	**/
-	@:optional
 	extern public var workDoneToken : Null<nvim.type.lsp.ProgressToken>;
 
 }

@@ -9,7 +9,6 @@ package nvim.type;
 	/**
 		Buffer number for which the resolution is triggered
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 	@:native("cancel_pending_requests")
@@ -68,7 +67,6 @@ package nvim.type;
 	/**
 		Last request timestamp
 	**/
-	@:optional
 	extern public var last_request_time : Null<Int>;
 
 	/**
@@ -103,13 +101,11 @@ package nvim.type;
 	/**
 		Timer used for debouncing
 	**/
-	@:optional
 	extern public var timer : Null<nvim.type.uv.UvTimerT>;
 
 	/**
 		Word being completed
 	**/
-	@:optional
 	extern public var word : Null<String>;
 
 }

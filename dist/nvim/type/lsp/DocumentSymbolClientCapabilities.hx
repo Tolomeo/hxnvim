@@ -8,14 +8,12 @@ package nvim.type.lsp;
 		
 		Whether document symbol supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
 		
 		The client supports hierarchical document symbols.
 	**/
-	@:optional
 	extern public var hierarchicalDocumentSymbolSupport : Null<Bool>;
 
 	/**
@@ -24,7 +22,6 @@ package nvim.type.lsp;
 		registering a document symbol provider.
 		
 	**/
-	@:optional
 	extern public var labelSupport : Null<Bool>;
 
 	/**
@@ -32,7 +29,6 @@ package nvim.type.lsp;
 		Specific capabilities for the `SymbolKind` in the
 		`textDocument/documentSymbol` request.
 	**/
-	@:optional
 	extern public var symbolKind : Null<nvim.type.lsp.ClientSymbolKindOptions>;
 
 	/**
@@ -42,7 +38,6 @@ package nvim.type.lsp;
 		Clients supporting tags have to handle unknown tags gracefully.
 		
 	**/
-	@:optional
 	extern public var tagSupport : Null<nvim.type.lsp.ClientSymbolTagOptions>;
 
 }

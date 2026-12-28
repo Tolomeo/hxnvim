@@ -9,14 +9,12 @@ package nvim.type.lsp;
 		
 		An optional {@link Command} that is executed *after* inserting this completion.
 	**/
-	@:optional
 	extern public var command : Null<nvim.type.lsp.Command>;
 
 	/**
 		
 		A text that is used to decide if this inline completion should be shown. When `falsy` the {@link InlineCompletionItem.insertText} is used.
 	**/
-	@:optional
 	extern public var filterText : Null<String>;
 
 	/**
@@ -29,7 +27,6 @@ package nvim.type.lsp;
 		
 		The range to replace. Must begin and end on the same line.
 	**/
-	@:optional
 	extern public var range : Null<nvim.type.lsp.Range>;
 
 }

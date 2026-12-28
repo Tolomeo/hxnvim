@@ -49,7 +49,6 @@ var print : Null<Bool>; }> = opts;
 	**/
 	static function enable(?enable:Bool):Dynamic;
 
-	@:optional
 	static private var enabled : Null<Bool>;
 
 	@:native("find")

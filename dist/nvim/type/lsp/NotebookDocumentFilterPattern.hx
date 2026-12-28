@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		The type of the enclosing notebook.
 	**/
-	@:optional
 	extern public var notebookType : Null<String>;
 
 	/**
@@ -22,7 +21,6 @@ package nvim.type.lsp;
 		
 		A Uri {@link Uri.scheme scheme}, like `file` or `untitled`.
 	**/
-	@:optional
 	extern public var scheme : Null<String>;
 
 }

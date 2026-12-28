@@ -7,7 +7,6 @@ package nvim.type.lsp;
 		long running operation. Clients that don't support cancellation are allowed
 		to ignore the setting.
 	**/
-	@:optional
 	extern public var cancellable : Null<Bool>;
 
 	extern public var kind : String;
@@ -20,7 +19,6 @@ package nvim.type.lsp;
 		Examples: "3/25 files", "project/src/module2", "node_modules/some_dep".
 		If unset, the previous progress message (if any) is still valid.
 	**/
-	@:optional
 	extern public var message : Null<String>;
 
 	/**
@@ -32,7 +30,6 @@ package nvim.type.lsp;
 		The value should be steadily rising. Clients are free to ignore values
 		that are not following this rule. The value range is [0, 100].
 	**/
-	@:optional
 	extern public var percentage : Null<nvim.type.Uinteger>;
 
 	/**

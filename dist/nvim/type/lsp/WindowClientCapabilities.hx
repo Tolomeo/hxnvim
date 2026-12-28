@@ -6,7 +6,6 @@ package nvim.type.lsp;
 		Capabilities specific to the showDocument request.
 		
 	**/
-	@:optional
 	extern public var showDocument : Null<nvim.type.lsp.ShowDocumentClientCapabilities>;
 
 	/**
@@ -14,7 +13,6 @@ package nvim.type.lsp;
 		Capabilities specific to the showMessage request.
 		
 	**/
-	@:optional
 	extern public var showMessage : Null<nvim.type.lsp.ShowMessageRequestClientCapabilities>;
 
 	/**
@@ -28,7 +26,6 @@ package nvim.type.lsp;
 		capabilities.
 		
 	**/
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

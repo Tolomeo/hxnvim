@@ -1,7 +1,6 @@
 package nvim.type.vim.lsp.inline_completion;
 
 @:structInit class Item {
-	@:optional
 	extern public var _filter_text : Null<String>;
 
 	/**
@@ -17,7 +16,6 @@ package nvim.type.vim.lsp.inline_completion;
 	/**
 		Corresponding server command.
 	**/
-	@:optional
 	extern public var command : Null<nvim.type.lsp.Command>;
 
 	/**
@@ -28,7 +26,6 @@ package nvim.type.vim.lsp.inline_completion;
 	/**
 		Which range it be applied.
 	**/
-	@:optional
 	extern public var range : Null<nvim.type.vim.Range>;
 
 }

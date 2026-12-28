@@ -10,10 +10,8 @@ package nvim.type.lsp;
 		The server provides support to resolve additional
 		information for an inlay hint item.
 	**/
-	@:optional
 	extern public var resolveProvider : Null<Bool>;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

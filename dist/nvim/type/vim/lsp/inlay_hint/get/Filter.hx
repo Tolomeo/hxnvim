@@ -7,7 +7,6 @@ package nvim.type.vim.lsp.inlay_hint.get;
 	/**
 		 @inlinedoc
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 	/**
@@ -23,7 +22,6 @@ package nvim.type.vim.lsp.inlay_hint.get;
 		}
 		```
 	**/
-	@:optional
 	extern public var range : Null<nvim.type.lsp.Range>;
 
 }

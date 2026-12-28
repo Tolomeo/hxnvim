@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		the client supports the new `TypeDefinitionRegistrationOptions` return value
 		for the corresponding server capability as well.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -19,7 +18,6 @@ package nvim.type.lsp;
 		
 		Since 3.14.0
 	**/
-	@:optional
 	extern public var linkSupport : Null<Bool>;
 
 }

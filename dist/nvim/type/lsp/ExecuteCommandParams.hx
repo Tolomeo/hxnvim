@@ -8,7 +8,6 @@ package nvim.type.lsp;
 		
 		Arguments that the command should be invoked with.
 	**/
-	@:optional
 	extern public var arguments : Null<lua.Table<Int, nvim.type.lsp.LSPAny>>;
 
 	/**
@@ -21,7 +20,6 @@ package nvim.type.lsp;
 		
 		An optional token that a server can use to report work done progress.
 	**/
-	@:optional
 	extern public var workDoneToken : Null<nvim.type.lsp.ProgressToken>;
 
 }

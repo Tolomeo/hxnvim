@@ -14,7 +14,6 @@ package nvim.type.lsp;
 		
 		More trigger characters.
 	**/
-	@:optional
 	extern public var moreTriggerCharacter : Null<lua.Table<Int, String>>;
 
 }

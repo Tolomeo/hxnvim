@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		Whether inlay hints support dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -17,7 +16,6 @@ package nvim.type.lsp;
 		Indicates which properties a client can resolve lazily on an inlay
 		hint.
 	**/
-	@:optional
 	extern public var resolveSupport : Null<nvim.type.lsp.ClientInlayHintResolveOptions>;
 
 }

@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		Optional the content when saved. Depends on the includeText value
 		when the save notification was requested.
 	**/
-	@:optional
 	extern public var text : Null<String>;
 
 	/**

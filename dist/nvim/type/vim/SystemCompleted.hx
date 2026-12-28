@@ -8,13 +8,11 @@ package nvim.type.vim;
 	/**
 		`nil` if stderr is disabled or has a custom handler.
 	**/
-	@:optional
 	extern public var stderr : Null<String>;
 
 	/**
 		`nil` if stdout is disabled or has a custom handler.
 	**/
-	@:optional
 	extern public var stdout : Null<String>;
 
 }

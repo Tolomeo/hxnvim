@@ -32,7 +32,6 @@ package nvim.type.vim.lsp.codelens;
 		
 		 Index In the form of client_id -> client_state
 	**/
-	@:optional
 	extern public var client_state : Null<lua.Table<Int, nvim.type.vim.lsp.codelens.ClientState>>;
 
 	@:native("destroy")
@@ -182,14 +181,12 @@ package nvim.type.vim.lsp.codelens;
 		 Timer for debouncing automatic requests.
 		
 	**/
-	@:optional
 	extern public var timer : Null<nvim.type.uv.UvTimerT>;
 
 	/**
 		
 		 `TextDocument` version current state corresponds to.
 	**/
-	@:optional
 	extern public var version : Null<Int>;
 
 }

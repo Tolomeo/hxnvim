@@ -12,7 +12,6 @@ package nvim.type.lsp;
 		The optional length of the range that got replaced.
 		
 	**/
-	@:optional
 	extern public var rangeLength : Null<nvim.type.Uinteger>;
 
 	/**

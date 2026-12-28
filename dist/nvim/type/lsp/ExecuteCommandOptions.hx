@@ -10,7 +10,6 @@ package nvim.type.lsp;
 	**/
 	extern public var commands : lua.Table<Int, String>;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

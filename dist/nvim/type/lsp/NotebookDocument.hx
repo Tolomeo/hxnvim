@@ -18,7 +18,6 @@ package nvim.type.lsp;
 		
 		Note: should always be an object literal (e.g. LSPObject)
 	**/
-	@:optional
 	extern public var metadata : Null<nvim.type.lsp.LSPObject>;
 
 	/**

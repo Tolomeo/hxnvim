@@ -21,14 +21,12 @@ package nvim.type.lsp;
 		}
 		```
 	**/
-	@:optional
 	extern public var editRange : Null<haxe.extern.EitherType<nvim.type.lsp.Range, { var insert : nvim.type.lsp.Range; var replace : nvim.type.lsp.Range; }>>;
 
 	/**
 		Defines whether the insert text in a completion item should be interpreted as
 		plain text or a snippet.
 	**/
-	@:optional
 	extern public var insertTextFormat : Null<nvim.type.lsp.InsertTextFormat>;
 
 	/**
@@ -36,7 +34,6 @@ package nvim.type.lsp;
 		item insertion.
 		
 	**/
-	@:optional
 	extern public var insertTextMode : Null<nvim.type.lsp.InsertTextMode>;
 
 }

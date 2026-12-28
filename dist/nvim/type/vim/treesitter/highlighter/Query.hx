@@ -5,7 +5,6 @@ package nvim.type.vim.treesitter.highlighter;
 		Parsed query, see |vim.treesitter.query.parse()|
 		
 	**/
-	@:optional
 	extern private var _query : Null<nvim.type.vim.treesitter.Query>;
 
 	@:native("get_hl_from_capture")

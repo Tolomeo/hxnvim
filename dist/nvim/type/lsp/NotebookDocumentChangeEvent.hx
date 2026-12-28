@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		Changes to cells
 	**/
-	@:optional
 	extern public var cells : Null<nvim.type.lsp.NotebookDocumentCellChanges>;
 
 	/**
@@ -18,7 +17,6 @@ package nvim.type.lsp;
 		
 		Note: should always be an object literal (e.g. LSPObject)
 	**/
-	@:optional
 	extern public var metadata : Null<nvim.type.lsp.LSPObject>;
 
 }

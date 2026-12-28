@@ -8,14 +8,12 @@ package nvim.type.lsp;
 		
 		Ignore if exists.
 	**/
-	@:optional
 	extern public var ignoreIfExists : Null<Bool>;
 
 	/**
 		
 		Overwrite existing file. Overwrite wins over `ignoreIfExists`
 	**/
-	@:optional
 	extern public var overwrite : Null<Bool>;
 
 }

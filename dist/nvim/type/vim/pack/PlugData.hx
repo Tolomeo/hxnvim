@@ -12,7 +12,6 @@ package nvim.type.vim.pack;
 	/**
 		Available Git branches (first is default). Missing if `info=false`.
 	**/
-	@:optional
 	extern public var branches : Null<lua.Table<Int, String>>;
 
 	/**
@@ -33,7 +32,6 @@ package nvim.type.vim.pack;
 	/**
 		Available Git tags. Missing if `info=false`.
 	**/
-	@:optional
 	extern public var tags : Null<lua.Table<Int, String>>;
 
 }

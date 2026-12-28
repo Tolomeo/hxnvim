@@ -8,7 +8,6 @@ package nvim.type.lsp;
 		
 		Whether references supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 }

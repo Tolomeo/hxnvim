@@ -16,7 +16,6 @@ package nvim.type.lsp;
 		
 		A Uri scheme like `file` or `untitled`.
 	**/
-	@:optional
 	extern public var scheme : Null<String>;
 
 }

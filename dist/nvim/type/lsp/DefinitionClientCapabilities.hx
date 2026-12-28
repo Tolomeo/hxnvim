@@ -8,7 +8,6 @@ package nvim.type.lsp;
 		
 		Whether definition supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -16,7 +15,6 @@ package nvim.type.lsp;
 		The client supports additional metadata in the form of definition links.
 		
 	**/
-	@:optional
 	extern public var linkSupport : Null<Bool>;
 
 }

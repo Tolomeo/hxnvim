@@ -9,7 +9,6 @@ package nvim.type.vim.lsp.document_color;
 	/**
 		Highlight group name. Won't be present if the style is a custom function.
 	**/
-	@:optional
 	extern public var hl_group : Null<String>;
 
 	/**

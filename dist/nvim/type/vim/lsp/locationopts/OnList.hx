@@ -4,7 +4,6 @@ package nvim.type.vim.lsp.locationopts;
 	/**
 		Subset of `ctx` from |lsp-handler|.
 	**/
-	@:optional
 	extern public var context : Null<{ var bufnr : Int; var method : String; }>;
 
 	/**
@@ -15,7 +14,6 @@ package nvim.type.vim.lsp.locationopts;
 	/**
 		Title for the list.
 	**/
-	@:optional
 	extern public var title : Null<String>;
 
 }

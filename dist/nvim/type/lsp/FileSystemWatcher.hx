@@ -14,7 +14,6 @@ package nvim.type.lsp;
 		to WatchKind.Create | WatchKind.Change | WatchKind.Delete
 		which is 7.
 	**/
-	@:optional
 	extern public var kind : Null<nvim.type.lsp.WatchKind>;
 
 }

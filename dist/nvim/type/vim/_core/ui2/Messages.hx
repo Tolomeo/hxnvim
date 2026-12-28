@@ -53,7 +53,6 @@ package nvim.type.vim._core.ui2;
 	Table of mark IDs.
 **/
 @:structInit class Ids {
-	@:optional
 	extern public var 'bot'|'last'|'msg'|'top' : Null<Int>;
 
 }
@@ -124,13 +123,11 @@ package nvim.type.vim._core.ui2;
 	/**
 		vim.on_key namespace while cmdline is expanded.
 	**/
-	@:optional
 	extern public var cmd_on_key : Null<Int>;
 
 	/**
 		vim.on_key namespace for paging in the dialog window.
 	**/
-	@:optional
 	extern public var dialog_on_key : Null<Int>;
 
 	/**

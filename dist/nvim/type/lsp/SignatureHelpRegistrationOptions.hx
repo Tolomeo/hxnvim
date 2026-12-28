@@ -19,17 +19,14 @@ package nvim.type.lsp;
 		are also counted as re-trigger characters.
 		
 	**/
-	@:optional
 	extern public var retriggerCharacters : Null<lua.Table<Int, String>>;
 
 	/**
 		
 		List of characters that trigger signature help automatically.
 	**/
-	@:optional
 	extern public var triggerCharacters : Null<lua.Table<Int, String>>;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

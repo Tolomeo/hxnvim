@@ -7,7 +7,6 @@ package nvim.type.lsp;
 	**/
 	extern public var edits : lua.Table<Int, nvim.type.lsp.SemanticTokensEdit>;
 
-	@:optional
 	extern public var resultId : Null<String>;
 
 }

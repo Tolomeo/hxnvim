@@ -21,7 +21,6 @@ package nvim.type.lsp;
 		
 		Options necessary for the registration.
 	**/
-	@:optional
 	extern public var registerOptions : Null<nvim.type.lsp.LSPAny>;
 
 }

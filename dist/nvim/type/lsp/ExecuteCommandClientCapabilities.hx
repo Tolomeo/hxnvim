@@ -8,7 +8,6 @@ package nvim.type.lsp;
 		
 		Execute command supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 }

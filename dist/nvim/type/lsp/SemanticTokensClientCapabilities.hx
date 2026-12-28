@@ -13,7 +13,6 @@ package nvim.type.lsp;
 		specified.
 		
 	**/
-	@:optional
 	extern public var augmentsSyntaxTokens : Null<Bool>;
 
 	/**
@@ -22,7 +21,6 @@ package nvim.type.lsp;
 		the client supports the new `(TextDocumentRegistrationOptions & StaticRegistrationOptions)`
 		return value for the corresponding server capability as well.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -35,14 +33,12 @@ package nvim.type.lsp;
 		
 		Whether the client supports tokens that can span multiple lines.
 	**/
-	@:optional
 	extern public var multilineTokenSupport : Null<Bool>;
 
 	/**
 		
 		Whether the client supports tokens that can overlap each other.
 	**/
-	@:optional
 	extern public var overlappingTokenSupport : Null<Bool>;
 
 	/**
@@ -66,7 +62,6 @@ package nvim.type.lsp;
 		needs to retrigger the request.
 		
 	**/
-	@:optional
 	extern public var serverCancelSupport : Null<Bool>;
 
 	/**

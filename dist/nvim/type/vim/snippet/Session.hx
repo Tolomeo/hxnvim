@@ -1,19 +1,15 @@
 package nvim.type.vim.snippet;
 
 @:structInit class ShiftTabKeymaps {
-	@:optional
 	extern public var i : Null<lua.Table<String, Any>>;
 
-	@:optional
 	extern public var s : Null<lua.Table<String, Any>>;
 
 }
 
 @:structInit class TabKeymaps {
-	@:optional
 	extern public var i : Null<lua.Table<String, Any>>;
 
-	@:optional
 	extern public var s : Null<lua.Table<String, Any>>;
 
 }

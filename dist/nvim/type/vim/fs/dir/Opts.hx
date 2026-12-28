@@ -7,7 +7,6 @@ package nvim.type.vim.fs.dir;
 		 How deep to traverse.
 		 (default: `1`)
 	**/
-	@:optional
 	extern public var depth : Null<Int>;
 
 	/**
@@ -15,7 +14,6 @@ package nvim.type.vim.fs.dir;
 		 Follow symbolic links.
 		 (default: `false`)
 	**/
-	@:optional
 	extern public var follow : Null<Bool>;
 
 	/**
@@ -25,7 +23,6 @@ package nvim.type.vim.fs.dir;
 		 Only useful when depth > 1
 		 Return an iterator over the items located in {path}
 	**/
-	@:optional
 	extern public var skip : Null<(dir_name:String) -> Bool>;
 
 }

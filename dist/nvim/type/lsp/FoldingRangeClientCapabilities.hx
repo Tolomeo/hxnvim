@@ -8,7 +8,6 @@ package nvim.type.lsp;
 		`FoldingRangeRegistrationOptions` return value for the corresponding
 		server capability as well.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -16,7 +15,6 @@ package nvim.type.lsp;
 		Specific options for the folding range.
 		
 	**/
-	@:optional
 	extern public var foldingRange : Null<nvim.type.lsp.ClientFoldingRangeOptions>;
 
 	/**
@@ -24,7 +22,6 @@ package nvim.type.lsp;
 		Specific options for the folding range kind.
 		
 	**/
-	@:optional
 	extern public var foldingRangeKind : Null<nvim.type.lsp.ClientFoldingRangeKindOptions>;
 
 	/**
@@ -33,7 +30,6 @@ package nvim.type.lsp;
 		If set, client will ignore specified `startCharacter` and `endCharacter`
 		properties in a FoldingRange.
 	**/
-	@:optional
 	extern public var lineFoldingOnly : Null<Bool>;
 
 	/**
@@ -42,7 +38,6 @@ package nvim.type.lsp;
 		per document. The value serves as a hint, servers are free to follow the
 		limit.
 	**/
-	@:optional
 	extern public var rangeLimit : Null<nvim.type.Uinteger>;
 
 }

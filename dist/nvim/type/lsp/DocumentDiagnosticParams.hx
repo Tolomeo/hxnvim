@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		The additional identifier  provided during registration.
 	**/
-	@:optional
 	extern public var identifier : Null<String>;
 
 	/**
@@ -17,14 +16,12 @@ package nvim.type.lsp;
 		An optional token that a server can use to report partial results (e.g. streaming) to
 		the client.
 	**/
-	@:optional
 	extern public var partialResultToken : Null<nvim.type.lsp.ProgressToken>;
 
 	/**
 		
 		The result id of a previous response if provided.
 	**/
-	@:optional
 	extern public var previousResultId : Null<String>;
 
 	/**
@@ -37,7 +34,6 @@ package nvim.type.lsp;
 		
 		An optional token that a server can use to report work done progress.
 	**/
-	@:optional
 	extern public var workDoneToken : Null<nvim.type.lsp.ProgressToken>;
 
 }

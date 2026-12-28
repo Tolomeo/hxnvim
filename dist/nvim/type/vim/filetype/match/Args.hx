@@ -6,7 +6,6 @@ package nvim.type.vim.filetype.match;
 		
 		 Buffer number to use for matching. Mutually exclusive with {contents}
 	**/
-	@:optional
 	extern public var buf : Null<Int>;
 
 	/**
@@ -15,7 +14,6 @@ package nvim.type.vim.filetype.match;
 		 matching. Can be used with {filename}. Mutually exclusive
 		 with {buf}.
 	**/
-	@:optional
 	extern public var contents : Null<lua.Table<Int, String>>;
 
 	/**
@@ -28,7 +26,6 @@ package nvim.type.vim.filetype.match;
 		 the filetype in cases where the filename alone is not
 		 enough to disambiguate the filetype.
 	**/
-	@:optional
 	extern public var filename : Null<String>;
 
 }

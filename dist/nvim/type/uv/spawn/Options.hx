@@ -9,14 +9,12 @@ package nvim.type.uv.spawn;
 		 the arguments into a string. This can cause some strange errors
 		 (see `options.verbatim` below for Windows).
 	**/
-	@:optional
 	extern public var args : Null<lua.Table<Int, String>>;
 
 	/**
 		
 		 Set the current working directory for the sub-process.
 	**/
-	@:optional
 	extern public var cwd : Null<String>;
 
 	/**
@@ -27,7 +25,6 @@ package nvim.type.uv.spawn;
 		 will still keep the parent's event loop alive unless the parent process calls
 		 `uv.unref()` on the child's process handle.
 	**/
-	@:optional
 	extern public var detached : Null<Bool>;
 
 	/**
@@ -35,14 +32,12 @@ package nvim.type.uv.spawn;
 		 Set environment variables for the new process.
 		 Each entry should be a string in the form of `NAME=VALUE`.
 	**/
-	@:optional
 	extern public var env : Null<lua.Table<Int, String>>;
 
 	/**
 		
 		 Set the child process' group id.
 	**/
-	@:optional
 	extern public var gid : Null<String>;
 
 	/**
@@ -51,7 +46,6 @@ package nvim.type.uv.spawn;
 		 normally be created. This option is only meaningful on Windows systems. On
 		 Unix it is silently ignored.
 	**/
-	@:optional
 	extern public var hide : Null<Bool>;
 
 	/**
@@ -71,14 +65,12 @@ package nvim.type.uv.spawn;
 		 available to the child process only if the child processes uses the MSVCRT
 		 runtime.
 	**/
-	@:optional
 	extern public var stdio : Null<lua.Table<Int, haxe.extern.EitherType<Int, nvim.type.uv.UvStreamT>>>;
 
 	/**
 		
 		 Set the child process' user id.
 	**/
-	@:optional
 	extern public var uid : Null<String>;
 
 	/**
@@ -88,7 +80,6 @@ package nvim.type.uv.spawn;
 		 line string. This option is only meaningful on Windows systems. On Unix it is
 		 silently ignored.
 	**/
-	@:optional
 	extern public var verbatim : Null<Bool>;
 
 }

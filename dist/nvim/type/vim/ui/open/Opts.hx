@@ -5,7 +5,6 @@ package nvim.type.vim.ui.open;
 		
 		 Command used to open the path or URL.
 	**/
-	@:optional
 	extern public var cmd : Null<lua.Table<Int, String>>;
 
 }

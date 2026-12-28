@@ -11,7 +11,6 @@ package nvim.type.lsp;
 		set the request can only return `Command` literals.
 		
 	**/
-	@:optional
 	extern public var codeActionLiteralSupport : Null<nvim.type.lsp.ClientCodeActionLiteralOptions>;
 
 	/**
@@ -21,7 +20,6 @@ package nvim.type.lsp;
 		`codeAction/resolve` request.
 		
 	**/
-	@:optional
 	extern public var dataSupport : Null<Bool>;
 
 	/**
@@ -29,7 +27,6 @@ package nvim.type.lsp;
 		Whether code action supports the `disabled` property.
 		
 	**/
-	@:optional
 	extern public var disabledSupport : Null<Bool>;
 
 	/**
@@ -38,14 +35,12 @@ package nvim.type.lsp;
 		code actions.
 		
 	**/
-	@:optional
 	extern public var documentationSupport : Null<Bool>;
 
 	/**
 		
 		Whether code action supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -57,7 +52,6 @@ package nvim.type.lsp;
 		for confirmation.
 		
 	**/
-	@:optional
 	extern public var honorsChangeAnnotations : Null<Bool>;
 
 	/**
@@ -65,7 +59,6 @@ package nvim.type.lsp;
 		Whether code action supports the `isPreferred` property.
 		
 	**/
-	@:optional
 	extern public var isPreferredSupport : Null<Bool>;
 
 	/**
@@ -74,7 +67,6 @@ package nvim.type.lsp;
 		properties via a separate `codeAction/resolve` request.
 		
 	**/
-	@:optional
 	extern public var resolveSupport : Null<nvim.type.lsp.ClientCodeActionResolveOptions>;
 
 	/**
@@ -83,7 +75,6 @@ package nvim.type.lsp;
 		supporting tags have to handle unknown tags gracefully.
 		
 	**/
-	@:optional
 	extern public var tagSupport : Null<nvim.type.lsp.CodeActionTagOptions>;
 
 }

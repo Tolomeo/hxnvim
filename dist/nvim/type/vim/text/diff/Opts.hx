@@ -13,55 +13,46 @@ package nvim.type.vim.text.diff;
 		   - `histogram`: histogram diff algorithm
 		 (default: `'myers'`)
 	**/
-	@:optional
 	extern public var algorithm : Null<String>;
 
 	/**
 		Context length
 	**/
-	@:optional
 	extern public var ctxlen : Null<Int>;
 
 	/**
 		Ignore blank lines
 	**/
-	@:optional
 	extern public var ignore_blank_lines : Null<Bool>;
 
 	/**
 		Ignore carriage return at end-of-line
 	**/
-	@:optional
 	extern public var ignore_cr_at_eol : Null<Bool>;
 
 	/**
 		Ignore whitespace
 	**/
-	@:optional
 	extern public var ignore_whitespace : Null<Bool>;
 
 	/**
 		Ignore whitespace change
 	**/
-	@:optional
 	extern public var ignore_whitespace_change : Null<Bool>;
 
 	/**
 		Ignore whitespace change at end-of-line.
 	**/
-	@:optional
 	extern public var ignore_whitespace_change_at_eol : Null<Bool>;
 
 	/**
 		Use the indent heuristic for the internal diff library.
 	**/
-	@:optional
 	extern public var indent_heuristic : Null<Bool>;
 
 	/**
 		Inter hunk context length
 	**/
-	@:optional
 	extern public var interhunkctxlen : Null<Int>;
 
 	/**
@@ -70,7 +61,6 @@ package nvim.type.vim.text.diff;
 		 upto this size in lines are run through linematch.
 		 Requires `result_type = indices`, ignored otherwise.
 	**/
-	@:optional
 	extern public var linematch : Null<haxe.extern.EitherType<Bool, Int>>;
 
 	/**
@@ -84,7 +74,6 @@ package nvim.type.vim.text.diff;
 		   - `start_b` (`integer`): Start line of hunk in {b}.
 		   - `count_b` (`integer`): Hunk size in {b}.
 	**/
-	@:optional
 	extern public var on_hunk : Null<(start_a:Int, count_a:Int, start_b:Int, count_b:Int) -> Null<Int>>;
 
 	/**
@@ -95,7 +84,6 @@ package nvim.type.vim.text.diff;
 		 Note: This option is ignored if `on_hunk` is used.
 		 (default: `'unified'`)
 	**/
-	@:optional
 	extern public var result_type : Null<String>;
 
 }

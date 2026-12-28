@@ -1,7 +1,6 @@
 package nvim.type.vim.diagnostic;
 
 @:structInit class NS {
-	@:optional
 	extern public var disabled : Null<Bool>;
 
 	extern public var name : String;

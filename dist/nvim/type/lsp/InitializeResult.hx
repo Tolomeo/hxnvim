@@ -15,7 +15,6 @@ package nvim.type.lsp;
 		Information about the server.
 		
 	**/
-	@:optional
 	extern public var serverInfo : Null<nvim.type.lsp.ServerInfo>;
 
 }

@@ -14,14 +14,12 @@ package nvim.type.vim.trust;
 	/**
 		 Buffer number to update. Mutually exclusive with {path}.
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 	/**
 		
 		 Path to a file to update. Mutually exclusive with {bufnr}.
 	**/
-	@:optional
 	extern public var path : Null<String>;
 
 }

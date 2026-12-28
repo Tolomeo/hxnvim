@@ -5,7 +5,6 @@ package nvim.type.lsp;
 		
 		The message action items to present.
 	**/
-	@:optional
 	extern public var actions : Null<lua.Table<Int, nvim.type.lsp.MessageActionItem>>;
 
 	/**

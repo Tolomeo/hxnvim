@@ -260,7 +260,6 @@ package nvim.type.vim;
 		   :au VimLeave * echo "Exit code is " .. v:exiting
 		 ```
 	**/
-	@:optional
 	extern public var exiting : Null<Int>;
 
 	/**

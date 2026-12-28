@@ -11,7 +11,6 @@ package nvim.type.lsp;
 		
 		If specified the expression overrides the extracted expression.
 	**/
-	@:optional
 	extern public var expression : Null<String>;
 
 	/**

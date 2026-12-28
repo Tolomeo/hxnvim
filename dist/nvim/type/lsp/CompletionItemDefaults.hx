@@ -22,7 +22,6 @@ package nvim.type.lsp;
 		A default commit character set.
 		
 	**/
-	@:optional
 	extern public var commitCharacters : Null<lua.Table<Int, String>>;
 
 	/**
@@ -30,7 +29,6 @@ package nvim.type.lsp;
 		A default data value.
 		
 	**/
-	@:optional
 	extern public var data : Null<nvim.type.lsp.LSPAny>;
 
 	/**
@@ -38,7 +36,6 @@ package nvim.type.lsp;
 		A default edit range.
 		
 	**/
-	@:optional
 	extern public var editRange : Null<haxe.extern.EitherType<nvim.type.lsp.EditRangeWithInsertReplace, nvim.type.lsp.Range>>;
 
 	/**
@@ -46,7 +43,6 @@ package nvim.type.lsp;
 		A default insert text format.
 		
 	**/
-	@:optional
 	extern public var insertTextFormat : Null<nvim.type.lsp.InsertTextFormat>;
 
 	/**
@@ -54,7 +50,6 @@ package nvim.type.lsp;
 		A default insert text mode.
 		
 	**/
-	@:optional
 	extern public var insertTextMode : Null<nvim.type.lsp.InsertTextMode>;
 
 }

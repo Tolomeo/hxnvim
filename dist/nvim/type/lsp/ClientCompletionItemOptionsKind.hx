@@ -12,7 +12,6 @@ package nvim.type.lsp;
 		the completion items kinds from `Text` to `Reference` as defined in
 		the initial version of the protocol.
 	**/
-	@:optional
 	extern public var valueSet : Null<lua.Table<Int, nvim.type.lsp.CompletionItemKind>>;
 
 }

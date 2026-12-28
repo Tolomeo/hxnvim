@@ -11,7 +11,6 @@ package nvim.type.vim.api.keyset;
 	**/
 	extern public var 2 : Int;
 
-	@:optional
 	extern public var 3 : Null<nvim.type.vim.api.keyset.ExtmarkDetails>;
 
 }

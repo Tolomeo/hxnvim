@@ -11,14 +11,12 @@ package nvim.type.lsp;
 		side. The ID can be used to unregister for these events
 		using the `client/unregisterCapability` request.
 	**/
-	@:optional
 	extern public var changeNotifications : Null<haxe.extern.EitherType<Bool, String>>;
 
 	/**
 		
 		The server has support for workspace folders
 	**/
-	@:optional
 	extern public var supported : Null<Bool>;
 
 }

@@ -10,10 +10,8 @@ package nvim.type.lsp;
 		information for a workspace symbol.
 		
 	**/
-	@:optional
 	extern public var resolveProvider : Null<Bool>;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

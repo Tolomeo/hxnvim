@@ -15,7 +15,6 @@ package nvim.type.lsp;
 		
 		The engine's version.
 	**/
-	@:optional
 	extern public var version : Null<String>;
 
 }

@@ -6,7 +6,6 @@ package nvim.type.vim.undotree;
 	/**
 		for branch-index in `remove+branch`
 	**/
-	@:optional
 	extern public var index2 : Null<Int>;
 
 	extern public var kind : String;

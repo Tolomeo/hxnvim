@@ -7,7 +7,6 @@ package nvim.type.vim.fn.getjumplist.ret;
 
 	extern public var coladd : Int;
 
-	@:optional
 	extern public var filename : Null<String>;
 
 	extern public var lnum : Int;

@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		The diagnostic's code, which usually appear in the user interface.
 	**/
-	@:optional
 	extern public var code : Null<haxe.extern.EitherType<String, Int>>;
 
 	/**
@@ -18,7 +17,6 @@ package nvim.type.lsp;
 		Requires the code field (above) to be present/not null.
 		
 	**/
-	@:optional
 	extern public var codeDescription : Null<nvim.type.lsp.CodeDescription>;
 
 	/**
@@ -27,7 +25,6 @@ package nvim.type.lsp;
 		notification and `textDocument/codeAction` request.
 		
 	**/
-	@:optional
 	extern public var data : Null<nvim.type.lsp.LSPAny>;
 
 	/**
@@ -47,7 +44,6 @@ package nvim.type.lsp;
 		An array of related diagnostic information, e.g. when symbol-names within
 		a scope collide all definitions can be marked via this property.
 	**/
-	@:optional
 	extern public var relatedInformation : Null<lua.Table<Int, nvim.type.lsp.DiagnosticRelatedInformation>>;
 
 	/**
@@ -56,7 +52,6 @@ package nvim.type.lsp;
 		server is used with different clients it is highly recommended that servers
 		always provide a severity value.
 	**/
-	@:optional
 	extern public var severity : Null<nvim.type.lsp.DiagnosticSeverity>;
 
 	/**
@@ -65,7 +60,6 @@ package nvim.type.lsp;
 		diagnostic, e.g. 'typescript' or 'super lint'. It usually
 		appears in the user interface.
 	**/
-	@:optional
 	extern public var source : Null<String>;
 
 	/**
@@ -73,7 +67,6 @@ package nvim.type.lsp;
 		Additional metadata about the diagnostic.
 		
 	**/
-	@:optional
 	extern public var tags : Null<lua.Table<Int, nvim.type.lsp.DiagnosticTag>>;
 
 }

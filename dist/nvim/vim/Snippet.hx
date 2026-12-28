@@ -58,7 +58,6 @@ package nvim.vim;
 		return __jump(direction);
 	}
 
-	@:optional
 	static var session : Void;
 
 	/**

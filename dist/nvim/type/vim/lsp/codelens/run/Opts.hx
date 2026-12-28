@@ -9,7 +9,6 @@ package nvim.type.vim.lsp.codelens.run;
 		 Client ID, or nil for all.
 		 (default: all)
 	**/
-	@:optional
 	extern public var client_id : Null<Int>;
 
 }

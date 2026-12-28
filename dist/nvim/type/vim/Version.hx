@@ -52,7 +52,6 @@ package nvim.type.vim;
 		return ____tostring(self);
 	}
 
-	@:optional
 	extern public var build : Null<String>;
 
 	extern public var major : Float;
@@ -61,7 +60,6 @@ package nvim.type.vim;
 
 	extern public var patch : Float;
 
-	@:optional
 	extern public var prerelease : Null<String>;
 
 }

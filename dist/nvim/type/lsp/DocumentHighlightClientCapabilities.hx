@@ -8,7 +8,6 @@ package nvim.type.lsp;
 		
 		Whether document highlight supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 }

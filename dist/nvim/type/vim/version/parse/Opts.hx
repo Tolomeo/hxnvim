@@ -8,7 +8,6 @@ package nvim.type.vim.version.parse;
 		 versions.
 		 (default: `false`)
 	**/
-	@:optional
 	extern public var strict : Null<Bool>;
 
 }

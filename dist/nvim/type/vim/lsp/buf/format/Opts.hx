@@ -8,7 +8,6 @@ package nvim.type.vim.lsp.buf.format;
 		 changes.
 		 (Default: false)
 	**/
-	@:optional
 	extern public var async : Null<Bool>;
 
 	/**
@@ -16,7 +15,6 @@ package nvim.type.vim.lsp.buf.format;
 		 Restrict formatting to the clients attached to the given buffer.
 		 (default: current buffer)
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 	/**
@@ -30,7 +28,6 @@ package nvim.type.vim.lsp.buf.format;
 		 }
 		 ```
 	**/
-	@:optional
 	extern public var filter : Null<(client:nvim.type.vim.lsp.Client) -> Null<Bool>>;
 
 	/**
@@ -40,21 +37,18 @@ package nvim.type.vim.lsp.buf.format;
 		 automatically derived from the current Nvim options.
 		 See https://microsoft.github.io/language-server-protocol/specification/#formattingOptions
 	**/
-	@:optional
 	extern public var formatting_options : Null<nvim.type.lsp.FormattingOptions>;
 
 	/**
 		
 		 Restrict formatting to the client with ID (client.id) matching this field.
 	**/
-	@:optional
 	extern public var id : Null<Int>;
 
 	/**
 		
 		 Restrict formatting to the client with name (client.name) matching this field.
 	**/
-	@:optional
 	extern public var name : Null<String>;
 
 	/**
@@ -67,7 +61,6 @@ package nvim.type.vim.lsp.buf.format;
 		 (Default: current selection in visual mode, `nil` in other modes,
 		 formatting the full buffer)
 	**/
-	@:optional
 	extern public var range : Null<haxe.extern.EitherType<{ var start : lua.Table.AnyTable; var end : lua.Table.AnyTable; }, lua.Table<Int, { var start : lua.Table.AnyTable; var end : lua.Table.AnyTable; }>>>;
 
 	/**
@@ -75,7 +68,6 @@ package nvim.type.vim.lsp.buf.format;
 		 Time in milliseconds to block for formatting requests. No effect if async=true.
 		 (default: `1000`)
 	**/
-	@:optional
 	extern public var timeout_ms : Null<Int>;
 
 }

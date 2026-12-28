@@ -4,7 +4,6 @@ package nvim.type.vim.loader._profile;
 	/**
 		Add profiling to the loaders
 	**/
-	@:optional
 	extern public var loaders : Null<Bool>;
 
 }

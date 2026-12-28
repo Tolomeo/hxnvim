@@ -4,13 +4,11 @@ package nvim.type.vim.pack.keyset;
 	/**
 		Whether to skip confirmation and make updates immediately. Default `false`.
 	**/
-	@:optional
 	extern public var force : Null<Bool>;
 
 	/**
 		Whether to skip downloading new updates. Default: `false`.
 	**/
-	@:optional
 	extern public var offline : Null<Bool>;
 
 	/**
@@ -19,7 +17,6 @@ package nvim.type.vim.pack.keyset;
 		   - "version" (default): use latest revision matching `version` from plugin specification.
 		   - "lockfile": use revision from the lockfile. For reverting or performing controlled update.
 	**/
-	@:optional
 	extern public var target : Null<String>;
 
 }

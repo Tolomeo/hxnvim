@@ -21,7 +21,6 @@ package nvim.type.lsp;
 		Optional the version number of the document the diagnostics are published for.
 		
 	**/
-	@:optional
 	extern public var version : Null<Int>;
 
 }

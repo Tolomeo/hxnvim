@@ -7,7 +7,6 @@ package nvim.type.lsp;
 		are preserved and send back to the server in the
 		request's response.
 	**/
-	@:optional
 	extern public var additionalPropertiesSupport : Null<Bool>;
 
 }

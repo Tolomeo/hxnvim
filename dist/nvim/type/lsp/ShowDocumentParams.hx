@@ -11,7 +11,6 @@ package nvim.type.lsp;
 		To show, for example, `https://code.visualstudio.com/`
 		in the default WEB browser set `external` to `true`.
 	**/
-	@:optional
 	extern public var external : Null<Bool>;
 
 	/**
@@ -21,7 +20,6 @@ package nvim.type.lsp;
 		external program is started or the file is not a text
 		file.
 	**/
-	@:optional
 	extern public var selection : Null<nvim.type.lsp.Range>;
 
 	/**
@@ -31,7 +29,6 @@ package nvim.type.lsp;
 		Clients might ignore this property if an external
 		program is started.
 	**/
-	@:optional
 	extern public var takeFocus : Null<Bool>;
 
 	/**

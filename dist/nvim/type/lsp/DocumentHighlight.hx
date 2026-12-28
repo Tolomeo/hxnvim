@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		
 		The highlight kind, default is {@link DocumentHighlightKind.Text text}.
 	**/
-	@:optional
 	extern public var kind : Null<nvim.type.lsp.DocumentHighlightKind>;
 
 	/**

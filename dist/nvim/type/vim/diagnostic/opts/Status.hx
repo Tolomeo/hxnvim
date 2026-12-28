@@ -30,7 +30,6 @@ package nvim.type.vim.diagnostic.opts;
 		 })
 		 ```
 	**/
-	@:optional
 	extern public var format : Null<(counts:lua.Table<nvim.type.vim.diagnostic.Severity, Int>) -> String>;
 
 }

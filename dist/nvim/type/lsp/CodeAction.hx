@@ -13,7 +13,6 @@ package nvim.type.lsp;
 		provides an edit and a command, first the edit is
 		executed and then the command.
 	**/
-	@:optional
 	extern public var command : Null<nvim.type.lsp.Command>;
 
 	/**
@@ -22,14 +21,12 @@ package nvim.type.lsp;
 		a `textDocument/codeAction` and a `codeAction/resolve` request.
 		
 	**/
-	@:optional
 	extern public var data : Null<nvim.type.lsp.LSPAny>;
 
 	/**
 		
 		The diagnostics that this code action resolves.
 	**/
-	@:optional
 	extern public var diagnostics : Null<lua.Table<Int, nvim.type.lsp.Diagnostic>>;
 
 	/**
@@ -49,14 +46,12 @@ package nvim.type.lsp;
 		    error message with `reason` in the editor.
 		
 	**/
-	@:optional
 	extern public var disabled : Null<nvim.type.lsp.CodeActionDisabled>;
 
 	/**
 		
 		The workspace edit this code action performs.
 	**/
-	@:optional
 	extern public var edit : Null<nvim.type.lsp.WorkspaceEdit>;
 
 	/**
@@ -68,7 +63,6 @@ package nvim.type.lsp;
 		A refactoring should be marked preferred if it is the most reasonable choice of actions to take.
 		
 	**/
-	@:optional
 	extern public var isPreferred : Null<Bool>;
 
 	/**
@@ -77,7 +71,6 @@ package nvim.type.lsp;
 		
 		Used to filter code actions.
 	**/
-	@:optional
 	extern public var kind : Null<nvim.type.lsp.CodeActionKind>;
 
 	/**
@@ -85,7 +78,6 @@ package nvim.type.lsp;
 		Tags for this code action.
 		
 	**/
-	@:optional
 	extern public var tags : Null<lua.Table<Int, nvim.type.lsp.CodeActionTag>>;
 
 	/**

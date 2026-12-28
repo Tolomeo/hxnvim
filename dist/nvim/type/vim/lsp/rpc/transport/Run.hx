@@ -14,7 +14,6 @@ package nvim.type.vim.lsp.rpc.transport;
 	@:native("new")
 	extern public function new_():nvim.type.vim.lsp.rpc.transport.Run;
 
-	@:optional
 	extern public var sysobj : Null<nvim.type.vim.SystemObj>;
 
 	@:native("terminate")

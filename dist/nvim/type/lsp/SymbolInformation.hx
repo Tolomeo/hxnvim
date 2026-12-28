@@ -12,7 +12,6 @@ package nvim.type.lsp;
 		if necessary). It can't be used to re-infer a hierarchy for the document
 		symbols.
 	**/
-	@:optional
 	extern public var containerName : Null<String>;
 
 	/**
@@ -20,7 +19,6 @@ package nvim.type.lsp;
 		Indicates if this symbol is deprecated.
 		
 	**/
-	@:optional
 	extern public var deprecated : Null<Bool>;
 
 	/**
@@ -54,7 +52,6 @@ package nvim.type.lsp;
 		Tags for this symbol.
 		
 	**/
-	@:optional
 	extern public var tags : Null<lua.Table<Int, nvim.type.lsp.SymbolTag>>;
 
 }

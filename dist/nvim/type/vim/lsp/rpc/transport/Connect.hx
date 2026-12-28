@@ -30,7 +30,6 @@ package nvim.type.vim.lsp.rpc.transport;
 		 end)
 		 ```
 	**/
-	@:optional
 	extern public var handle : Null<haxe.extern.EitherType<nvim.type.uv.UvPipeT, nvim.type.uv.UvTcpT>>;
 
 	@:native("is_closing")
@@ -48,7 +47,6 @@ package nvim.type.vim.lsp.rpc.transport;
 	@:native("new")
 	extern public function new_():nvim.type.vim.lsp.rpc.transport.Connect;
 
-	@:optional
 	extern public var on_exit : Null<(code:Int, signal:Int) -> Dynamic>;
 
 	@:native("terminate")

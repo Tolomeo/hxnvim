@@ -64,7 +64,6 @@ package nvim.type.vim.lsp.inline_completion;
 	/**
 		Currently selected item
 	**/
-	@:optional
 	extern public var current : Null<nvim.type.vim.lsp.inline_completion.Item>;
 
 	@:native("destroy")
@@ -237,7 +236,6 @@ package nvim.type.vim.lsp.inline_completion;
 	/**
 		Timer for debouncing automatic requests
 	**/
-	@:optional
 	extern public var timer : Null<nvim.type.uv.UvTimerT>;
 
 }

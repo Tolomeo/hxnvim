@@ -13,7 +13,6 @@ package nvim.type.lsp;
 		Depending on the client capability `inlayHint.resolveSupport` clients
 		might resolve this property late using the resolve request.
 	**/
-	@:optional
 	extern public var command : Null<nvim.type.lsp.Command>;
 
 	/**
@@ -30,7 +29,6 @@ package nvim.type.lsp;
 		Depending on the client capability `inlayHint.resolveSupport` clients
 		might resolve this property late using the resolve request.
 	**/
-	@:optional
 	extern public var location : Null<nvim.type.lsp.Location>;
 
 	/**
@@ -39,7 +37,6 @@ package nvim.type.lsp;
 		the client capability `inlayHint.resolveSupport` clients might resolve
 		this property late using the resolve request.
 	**/
-	@:optional
 	extern public var tooltip : Null<haxe.extern.EitherType<String, nvim.type.lsp.MarkupContent>>;
 
 	/**

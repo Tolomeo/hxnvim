@@ -47,7 +47,6 @@ package nvim.type.ts;
 		The range on which to evaluate foldexpr.
 		When in insert mode, the evaluation is deferred to InsertLeave.
 	**/
-	@:optional
 	extern public var foldupdate_range : Null<nvim.type.Range2>;
 
 	/**
@@ -69,14 +68,12 @@ package nvim.type.ts;
 		The range edited since the last invocation of the callback scheduled in on_bytes.
 		Should compute fold levels in this range.
 	**/
-	@:optional
 	extern public var on_bytes_range : Null<nvim.type.Range2>;
 
 	/**
 		
 		The treesitter parser associated with this buffer.
 	**/
-	@:optional
 	extern public var parser : Null<nvim.type.vim.treesitter.LanguageTree>;
 
 	@:native("remove_range")

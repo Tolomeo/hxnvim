@@ -6,7 +6,6 @@ package nvim.type.lsp;
 		An optional array of additional {@link TextEdit text edits} that are applied when
 		selecting this color presentation. Edits must not overlap with the main {@link ColorPresentation.textEdit edit} nor with themselves.
 	**/
-	@:optional
 	extern public var additionalTextEdits : Null<lua.Table<Int, nvim.type.lsp.TextEdit>>;
 
 	/**
@@ -23,7 +22,6 @@ package nvim.type.lsp;
 		this presentation for the color.  When `falsy` the {@link ColorPresentation.label label}
 		is used.
 	**/
-	@:optional
 	extern public var textEdit : Null<nvim.type.lsp.TextEdit>;
 
 }

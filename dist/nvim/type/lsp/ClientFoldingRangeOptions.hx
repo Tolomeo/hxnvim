@@ -7,7 +7,6 @@ package nvim.type.lsp;
 		folding ranges to display custom labels instead of the default text.
 		
 	**/
-	@:optional
 	extern public var collapsedText : Null<Bool>;
 
 }

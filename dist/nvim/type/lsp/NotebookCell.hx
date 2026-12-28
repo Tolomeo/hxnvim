@@ -21,7 +21,6 @@ package nvim.type.lsp;
 		Additional execution summary information
 		if supported by the client.
 	**/
-	@:optional
 	extern public var executionSummary : Null<nvim.type.lsp.ExecutionSummary>;
 
 	/**
@@ -36,7 +35,6 @@ package nvim.type.lsp;
 		
 		Note: should always be an object literal (e.g. LSPObject)
 	**/
-	@:optional
 	extern public var metadata : Null<nvim.type.lsp.LSPObject>;
 
 }

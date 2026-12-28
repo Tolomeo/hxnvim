@@ -9,7 +9,6 @@ package nvim.type.vim.lsp.linked_editing_range;
 	/**
 		The index of the range that the cursor is on.
 	**/
-	@:optional
 	extern public var range_index : Null<Int>;
 
 	/**

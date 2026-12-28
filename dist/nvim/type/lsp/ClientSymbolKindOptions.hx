@@ -12,7 +12,6 @@ package nvim.type.lsp;
 		the symbol kinds from `File` to `Array` as defined in
 		the initial version of the protocol.
 	**/
-	@:optional
 	extern public var valueSet : Null<lua.Table<Int, nvim.type.lsp.SymbolKind>>;
 
 }

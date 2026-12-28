@@ -7,7 +7,6 @@ package nvim.type.lsp;
 		simple label string.
 		
 	**/
-	@:optional
 	extern public var labelOffsetSupport : Null<Bool>;
 
 }

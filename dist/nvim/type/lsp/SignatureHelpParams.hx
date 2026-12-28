@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		to send this using the client capability `textDocument.signatureHelp.contextSupport === true`
 		
 	**/
-	@:optional
 	extern public var context : Null<nvim.type.lsp.SignatureHelpContext>;
 
 	/**
@@ -29,7 +28,6 @@ package nvim.type.lsp;
 		
 		An optional token that a server can use to report work done progress.
 	**/
-	@:optional
 	extern public var workDoneToken : Null<nvim.type.lsp.ProgressToken>;
 
 }

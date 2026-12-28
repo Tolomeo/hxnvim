@@ -11,7 +11,6 @@ package nvim.type.lsp;
 		useful for situation where a server for example detect a project wide
 		change that requires such a calculation.
 	**/
-	@:optional
 	extern public var refreshSupport : Null<Bool>;
 
 }

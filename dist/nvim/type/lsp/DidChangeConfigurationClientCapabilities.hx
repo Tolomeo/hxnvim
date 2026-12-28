@@ -5,7 +5,6 @@ package nvim.type.lsp;
 		
 		Did change configuration notification supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 }

@@ -6,7 +6,6 @@ package nvim.type.vim.hl.range;
 		 Indicates whether the range is end-inclusive
 		 (default: `false`)
 	**/
-	@:optional
 	extern public var inclusive : Null<Bool>;
 
 	/**
@@ -14,7 +13,6 @@ package nvim.type.vim.hl.range;
 		 Highlight priority
 		 (default: `vim.hl.priorities.user`)
 	**/
-	@:optional
 	extern public var priority : Null<Int>;
 
 	/**
@@ -23,7 +21,6 @@ package nvim.type.vim.hl.range;
 		 Type of range. See [getregtype()]
 		 (default: `'v'` i.e. charwise)
 	**/
-	@:optional
 	extern public var regtype : Null<String>;
 
 	/**
@@ -31,7 +28,6 @@ package nvim.type.vim.hl.range;
 		 Time in ms before highlight is cleared
 		 (default: -1 no timeout)
 	**/
-	@:optional
 	extern public var timeout : Null<Int>;
 
 }

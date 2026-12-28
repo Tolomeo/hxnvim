@@ -5,7 +5,6 @@ package nvim.type.vim.fn.setqflist;
 		
 		 quickfix list context. See |quickfix-context|
 	**/
-	@:optional
 	extern public var context : Null<lua.Table.AnyTable>;
 
 	/**
@@ -15,14 +14,12 @@ package nvim.type.vim.fn.setqflist;
 		 'errorformat' option value is used.
 		 See |quickfix-parse|
 	**/
-	@:optional
 	extern public var efm : Null<String>;
 
 	/**
 		
 		 quickfix list identifier |quickfix-ID|
 	**/
-	@:optional
 	extern public var id : Null<Int>;
 
 	/**
@@ -31,7 +28,6 @@ package nvim.type.vim.fn.setqflist;
 		 then the last entry in the list is set as the
 		 current entry. See |quickfix-index|
 	**/
-	@:optional
 	extern public var idx : Null<Int>;
 
 	/**
@@ -39,7 +35,6 @@ package nvim.type.vim.fn.setqflist;
 		 list of quickfix entries. Same as the {list}
 		 argument.
 	**/
-	@:optional
 	extern public var items : Null<lua.Table<Int, nvim.type.vim.quickfix.Entry>>;
 
 	/**
@@ -49,7 +44,6 @@ package nvim.type.vim.fn.setqflist;
 		 {nr} or {id}. Only a |List| value is supported.
 		 See |quickfix-parse|
 	**/
-	@:optional
 	extern public var lines : Null<lua.Table<Int, String>>;
 
 	/**
@@ -58,7 +52,6 @@ package nvim.type.vim.fn.setqflist;
 		 means the current quickfix list and "$" means
 		 the last quickfix list.
 	**/
-	@:optional
 	extern public var nr : Null<haxe.extern.EitherType<Int, String>>;
 
 	/**
@@ -69,14 +62,12 @@ package nvim.type.vim.fn.setqflist;
 		 to |quickfix-window-function| for an explanation
 		 of how to write the function and an example.
 	**/
-	@:optional
 	extern public var quickfixtextfunc : Null<haxe.extern.EitherType<String, haxe.Constraints.Function>>;
 
 	/**
 		
 		 quickfix list title text. See |quickfix-title|
 	**/
-	@:optional
 	extern public var title : Null<String>;
 
 }

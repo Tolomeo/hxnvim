@@ -6,7 +6,6 @@ package nvim.type.vim.ui.select;
 		 Decides how to format items when displayed in the picker.
 		 (default: `tostring`)
 	**/
-	@:optional
 	extern public var format_item : Null<(item:Any) -> String>;
 
 	/**
@@ -14,7 +13,6 @@ package nvim.type.vim.ui.select;
 		 Arbitrary hint string indicating the item shape. The picker may wish to use this to infer the
 		 structure or semantics of `items`, or the context in which select() was called.
 	**/
-	@:optional
 	extern public var kind : Null<String>;
 
 	/**
@@ -26,7 +24,6 @@ package nvim.type.vim.ui.select;
 		     - {pos}? (`[integer, integer]`) Specifies the (1,0)-indexed cursor position in the preview buffer. If nil, should be treated as `{ 1, 0 }`.
 		     - {pos_end}? (`[integer, integer]`) Specifies the (1,0)-indexed (end-exclusive) end position of the preview range. If nil, no range is intended for a preview.
 	**/
-	@:optional
 	extern public var preview_item : Null<(item:Any) -> { @:optional
 	var buf : Null<Int>; @:optional
 	var pos : Null<lua.Table.AnyTable>; @:optional
@@ -37,7 +34,6 @@ package nvim.type.vim.ui.select;
 		 Prompt text.
 		 (default: `"Select one of:"`)
 	**/
-	@:optional
 	extern public var prompt : Null<String>;
 
 }

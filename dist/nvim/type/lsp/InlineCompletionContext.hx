@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		
 		Provides information about the currently selected item in the autocomplete widget if it is visible.
 	**/
-	@:optional
 	extern public var selectedCompletionInfo : Null<nvim.type.lsp.SelectedCompletionInfo>;
 
 	/**

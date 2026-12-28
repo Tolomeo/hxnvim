@@ -8,7 +8,6 @@ package nvim.type.lsp;
 		receiving a completion item in a resolve call.
 		
 	**/
-	@:optional
 	extern public var labelDetailsSupport : Null<Bool>;
 
 }

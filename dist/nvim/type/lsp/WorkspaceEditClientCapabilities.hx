@@ -7,14 +7,12 @@ package nvim.type.lsp;
 		create file, rename file and delete file changes.
 		
 	**/
-	@:optional
 	extern public var changeAnnotationSupport : Null<nvim.type.lsp.ChangeAnnotationsSupportOptions>;
 
 	/**
 		
 		The client supports versioned document changes in `WorkspaceEdit`s
 	**/
-	@:optional
 	extern public var documentChanges : Null<Bool>;
 
 	/**
@@ -23,7 +21,6 @@ package nvim.type.lsp;
 		fails.
 		
 	**/
-	@:optional
 	extern public var failureHandling : Null<nvim.type.lsp.FailureHandlingKind>;
 
 	/**
@@ -31,7 +28,6 @@ package nvim.type.lsp;
 		Whether the client supports `WorkspaceEditMetadata` in `WorkspaceEdit`s.
 		
 	**/
-	@:optional
 	extern public var metadataSupport : Null<Bool>;
 
 	/**
@@ -43,7 +39,6 @@ package nvim.type.lsp;
 		character.
 		
 	**/
-	@:optional
 	extern public var normalizesLineEndings : Null<Bool>;
 
 	/**
@@ -52,7 +47,6 @@ package nvim.type.lsp;
 		support 'create', 'rename' and 'delete' files and folders.
 		
 	**/
-	@:optional
 	extern public var resourceOperations : Null<lua.Table<Int, nvim.type.lsp.ResourceOperationKind>>;
 
 	/**
@@ -60,7 +54,6 @@ package nvim.type.lsp;
 		Whether the client supports snippets as text edits.
 		
 	**/
-	@:optional
 	extern public var snippetEditSupport : Null<Bool>;
 
 }

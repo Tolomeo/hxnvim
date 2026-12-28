@@ -12,14 +12,12 @@ package nvim.type.lsp;
 		`SignatureHelpOptions`.
 		
 	**/
-	@:optional
 	extern public var contextSupport : Null<Bool>;
 
 	/**
 		
 		Whether signature help supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -27,7 +25,6 @@ package nvim.type.lsp;
 		The client supports the following `SignatureInformation`
 		specific properties.
 	**/
-	@:optional
 	extern public var signatureInformation : Null<nvim.type.lsp.ClientSignatureInformationOptions>;
 
 }

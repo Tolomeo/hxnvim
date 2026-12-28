@@ -1,7 +1,6 @@
 package nvim.type.vim.diagnostic;
 
 @:structInit class SeveritySort {
-	@:optional
 	extern public var reverse : Null<Bool>;
 
 }

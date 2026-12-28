@@ -9,7 +9,6 @@ package nvim.type.vim.lsp.codelens.get;
 		 Buffer handle, or 0 for current.
 		 (default: 0)
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 	/**
@@ -17,7 +16,6 @@ package nvim.type.vim.lsp.codelens.get;
 		 Client ID, or nil for all.
 		 (default: all)
 	**/
-	@:optional
 	extern public var client_id : Null<Int>;
 
 }

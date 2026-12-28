@@ -23,14 +23,12 @@ package nvim.type.lsp;
 		Whether clients honor this property depends on the client capability `workspace.changeAnnotationSupport`.
 		
 	**/
-	@:optional
 	extern public var changeAnnotations : Null<lua.Table<nvim.type.lsp.ChangeAnnotationIdentifier, nvim.type.lsp.ChangeAnnotation>>;
 
 	/**
 		
 		Holds changes to existing resources.
 	**/
-	@:optional
 	extern public var changes : Null<lua.Table<nvim.type.lsp.DocumentUri, lua.Table<Int, nvim.type.lsp.TextEdit>>>;
 
 	/**
@@ -46,7 +44,6 @@ package nvim.type.lsp;
 		If a client neither supports `documentChanges` nor `workspace.workspaceEdit.resourceOperations` then
 		only plain `TextEdit`s using the `changes` property are supported.
 	**/
-	@:optional
 	extern public var documentChanges : Null<lua.Table<Int, haxe.extern.EitherType<nvim.type.lsp.CreateFile, haxe.extern.EitherType<nvim.type.lsp.DeleteFile, haxe.extern.EitherType<nvim.type.lsp.RenameFile, nvim.type.lsp.TextDocumentEdit>>>>>;
 
 }

@@ -4,14 +4,12 @@ package nvim.type.vim.pack;
 	/**
 		Arbitrary data associated with a plugin.
 	**/
-	@:optional
 	extern public var data : Null<Any>;
 
 	/**
 		
 		 Name of plugin. Will be used as directory name. Default: `src` repository name.
 	**/
-	@:optional
 	extern public var name : Null<String>;
 
 	/**
@@ -28,7 +26,6 @@ package nvim.type.vim.pack;
 		 - Output of |vim.version.range()| to install the greatest/last semver tag
 		   inside the version constraint.
 	**/
-	@:optional
 	extern public var version : Null<haxe.extern.EitherType<String, nvim.type.vim.VersionRange>>;
 
 }

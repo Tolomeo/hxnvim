@@ -5,14 +5,12 @@ package nvim.type.lsp;
 		
 		Client supports commit characters on a completion item.
 	**/
-	@:optional
 	extern public var commitCharactersSupport : Null<Bool>;
 
 	/**
 		
 		Client supports the deprecated property on a completion item.
 	**/
-	@:optional
 	extern public var deprecatedSupport : Null<Bool>;
 
 	/**
@@ -20,7 +18,6 @@ package nvim.type.lsp;
 		Client supports the following content formats for the documentation
 		property. The order describes the preferred format of the client.
 	**/
-	@:optional
 	extern public var documentationFormat : Null<lua.Table<Int, nvim.type.lsp.MarkupKind>>;
 
 	/**
@@ -29,7 +26,6 @@ package nvim.type.lsp;
 		completion item is inserted in the text or should replace text.
 		
 	**/
-	@:optional
 	extern public var insertReplaceSupport : Null<Bool>;
 
 	/**
@@ -39,7 +35,6 @@ package nvim.type.lsp;
 		as defined by the client (see `insertTextMode`).
 		
 	**/
-	@:optional
 	extern public var insertTextModeSupport : Null<nvim.type.lsp.ClientCompletionItemInsertTextModeOptions>;
 
 	/**
@@ -48,14 +43,12 @@ package nvim.type.lsp;
 		details (see also `CompletionItemLabelDetails`).
 		
 	**/
-	@:optional
 	extern public var labelDetailsSupport : Null<Bool>;
 
 	/**
 		
 		Client supports the preselect property on a completion item.
 	**/
-	@:optional
 	extern public var preselectSupport : Null<Bool>;
 
 	/**
@@ -65,7 +58,6 @@ package nvim.type.lsp;
 		and `details` could be resolved lazily.
 		
 	**/
-	@:optional
 	extern public var resolveSupport : Null<nvim.type.lsp.ClientCompletionItemResolveOptions>;
 
 	/**
@@ -77,7 +69,6 @@ package nvim.type.lsp;
 		the end of the snippet. Placeholders with equal identifiers are linked,
 		that is typing in one will update others too.
 	**/
-	@:optional
 	extern public var snippetSupport : Null<Bool>;
 
 	/**
@@ -88,7 +79,6 @@ package nvim.type.lsp;
 		a resolve call.
 		
 	**/
-	@:optional
 	extern public var tagSupport : Null<nvim.type.lsp.CompletionItemTagOptions>;
 
 }

@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		Insert a newline character at the end of the file if one does not exist.
 		
 	**/
-	@:optional
 	extern public var insertFinalNewline : Null<Bool>;
 
 	/**
@@ -29,7 +28,6 @@ package nvim.type.lsp;
 		Trim all newlines after the final newline at the end of the file.
 		
 	**/
-	@:optional
 	extern public var trimFinalNewlines : Null<Bool>;
 
 	/**
@@ -37,7 +35,6 @@ package nvim.type.lsp;
 		Trim trailing whitespace on a line.
 		
 	**/
-	@:optional
 	extern public var trimTrailingWhitespace : Null<Bool>;
 
 }

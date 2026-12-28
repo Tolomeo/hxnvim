@@ -16,7 +16,6 @@ package nvim.type.lsp;
 		
 		The moniker kind if known.
 	**/
-	@:optional
 	extern public var kind : Null<nvim.type.lsp.MonikerKind>;
 
 	/**

@@ -10,7 +10,6 @@ package nvim.type.lsp;
 		
 		The new cells, if any
 	**/
-	@:optional
 	extern public var cells : Null<lua.Table<Int, nvim.type.lsp.NotebookCell>>;
 
 	/**

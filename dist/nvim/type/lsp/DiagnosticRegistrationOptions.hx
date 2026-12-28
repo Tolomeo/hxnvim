@@ -17,7 +17,6 @@ package nvim.type.lsp;
 		The id used to register the request. The id can be used to deregister
 		the request again. See also Registration#id.
 	**/
-	@:optional
 	extern public var id : Null<String>;
 
 	/**
@@ -25,7 +24,6 @@ package nvim.type.lsp;
 		An optional identifier under which the diagnostics are
 		managed by the client.
 	**/
-	@:optional
 	extern public var identifier : Null<String>;
 
 	/**
@@ -37,7 +35,6 @@ package nvim.type.lsp;
 	**/
 	extern public var interFileDependencies : Bool;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 	/**

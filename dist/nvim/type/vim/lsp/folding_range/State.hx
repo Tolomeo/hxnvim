@@ -207,7 +207,6 @@ package nvim.type.vim.lsp.folding_range;
 		
 		 `TextDocument` version this `state` corresponds to.
 	**/
-	@:optional
 	extern public var version : Null<Int>;
 
 }

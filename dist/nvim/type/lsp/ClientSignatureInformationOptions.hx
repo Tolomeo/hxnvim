@@ -7,7 +7,6 @@ package nvim.type.lsp;
 		literal.
 		
 	**/
-	@:optional
 	extern public var activeParameterSupport : Null<Bool>;
 
 	/**
@@ -15,7 +14,6 @@ package nvim.type.lsp;
 		Client supports the following content formats for the documentation
 		property. The order describes the preferred format of the client.
 	**/
-	@:optional
 	extern public var documentationFormat : Null<lua.Table<Int, nvim.type.lsp.MarkupKind>>;
 
 	/**
@@ -25,14 +23,12 @@ package nvim.type.lsp;
 		indicate that no parameter should be active.
 		
 	**/
-	@:optional
 	extern public var noActiveParameterSupport : Null<Bool>;
 
 	/**
 		
 		Client capabilities specific to parameter information.
 	**/
-	@:optional
 	extern public var parameterInformation : Null<nvim.type.lsp.ClientSignatureParameterInformationOptions>;
 
 }

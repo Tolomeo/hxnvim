@@ -9,7 +9,6 @@ package nvim.type.lsp;
 		An optional annotation identifier describing the operation.
 		
 	**/
-	@:optional
 	extern public var annotationId : Null<nvim.type.lsp.ChangeAnnotationIdentifier>;
 
 	/**

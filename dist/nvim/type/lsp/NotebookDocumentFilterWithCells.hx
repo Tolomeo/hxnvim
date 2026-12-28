@@ -13,7 +13,6 @@ package nvim.type.lsp;
 		value is provided it matches against the
 		notebook type. '*' matches every notebook.
 	**/
-	@:optional
 	extern public var notebook : Null<haxe.extern.EitherType<String, nvim.type.lsp.NotebookDocumentFilter>>;
 
 }

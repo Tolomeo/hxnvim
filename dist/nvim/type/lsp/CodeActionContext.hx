@@ -22,7 +22,6 @@ package nvim.type.lsp;
 		Actions not of this kind are filtered out by the client before being shown. So servers
 		can omit computing them.
 	**/
-	@:optional
 	extern public var only : Null<lua.Table<Int, nvim.type.lsp.CodeActionKind>>;
 
 	/**
@@ -30,7 +29,6 @@ package nvim.type.lsp;
 		The reason why code actions were requested.
 		
 	**/
-	@:optional
 	extern public var triggerKind : Null<nvim.type.lsp.CodeActionTriggerKind>;
 
 }

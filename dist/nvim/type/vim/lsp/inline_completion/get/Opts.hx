@@ -6,7 +6,6 @@ package nvim.type.vim.lsp.inline_completion.get;
 		 Buffer handle, or 0 for current.
 		 (default: 0)
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 	/**
@@ -17,7 +16,6 @@ package nvim.type.vim.lsp.inline_completion.get;
 		 or return `nil` to prevent the changes from being applied to the buffer
 		 so you can implement custom behavior.
 	**/
-	@:optional
 	extern public var on_accept : Null<(item:nvim.type.vim.lsp.inline_completion.Item) -> Null<nvim.type.vim.lsp.inline_completion.Item>>;
 
 }

@@ -11,7 +11,6 @@ package nvim.type.lsp;
 	**/
 	extern public var documentSelector : haxe.extern.EitherType<nvim.type.lsp.DocumentSelector, nvim.type.lsp.Null>;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

@@ -36,7 +36,6 @@ package nvim.type.lsp;
 		and the completion's own `commitCharacters`.
 		
 	**/
-	@:optional
 	extern public var commitCharacters : Null<nvim.type.lsp.ApplyKind>;
 
 	/**
@@ -63,7 +62,6 @@ package nvim.type.lsp;
 		  within that value will occur.
 		
 	**/
-	@:optional
 	extern public var data : Null<nvim.type.lsp.ApplyKind>;
 
 }

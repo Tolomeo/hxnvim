@@ -15,14 +15,12 @@ package nvim.type.lsp;
 		
 		Additional closed cell text documents.
 	**/
-	@:optional
 	extern public var didClose : Null<lua.Table<Int, nvim.type.lsp.TextDocumentIdentifier>>;
 
 	/**
 		
 		Additional opened cell text documents.
 	**/
-	@:optional
 	extern public var didOpen : Null<lua.Table<Int, nvim.type.lsp.TextDocumentItem>>;
 
 }

@@ -9,7 +9,6 @@ package nvim.type.vim.diagnostic;
 		
 		 Buffer number, or 0 for current buffer, or `nil` for all buffers.
 	**/
-	@:optional
 	extern public var bufnr : Null<Int>;
 
 	/**
@@ -17,7 +16,6 @@ package nvim.type.vim.diagnostic;
 		
 		 Diagnostic namespace, or `nil` for all.
 	**/
-	@:optional
 	extern public var ns_id : Null<Int>;
 
 }

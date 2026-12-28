@@ -5,7 +5,6 @@ package nvim.type.lsp;
 		
 		The elements to insert.
 	**/
-	@:optional
 	extern public var data : Null<lua.Table<Int, nvim.type.Uinteger>>;
 
 	/**

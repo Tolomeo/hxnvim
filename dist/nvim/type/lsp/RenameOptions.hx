@@ -9,10 +9,8 @@ package nvim.type.lsp;
 		Renames should be checked and tested before being executed.
 		
 	**/
-	@:optional
 	extern public var prepareProvider : Null<Bool>;
 
-	@:optional
 	extern public var workDoneProgress : Null<Bool>;
 
 }

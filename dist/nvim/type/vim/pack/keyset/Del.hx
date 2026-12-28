@@ -4,7 +4,6 @@ package nvim.type.vim.pack.keyset;
 	/**
 		Whether to allow deleting an active plugin. Default `false`.
 	**/
-	@:optional
 	extern public var force : Null<Bool>;
 
 }

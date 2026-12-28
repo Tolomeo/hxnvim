@@ -4,7 +4,6 @@ package nvim.type.vim.lsp.document_color;
 	/**
 		Last buffer version for which we applied color ranges
 	**/
-	@:optional
 	extern public var applied_version : Null<Int>;
 
 	/**
@@ -20,7 +19,6 @@ package nvim.type.vim.lsp.document_color;
 	/**
 		Buffer version for which the color ranges correspond to
 	**/
-	@:optional
 	extern public var processed_version : Null<Int>;
 
 }

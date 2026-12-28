@@ -8,7 +8,6 @@ package nvim.type.lsp;
 		
 		Symbol request supports dynamic registration.
 	**/
-	@:optional
 	extern public var dynamicRegistration : Null<Bool>;
 
 	/**
@@ -18,14 +17,12 @@ package nvim.type.lsp;
 		properties.
 		
 	**/
-	@:optional
 	extern public var resolveSupport : Null<nvim.type.lsp.ClientSymbolResolveOptions>;
 
 	/**
 		
 		Specific capabilities for the `SymbolKind` in the `workspace/symbol` request.
 	**/
-	@:optional
 	extern public var symbolKind : Null<nvim.type.lsp.ClientSymbolKindOptions>;
 
 	/**
@@ -34,7 +31,6 @@ package nvim.type.lsp;
 		Clients supporting tags have to handle unknown tags gracefully.
 		
 	**/
-	@:optional
 	extern public var tagSupport : Null<nvim.type.lsp.ClientSymbolTagOptions>;
 
 }

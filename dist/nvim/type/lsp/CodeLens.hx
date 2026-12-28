@@ -12,7 +12,6 @@ package nvim.type.lsp;
 		
 		The command this code lens represents.
 	**/
-	@:optional
 	extern public var command : Null<nvim.type.lsp.Command>;
 
 	/**
@@ -20,7 +19,6 @@ package nvim.type.lsp;
 		A data entry field that is preserved on a code lens item between
 		a {@link CodeLensRequest} and a {@link CodeLensResolveRequest}
 	**/
-	@:optional
 	extern public var data : Null<nvim.type.lsp.LSPAny>;
 
 	/**
