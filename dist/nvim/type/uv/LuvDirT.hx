@@ -3,7 +3,7 @@ package nvim.type.uv;
 @:structInit class LuvDirT {
 	@:native("closedir")
 	@:overload(function (dir:nvim.type.uv.LuvDirT, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
-	private extern function __closedir(self:nvim.type.uv.LuvDirT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __closedir():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Closes a directory stream returned by a successful `uv.fs_opendir()` call.
@@ -94,14 +94,13 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function closedir(self:nvim.type.uv.LuvDirT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.LuvDirT> = self;
-		return __closedir(self);
+	inline public function closedir():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __closedir();
 	}
 
 	@:native("readdir")
 	@:overload(function (dir:nvim.type.uv.LuvDirT, callback:(?err:String, ?entries:lua.Table<Int, { var name : String; var type : String; }>) : Dynamic) : nvim.type.uv.UvFsT {})
-	private extern function __readdir(self:nvim.type.uv.LuvDirT):nvim.helper.Multireturn<Null<lua.Table<Int, { var name : String; var type : String; }>>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __readdir():nvim.helper.Multireturn<Null<lua.Table<Int, { var name : String; var type : String; }>>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Iterates over the directory stream `luv_dir_t` returned by a successful
@@ -195,9 +194,8 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function readdir(self:nvim.type.uv.LuvDirT):nvim.helper.Multireturn.Return3<Null<lua.Table<Int, { var name : String; var type : String; }>>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.LuvDirT> = self;
-		return __readdir(self);
+	inline public function readdir():nvim.helper.Multireturn.Return3<Null<lua.Table<Int, { var name : String; var type : String; }>>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __readdir();
 	}
 
 }

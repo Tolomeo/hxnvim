@@ -4,9 +4,6 @@ package nvim.type.vim.lpeg;
 	 @nodoc
 **/
 @:structInit class Pattern {
-	@:native("match")
-	private extern function __match(self:nvim.type.vim.lpeg.Pattern, subject:String, ?init:Int, ___:haxe.Rest<Any>):Any;
-
 	/**
 		 Matches the given `pattern` against the `subject` string. If the match succeeds, returns the
 		 index in the subject of the first character after the match, or the captured values (if the
@@ -26,9 +23,6 @@ package nvim.type.vim.lpeg;
 		 assert(pattern:match('1 hello') == nil)
 		 ```
 	**/
-	inline public function match(self:nvim.type.vim.lpeg.Pattern, subject:String, ?init:Int, ___:haxe.Rest<Any>):Any {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lpeg.Pattern> = self;
-		return __match(self, subject, init, ...___);
-	}
+	extern public function match(subject:String, ?init:Int, ___:haxe.Rest<Any>):Any;
 
 }

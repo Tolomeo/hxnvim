@@ -3,9 +3,6 @@ package nvim.type.vim;
 @:structInit class VersionRange {
 	extern public var from : nvim.type.vim.Version;
 
-	@:native("has")
-	private extern function __has(self:nvim.type.vim.VersionRange, version:haxe.extern.EitherType<String, nvim.type.vim.Version>):Bool;
-
 	/**
 		 Check if a version is in the range (inclusive `from`, exclusive `to`).
 		
@@ -29,10 +26,7 @@ package nvim.type.vim;
 		 @see # https://github.com/npm/node-semver#ranges
 		 @since 11
 	**/
-	inline public function has(self:nvim.type.vim.VersionRange, version:haxe.extern.EitherType<String, nvim.type.vim.Version>):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.VersionRange> = self;
-		return __has(self, version);
-	}
+	extern public function has(version:haxe.extern.EitherType<String, nvim.type.vim.Version>):Bool;
 
 	extern public var to : Null<nvim.type.vim.Version>;
 

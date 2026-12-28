@@ -12,13 +12,7 @@ package nvim.type;
 
 	extern public var bufnr : Int;
 
-	@:native("cancel_active_request")
-	private extern function __cancel_active_request(self:nvim.type.STHighlighter, client_id:Any):Dynamic;
-
-	inline private function cancel_active_request(self:nvim.type.STHighlighter, client_id:Any):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
-		return __cancel_active_request(self, client_id);
-	}
+	extern private function cancel_active_request(client_id:Any):Dynamic;
 
 	extern public var client_state : lua.Table<Int, nvim.type.STClientState>;
 
@@ -27,21 +21,9 @@ package nvim.type;
 	**/
 	extern public var debounce : Int;
 
-	@:native("debounce_request")
-	private extern function __debounce_request(self:nvim.type.STHighlighter):Dynamic;
+	extern private function debounce_request():Dynamic;
 
-	inline private function debounce_request(self:nvim.type.STHighlighter):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
-		return __debounce_request(self);
-	}
-
-	@:native("destroy")
-	private extern function __destroy(self:nvim.type.vim.lsp.Capability):Dynamic;
-
-	inline public function destroy(self:nvim.type.vim.lsp.Capability):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Capability> = self;
-		return __destroy(self);
-	}
+	extern public function destroy():Dynamic;
 
 	@:native("enable")
 	@:luaDotMethod
@@ -64,16 +46,10 @@ package nvim.type;
 		return __enable(name, enable, filter);
 	}
 
-	@:native("get_overscan_range")
-	private extern function __get_overscan_range(self:nvim.type.STHighlighter):nvim.type.lsp.Range;
-
 	/**
 		 Gets a range that encompasses all visible lines plus overscan across all windows
 	**/
-	inline private function get_overscan_range(self:nvim.type.STHighlighter):nvim.type.lsp.Range {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
-		return __get_overscan_range(self);
-	}
+	extern private function get_overscan_range():nvim.type.lsp.Range;
 
 	@:native("is_enabled")
 	@:luaDotMethod
@@ -96,45 +72,24 @@ package nvim.type;
 		return __is_enabled(name, filter);
 	}
 
-	@:native("mark_dirty")
-	private extern function __mark_dirty(self:nvim.type.STHighlighter, client_id:Int):Dynamic;
-
 	/**
 		 Mark a client's results as dirty. This method will cancel any active
 		 requests to the server and pause new highlights from being added
 		 in the on_win callback. The rest of the current results are saved
 		 in case the server supports delta requests.
 	**/
-	inline private function mark_dirty(self:nvim.type.STHighlighter, client_id:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
-		return __mark_dirty(self, client_id);
-	}
+	extern private function mark_dirty(client_id:Int):Dynamic;
 
 	extern public var method : String;
 
 	extern public var name : String;
 
 	@:native("new")
-	extern public function new_<T:(nvim.type.vim.lsp.Capability)>(self:T, bufnr:Int):T;
+	extern public function new_<T:(nvim.type.vim.lsp.Capability)>(bufnr:Int):T;
 
-	@:native("on_attach")
-	private extern function __on_attach(self:nvim.type.STHighlighter, client_id:Int):Dynamic;
+	extern private function on_attach(client_id:Int):Dynamic;
 
-	inline private function on_attach(self:nvim.type.STHighlighter, client_id:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
-		return __on_attach(self, client_id);
-	}
-
-	@:native("on_detach")
-	private extern function __on_detach(self:nvim.type.STHighlighter, client_id:Int):Dynamic;
-
-	inline private function on_detach(self:nvim.type.STHighlighter, client_id:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
-		return __on_detach(self, client_id);
-	}
-
-	@:native("on_win")
-	private extern function __on_win(self:nvim.type.STHighlighter, topline:Int, botline:Int):Dynamic;
+	extern private function on_detach(client_id:Int):Dynamic;
 
 	/**
 		 on_win handler for the decoration provider (see |nvim_set_decoration_provider|)
@@ -152,13 +107,10 @@ package nvim.type;
 		 handler to avoid the "blink" that occurs due to the timing between the
 		 response handler and the actual redraw.
 	**/
-	inline private function on_win(self:nvim.type.STHighlighter, topline:Int, botline:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
-		return __on_win(self, topline, botline);
-	}
+	extern private function on_win(topline:Int, botline:Int):Dynamic;
 
 	@:native("process_response")
-	private extern function __process_response(self:nvim.type.STHighlighter, response:haxe.extern.EitherType<nvim.type.lsp.SemanticTokens, nvim.type.lsp.SemanticTokensDelta>, client:nvim.type.vim.lsp.Client, request_id:Int, version:Int, is_range_request:Bool):Dynamic;
+	private extern function __process_response(response:haxe.extern.EitherType<nvim.type.lsp.SemanticTokens, nvim.type.lsp.SemanticTokensDelta>, client:nvim.type.vim.lsp.Client, request_id:Int, version:Int, is_range_request:Bool):Dynamic;
 
 	/**
 		 This function will parse the semantic token responses and set up the cache
@@ -172,59 +124,41 @@ package nvim.type;
 		 Finally, a redraw command is issued to force nvim to redraw the screen to
 		 pick up changed highlight tokens.
 	**/
-	inline private function process_response(self:nvim.type.STHighlighter, response:haxe.extern.EitherType<nvim.type.lsp.SemanticTokens, nvim.type.lsp.SemanticTokensDelta>, client:nvim.type.vim.lsp.Client, request_id:Int, version:Int, is_range_request:Bool):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
+	inline private function process_response(response:haxe.extern.EitherType<nvim.type.lsp.SemanticTokens, nvim.type.lsp.SemanticTokensDelta>, client:nvim.type.vim.lsp.Client, request_id:Int, version:Int, is_range_request:Bool):Dynamic {
 		final client:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = client;
-		return __process_response(self, response, client, request_id, version, is_range_request);
+		return __process_response(response, client, request_id, version, is_range_request);
 	}
-
-	@:native("reset")
-	private extern function __reset(self:nvim.type.STHighlighter):Dynamic;
 
 	/**
 		 Reset the buffer's highlighting state and clears the extmark highlights.
 	**/
-	inline private function reset(self:nvim.type.STHighlighter):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
-		return __reset(self);
-	}
+	extern private function reset():Dynamic;
 
-	@:native("reset_timer")
-	private extern function __reset_timer(self:nvim.type.STHighlighter):Dynamic;
-
-	inline private function reset_timer(self:nvim.type.STHighlighter):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
-		return __reset_timer(self);
-	}
+	extern private function reset_timer():Dynamic;
 
 	@:native("send_full_delta_request")
-	private extern function __send_full_delta_request(self:nvim.type.STHighlighter, client:nvim.type.vim.lsp.Client, state:nvim.type.STClientState, version:Int):Dynamic;
+	private extern function __send_full_delta_request(client:nvim.type.vim.lsp.Client, state:nvim.type.STClientState, version:Int):Dynamic;
 
 	/**
 		 Send a full or delta request
 	**/
-	inline private function send_full_delta_request(self:nvim.type.STHighlighter, client:nvim.type.vim.lsp.Client, state:nvim.type.STClientState, version:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
+	inline private function send_full_delta_request(client:nvim.type.vim.lsp.Client, state:nvim.type.STClientState, version:Int):Dynamic {
 		final client:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = client;
 		final state:nvim.helper.Native.LuaObject<nvim.type.STClientState> = state;
-		return __send_full_delta_request(self, client, state, version);
+		return __send_full_delta_request(client, state, version);
 	}
 
 	@:native("send_range_request")
-	private extern function __send_range_request(self:nvim.type.STHighlighter, client:nvim.type.vim.lsp.Client, state:nvim.type.STClientState, version:Int):Dynamic;
+	private extern function __send_range_request(client:nvim.type.vim.lsp.Client, state:nvim.type.STClientState, version:Int):Dynamic;
 
 	/**
 		 Send a range request for the visible area
 	**/
-	inline private function send_range_request(self:nvim.type.STHighlighter, client:nvim.type.vim.lsp.Client, state:nvim.type.STClientState, version:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
+	inline private function send_range_request(client:nvim.type.vim.lsp.Client, state:nvim.type.STClientState, version:Int):Dynamic {
 		final client:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = client;
 		final state:nvim.helper.Native.LuaObject<nvim.type.STClientState> = state;
-		return __send_range_request(self, client, state, version);
+		return __send_range_request(client, state, version);
 	}
-
-	@:native("send_request")
-	private extern function __send_request(self:nvim.type.STHighlighter):Dynamic;
 
 	/**
 		 This is the entry point for getting all the tokens in a buffer.
@@ -243,10 +177,7 @@ package nvim.type;
 		 Finally, for successful requests, the requestId (full/delta) and document version are saved to
 		 facilitate document synchronization in the response.
 	**/
-	inline private function send_request(self:nvim.type.STHighlighter):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.STHighlighter> = self;
-		return __send_request(self);
-	}
+	extern private function send_request():Dynamic;
 
 	/**
 		uv_timer for debouncing requests for new tokens

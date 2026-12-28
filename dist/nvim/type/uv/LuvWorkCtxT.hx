@@ -2,7 +2,7 @@ package nvim.type.uv;
 
 @:structInit class LuvWorkCtxT {
 	@:native("queue")
-	private extern function __queue(self:nvim.type.uv.LuvWorkCtxT, ___:haxe.Rest<nvim.type.uv.Threadargs>):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __queue(___:haxe.Rest<nvim.type.uv.Threadargs>):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Queues a work request which will run `work_callback` in a new Lua state in a
@@ -94,9 +94,8 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function queue(self:nvim.type.uv.LuvWorkCtxT, ___:haxe.Rest<nvim.type.uv.Threadargs>):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.LuvWorkCtxT> = self;
-		return __queue(self, ...___);
+	inline public function queue(___:haxe.Rest<nvim.type.uv.Threadargs>):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __queue(...___);
 	}
 
 }

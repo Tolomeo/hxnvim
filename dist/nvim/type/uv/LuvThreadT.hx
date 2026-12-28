@@ -2,7 +2,7 @@ package nvim.type.uv;
 
 @:structInit class LuvThreadT {
 	@:native("detach")
-	private extern function __detach(self:nvim.type.uv.LuvThreadT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __detach():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Detaches a thread. Detached threads automatically release their resources upon
@@ -92,26 +92,24 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function detach(self:nvim.type.uv.LuvThreadT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.LuvThreadT> = self;
-		return __detach(self);
+	inline public function detach():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __detach();
 	}
 
 	@:native("equal")
-	private extern function __equal(self:nvim.type.uv.LuvThreadT, other_thread:nvim.type.uv.LuvThreadT):Bool;
+	private extern function __equal(other_thread:nvim.type.uv.LuvThreadT):Bool;
 
 	/**
 		 Returns a boolean indicating whether two threads are the same. This function is
 		 equivalent to the `__eq` metamethod.
 	**/
-	inline public function equal(self:nvim.type.uv.LuvThreadT, other_thread:nvim.type.uv.LuvThreadT):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.LuvThreadT> = self;
+	inline public function equal(other_thread:nvim.type.uv.LuvThreadT):Bool {
 		final other_thread:nvim.helper.Native.LuaObject<nvim.type.uv.LuvThreadT> = other_thread;
-		return __equal(self, other_thread);
+		return __equal(other_thread);
 	}
 
 	@:native("getaffinity")
-	private extern function __getaffinity(self:nvim.type.uv.LuvThreadT, ?mask_size:Int):nvim.helper.Multireturn<Null<lua.Table<Int, Bool>>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __getaffinity(?mask_size:Int):nvim.helper.Multireturn<Null<lua.Table<Int, Bool>>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets the specified thread's affinity setting.
@@ -208,13 +206,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function getaffinity(self:nvim.type.uv.LuvThreadT, ?mask_size:Int):nvim.helper.Multireturn.Return3<Null<lua.Table<Int, Bool>>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.LuvThreadT> = self;
-		return __getaffinity(self, mask_size);
+	inline public function getaffinity(?mask_size:Int):nvim.helper.Multireturn.Return3<Null<lua.Table<Int, Bool>>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __getaffinity(mask_size);
 	}
 
 	@:native("getname")
-	private extern function __getname(self:nvim.type.uv.LuvThreadT):nvim.helper.Multireturn<Null<String>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __getname():nvim.helper.Multireturn<Null<String>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets the name of the thread specified by `thread`.
@@ -303,13 +300,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function getname(self:nvim.type.uv.LuvThreadT):nvim.helper.Multireturn.Return3<Null<String>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.LuvThreadT> = self;
-		return __getname(self);
+	inline public function getname():nvim.helper.Multireturn.Return3<Null<String>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __getname();
 	}
 
 	@:native("getpriority")
-	private extern function __getpriority(self:nvim.type.uv.LuvThreadT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __getpriority():nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets the  thread's priority setting.
@@ -403,13 +399,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function getpriority(self:nvim.type.uv.LuvThreadT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.LuvThreadT> = self;
-		return __getpriority(self);
+	inline public function getpriority():nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __getpriority();
 	}
 
 	@:native("join")
-	private extern function __join(self:nvim.type.uv.LuvThreadT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __join():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Waits for the `thread` to finish executing its entry function.
@@ -498,13 +493,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function join(self:nvim.type.uv.LuvThreadT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.LuvThreadT> = self;
-		return __join(self);
+	inline public function join():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __join();
 	}
 
 	@:native("setaffinity")
-	private extern function __setaffinity(self:nvim.type.uv.LuvThreadT, affinity:lua.Table<Int, Bool>, ?get_old_affinity:Bool):nvim.helper.Multireturn<Null<lua.Table<Int, Bool>>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __setaffinity(affinity:lua.Table<Int, Bool>, ?get_old_affinity:Bool):nvim.helper.Multireturn<Null<lua.Table<Int, Bool>>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Sets the specified thread's affinity setting.
@@ -607,13 +601,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function setaffinity(self:nvim.type.uv.LuvThreadT, affinity:lua.Table<Int, Bool>, ?get_old_affinity:Bool):nvim.helper.Multireturn.Return3<Null<lua.Table<Int, Bool>>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.LuvThreadT> = self;
-		return __setaffinity(self, affinity, get_old_affinity);
+	inline public function setaffinity(affinity:lua.Table<Int, Bool>, ?get_old_affinity:Bool):nvim.helper.Multireturn.Return3<Null<lua.Table<Int, Bool>>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __setaffinity(affinity, get_old_affinity);
 	}
 
 	@:native("setpriority")
-	private extern function __setpriority(self:nvim.type.uv.LuvThreadT, priority:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __setpriority(priority:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Sets the specified thread's scheduling priority setting. It requires elevated
@@ -711,9 +704,8 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function setpriority(self:nvim.type.uv.LuvThreadT, priority:Int):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.LuvThreadT> = self;
-		return __setpriority(self, priority);
+	inline public function setpriority(priority:Int):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __setpriority(priority);
 	}
 
 }

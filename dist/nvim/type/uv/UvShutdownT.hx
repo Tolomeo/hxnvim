@@ -2,7 +2,7 @@ package nvim.type.uv;
 
 @:structInit class UvShutdownT {
 	@:native("cancel")
-	private extern function __cancel(self:nvim.type.uv.UvReqT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __cancel():nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Cancel a pending request. Fails if the request is executing or has finished
@@ -96,21 +96,19 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function cancel(self:nvim.type.uv.UvReqT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvReqT> = self;
-		return __cancel(self);
+	inline public function cancel():nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __cancel();
 	}
 
 	@:native("get_type")
-	private extern function __get_type(self:nvim.type.uv.UvReqT):nvim.helper.Multireturn<String, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __get_type():nvim.helper.Multireturn<String, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns the name of the struct for a given request (e.g. `"fs"` for `uv_fs_t`)
 		 and the libuv enum integer for the request's type (`uv_req_type`).
 	**/
-	inline public function get_type(self:nvim.type.uv.UvReqT):nvim.helper.Multireturn.Return2<String, Int> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvReqT> = self;
-		return __get_type(self);
+	inline public function get_type():nvim.helper.Multireturn.Return2<String, Int> {
+		return __get_type();
 	}
 
 }

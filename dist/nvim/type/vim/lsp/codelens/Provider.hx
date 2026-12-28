@@ -11,16 +11,10 @@ package nvim.type.vim.lsp.codelens;
 	**/
 	extern public var augroup : Int;
 
-	@:native("automatic_request")
-	private extern function __automatic_request(self:nvim.type.vim.lsp.codelens.Provider):Dynamic;
-
 	/**
 		 Automatically request with debouncing, used as callbacks in autocmd events.
 	**/
-	inline private function automatic_request(self:nvim.type.vim.lsp.codelens.Provider):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.codelens.Provider> = self;
-		return __automatic_request(self);
-	}
+	extern private function automatic_request():Dynamic;
 
 	/**
 		
@@ -34,13 +28,7 @@ package nvim.type.vim.lsp.codelens;
 	**/
 	extern public var client_state : Null<lua.Table<Int, nvim.type.vim.lsp.codelens.ClientState>>;
 
-	@:native("destroy")
-	private extern function __destroy(self:nvim.type.vim.lsp.codelens.Provider):Dynamic;
-
-	inline private function destroy(self:nvim.type.vim.lsp.codelens.Provider):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.codelens.Provider> = self;
-		return __destroy(self);
-	}
+	extern private function destroy():Dynamic;
 
 	@:native("enable")
 	@:luaDotMethod
@@ -64,17 +52,16 @@ package nvim.type.vim.lsp.codelens;
 	}
 
 	@:native("handler")
-	private extern function __handler(self:nvim.type.vim.lsp.codelens.Provider, ?err:nvim.type.lsp.ResponseError, ?result:lua.Table<Int, nvim.type.lsp.CodeLens>, ctx:nvim.type.lsp.HandlerContext):Dynamic;
+	private extern function __handler(?err:nvim.type.lsp.ResponseError, ?result:lua.Table<Int, nvim.type.lsp.CodeLens>, ctx:nvim.type.lsp.HandlerContext):Dynamic;
 
 	/**
 		 `lsp.Handler` for `textDocument/codeLens`.
 	**/
-	inline private function handler(self:nvim.type.vim.lsp.codelens.Provider, ?err:nvim.type.lsp.ResponseError, ?result:Array<nvim.type.lsp.CodeLens>, ctx:nvim.type.lsp.HandlerContext):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.codelens.Provider> = self;
+	inline private function handler(?err:nvim.type.lsp.ResponseError, ?result:Array<nvim.type.lsp.CodeLens>, ctx:nvim.type.lsp.HandlerContext):Dynamic {
 		final err:nvim.helper.Native.LuaObject<nvim.type.lsp.ResponseError> = err;
 		final result:nvim.helper.Native.LuaArray<nvim.type.lsp.CodeLens> = result;
 		final ctx:nvim.helper.Native.LuaObject<nvim.type.lsp.HandlerContext> = ctx;
-		return __handler(self, err, result, ctx);
+		return __handler(err, result, ctx);
 	}
 
 	@:native("is_enabled")
@@ -103,69 +90,27 @@ package nvim.type.vim.lsp.codelens;
 	extern public var name : String;
 
 	@:native("new")
-	private extern function __new_(self:nvim.type.vim.lsp.codelens.Provider, bufnr:Int):nvim.type.vim.lsp.codelens.Provider;
+	extern private function new_(bufnr:Int):nvim.type.vim.lsp.codelens.Provider;
 
-	inline private function new_(self:nvim.type.vim.lsp.codelens.Provider, bufnr:Int):nvim.type.vim.lsp.codelens.Provider {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.codelens.Provider> = self;
-		return __new_(self, bufnr);
-	}
+	extern private function on_attach(client_id:Int):Dynamic;
 
-	@:native("on_attach")
-	private extern function __on_attach(self:nvim.type.vim.lsp.codelens.Provider, client_id:Int):Dynamic;
+	extern private function on_detach(client_id:Int):Dynamic;
 
-	inline private function on_attach(self:nvim.type.vim.lsp.codelens.Provider, client_id:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.codelens.Provider> = self;
-		return __on_attach(self, client_id);
-	}
+	extern private function on_win(toprow:Int, botrow:Int):Dynamic;
 
-	@:native("on_detach")
-	private extern function __on_detach(self:nvim.type.vim.lsp.codelens.Provider, client_id:Int):Dynamic;
+	extern private function refresh(client_id:Int, on_response:haxe.Constraints.Function):Dynamic;
 
-	inline private function on_detach(self:nvim.type.vim.lsp.codelens.Provider, client_id:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.codelens.Provider> = self;
-		return __on_detach(self, client_id);
-	}
+	extern private function request(?client_id:Int, ?on_response:haxe.Constraints.Function):Dynamic;
 
-	@:native("on_win")
-	private extern function __on_win(self:nvim.type.vim.lsp.codelens.Provider, toprow:Int, botrow:Int):Dynamic;
-
-	inline private function on_win(self:nvim.type.vim.lsp.codelens.Provider, toprow:Int, botrow:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.codelens.Provider> = self;
-		return __on_win(self, toprow, botrow);
-	}
-
-	@:native("refresh")
-	private extern function __refresh(self:nvim.type.vim.lsp.codelens.Provider, client_id:Int, on_response:haxe.Constraints.Function):Dynamic;
-
-	inline private function refresh(self:nvim.type.vim.lsp.codelens.Provider, client_id:Int, on_response:haxe.Constraints.Function):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.codelens.Provider> = self;
-		return __refresh(self, client_id, on_response);
-	}
-
-	@:native("request")
-	private extern function __request(self:nvim.type.vim.lsp.codelens.Provider, ?client_id:Int, ?on_response:haxe.Constraints.Function):Dynamic;
-
-	inline private function request(self:nvim.type.vim.lsp.codelens.Provider, ?client_id:Int, ?on_response:haxe.Constraints.Function):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.codelens.Provider> = self;
-		return __request(self, client_id, on_response);
-	}
-
-	@:native("reset_timer")
-	private extern function __reset_timer(self:nvim.type.vim.lsp.codelens.Provider):Dynamic;
-
-	inline private function reset_timer(self:nvim.type.vim.lsp.codelens.Provider):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.codelens.Provider> = self;
-		return __reset_timer(self);
-	}
+	extern private function reset_timer():Dynamic;
 
 	@:native("resolve")
-	private extern function __resolve(self:nvim.type.vim.lsp.codelens.Provider, client:nvim.type.vim.lsp.Client, unresolved_lens:nvim.type.lsp.CodeLens):Dynamic;
+	private extern function __resolve(client:nvim.type.vim.lsp.Client, unresolved_lens:nvim.type.lsp.CodeLens):Dynamic;
 
-	inline private function resolve(self:nvim.type.vim.lsp.codelens.Provider, client:nvim.type.vim.lsp.Client, unresolved_lens:nvim.type.lsp.CodeLens):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.codelens.Provider> = self;
+	inline private function resolve(client:nvim.type.vim.lsp.Client, unresolved_lens:nvim.type.lsp.CodeLens):Dynamic {
 		final client:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = client;
 		final unresolved_lens:nvim.helper.Native.LuaObject<nvim.type.lsp.CodeLens> = unresolved_lens;
-		return __resolve(self, client, unresolved_lens);
+		return __resolve(client, unresolved_lens);
 	}
 
 	/**

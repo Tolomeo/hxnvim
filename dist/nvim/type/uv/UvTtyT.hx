@@ -25,7 +25,7 @@ package nvim.type.uv;
 **/
 @:structInit class UvTtyT {
 	@:native("accept")
-	private extern function __accept(self:nvim.type.uv.UvStreamT, client_stream:nvim.type.uv.UvStreamT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __accept(client_stream:nvim.type.uv.UvStreamT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 This call is used in conjunction with `uv.listen()` to accept incoming
@@ -131,14 +131,10 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function accept(self:nvim.type.uv.UvStreamT, client_stream:nvim.type.uv.UvStreamT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
+	inline public function accept(client_stream:nvim.type.uv.UvStreamT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
 		final client_stream:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = client_stream;
-		return __accept(self, client_stream);
+		return __accept(client_stream);
 	}
-
-	@:native("close")
-	private extern function __close(self:nvim.type.uv.UvHandleT, ?callback:() -> Dynamic):Dynamic;
 
 	/**
 		 Request handle to be closed. `callback` will be called asynchronously after this
@@ -151,13 +147,10 @@ package nvim.type.uv;
 		 In-progress requests, like `uv_connect_t` or `uv_write_t`, are cancelled and
 		 have their callbacks called asynchronously with `ECANCELED`.
 	**/
-	inline public function close(self:nvim.type.uv.UvHandleT, ?callback:() -> Dynamic):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __close(self, callback);
-	}
+	extern public function close(?callback:() -> Dynamic):Dynamic;
 
 	@:native("fileno")
-	private extern function __fileno(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __fileno():nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets the platform dependent file descriptor equivalent.
@@ -255,25 +248,23 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function fileno(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __fileno(self);
+	inline public function fileno():nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __fileno();
 	}
 
 	@:native("get_type")
-	private extern function __get_type(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<String, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __get_type():nvim.helper.Multireturn<String, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns the name of the struct for a given handle (e.g. `"pipe"` for `uv_pipe_t`)
 		 and the libuv enum integer for the handle's type (`uv_handle_type`).
 	**/
-	inline public function get_type(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return2<String, Int> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __get_type(self);
+	inline public function get_type():nvim.helper.Multireturn.Return2<String, Int> {
+		return __get_type();
 	}
 
 	@:native("get_winsize")
-	private extern function __get_winsize(self:nvim.type.uv.UvTtyT):nvim.helper.Multireturn<Null<Int>, haxe.extern.EitherType<String, Int>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __get_winsize():nvim.helper.Multireturn<Null<Int>, haxe.extern.EitherType<String, Int>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets the current Window width and height.
@@ -362,24 +353,17 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function get_winsize(self:nvim.type.uv.UvTtyT):nvim.helper.Multireturn.Return3<Null<Int>, haxe.extern.EitherType<String, Int>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvTtyT> = self;
-		return __get_winsize(self);
+	inline public function get_winsize():nvim.helper.Multireturn.Return3<Null<Int>, haxe.extern.EitherType<String, Int>, Null<nvim.type.uv.ErrorName>> {
+		return __get_winsize();
 	}
-
-	@:native("get_write_queue_size")
-	private extern function __get_write_queue_size(self:nvim.type.uv.UvStreamT):Int;
 
 	/**
 		 Returns the stream's write queue size.
 	**/
-	inline public function get_write_queue_size(self:nvim.type.uv.UvStreamT):Int {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
-		return __get_write_queue_size(self);
-	}
+	extern public function get_write_queue_size():Int;
 
 	@:native("has_ref")
-	private extern function __has_ref(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __has_ref():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns `true` if the handle referenced, `false` if not.
@@ -468,13 +452,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function has_ref(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __has_ref(self);
+	inline public function has_ref():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __has_ref();
 	}
 
 	@:native("is_active")
-	private extern function __is_active(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __is_active():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns `true` if the handle is active, `false` if it's inactive. What "active”
@@ -577,13 +560,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function is_active(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __is_active(self);
+	inline public function is_active():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __is_active();
 	}
 
 	@:native("is_closing")
-	private extern function __is_closing(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __is_closing():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns `true` if the handle is closing or closed, `false` otherwise.
@@ -675,35 +657,22 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function is_closing(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __is_closing(self);
+	inline public function is_closing():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __is_closing();
 	}
-
-	@:native("is_readable")
-	private extern function __is_readable(self:nvim.type.uv.UvStreamT):Bool;
 
 	/**
 		 Returns `true` if the stream is readable, `false` otherwise.
 	**/
-	inline public function is_readable(self:nvim.type.uv.UvStreamT):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
-		return __is_readable(self);
-	}
-
-	@:native("is_writable")
-	private extern function __is_writable(self:nvim.type.uv.UvStreamT):Bool;
+	extern public function is_readable():Bool;
 
 	/**
 		 Returns `true` if the stream is writable, `false` otherwise.
 	**/
-	inline public function is_writable(self:nvim.type.uv.UvStreamT):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
-		return __is_writable(self);
-	}
+	extern public function is_writable():Bool;
 
 	@:native("listen")
-	private extern function __listen(self:nvim.type.uv.UvStreamT, backlog:Int, callback:(?err:String) -> Dynamic):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __listen(backlog:Int, callback:(?err:String) -> Dynamic):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Start listening for incoming connections. `backlog` indicates the number of
@@ -797,13 +766,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function listen(self:nvim.type.uv.UvStreamT, backlog:Int, callback:(?err:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
-		return __listen(self, backlog, callback);
+	inline public function listen(backlog:Int, callback:(?err:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __listen(backlog, callback);
 	}
 
 	@:native("read_start")
-	private extern function __read_start(self:nvim.type.uv.UvStreamT, callback:(?err:String, ?data:String) -> Dynamic):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __read_start(callback:(?err:String, ?data:String) -> Dynamic):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Read data from an incoming stream. The callback will be made several times until
@@ -909,13 +877,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function read_start(self:nvim.type.uv.UvStreamT, callback:(?err:String, ?data:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
-		return __read_start(self, callback);
+	inline public function read_start(callback:(?err:String, ?data:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __read_start(callback);
 	}
 
 	@:native("read_stop")
-	private extern function __read_stop(self:nvim.type.uv.UvStreamT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __read_stop():nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Stop reading data from the stream. The read callback will no longer be called.
@@ -1009,13 +976,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function read_stop(self:nvim.type.uv.UvStreamT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
-		return __read_stop(self);
+	inline public function read_stop():nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __read_stop();
 	}
 
 	@:native("recv_buffer_size")
-	private extern function __recv_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __recv_buffer_size(?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets or sets the size of the receive buffer that the operating system uses for
@@ -1113,25 +1079,18 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function recv_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __recv_buffer_size(self, size);
+	inline public function recv_buffer_size(?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __recv_buffer_size(size);
 	}
-
-	@:native("ref")
-	private extern function __ref(self:nvim.type.uv.UvHandleT):Dynamic;
 
 	/**
 		 Reference the given handle. References are idempotent, that is, if a handle is
 		 already referenced calling this function again will have no effect.
 	**/
-	inline public function ref(self:nvim.type.uv.UvHandleT):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __ref(self);
-	}
+	extern public function ref():Dynamic;
 
 	@:native("send_buffer_size")
-	private extern function __send_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __send_buffer_size(?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets or sets the size of the send buffer that the operating system uses for the
@@ -1229,13 +1188,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function send_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __send_buffer_size(self, size);
+	inline public function send_buffer_size(?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __send_buffer_size(size);
 	}
 
 	@:native("set_blocking")
-	private extern function __set_blocking(self:nvim.type.uv.UvStreamT, blocking:Bool):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __set_blocking(blocking:Bool):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Enable or disable blocking mode for a stream.
@@ -1338,13 +1296,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function set_blocking(self:nvim.type.uv.UvStreamT, blocking:Bool):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
-		return __set_blocking(self, blocking);
+	inline public function set_blocking(blocking:Bool):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __set_blocking(blocking);
 	}
 
 	@:native("set_mode")
-	private extern function __set_mode(self:nvim.type.uv.UvTtyT, mode:haxe.extern.EitherType<String, Int>):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __set_mode(mode:haxe.extern.EitherType<String, Int>):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Set the TTY using the specified terminal mode.
@@ -1438,13 +1395,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function set_mode(self:nvim.type.uv.UvTtyT, mode:haxe.extern.EitherType<String, Int>):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvTtyT> = self;
-		return __set_mode(self, mode);
+	inline public function set_mode(mode:haxe.extern.EitherType<String, Int>):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __set_mode(mode);
 	}
 
 	@:native("shutdown")
-	private extern function __shutdown(self:nvim.type.uv.UvStreamT, ?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn<Null<nvim.type.uv.UvShutdownT>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __shutdown(?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn<Null<nvim.type.uv.UvShutdownT>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Shutdown the outgoing (write) side of a duplex stream. It waits for pending
@@ -1534,13 +1490,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function shutdown(self:nvim.type.uv.UvStreamT, ?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<nvim.type.uv.UvShutdownT>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
-		return __shutdown(self, callback);
+	inline public function shutdown(?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<nvim.type.uv.UvShutdownT>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __shutdown(callback);
 	}
 
 	@:native("try_write")
-	private extern function __try_write(self:nvim.type.uv.UvStreamT, data:nvim.type.uv.Buffer):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __try_write(data:nvim.type.uv.Buffer):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Same as `uv.write()`, but won't queue a write request if it can't be completed
@@ -1632,14 +1587,13 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function try_write(self:nvim.type.uv.UvStreamT, data:nvim.type.uv.Buffer):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
+	inline public function try_write(data:nvim.type.uv.Buffer):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
 		final data:nvim.helper.Native.LuaObject<nvim.type.uv.Buffer> = data;
-		return __try_write(self, data);
+		return __try_write(data);
 	}
 
 	@:native("try_write2")
-	private extern function __try_write2(self:nvim.type.uv.UvStreamT, data:nvim.type.uv.Buffer, send_handle:nvim.type.uv.UvStreamT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __try_write2(data:nvim.type.uv.Buffer, send_handle:nvim.type.uv.UvStreamT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Like `uv.write2()`, but with the properties of `uv.try_write()`. Not supported on Windows, where it returns `UV_EAGAIN`.
@@ -1730,27 +1684,20 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function try_write2(self:nvim.type.uv.UvStreamT, data:nvim.type.uv.Buffer, send_handle:nvim.type.uv.UvStreamT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
+	inline public function try_write2(data:nvim.type.uv.Buffer, send_handle:nvim.type.uv.UvStreamT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
 		final data:nvim.helper.Native.LuaObject<nvim.type.uv.Buffer> = data;
 		final send_handle:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = send_handle;
-		return __try_write2(self, data, send_handle);
+		return __try_write2(data, send_handle);
 	}
-
-	@:native("unref")
-	private extern function __unref(self:nvim.type.uv.UvHandleT):Dynamic;
 
 	/**
 		 Un-reference the given handle. References are idempotent, that is, if a handle
 		 is not referenced calling this function again will have no effect.
 	**/
-	inline public function unref(self:nvim.type.uv.UvHandleT):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __unref(self);
-	}
+	extern public function unref():Dynamic;
 
 	@:native("write")
-	private extern function __write(self:nvim.type.uv.UvStreamT, data:nvim.type.uv.Buffer, ?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn<Null<nvim.type.uv.UvWriteT>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __write(data:nvim.type.uv.Buffer, ?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn<Null<nvim.type.uv.UvWriteT>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Write data to stream.
@@ -1844,14 +1791,13 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function write(self:nvim.type.uv.UvStreamT, data:nvim.type.uv.Buffer, ?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<nvim.type.uv.UvWriteT>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
+	inline public function write(data:nvim.type.uv.Buffer, ?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<nvim.type.uv.UvWriteT>, Null<String>, Null<nvim.type.uv.ErrorName>> {
 		final data:nvim.helper.Native.LuaObject<nvim.type.uv.Buffer> = data;
-		return __write(self, data, callback);
+		return __write(data, callback);
 	}
 
 	@:native("write2")
-	private extern function __write2(self:nvim.type.uv.UvStreamT, data:nvim.type.uv.Buffer, send_handle:nvim.type.uv.UvStreamT, ?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn<Null<nvim.type.uv.UvWriteT>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __write2(data:nvim.type.uv.Buffer, send_handle:nvim.type.uv.UvStreamT, ?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn<Null<nvim.type.uv.UvWriteT>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Extended write function for sending handles over a pipe. The pipe must be
@@ -1945,11 +1891,10 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function write2(self:nvim.type.uv.UvStreamT, data:nvim.type.uv.Buffer, send_handle:nvim.type.uv.UvStreamT, ?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<nvim.type.uv.UvWriteT>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = self;
+	inline public function write2(data:nvim.type.uv.Buffer, send_handle:nvim.type.uv.UvStreamT, ?callback:(?err:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<nvim.type.uv.UvWriteT>, Null<String>, Null<nvim.type.uv.ErrorName>> {
 		final data:nvim.helper.Native.LuaObject<nvim.type.uv.Buffer> = data;
 		final send_handle:nvim.helper.Native.LuaObject<nvim.type.uv.UvStreamT> = send_handle;
-		return __write2(self, data, send_handle, callback);
+		return __write2(data, send_handle, callback);
 	}
 
 }

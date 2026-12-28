@@ -4,9 +4,6 @@ package nvim.type.vim;
 	 @nodoc
 **/
 @:structInit class Option {
-	@:native("append")
-	private extern function __append(self:nvim.type.vim.Option, value:String):Dynamic;
-
 	/**
 		 Append a value to string-style options. See |:set+=|
 		
@@ -21,13 +18,7 @@ package nvim.type.vim;
 		
 		 luacheck: no unused
 	**/
-	inline public function append(self:nvim.type.vim.Option, value:String):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.Option> = self;
-		return __append(self, value);
-	}
-
-	@:native("get")
-	private extern function __get(self:nvim.type.vim.Option):Null<haxe.extern.EitherType<Bool, haxe.extern.EitherType<String, Int>>>;
+	extern public function append(value:String):Dynamic;
 
 	/**
 		 Returns a Lua-representation of the option. Boolean, number and string
@@ -80,13 +71,7 @@ package nvim.type.vim;
 		
 		@*return* `value` — of option
 	**/
-	inline public function get(self:nvim.type.vim.Option):Null<haxe.extern.EitherType<Bool, haxe.extern.EitherType<String, Int>>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.Option> = self;
-		return __get(self);
-	}
-
-	@:native("prepend")
-	private extern function __prepend(self:nvim.type.vim.Option, value:String):Dynamic;
+	extern public function get():Null<haxe.extern.EitherType<Bool, haxe.extern.EitherType<String, Int>>>;
 
 	/**
 		 Prepend a value to string-style options. See |:set^=|
@@ -102,13 +87,7 @@ package nvim.type.vim;
 		
 		 luacheck: no unused
 	**/
-	inline public function prepend(self:nvim.type.vim.Option, value:String):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.Option> = self;
-		return __prepend(self, value);
-	}
-
-	@:native("remove")
-	private extern function __remove(self:nvim.type.vim.Option, value:String):Dynamic;
+	extern public function prepend(value:String):Dynamic;
 
 	/**
 		 Remove a value from string-style options. See |:set-=|
@@ -124,9 +103,6 @@ package nvim.type.vim;
 		
 		 luacheck: no unused
 	**/
-	inline public function remove(self:nvim.type.vim.Option, value:String):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.Option> = self;
-		return __remove(self, value);
-	}
+	extern public function remove(value:String):Dynamic;
 
 }

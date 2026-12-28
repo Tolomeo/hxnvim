@@ -7,27 +7,15 @@ package nvim.type.vim.snippet;
 
 	extern public var extmark_id : Int;
 
-	@:native("get_range")
-	private extern function __get_range(self:nvim.type.vim.snippet.Tabstop):nvim.type.Range4;
-
 	/**
 		 Returns the tabstop's range.
 	**/
-	inline private function get_range(self:nvim.type.vim.snippet.Tabstop):nvim.type.Range4 {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.snippet.Tabstop> = self;
-		return __get_range(self);
-	}
-
-	@:native("get_text")
-	private extern function __get_text(self:nvim.type.vim.snippet.Tabstop):String;
+	extern private function get_range():nvim.type.Range4;
 
 	/**
 		 Returns the text spanned by the tabstop.
 	**/
-	inline private function get_text(self:nvim.type.vim.snippet.Tabstop):String {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.snippet.Tabstop> = self;
-		return __get_text(self);
-	}
+	extern private function get_text():String;
 
 	extern public var index : Int;
 
@@ -47,7 +35,7 @@ package nvim.type.vim.snippet;
 	extern public var placement : Int;
 
 	@:native("set_gravity")
-	private extern function __set_gravity(self:nvim.type.vim.snippet.Tabstop, target:nvim.type.vim.snippet.TabStopGravity):Dynamic;
+	private extern function __set_gravity(target:nvim.type.vim.snippet.TabStopGravity):Dynamic;
 
 	/**
 		 Sets the right gravity of the tabstop's extmark.
@@ -61,21 +49,14 @@ package nvim.type.vim.snippet;
 		    | "shift" -- The tabstop should move on text insert (default)
 		```
 	**/
-	inline private function set_gravity(self:nvim.type.vim.snippet.Tabstop, target:nvim.type.vim.snippet.TabStopGravity):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.snippet.Tabstop> = self;
+	inline private function set_gravity(target:nvim.type.vim.snippet.TabStopGravity):Dynamic {
 		final target:nvim.helper.Native.LuaObject<nvim.type.vim.snippet.TabStopGravity> = target;
-		return __set_gravity(self, target);
+		return __set_gravity(target);
 	}
-
-	@:native("set_text")
-	private extern function __set_text(self:nvim.type.vim.snippet.Tabstop, text:String):Dynamic;
 
 	/**
 		 Sets the tabstop's text.
 	**/
-	inline private function set_text(self:nvim.type.vim.snippet.Tabstop, text:String):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.snippet.Tabstop> = self;
-		return __set_text(self, text);
-	}
+	extern private function set_text(text:String):Dynamic;
 
 }

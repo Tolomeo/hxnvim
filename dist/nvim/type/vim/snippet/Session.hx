@@ -22,7 +22,7 @@ package nvim.type.vim.snippet;
 	extern public var extmark_id : Int;
 
 	@:native("get_dest_index")
-	private extern function __get_dest_index(self:nvim.type.vim.snippet.Session, direction:nvim.type.vim.snippet.Direction):Null<Int>;
+	private extern function __get_dest_index(direction:nvim.type.vim.snippet.Direction):Null<Int>;
 
 	/**
 		 Returns the destination tabstop index when jumping in the given direction.
@@ -34,10 +34,9 @@ package nvim.type.vim.snippet;
 		    | 1
 		```
 	**/
-	inline private function get_dest_index(self:nvim.type.vim.snippet.Session, direction:nvim.type.vim.snippet.Direction):Null<Int> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.snippet.Session> = self;
+	inline private function get_dest_index(direction:nvim.type.vim.snippet.Direction):Null<Int> {
 		final direction:nvim.helper.Native.LuaObject<nvim.type.vim.snippet.Direction> = direction;
-		return __get_dest_index(self, direction);
+		return __get_dest_index(direction);
 	}
 
 	/**
@@ -48,16 +47,10 @@ package nvim.type.vim.snippet;
 	extern private function new_(buf:Int, snippet_extmark:Int, tabstop_data:lua.Table<Int, lua.Table<Int, { var placement : Int; var range : nvim.type.Range4; @:optional
 	var choices : Null<lua.Table<Int, String>>; }>>):nvim.type.vim.snippet.Session;
 
-	@:native("set_gravity")
-	private extern function __set_gravity(self:nvim.type.vim.snippet.Session):Dynamic;
-
 	/**
 		 Sets the right gravity for all the tabstops.
 	**/
-	inline private function set_gravity(self:nvim.type.vim.snippet.Session):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.snippet.Session> = self;
-		return __set_gravity(self);
-	}
+	extern private function set_gravity():Dynamic;
 
 	extern public var shift_tab_keymaps : ShiftTabKeymaps;
 

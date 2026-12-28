@@ -1,16 +1,10 @@
 package nvim.type.vim.lsp;
 
 @:structInit class Client {
-	@:native("_add_workspace_folder")
-	private extern function ___add_workspace_folder(self:nvim.type.vim.lsp.Client, ?dir:String):Dynamic;
-
 	/**
 		 Add a directory to the workspace folders.
 	**/
-	inline public function _add_workspace_folder(self:nvim.type.vim.lsp.Client, ?dir:String):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___add_workspace_folder(self, dir);
-	}
+	extern public function _add_workspace_folder(?dir:String):Dynamic;
 
 	/**
 		 Export for internal use only.
@@ -21,21 +15,9 @@ package nvim.type.vim.lsp;
 
 	extern public var _enabled_capabilities : lua.Table<nvim.type.vim.lsp.capability.Name, Bool>;
 
-	@:native("_get_language_id")
-	private extern function ___get_language_id(self:nvim.type.vim.lsp.Client, bufnr:Any):String;
+	extern private function _get_language_id(bufnr:Any):String;
 
-	inline private function _get_language_id(self:nvim.type.vim.lsp.Client, bufnr:Any):String {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___get_language_id(self, bufnr);
-	}
-
-	@:native("_get_registrations")
-	private extern function ___get_registrations(self:nvim.type.vim.lsp.Client, provider:String, ?bufnr:Int):Null<lua.Table<Int, nvim.type.lsp.Registration>>;
-
-	inline public function _get_registrations(self:nvim.type.vim.lsp.Client, provider:String, ?bufnr:Int):Null<lua.Table<Int, nvim.type.lsp.Registration>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___get_registrations(self, provider, bufnr);
-	}
+	extern public function _get_registrations(provider:String, ?bufnr:Int):Null<lua.Table<Int, nvim.type.lsp.Registration>>;
 
 	/**
 		
@@ -47,7 +29,7 @@ package nvim.type.vim.lsp;
 	extern private var _log_prefix : String;
 
 	@:native("_notification")
-	private extern function ___notification(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.method.servertoclient.Notification, params:lua.Table.AnyTable):Dynamic;
+	private extern function ___notification(method:nvim.type.vim.lsp.protocol.method.servertoclient.Notification, params:lua.Table.AnyTable):Dynamic;
 
 	/**
 		 Handles a notification sent by an LSP server by invoking the
@@ -69,28 +51,18 @@ package nvim.type.vim.lsp;
 		    | 'window/showMessage'
 		```
 	**/
-	inline private function _notification(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.method.servertoclient.Notification, params:lua.Table.AnyTable):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
+	inline private function _notification(method:nvim.type.vim.lsp.protocol.method.servertoclient.Notification, params:lua.Table.AnyTable):Dynamic {
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.method.servertoclient.Notification> = method;
 		final params:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = params;
-		return ___notification(self, method, params);
+		return ___notification(method, params);
 	}
 
 	extern private var _on_attach_cbs : lua.Table<Int, nvim.type.vim.lsp.client.OnAttachCb>;
 
-	@:native("_on_detach")
-	private extern function ___on_detach(self:nvim.type.vim.lsp.Client, bufnr:Int):Dynamic;
-
 	/**
 		@*param* `bufnr` — resolved buffer
 	**/
-	inline public function _on_detach(self:nvim.type.vim.lsp.Client, bufnr:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___on_detach(self, bufnr);
-	}
-
-	@:native("_on_error")
-	private extern function ___on_error(self:nvim.type.vim.lsp.Client, code:Int, err:Any):Dynamic;
+	extern public function _on_detach(bufnr:Int):Dynamic;
 
 	/**
 		 Invoked when the client operation throws an error.
@@ -102,15 +74,9 @@ package nvim.type.vim.lsp;
 		 `vim.lsp.rpc.client_errors[code]` to get a human-friendly name.
 		See: ~vim.lsp.rpc.client_errors~ for possible errors. Use
 	**/
-	inline private function _on_error(self:nvim.type.vim.lsp.Client, code:Int, err:Any):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___on_error(self, code, err);
-	}
+	extern private function _on_error(code:Int, err:Any):Dynamic;
 
 	extern private var _on_error_cb : Null<(code:Int, err:String) -> Dynamic>;
-
-	@:native("_on_exit")
-	private extern function ___on_exit(self:nvim.type.vim.lsp.Client, code:Int, signal:Int):Dynamic;
 
 	/**
 		 Invoked on client exit.
@@ -119,10 +85,7 @@ package nvim.type.vim.lsp;
 		
 		@*param* `signal` — the signal used to terminate (if any)
 	**/
-	inline private function _on_exit(self:nvim.type.vim.lsp.Client, code:Int, signal:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___on_exit(self, code, signal);
-	}
+	extern private function _on_exit(code:Int, signal:Int):Dynamic;
 
 	extern private var _on_exit_cbs : lua.Table<Int, nvim.type.vim.lsp.client.OnExitCb>;
 
@@ -135,7 +98,7 @@ package nvim.type.vim.lsp;
 	extern public var _otf_enabled : Null<Bool>;
 
 	@:native("_process_request")
-	private extern function ___process_request(self:nvim.type.vim.lsp.Client, id:Int, req_type:String, ?bufnr:Int, ?method:nvim.type.vim.lsp.protocol.Method):Dynamic;
+	private extern function ___process_request(id:Int, req_type:String, ?bufnr:Int, ?method:nvim.type.vim.lsp.protocol.Method):Dynamic;
 
 	/**
 		@*param* `bufnr` — (only required for req_type='pending')
@@ -256,22 +219,12 @@ package nvim.type.vim.lsp;
 		    | 'window/showMessage'
 		```
 	**/
-	inline private function _process_request(self:nvim.type.vim.lsp.Client, id:Int, req_type:String, ?bufnr:Int, ?method:nvim.type.vim.lsp.protocol.Method):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
+	inline private function _process_request(id:Int, req_type:String, ?bufnr:Int, ?method:nvim.type.vim.lsp.protocol.Method):Dynamic {
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.Method> = method;
-		return ___process_request(self, id, req_type, bufnr, method);
+		return ___process_request(id, req_type, bufnr, method);
 	}
 
-	@:native("_process_static_registrations")
-	private extern function ___process_static_registrations(self:nvim.type.vim.lsp.Client):Dynamic;
-
-	inline private function _process_static_registrations(self:nvim.type.vim.lsp.Client):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___process_static_registrations(self);
-	}
-
-	@:native("_provider_foreach")
-	private extern function ___provider_foreach(self:nvim.type.vim.lsp.Client, method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.method.ClientToServer, nvim.type.vim.lsp.protocol.method.Registration>, fn:(capability_value:nvim.type.lsp.LSPAny) -> Dynamic):Dynamic;
+	extern private function _process_static_registrations():Dynamic;
 
 	/**
 		 Executes callback fn for all registrations for a given LSP method.
@@ -382,31 +335,23 @@ package nvim.type.vim.lsp;
 		    | 'textDocument/semanticTokens'
 		```
 	**/
-	inline public function _provider_foreach(self:nvim.type.vim.lsp.Client, method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.method.ClientToServer, nvim.type.vim.lsp.protocol.method.Registration>, fn:(capability_value:nvim.type.lsp.LSPAny) -> Dynamic):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___provider_foreach(self, method, fn);
-	}
+	extern public function _provider_foreach(method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.method.ClientToServer, nvim.type.vim.lsp.protocol.method.Registration>, fn:(capability_value:nvim.type.lsp.LSPAny) -> Dynamic):Dynamic;
 
 	@:native("_register")
-	private extern function ___register(self:nvim.type.vim.lsp.Client, registrations:lua.Table<Int, nvim.type.lsp.Registration>):Dynamic;
+	private extern function ___register(registrations:lua.Table<Int, nvim.type.lsp.Registration>):Dynamic;
 
-	inline public function _register(self:nvim.type.vim.lsp.Client, registrations:Array<nvim.type.lsp.Registration>):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
+	inline public function _register(registrations:Array<nvim.type.lsp.Registration>):Dynamic {
 		final registrations:nvim.helper.Native.LuaArray<nvim.type.lsp.Registration> = registrations;
-		return ___register(self, registrations);
+		return ___register(registrations);
 	}
 
 	@:native("_register_dynamic")
-	private extern function ___register_dynamic(self:nvim.type.vim.lsp.Client, registrations:lua.Table<Int, nvim.type.lsp.Registration>):Dynamic;
+	private extern function ___register_dynamic(registrations:lua.Table<Int, nvim.type.lsp.Registration>):Dynamic;
 
-	inline private function _register_dynamic(self:nvim.type.vim.lsp.Client, registrations:Array<nvim.type.lsp.Registration>):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
+	inline private function _register_dynamic(registrations:Array<nvim.type.lsp.Registration>):Dynamic {
 		final registrations:nvim.helper.Native.LuaArray<nvim.type.lsp.Registration> = registrations;
-		return ___register_dynamic(self, registrations);
+		return ___register_dynamic(registrations);
 	}
-
-	@:native("_registration_provider")
-	private extern function ___registration_provider(self:nvim.type.vim.lsp.Client, method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.Method, nvim.type.vim.lsp.protocol.method.Registration>):String;
 
 	/**
 		 Get provider for a method to be registered dynamically.
@@ -524,24 +469,15 @@ package nvim.type.vim.lsp;
 		    | 'textDocument/semanticTokens'
 		```
 	**/
-	inline public function _registration_provider(self:nvim.type.vim.lsp.Client, method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.Method, nvim.type.vim.lsp.protocol.method.Registration>):String {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___registration_provider(self, method);
-	}
-
-	@:native("_remove_workspace_folder")
-	private extern function ___remove_workspace_folder(self:nvim.type.vim.lsp.Client, ?dir:String):Dynamic;
+	extern public function _registration_provider(method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.Method, nvim.type.vim.lsp.protocol.method.Registration>):String;
 
 	/**
 		 Remove a directory to the workspace folders.
 	**/
-	inline public function _remove_workspace_folder(self:nvim.type.vim.lsp.Client, ?dir:String):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___remove_workspace_folder(self, dir);
-	}
+	extern public function _remove_workspace_folder(?dir:String):Dynamic;
 
 	@:native("_resolve_handler")
-	private extern function ___resolve_handler(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.Method):Null<nvim.type.lsp.Handler>;
+	private extern function ___resolve_handler(method:nvim.type.vim.lsp.protocol.Method):Null<nvim.type.lsp.Handler>;
 
 	/**
 		 Returns the handler associated with an LSP method.
@@ -660,14 +596,10 @@ package nvim.type.vim.lsp;
 		    | 'window/showMessage'
 		```
 	**/
-	inline private function _resolve_handler(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.Method):Null<nvim.type.lsp.Handler> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
+	inline private function _resolve_handler(method:nvim.type.vim.lsp.protocol.Method):Null<nvim.type.lsp.Handler> {
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.Method> = method;
-		return ___resolve_handler(self, method);
+		return ___resolve_handler(method);
 	}
-
-	@:native("_restart")
-	private extern function ___restart(self:nvim.type.vim.lsp.Client, ?force:haxe.extern.EitherType<Bool, Int>):Dynamic;
 
 	/**
 		 Stops a client, then starts a new client with the same config and attached
@@ -677,22 +609,18 @@ package nvim.type.vim.lsp;
 		
 		                               (default: `self.exit_timeout`)
 	**/
-	inline public function _restart(self:nvim.type.vim.lsp.Client, ?force:haxe.extern.EitherType<Bool, Int>):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___restart(self, force);
-	}
+	extern public function _restart(?force:haxe.extern.EitherType<Bool, Int>):Dynamic;
 
 	@:native("_run_callbacks")
-	private extern function ___run_callbacks(self:nvim.type.vim.lsp.Client, cbs:lua.Table<Int, haxe.Constraints.Function>, error_id:Int, ___:haxe.Rest<Any>):Dynamic;
+	private extern function ___run_callbacks(cbs:lua.Table<Int, haxe.Constraints.Function>, error_id:Int, ___:haxe.Rest<Any>):Dynamic;
 
-	inline private function _run_callbacks(self:nvim.type.vim.lsp.Client, cbs:Array<haxe.Constraints.Function>, error_id:Int, ___:haxe.Rest<Any>):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
+	inline private function _run_callbacks(cbs:Array<haxe.Constraints.Function>, error_id:Int, ___:haxe.Rest<Any>):Dynamic {
 		final cbs:nvim.helper.Native.LuaArray<haxe.Constraints.Function> = cbs;
-		return ___run_callbacks(self, cbs, error_id, ...___);
+		return ___run_callbacks(cbs, error_id, ...___);
 	}
 
 	@:native("_server_request")
-	private extern function ___server_request(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.method.ServerToClient, params:lua.Table.AnyTable):nvim.helper.Multireturn<Any, Null<nvim.type.lsp.ResponseError>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function ___server_request(method:nvim.type.vim.lsp.protocol.method.ServerToClient, params:lua.Table.AnyTable):nvim.helper.Multireturn<Any, Null<nvim.type.lsp.ResponseError>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Handles a request from an LSP server by invoking the corresponding handler.
@@ -734,11 +662,10 @@ package nvim.type.vim.lsp;
 		    | 'window/showMessage'
 		```
 	**/
-	inline private function _server_request(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.method.ServerToClient, params:lua.Table.AnyTable):nvim.helper.Multireturn.Return2<Any, Null<nvim.type.lsp.ResponseError>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
+	inline private function _server_request(method:nvim.type.vim.lsp.protocol.method.ServerToClient, params:lua.Table.AnyTable):nvim.helper.Multireturn.Return2<Any, Null<nvim.type.lsp.ResponseError>> {
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.method.ServerToClient> = method;
 		final params:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = params;
-		return ___server_request(self, method, params);
+		return ___server_request(method, params);
 	}
 
 	/**
@@ -746,9 +673,6 @@ package nvim.type.vim.lsp;
 		 Timer for stop() with timeout.
 	**/
 	extern private var _shutdown_timer : Null<nvim.type.uv.UvTimerT>;
-
-	@:native("_supports_registration")
-	private extern function ___supports_registration(self:nvim.type.vim.lsp.Client, method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.Method, nvim.type.vim.lsp.protocol.method.Registration>):Bool;
 
 	/**
 		 Get options for a method that is registered dynamically.
@@ -866,36 +790,21 @@ package nvim.type.vim.lsp;
 		    | 'textDocument/semanticTokens'
 		```
 	**/
-	inline public function _supports_registration(self:nvim.type.vim.lsp.Client, method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.Method, nvim.type.vim.lsp.protocol.method.Registration>):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___supports_registration(self, method);
-	}
-
-	@:native("_text_document_did_close_handler")
-	private extern function ___text_document_did_close_handler(self:nvim.type.vim.lsp.Client, bufnr:Int):Dynamic;
+	extern public function _supports_registration(method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.Method, nvim.type.vim.lsp.protocol.method.Registration>):Bool;
 
 	/**
 		 Default handler for the 'textDocument/didClose' LSP notification.
 		
 		@*param* `bufnr` — Number of the buffer, or 0 for current
 	**/
-	inline public function _text_document_did_close_handler(self:nvim.type.vim.lsp.Client, bufnr:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___text_document_did_close_handler(self, bufnr);
-	}
-
-	@:native("_text_document_did_open_handler")
-	private extern function ___text_document_did_open_handler(self:nvim.type.vim.lsp.Client, bufnr:Int):Dynamic;
+	extern public function _text_document_did_close_handler(bufnr:Int):Dynamic;
 
 	/**
 		 Default handler for the 'textDocument/didOpen' LSP notification.
 		
 		@*param* `bufnr` — Number of the buffer, or 0 for current
 	**/
-	inline public function _text_document_did_open_handler(self:nvim.type.vim.lsp.Client, bufnr:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return ___text_document_did_open_handler(self, bufnr);
-	}
+	extern public function _text_document_did_open_handler(bufnr:Int):Dynamic;
 
 	/**
 		
@@ -905,21 +814,19 @@ package nvim.type.vim.lsp;
 	extern private var _trace : String;
 
 	@:native("_unregister")
-	private extern function ___unregister(self:nvim.type.vim.lsp.Client, unregistrations:lua.Table<Int, nvim.type.lsp.Unregistration>):Dynamic;
+	private extern function ___unregister(unregistrations:lua.Table<Int, nvim.type.lsp.Unregistration>):Dynamic;
 
-	inline public function _unregister(self:nvim.type.vim.lsp.Client, unregistrations:Array<nvim.type.lsp.Unregistration>):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
+	inline public function _unregister(unregistrations:Array<nvim.type.lsp.Unregistration>):Dynamic {
 		final unregistrations:nvim.helper.Native.LuaArray<nvim.type.lsp.Unregistration> = unregistrations;
-		return ___unregister(self, unregistrations);
+		return ___unregister(unregistrations);
 	}
 
 	@:native("_unregister_dynamic")
-	private extern function ___unregister_dynamic(self:nvim.type.vim.lsp.Client, unregistrations:lua.Table<Int, nvim.type.lsp.Unregistration>):Dynamic;
+	private extern function ___unregister_dynamic(unregistrations:lua.Table<Int, nvim.type.lsp.Unregistration>):Dynamic;
 
-	inline private function _unregister_dynamic(self:nvim.type.vim.lsp.Client, unregistrations:Array<nvim.type.lsp.Unregistration>):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
+	inline private function _unregister_dynamic(unregistrations:Array<nvim.type.lsp.Unregistration>):Dynamic {
 		final unregistrations:nvim.helper.Native.LuaArray<nvim.type.lsp.Unregistration> = unregistrations;
-		return ___unregister_dynamic(self, unregistrations);
+		return ___unregister_dynamic(unregistrations);
 	}
 
 	/**
@@ -927,9 +834,6 @@ package nvim.type.vim.lsp;
 		 Each buffer's last used `languageId`.
 	**/
 	extern public var attached_buffers : lua.Table<Int, String>;
-
-	@:native("cancel_request")
-	private extern function __cancel_request(self:nvim.type.vim.lsp.Client, id:Int):Bool;
 
 	/**
 		 Cancels a request with a given request id.
@@ -940,10 +844,7 @@ package nvim.type.vim.lsp;
 		
 		 @see |Client:notify()|
 	**/
-	inline public function cancel_request(self:nvim.type.vim.lsp.Client, id:Int):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return __cancel_request(self, id);
-	}
+	extern public function cancel_request(id:Int):Bool;
 
 	/**
 		
@@ -982,7 +883,7 @@ package nvim.type.vim.lsp;
 	extern public var dynamic_capabilities : nvim.type.lsp.DynamicCapabilities;
 
 	@:native("exec_cmd")
-	private extern function __exec_cmd(self:nvim.type.vim.lsp.Client, cmd:nvim.type.lsp.Command, ?context:{ @:optional
+	private extern function __exec_cmd(cmd:nvim.type.lsp.Command, ?context:{ @:optional
 	var bufnr : Null<Int>; }, ?handler:nvim.type.lsp.Handler):Dynamic;
 
 	/**
@@ -991,14 +892,13 @@ package nvim.type.vim.lsp;
 		
 		@*param* `handler` — only called if a server command
 	**/
-	inline public function exec_cmd(self:nvim.type.vim.lsp.Client, cmd:nvim.type.lsp.Command, ?context:{ @:optional
+	inline public function exec_cmd(cmd:nvim.type.lsp.Command, ?context:{ @:optional
 	var bufnr : Null<Int>; }, ?handler:nvim.type.lsp.Handler):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
 		final cmd:nvim.helper.Native.LuaObject<nvim.type.lsp.Command> = cmd;
 		final context:nvim.helper.Native.LuaObject<{ @:optional
 var bufnr : Null<Int>; }> = context;
 		final handler:nvim.helper.Native.LuaObject<nvim.type.lsp.Handler> = handler;
-		return __exec_cmd(self, cmd, context, handler);
+		return __exec_cmd(cmd, context, handler);
 	}
 
 	/**
@@ -1033,21 +933,12 @@ var bufnr : Null<Int>; }> = context;
 	**/
 	extern public var id : Int;
 
-	@:native("initialize")
-	private extern function __initialize(self:nvim.type.vim.lsp.Client):Dynamic;
-
 	/**
 		 @nodoc
 	**/
-	inline public function initialize(self:nvim.type.vim.lsp.Client):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return __initialize(self);
-	}
+	extern public function initialize():Dynamic;
 
 	extern public var initialized : Null<Bool>;
-
-	@:native("is_stopped")
-	private extern function __is_stopped(self:nvim.type.vim.lsp.Client):Bool;
 
 	/**
 		 Checks whether a client is stopped.
@@ -1056,10 +947,7 @@ var bufnr : Null<Int>; }> = context;
 		
 		 stopped; false otherwise
 	**/
-	inline public function is_stopped(self:nvim.type.vim.lsp.Client):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return __is_stopped(self);
-	}
+	extern public function is_stopped():Bool;
 
 	/**
 		
@@ -1068,7 +956,7 @@ var bufnr : Null<Int>; }> = context;
 	extern public var name : String;
 
 	@:native("notify")
-	private extern function __notify(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Notification, ?params:lua.Table.AnyTable, ?bufnr:Int):Bool;
+	private extern function __notify(method:nvim.type.vim.lsp.protocol.method.clienttoserver.Notification, ?params:lua.Table.AnyTable, ?bufnr:Int):Bool;
 
 	/**
 		 Sends a notification to an LSP server.
@@ -1109,11 +997,10 @@ var bufnr : Null<Int>; }> = context;
 		    | 'workspace/didRenameFiles'
 		```
 	**/
-	inline public function notify(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Notification, ?params:lua.Table.AnyTable, ?bufnr:Int):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
+	inline public function notify(method:nvim.type.vim.lsp.protocol.method.clienttoserver.Notification, ?params:lua.Table.AnyTable, ?bufnr:Int):Bool {
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.method.clienttoserver.Notification> = method;
 		final params:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = params;
-		return __notify(self, method, params, bufnr);
+		return __notify(method, params, bufnr);
 	}
 
 	/**
@@ -1122,19 +1009,13 @@ var bufnr : Null<Int>; }> = context;
 	**/
 	extern public var offset_encoding : String;
 
-	@:native("on_attach")
-	private extern function __on_attach(self:nvim.type.vim.lsp.Client, bufnr:Int):Dynamic;
-
 	/**
 		 Runs the on_attach function from the client's config if it was defined.
 		 Useful for buffer-local setup.
 		
 		@*param* `bufnr` — Buffer number
 	**/
-	inline public function on_attach(self:nvim.type.vim.lsp.Client, bufnr:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return __on_attach(self, bufnr);
-	}
+	extern public function on_attach(bufnr:Int):Dynamic;
 
 	/**
 		
@@ -1146,7 +1027,7 @@ var bufnr : Null<Int>; }> = context;
 	extern private var registrations : lua.Table<String, lua.Table<Int, nvim.type.lsp.Registration>>;
 
 	@:native("request")
-	private extern function __request(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:lua.Table.AnyTable, ?handler:nvim.type.lsp.Handler, ?bufnr:Int):nvim.helper.Multireturn<Bool, Null<Int>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __request(method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:lua.Table.AnyTable, ?handler:nvim.type.lsp.Handler, ?bufnr:Int):nvim.helper.Multireturn<Bool, Null<Int>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Sends a request to the server.
@@ -1232,16 +1113,15 @@ var bufnr : Null<Int>; }> = context;
 		    | 'workspace/willRenameFiles'
 		```
 	**/
-	inline public function request(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:lua.Table.AnyTable, ?handler:nvim.type.lsp.Handler, ?bufnr:Int):nvim.helper.Multireturn.Return2<Bool, Null<Int>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
+	inline public function request(method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:lua.Table.AnyTable, ?handler:nvim.type.lsp.Handler, ?bufnr:Int):nvim.helper.Multireturn.Return2<Bool, Null<Int>> {
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.method.clienttoserver.Request> = method;
 		final params:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = params;
 		final handler:nvim.helper.Native.LuaObject<nvim.type.lsp.Handler> = handler;
-		return __request(self, method, params, handler, bufnr);
+		return __request(method, params, handler, bufnr);
 	}
 
 	@:native("request_sync")
-	private extern function __request_sync(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, params:lua.Table.AnyTable, ?timeout_ms:Int, ?bufnr:Int):nvim.helper.Multireturn<Null<{ @:optional
+	private extern function __request_sync(method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, params:lua.Table.AnyTable, ?timeout_ms:Int, ?bufnr:Int):nvim.helper.Multireturn<Null<{ @:optional
 	var err : Null<nvim.type.lsp.ResponseError>; var result : Any; }>, Null<String>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -1328,12 +1208,11 @@ var bufnr : Null<Int>; }> = context;
 		    | 'workspace/willRenameFiles'
 		```
 	**/
-	inline public function request_sync(self:nvim.type.vim.lsp.Client, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, params:lua.Table.AnyTable, ?timeout_ms:Int, ?bufnr:Int):nvim.helper.Multireturn.Return2<Null<{ @:optional
+	inline public function request_sync(method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, params:lua.Table.AnyTable, ?timeout_ms:Int, ?bufnr:Int):nvim.helper.Multireturn.Return2<Null<{ @:optional
 	var err : Null<nvim.type.lsp.ResponseError>; var result : Any; }>, Null<String>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.method.clienttoserver.Request> = method;
 		final params:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = params;
-		return __request_sync(self, method, params, timeout_ms, bufnr);
+		return __request_sync(method, params, timeout_ms, bufnr);
 	}
 
 	/**
@@ -1378,9 +1257,6 @@ var bufnr : Null<Int>; }> = context;
 	**/
 	extern public var settings : nvim.type.lsp.LSPObject;
 
-	@:native("stop")
-	private extern function __stop(self:nvim.type.vim.lsp.Client, ?force:haxe.extern.EitherType<Bool, Int>):Dynamic;
-
 	/**
 		 Stops a client, optionally with force after a timeout.
 		
@@ -1399,13 +1275,7 @@ var bufnr : Null<Int>; }> = context;
 		 - `true`: Force-stop after "shutdown" request.
 		 - number: Wait up to `force` milliseconds before force-stop.
 	**/
-	inline public function stop(self:nvim.type.vim.lsp.Client, ?force:haxe.extern.EitherType<Bool, Int>):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return __stop(self, force);
-	}
-
-	@:native("supports_method")
-	private extern function __supports_method(self:nvim.type.vim.lsp.Client, method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.method.ClientToServer, nvim.type.vim.lsp.protocol.method.Registration>, ?bufnr:Int):Bool;
+	extern public function stop(?force:haxe.extern.EitherType<Bool, Int>):Dynamic;
 
 	/**
 		 Checks if a client supports a given method.
@@ -1500,19 +1370,13 @@ var bufnr : Null<Int>; }> = context;
 		    | 'textDocument/semanticTokens'
 		```
 	**/
-	inline public function supports_method(self:nvim.type.vim.lsp.Client, method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.method.ClientToServer, nvim.type.vim.lsp.protocol.method.Registration>, ?bufnr:Int):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return __supports_method(self, method, bufnr);
-	}
+	extern public function supports_method(method:haxe.extern.EitherType<nvim.type.vim.lsp.protocol.method.ClientToServer, nvim.type.vim.lsp.protocol.method.Registration>, ?bufnr:Int):Bool;
 
 	/**
 		
 		 See [vim.lsp.ClientConfig].
 	**/
 	extern public var workspace_folders : Null<lua.Table<Int, nvim.type.lsp.WorkspaceFolder>>;
-
-	@:native("write_error")
-	private extern function __write_error(self:nvim.type.vim.lsp.Client, code:Int, err:Any):Dynamic;
 
 	/**
 		 Logs the given error to the LSP log and to the error buffer.
@@ -1521,9 +1385,6 @@ var bufnr : Null<Int>; }> = context;
 		
 		@*param* `err` — Error arguments
 	**/
-	inline private function write_error(self:nvim.type.vim.lsp.Client, code:Int, err:Any):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = self;
-		return __write_error(self, code, err);
-	}
+	extern private function write_error(code:Int, err:Any):Dynamic;
 
 }

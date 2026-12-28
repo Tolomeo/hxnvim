@@ -37,38 +37,20 @@ package nvim.type.vim.treesitter;
 
 	extern public var bufnr : Int;
 
-	@:native("destroy")
-	private extern function __destroy(self:nvim.type.vim.treesitter.Highlighter):Dynamic;
-
 	/**
 		 @nodoc
 		 Removes all internal references to the highlighter
 	**/
-	inline public function destroy(self:nvim.type.vim.treesitter.Highlighter):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.Highlighter> = self;
-		return __destroy(self);
-	}
+	extern public function destroy():Dynamic;
 
-	@:native("for_each_highlight_state")
-	private extern function __for_each_highlight_state(self:nvim.type.vim.treesitter.Highlighter, fn:(state:nvim.type.vim.treesitter.highlighter.State) -> Dynamic):Dynamic;
-
-	inline private function for_each_highlight_state(self:nvim.type.vim.treesitter.Highlighter, fn:(state:nvim.type.vim.treesitter.highlighter.State) -> Dynamic):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.Highlighter> = self;
-		return __for_each_highlight_state(self, fn);
-	}
-
-	@:native("get_query")
-	private extern function __get_query(self:nvim.type.vim.treesitter.Highlighter, lang:String):nvim.type.vim.treesitter.highlighter.Query;
+	extern private function for_each_highlight_state(fn:(state:nvim.type.vim.treesitter.highlighter.State) -> Dynamic):Dynamic;
 
 	/**
 		 Gets the query used for @param lang
 		
 		@*param* `lang` — Language used by the highlighter.
 	**/
-	inline public function get_query(self:nvim.type.vim.treesitter.Highlighter, lang:String):nvim.type.vim.treesitter.highlighter.Query {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.Highlighter> = self;
-		return __get_query(self, lang);
-	}
+	extern public function get_query(lang:String):nvim.type.vim.treesitter.highlighter.Query;
 
 	@:luaDotMethod
 	@:native("new")
@@ -92,21 +74,14 @@ package nvim.type.vim.treesitter;
 	}
 
 	@:native("on_changedtree")
-	private extern function __on_changedtree(self:nvim.type.vim.treesitter.Highlighter, changes:lua.Table<Int, nvim.type.Range6>):Dynamic;
+	private extern function __on_changedtree(changes:lua.Table<Int, nvim.type.Range6>):Dynamic;
 
-	inline private function on_changedtree(self:nvim.type.vim.treesitter.Highlighter, changes:Array<nvim.type.Range6>):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.Highlighter> = self;
+	inline private function on_changedtree(changes:Array<nvim.type.Range6>):Dynamic {
 		final changes:nvim.helper.Native.LuaArray<nvim.type.Range6> = changes;
-		return __on_changedtree(self, changes);
+		return __on_changedtree(changes);
 	}
 
-	@:native("on_detach")
-	private extern function __on_detach(self:nvim.type.vim.treesitter.Highlighter):Dynamic;
-
-	inline private function on_detach(self:nvim.type.vim.treesitter.Highlighter):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.Highlighter> = self;
-		return __on_detach(self);
-	}
+	extern private function on_detach():Dynamic;
 
 	extern private var orig_spelloptions : String;
 
@@ -115,16 +90,10 @@ package nvim.type.vim.treesitter;
 	**/
 	extern public var parsing : Bool;
 
-	@:native("prepare_highlight_states")
-	private extern function __prepare_highlight_states(self:nvim.type.vim.treesitter.Highlighter, srow:Int, erow:Int):Dynamic;
-
 	/**
 		@*param* `erow` — exclusive
 	**/
-	inline private function prepare_highlight_states(self:nvim.type.vim.treesitter.Highlighter, srow:Int, erow:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.Highlighter> = self;
-		return __prepare_highlight_states(self, srow, erow);
-	}
+	extern private function prepare_highlight_states(srow:Int, erow:Int):Dynamic;
 
 	extern private var redraw_count : Int;
 

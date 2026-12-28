@@ -32,7 +32,6 @@ private class SymbolParser {
 }
 
 class FunctionSymbolParser extends SymbolParser {
-	// TODO: support for generic values referencing previous generics?
 	function parseParams(params:Array<Json>) {
 		return params.map(param -> {
 			final name = param.select('name').string();
@@ -65,6 +64,18 @@ class FunctionSymbolParser extends SymbolParser {
 	public function parse() {
 		final params = this.parseParams(this.origin.select('generics').array());
 		final functionType = new FunctionTypeParser(this.origin, params).parse();
+
+		// Removing the "self" receiver argument when the function is a method
+		if (this.meta.contains(SymbolMeta.Method)) {
+			functionType.args = switch (functionType.args) {
+				case []: functionType.args;
+				case args: switch (args[0].name) {
+						case "self": args.slice(1);
+						case n: args;
+					}
+			}
+		}
+
 		final overloads = this.parseOverloads(this.origin.select('overloads').array(), params);
 
 		return {

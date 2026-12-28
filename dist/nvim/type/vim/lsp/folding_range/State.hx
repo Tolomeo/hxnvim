@@ -26,13 +26,7 @@ package nvim.type.vim.lsp.folding_range;
 	**/
 	extern public var client_state : lua.Table<Int, lua.Table<Int, nvim.type.lsp.FoldingRange>>;
 
-	@:native("destroy")
-	private extern function __destroy(self:nvim.type.vim.lsp.folding_range.State):Dynamic;
-
-	inline public function destroy(self:nvim.type.vim.lsp.folding_range.State):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.folding_range.State> = self;
-		return __destroy(self);
-	}
+	extern public function destroy():Dynamic;
 
 	@:native("enable")
 	@:luaDotMethod
@@ -55,19 +49,13 @@ package nvim.type.vim.lsp.folding_range;
 		return __enable(name, enable, filter);
 	}
 
-	@:native("evaluate")
-	private extern function __evaluate(self:nvim.type.vim.lsp.folding_range.State):Dynamic;
-
 	/**
 		 Re-evaluate the cached foldinfo in the buffer.
 	**/
-	inline public function evaluate(self:nvim.type.vim.lsp.folding_range.State):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.folding_range.State> = self;
-		return __evaluate(self);
-	}
+	extern public function evaluate():Dynamic;
 
 	@:native("foldclose")
-	private extern function __foldclose(self:nvim.type.vim.lsp.folding_range.State, kind:nvim.type.lsp.FoldingRangeKind, winid:Int):Dynamic;
+	private extern function __foldclose(kind:nvim.type.lsp.FoldingRangeKind, winid:Int):Dynamic;
 
 	/**
 		```lua
@@ -78,24 +66,22 @@ package nvim.type.vim.lsp.folding_range;
 		    | "region" -- Region
 		```
 	**/
-	inline public function foldclose(self:nvim.type.vim.lsp.folding_range.State, kind:nvim.type.lsp.FoldingRangeKind, winid:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.folding_range.State> = self;
+	inline public function foldclose(kind:nvim.type.lsp.FoldingRangeKind, winid:Int):Dynamic {
 		final kind:nvim.helper.Native.LuaObject<nvim.type.lsp.FoldingRangeKind> = kind;
-		return __foldclose(self, kind, winid);
+		return __foldclose(kind, winid);
 	}
 
 	@:native("handler")
-	private extern function __handler(self:nvim.type.vim.lsp.folding_range.State, ?err:nvim.type.lsp.ResponseError, ?result:lua.Table<Int, nvim.type.lsp.FoldingRange>, ctx:nvim.type.lsp.HandlerContext):Dynamic;
+	private extern function __handler(?err:nvim.type.lsp.ResponseError, ?result:lua.Table<Int, nvim.type.lsp.FoldingRange>, ctx:nvim.type.lsp.HandlerContext):Dynamic;
 
 	/**
 		@*param* `ctx` — , config?: table
 	**/
-	inline public function handler(self:nvim.type.vim.lsp.folding_range.State, ?err:nvim.type.lsp.ResponseError, ?result:Array<nvim.type.lsp.FoldingRange>, ctx:nvim.type.lsp.HandlerContext):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.folding_range.State> = self;
+	inline public function handler(?err:nvim.type.lsp.ResponseError, ?result:Array<nvim.type.lsp.FoldingRange>, ctx:nvim.type.lsp.HandlerContext):Dynamic {
 		final err:nvim.helper.Native.LuaObject<nvim.type.lsp.ResponseError> = err;
 		final result:nvim.helper.Native.LuaArray<nvim.type.lsp.FoldingRange> = result;
 		final ctx:nvim.helper.Native.LuaObject<nvim.type.lsp.HandlerContext> = ctx;
-		return __handler(self, err, result, ctx);
+		return __handler(err, result, ctx);
 	}
 
 	@:native("is_enabled")
@@ -122,49 +108,31 @@ package nvim.type.vim.lsp.folding_range;
 	extern public var method : String;
 
 	@:native("multi_handler")
-	private extern function __multi_handler(self:nvim.type.vim.lsp.folding_range.State, results:lua.Table<Int, { @:optional
+	private extern function __multi_handler(results:lua.Table<Int, { @:optional
 	var err : Null<nvim.type.lsp.ResponseError>; @:optional
 	var result : Null<lua.Table<Int, nvim.type.lsp.FoldingRange>>; }>, ctx:nvim.type.lsp.HandlerContext):Dynamic;
 
-	inline public function multi_handler(self:nvim.type.vim.lsp.folding_range.State, results:lua.Table<Int, { @:optional
+	inline public function multi_handler(results:lua.Table<Int, { @:optional
 	var err : Null<nvim.type.lsp.ResponseError>; @:optional
 	var result : Null<lua.Table<Int, nvim.type.lsp.FoldingRange>>; }>, ctx:nvim.type.lsp.HandlerContext):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.folding_range.State> = self;
 		final ctx:nvim.helper.Native.LuaObject<nvim.type.lsp.HandlerContext> = ctx;
-		return __multi_handler(self, results, ctx);
+		return __multi_handler(results, ctx);
 	}
 
 	extern public var name : String;
 
-	@:native("new")
-	private extern function __new_(self:nvim.type.vim.lsp.folding_range.State, bufnr:Int):nvim.type.vim.lsp.folding_range.State;
-
 	/**
 		 Initialize `state` and event hooks, then request folding ranges.
 	**/
-	inline public function new_(self:nvim.type.vim.lsp.folding_range.State, bufnr:Int):nvim.type.vim.lsp.folding_range.State {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.folding_range.State> = self;
-		return __new_(self, bufnr);
-	}
+	@:native("new")
+	extern public function new_(bufnr:Int):nvim.type.vim.lsp.folding_range.State;
 
-	@:native("on_attach")
-	private extern function __on_attach(self:nvim.type.vim.lsp.folding_range.State, client_id:Int):Dynamic;
+	extern public function on_attach(client_id:Int):Dynamic;
 
-	inline public function on_attach(self:nvim.type.vim.lsp.folding_range.State, client_id:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.folding_range.State> = self;
-		return __on_attach(self, client_id);
-	}
-
-	@:native("on_detach")
-	private extern function __on_detach(self:nvim.type.vim.lsp.folding_range.State, client_id:Int):Dynamic;
-
-	inline public function on_detach(self:nvim.type.vim.lsp.folding_range.State, client_id:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.folding_range.State> = self;
-		return __on_detach(self, client_id);
-	}
+	extern public function on_detach(client_id:Int):Dynamic;
 
 	@:native("refresh")
-	private extern function __refresh(self:nvim.type.vim.lsp.folding_range.State, ?client:nvim.type.vim.lsp.Client):Dynamic;
+	private extern function __refresh(?client:nvim.type.vim.lsp.Client):Dynamic;
 
 	/**
 		 Request `textDocument/foldingRange` from the server.
@@ -172,19 +140,12 @@ package nvim.type.vim.lsp.folding_range;
 		
 		@*param* `client` — The client whose server supports `foldingRange`.
 	**/
-	inline public function refresh(self:nvim.type.vim.lsp.folding_range.State, ?client:nvim.type.vim.lsp.Client):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.folding_range.State> = self;
+	inline public function refresh(?client:nvim.type.vim.lsp.Client):Dynamic {
 		final client:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = client;
-		return __refresh(self, client);
+		return __refresh(client);
 	}
 
-	@:native("reset")
-	private extern function __reset(self:nvim.type.vim.lsp.folding_range.State):Dynamic;
-
-	inline public function reset(self:nvim.type.vim.lsp.folding_range.State):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.folding_range.State> = self;
-		return __reset(self);
-	}
+	extern public function reset():Dynamic;
 
 	/**
 		>

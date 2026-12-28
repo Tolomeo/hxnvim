@@ -6,27 +6,12 @@ package nvim.type.ts;
 	(2) evaluate foldexpr for each window, which reads from the cache (`foldupdate`)
 **/
 @:structInit class FoldInfo {
-	@:native("add_range")
-	private extern function __add_range(self:nvim.type.ts.FoldInfo, srow:Int, erow:Int):Dynamic;
-
 	/**
 		@*param* `erow` — 0-indexed, exclusive
 	**/
-	inline private function add_range(self:nvim.type.ts.FoldInfo, srow:Int, erow:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ts.FoldInfo> = self;
-		return __add_range(self, srow, erow);
-	}
+	extern private function add_range(srow:Int, erow:Int):Dynamic;
 
-	@:native("do_foldupdate")
-	private extern function __do_foldupdate(self:nvim.type.ts.FoldInfo, bufnr:Any):Dynamic;
-
-	inline private function do_foldupdate(self:nvim.type.ts.FoldInfo, bufnr:Any):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ts.FoldInfo> = self;
-		return __do_foldupdate(self, bufnr);
-	}
-
-	@:native("foldupdate")
-	private extern function __foldupdate(self:nvim.type.ts.FoldInfo, bufnr:Any, srow:Int, erow:Int):Dynamic;
+	extern private function do_foldupdate(bufnr:Any):Dynamic;
 
 	/**
 		 Update the folds in the windows that contain the buffer and use expr foldmethod (assuming that
@@ -37,10 +22,7 @@ package nvim.type.ts;
 		
 		@*param* `erow` — 0-indexed, exclusive
 	**/
-	inline private function foldupdate(self:nvim.type.ts.FoldInfo, bufnr:Any, srow:Int, erow:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ts.FoldInfo> = self;
-		return __foldupdate(self, bufnr, srow, erow);
-	}
+	extern private function foldupdate(bufnr:Any, srow:Int, erow:Int):Dynamic;
 
 	/**
 		
@@ -76,15 +58,9 @@ package nvim.type.ts;
 	**/
 	extern public var parser : Null<nvim.type.vim.treesitter.LanguageTree>;
 
-	@:native("remove_range")
-	private extern function __remove_range(self:nvim.type.ts.FoldInfo, srow:Int, erow:Int):Dynamic;
-
 	/**
 		@*param* `erow` — 0-indexed, exclusive
 	**/
-	inline private function remove_range(self:nvim.type.ts.FoldInfo, srow:Int, erow:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ts.FoldInfo> = self;
-		return __remove_range(self, srow, erow);
-	}
+	extern private function remove_range(srow:Int, erow:Int):Dynamic;
 
 }

@@ -4,21 +4,17 @@ package nvim.type.vim;
 	extern private var _state : nvim.type.vim.SystemState;
 
 	@:native("_timeout")
-	private extern function ___timeout(self:nvim.type.vim.SystemObj, ?signal:nvim.type.vim.SystemSig):Dynamic;
+	private extern function ___timeout(?signal:nvim.type.vim.SystemSig):Dynamic;
 
-	inline private function _timeout(self:nvim.type.vim.SystemObj, ?signal:nvim.type.vim.SystemSig):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.SystemObj> = self;
+	inline private function _timeout(?signal:nvim.type.vim.SystemSig):Dynamic {
 		final signal:nvim.helper.Native.LuaObject<nvim.type.vim.SystemSig> = signal;
-		return ___timeout(self, signal);
+		return ___timeout(signal);
 	}
 
 	/**
 		Command name and args
 	**/
 	extern public var cmd : lua.Table<Int, String>;
-
-	@:native("is_closing")
-	private extern function __is_closing(self:nvim.type.vim.SystemObj):Bool;
 
 	/**
 		 Checks if the process handle is closing or already closed.
@@ -27,13 +23,7 @@ package nvim.type.vim;
 		 `nil` or is in the process of closing. It is useful for determining
 		 whether it is safe to perform operations on the process handle.
 	**/
-	inline public function is_closing(self:nvim.type.vim.SystemObj):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.SystemObj> = self;
-		return __is_closing(self);
-	}
-
-	@:native("kill")
-	private extern function __kill(self:nvim.type.vim.SystemObj, signal:haxe.extern.EitherType<String, Int>):Dynamic;
+	extern public function is_closing():Bool;
 
 	/**
 		 Sends a signal to the process.
@@ -48,18 +38,12 @@ package nvim.type.vim;
 		
 		@*param* `signal` — Signal to send to the process. See |luv-constants|.
 	**/
-	inline public function kill(self:nvim.type.vim.SystemObj, signal:haxe.extern.EitherType<String, Int>):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.SystemObj> = self;
-		return __kill(self, signal);
-	}
+	extern public function kill(signal:haxe.extern.EitherType<String, Int>):Dynamic;
 
 	/**
 		Process ID
 	**/
 	extern public var pid : Int;
-
-	@:native("wait")
-	private extern function __wait(self:nvim.type.vim.SystemObj, ?timeout:Int):nvim.type.vim.SystemCompleted;
 
 	/**
 		 Waits for the process to complete or until the specified timeout elapses.
@@ -79,13 +63,7 @@ package nvim.type.vim;
 		 print(result.code, result.signal, result.stdout, result.stderr)
 		 ```
 	**/
-	inline public function wait(self:nvim.type.vim.SystemObj, ?timeout:Int):nvim.type.vim.SystemCompleted {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.SystemObj> = self;
-		return __wait(self, timeout);
-	}
-
-	@:native("write")
-	private extern function __write(self:nvim.type.vim.SystemObj, ?data:Null<haxe.extern.EitherType<String, lua.Table<Int, String>>>):Dynamic;
+	extern public function wait(?timeout:Int):nvim.type.vim.SystemCompleted;
 
 	/**
 		 Writes data to the stdin of the process or closes stdin.
@@ -105,9 +83,6 @@ package nvim.type.vim;
 		 obj:write(nil) -- closes stdin
 		 ```
 	**/
-	inline public function write(self:nvim.type.vim.SystemObj, ?data:Null<haxe.extern.EitherType<String, lua.Table<Int, String>>>):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.SystemObj> = self;
-		return __write(self, data);
-	}
+	extern public function write(?data:Null<haxe.extern.EitherType<String, lua.Table<Int, String>>>):Dynamic;
 
 }

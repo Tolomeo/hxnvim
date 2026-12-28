@@ -11,11 +11,10 @@ package nvim.type;
 	}
 
 	@:native("info")
-	private extern function __info(self:nvim.type.TSQueryMatch):nvim.helper.Multireturn<Int, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __info():nvim.helper.Multireturn<Int, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
-	inline public function info(self:nvim.type.TSQueryMatch):nvim.helper.Multireturn.Return2<Int, Int> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.TSQueryMatch> = self;
-		return __info(self);
+	inline public function info():nvim.helper.Multireturn.Return2<Int, Int> {
+		return __info();
 	}
 
 }

@@ -9,7 +9,7 @@ package nvim.type.uv;
 **/
 @:structInit class UvUdpT {
 	@:native("bind")
-	private extern function __bind(self:nvim.type.uv.UvUdpT, host:String, port:Float, ?flags:nvim.type.uv.udp_bind.Flags):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __bind(host:String, port:Float, ?flags:nvim.type.uv.udp_bind.Flags):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Bind the UDP handle to an IP address and port. Any `flags` are set with a table
@@ -129,14 +129,10 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function bind(self:nvim.type.uv.UvUdpT, host:String, port:Float, ?flags:nvim.type.uv.udp_bind.Flags):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
+	inline public function bind(host:String, port:Float, ?flags:nvim.type.uv.udp_bind.Flags):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
 		final flags:nvim.helper.Native.LuaObject<nvim.type.uv.udp_bind.Flags> = flags;
-		return __bind(self, host, port, flags);
+		return __bind(host, port, flags);
 	}
-
-	@:native("close")
-	private extern function __close(self:nvim.type.uv.UvHandleT, ?callback:() -> Dynamic):Dynamic;
 
 	/**
 		 Request handle to be closed. `callback` will be called asynchronously after this
@@ -149,13 +145,10 @@ package nvim.type.uv;
 		 In-progress requests, like `uv_connect_t` or `uv_write_t`, are cancelled and
 		 have their callbacks called asynchronously with `ECANCELED`.
 	**/
-	inline public function close(self:nvim.type.uv.UvHandleT, ?callback:() -> Dynamic):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __close(self, callback);
-	}
+	extern public function close(?callback:() -> Dynamic):Dynamic;
 
 	@:native("connect")
-	private extern function __connect(self:nvim.type.uv.UvUdpT, host:String, port:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __connect(host:String, port:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Associate the UDP handle to a remote address and port, so every message sent by
@@ -251,13 +244,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function connect(self:nvim.type.uv.UvUdpT, host:String, port:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __connect(self, host, port);
+	inline public function connect(host:String, port:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __connect(host, port);
 	}
 
 	@:native("fileno")
-	private extern function __fileno(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __fileno():nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets the platform dependent file descriptor equivalent.
@@ -355,47 +347,33 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function fileno(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __fileno(self);
+	inline public function fileno():nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __fileno();
 	}
-
-	@:native("get_send_queue_count")
-	private extern function __get_send_queue_count(self:nvim.type.uv.UvUdpT):Int;
 
 	/**
 		 Returns the handle's send queue count.
 	**/
-	inline public function get_send_queue_count(self:nvim.type.uv.UvUdpT):Int {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __get_send_queue_count(self);
-	}
-
-	@:native("get_send_queue_size")
-	private extern function __get_send_queue_size(self:nvim.type.uv.UvUdpT):Int;
+	extern public function get_send_queue_count():Int;
 
 	/**
 		 Returns the handle's send queue size.
 	**/
-	inline public function get_send_queue_size(self:nvim.type.uv.UvUdpT):Int {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __get_send_queue_size(self);
-	}
+	extern public function get_send_queue_size():Int;
 
 	@:native("get_type")
-	private extern function __get_type(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<String, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __get_type():nvim.helper.Multireturn<String, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns the name of the struct for a given handle (e.g. `"pipe"` for `uv_pipe_t`)
 		 and the libuv enum integer for the handle's type (`uv_handle_type`).
 	**/
-	inline public function get_type(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return2<String, Int> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __get_type(self);
+	inline public function get_type():nvim.helper.Multireturn.Return2<String, Int> {
+		return __get_type();
 	}
 
 	@:native("getpeername")
-	private extern function __getpeername(self:nvim.type.uv.UvUdpT):nvim.helper.Multireturn<Null<nvim.type.uv.Socketinfo>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __getpeername():nvim.helper.Multireturn<Null<nvim.type.uv.Socketinfo>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Get the remote IP and port of the UDP handle on connected UDP handles.
@@ -484,13 +462,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function getpeername(self:nvim.type.uv.UvUdpT):nvim.helper.Multireturn.Return3<Null<nvim.type.uv.Socketinfo>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __getpeername(self);
+	inline public function getpeername():nvim.helper.Multireturn.Return3<Null<nvim.type.uv.Socketinfo>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __getpeername();
 	}
 
 	@:native("getsockname")
-	private extern function __getsockname(self:nvim.type.uv.UvUdpT):nvim.helper.Multireturn<Null<nvim.type.uv.Socketinfo>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __getsockname():nvim.helper.Multireturn<Null<nvim.type.uv.Socketinfo>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Get the local IP and port of the UDP handle.
@@ -579,13 +556,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function getsockname(self:nvim.type.uv.UvUdpT):nvim.helper.Multireturn.Return3<Null<nvim.type.uv.Socketinfo>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __getsockname(self);
+	inline public function getsockname():nvim.helper.Multireturn.Return3<Null<nvim.type.uv.Socketinfo>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __getsockname();
 	}
 
 	@:native("has_ref")
-	private extern function __has_ref(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __has_ref():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns `true` if the handle referenced, `false` if not.
@@ -674,13 +650,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function has_ref(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __has_ref(self);
+	inline public function has_ref():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __has_ref();
 	}
 
 	@:native("is_active")
-	private extern function __is_active(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __is_active():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns `true` if the handle is active, `false` if it's inactive. What "active”
@@ -783,13 +758,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function is_active(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __is_active(self);
+	inline public function is_active():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __is_active();
 	}
 
 	@:native("is_closing")
-	private extern function __is_closing(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __is_closing():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns `true` if the handle is closing or closed, `false` otherwise.
@@ -881,13 +855,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function is_closing(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __is_closing(self);
+	inline public function is_closing():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __is_closing();
 	}
 
 	@:native("open")
-	private extern function __open(self:nvim.type.uv.UvUdpT, fd:Int, ?flags:haxe.extern.EitherType<Int, { @:optional
+	private extern function __open(fd:Int, ?flags:haxe.extern.EitherType<Int, { @:optional
 	var reuseaddr : Null<Bool>; @:optional
 	var reuseport : Null<Bool>; }>):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
@@ -993,15 +966,14 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function open(self:nvim.type.uv.UvUdpT, fd:Int, ?flags:haxe.extern.EitherType<Int, { @:optional
+	inline public function open(fd:Int, ?flags:haxe.extern.EitherType<Int, { @:optional
 	var reuseaddr : Null<Bool>; @:optional
 	var reuseport : Null<Bool>; }>):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __open(self, fd, flags);
+		return __open(fd, flags);
 	}
 
 	@:native("recv_buffer_size")
-	private extern function __recv_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __recv_buffer_size(?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets or sets the size of the receive buffer that the operating system uses for
@@ -1099,13 +1071,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function recv_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __recv_buffer_size(self, size);
+	inline public function recv_buffer_size(?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __recv_buffer_size(size);
 	}
 
 	@:native("recv_start")
-	private extern function __recv_start(self:nvim.type.uv.UvUdpT, callback:nvim.type.uv.udp_recv_start.Callback):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __recv_start(callback:nvim.type.uv.udp_recv_start.Callback):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Prepare for receiving data. If the socket has not previously been bound with
@@ -1201,14 +1172,13 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function recv_start(self:nvim.type.uv.UvUdpT, callback:nvim.type.uv.udp_recv_start.Callback):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
+	inline public function recv_start(callback:nvim.type.uv.udp_recv_start.Callback):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
 		final callback:nvim.helper.Native.LuaObject<nvim.type.uv.udp_recv_start.Callback> = callback;
-		return __recv_start(self, callback);
+		return __recv_start(callback);
 	}
 
 	@:native("recv_stop")
-	private extern function __recv_stop(self:nvim.type.uv.UvUdpT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __recv_stop():nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Stop listening for incoming datagrams.
@@ -1300,25 +1270,18 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function recv_stop(self:nvim.type.uv.UvUdpT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __recv_stop(self);
+	inline public function recv_stop():nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __recv_stop();
 	}
-
-	@:native("ref")
-	private extern function __ref(self:nvim.type.uv.UvHandleT):Dynamic;
 
 	/**
 		 Reference the given handle. References are idempotent, that is, if a handle is
 		 already referenced calling this function again will have no effect.
 	**/
-	inline public function ref(self:nvim.type.uv.UvHandleT):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __ref(self);
-	}
+	extern public function ref():Dynamic;
 
 	@:native("send")
-	private extern function __send(self:nvim.type.uv.UvUdpT, data:nvim.type.uv.Buffer, host:String, port:Int, callback:(?err:String) -> Dynamic):nvim.helper.Multireturn<Null<nvim.type.uv.UvUdpSendT>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __send(data:nvim.type.uv.Buffer, host:String, port:Int, callback:(?err:String) -> Dynamic):nvim.helper.Multireturn<Null<nvim.type.uv.UvUdpSendT>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Send data over the UDP socket. If the socket has not previously been bound
@@ -1409,14 +1372,13 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function send(self:nvim.type.uv.UvUdpT, data:nvim.type.uv.Buffer, host:String, port:Int, callback:(?err:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<nvim.type.uv.UvUdpSendT>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
+	inline public function send(data:nvim.type.uv.Buffer, host:String, port:Int, callback:(?err:String) -> Dynamic):nvim.helper.Multireturn.Return3<Null<nvim.type.uv.UvUdpSendT>, Null<String>, Null<nvim.type.uv.ErrorName>> {
 		final data:nvim.helper.Native.LuaObject<nvim.type.uv.Buffer> = data;
-		return __send(self, data, host, port, callback);
+		return __send(data, host, port, callback);
 	}
 
 	@:native("send_buffer_size")
-	private extern function __send_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __send_buffer_size(?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets or sets the size of the send buffer that the operating system uses for the
@@ -1514,13 +1476,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function send_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __send_buffer_size(self, size);
+	inline public function send_buffer_size(?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __send_buffer_size(size);
 	}
 
 	@:native("set_broadcast")
-	private extern function __set_broadcast(self:nvim.type.uv.UvUdpT, on:Bool):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __set_broadcast(on:Bool):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Set broadcast on or off.
@@ -1612,13 +1573,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function set_broadcast(self:nvim.type.uv.UvUdpT, on:Bool):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __set_broadcast(self, on);
+	inline public function set_broadcast(on:Bool):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __set_broadcast(on);
 	}
 
 	@:native("set_membership")
-	private extern function __set_membership(self:nvim.type.uv.UvUdpT, multicast_addr:String, ?interface_addr:String, membership:String):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __set_membership(multicast_addr:String, ?interface_addr:String, membership:String):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Set membership for a multicast address. `multicast_addr` is multicast address to
@@ -1712,13 +1672,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function set_membership(self:nvim.type.uv.UvUdpT, multicast_addr:String, ?interface_addr:String, membership:String):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __set_membership(self, multicast_addr, interface_addr, membership);
+	inline public function set_membership(multicast_addr:String, ?interface_addr:String, membership:String):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __set_membership(multicast_addr, interface_addr, membership);
 	}
 
 	@:native("set_multicast_interface")
-	private extern function __set_multicast_interface(self:nvim.type.uv.UvUdpT, interface_addr:String):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __set_multicast_interface(interface_addr:String):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Set the multicast interface to send or receive data on.
@@ -1810,13 +1769,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function set_multicast_interface(self:nvim.type.uv.UvUdpT, interface_addr:String):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __set_multicast_interface(self, interface_addr);
+	inline public function set_multicast_interface(interface_addr:String):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __set_multicast_interface(interface_addr);
 	}
 
 	@:native("set_multicast_loop")
-	private extern function __set_multicast_loop(self:nvim.type.uv.UvUdpT, on:Bool):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __set_multicast_loop(on:Bool):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Set IP multicast loop flag. Makes multicast packets loop back to local
@@ -1909,13 +1867,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function set_multicast_loop(self:nvim.type.uv.UvUdpT, on:Bool):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __set_multicast_loop(self, on);
+	inline public function set_multicast_loop(on:Bool):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __set_multicast_loop(on);
 	}
 
 	@:native("set_multicast_ttl")
-	private extern function __set_multicast_ttl(self:nvim.type.uv.UvUdpT, ttl:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __set_multicast_ttl(ttl:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Set the multicast ttl.
@@ -2009,13 +1966,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function set_multicast_ttl(self:nvim.type.uv.UvUdpT, ttl:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __set_multicast_ttl(self, ttl);
+	inline public function set_multicast_ttl(ttl:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __set_multicast_ttl(ttl);
 	}
 
 	@:native("set_source_membership")
-	private extern function __set_source_membership(self:nvim.type.uv.UvUdpT, multicast_addr:String, ?interface_addr:String, source_addr:String, membership:String):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __set_source_membership(multicast_addr:String, ?interface_addr:String, source_addr:String, membership:String):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Set membership for a source-specific multicast group. `multicast_addr` is multicast
@@ -2109,13 +2065,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function set_source_membership(self:nvim.type.uv.UvUdpT, multicast_addr:String, ?interface_addr:String, source_addr:String, membership:String):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __set_source_membership(self, multicast_addr, interface_addr, source_addr, membership);
+	inline public function set_source_membership(multicast_addr:String, ?interface_addr:String, source_addr:String, membership:String):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __set_source_membership(multicast_addr, interface_addr, source_addr, membership);
 	}
 
 	@:native("set_ttl")
-	private extern function __set_ttl(self:nvim.type.uv.UvUdpT, ttl:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __set_ttl(ttl:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Set the time to live.
@@ -2209,13 +2164,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function set_ttl(self:nvim.type.uv.UvUdpT, ttl:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __set_ttl(self, ttl);
+	inline public function set_ttl(ttl:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __set_ttl(ttl);
 	}
 
 	@:native("try_send")
-	private extern function __try_send(self:nvim.type.uv.UvUdpT, data:nvim.type.uv.Buffer, host:String, port:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __try_send(data:nvim.type.uv.Buffer, host:String, port:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Same as `uv.udp_send()`, but won't queue a send request if it can't be
@@ -2305,14 +2259,13 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function try_send(self:nvim.type.uv.UvUdpT, data:nvim.type.uv.Buffer, host:String, port:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
+	inline public function try_send(data:nvim.type.uv.Buffer, host:String, port:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
 		final data:nvim.helper.Native.LuaObject<nvim.type.uv.Buffer> = data;
-		return __try_send(self, data, host, port);
+		return __try_send(data, host, port);
 	}
 
 	@:native("try_send2")
-	private extern function __try_send2(self:nvim.type.uv.UvUdpT, messages:lua.Table<Int, { var data : nvim.type.uv.Buffer; var addr : { var ip : String; var port : Int; }; }>, ?flags:haxe.extern.EitherType<lua.Table.AnyTable, Int>, port:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __try_send2(messages:lua.Table<Int, { var data : nvim.type.uv.Buffer; var addr : { var ip : String; var port : Int; }; }>, ?flags:haxe.extern.EitherType<lua.Table.AnyTable, Int>, port:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Like `uv.udp_try_send()`, but can send multiple datagrams.
@@ -2433,21 +2386,14 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function try_send2(self:nvim.type.uv.UvUdpT, messages:lua.Table<Int, { var data : nvim.type.uv.Buffer; var addr : { var ip : String; var port : Int; }; }>, ?flags:haxe.extern.EitherType<lua.Table.AnyTable, Int>, port:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvUdpT> = self;
-		return __try_send2(self, messages, flags, port);
+	inline public function try_send2(messages:lua.Table<Int, { var data : nvim.type.uv.Buffer; var addr : { var ip : String; var port : Int; }; }>, ?flags:haxe.extern.EitherType<lua.Table.AnyTable, Int>, port:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __try_send2(messages, flags, port);
 	}
-
-	@:native("unref")
-	private extern function __unref(self:nvim.type.uv.UvHandleT):Dynamic;
 
 	/**
 		 Un-reference the given handle. References are idempotent, that is, if a handle
 		 is not referenced calling this function again will have no effect.
 	**/
-	inline public function unref(self:nvim.type.uv.UvHandleT):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __unref(self);
-	}
+	extern public function unref():Dynamic;
 
 }

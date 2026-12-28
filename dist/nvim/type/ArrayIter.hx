@@ -27,9 +27,6 @@ package nvim.type;
 	**/
 	extern public var _tail : Float;
 
-	@:native("all")
-	private extern function __all(self:nvim.type.Iter, pred:(___:haxe.Rest<Any>) -> Bool):Bool;
-
 	/**
 		 Returns true if all items in the iterator match the given predicate.
 		
@@ -38,13 +35,7 @@ package nvim.type;
 		                          stage in the pipeline as arguments and returns true if the
 		                          predicate matches.
 	**/
-	inline public function all(self:nvim.type.Iter, pred:(___:haxe.Rest<Any>) -> Bool):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.Iter> = self;
-		return __all(self, pred);
-	}
-
-	@:native("any")
-	private extern function __any(self:nvim.type.Iter, pred:(___:haxe.Rest<Any>) -> Bool):Bool;
+	extern public function all(pred:(___:haxe.Rest<Any>) -> Bool):Bool;
 
 	/**
 		 Returns true if any of the items in the iterator match the given predicate.
@@ -54,37 +45,13 @@ package nvim.type;
 		                          stage in the pipeline as arguments and returns true if the
 		                          predicate matches.
 	**/
-	inline public function any(self:nvim.type.Iter, pred:(___:haxe.Rest<Any>) -> Bool):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.Iter> = self;
-		return __any(self, pred);
-	}
+	extern public function any(pred:(___:haxe.Rest<Any>) -> Bool):Bool;
 
-	@:native("each")
-	private extern function __each(self:nvim.type.ArrayIter, f:(___:haxe.Rest<Any>) -> Dynamic):Dynamic;
+	extern private function each(f:(___:haxe.Rest<Any>) -> Dynamic):Dynamic;
 
-	inline private function each(self:nvim.type.ArrayIter, f:(___:haxe.Rest<Any>) -> Dynamic):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __each(self, f);
-	}
+	extern private function enumerate():nvim.type.ArrayIter;
 
-	@:native("enumerate")
-	private extern function __enumerate(self:nvim.type.ArrayIter):nvim.type.ArrayIter;
-
-	inline private function enumerate(self:nvim.type.ArrayIter):nvim.type.ArrayIter {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __enumerate(self);
-	}
-
-	@:native("filter")
-	private extern function __filter(self:nvim.type.ArrayIter, f:(___:haxe.Rest<Any>) -> Bool):nvim.type.ArrayIter;
-
-	inline private function filter(self:nvim.type.ArrayIter, f:(___:haxe.Rest<Any>) -> Bool):nvim.type.ArrayIter {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __filter(self, f);
-	}
-
-	@:native("find")
-	private extern function __find(self:nvim.type.Iter, f:Any):Any;
+	extern private function filter(f:(___:haxe.Rest<Any>) -> Bool):nvim.type.ArrayIter;
 
 	/**
 		 Find the first value in the iterator that satisfies the given predicate.
@@ -109,29 +76,11 @@ package nvim.type;
 		
 		 ```
 	**/
-	inline public function find(self:nvim.type.Iter, f:Any):Any {
-		final self:nvim.helper.Native.LuaObject<nvim.type.Iter> = self;
-		return __find(self, f);
-	}
+	extern public function find(f:Any):Any;
 
-	@:native("flatten")
-	private extern function __flatten(self:nvim.type.ArrayIter, depth:Float):nvim.type.ArrayIter;
+	extern private function flatten(depth:Float):nvim.type.ArrayIter;
 
-	inline private function flatten(self:nvim.type.ArrayIter, depth:Float):nvim.type.ArrayIter {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __flatten(self, depth);
-	}
-
-	@:native("fold")
-	private extern function __fold(self:nvim.type.ArrayIter, init:Dynamic, f:(acc:A, ___:haxe.Rest<Any>) -> A):Dynamic;
-
-	inline private function fold(self:nvim.type.ArrayIter, init:Dynamic, f:(acc:A, ___:haxe.Rest<Any>) -> A):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __fold(self, init, f);
-	}
-
-	@:native("join")
-	private extern function __join(self:nvim.type.Iter, delim:String):String;
+	extern private function fold(init:Dynamic, f:(acc:A, ___:haxe.Rest<Any>) -> A):Dynamic;
 
 	/**
 		 Collect the iterator into a delimited string.
@@ -144,26 +93,11 @@ package nvim.type;
 		
 		@*param* `delim` — Delimiter
 	**/
-	inline public function join(self:nvim.type.Iter, delim:String):String {
-		final self:nvim.helper.Native.LuaObject<nvim.type.Iter> = self;
-		return __join(self, delim);
-	}
+	extern public function join(delim:String):String;
 
-	@:native("last")
-	private extern function __last(self:nvim.type.ArrayIter):Null<Dynamic>;
+	extern private function last():Null<Dynamic>;
 
-	inline private function last(self:nvim.type.ArrayIter):Null<Dynamic> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __last(self);
-	}
-
-	@:native("map")
-	private extern function __map(self:nvim.type.ArrayIter, f:(___:haxe.Rest<Any>) -> Any):nvim.type.ArrayIter;
-
-	inline private function map(self:nvim.type.ArrayIter, f:(___:haxe.Rest<Any>) -> Any):nvim.type.ArrayIter {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __map(self, f);
-	}
+	extern private function map(f:(___:haxe.Rest<Any>) -> Any):nvim.type.ArrayIter;
 
 	@:luaDotMethod
 	@:native("new")
@@ -182,15 +116,11 @@ package nvim.type;
 	}
 
 	@:native("next")
-	private extern function __next(self:nvim.type.ArrayIter):nvim.helper.Multireturn<Dynamic, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>>;
+	private extern function __next():nvim.helper.Multireturn<Dynamic, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>>;
 
-	inline private function next(self:nvim.type.ArrayIter):nvim.helper.Multireturn.Return6<Dynamic, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __next(self);
+	inline private function next():nvim.helper.Multireturn.Return6<Dynamic, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>> {
+		return __next();
 	}
-
-	@:native("nth")
-	private extern function __nth(self:nvim.type.Iter, n:Float):Any;
 
 	/**
 		 Gets the nth value of an iterator (and advances to it).
@@ -215,96 +145,35 @@ package nvim.type;
 		
 		@*param* `n` — Index of the value to return. May be negative if the source is a |list-iterator|.
 	**/
-	inline public function nth(self:nvim.type.Iter, n:Float):Any {
-		final self:nvim.helper.Native.LuaObject<nvim.type.Iter> = self;
-		return __nth(self, n);
-	}
+	extern public function nth(n:Float):Any;
 
-	@:native("peek")
-	private extern function __peek(self:nvim.type.ArrayIter):Dynamic;
-
-	inline private function peek(self:nvim.type.ArrayIter):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __peek(self);
-	}
-
-	@:native("pop")
-	private extern function __pop(self:nvim.type.ArrayIter):Dynamic;
+	extern private function peek():Dynamic;
 
 	/**
 		 @nodoc
 	**/
-	inline public function pop(self:nvim.type.ArrayIter):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __pop(self);
-	}
+	extern public function pop():Dynamic;
 
-	@:native("rev")
-	private extern function __rev(self:nvim.type.ArrayIter):nvim.type.ArrayIter;
-
-	inline private function rev(self:nvim.type.ArrayIter):nvim.type.ArrayIter {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __rev(self);
-	}
+	extern private function rev():nvim.type.ArrayIter;
 
 	@:native("rfind")
-	private extern function __rfind(self:nvim.type.ArrayIter, f:Any):nvim.helper.Multireturn<Dynamic, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>>;
+	private extern function __rfind(f:Any):nvim.helper.Multireturn<Dynamic, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>>;
 
-	inline private function rfind(self:nvim.type.ArrayIter, f:Any):nvim.helper.Multireturn.Return6<Dynamic, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __rfind(self, f);
+	inline private function rfind(f:Any):nvim.helper.Multireturn.Return6<Dynamic, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>, Null<Dynamic>> {
+		return __rfind(f);
 	}
 
-	@:native("rpeek")
-	private extern function __rpeek(self:nvim.type.ArrayIter):Dynamic;
+	extern public function rpeek():Dynamic;
 
-	inline public function rpeek(self:nvim.type.ArrayIter):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __rpeek(self);
-	}
+	extern private function rskip(n:Float):nvim.type.ArrayIter;
 
-	@:native("rskip")
-	private extern function __rskip(self:nvim.type.ArrayIter, n:Float):nvim.type.ArrayIter;
+	extern private function skip(n:haxe.extern.EitherType<Int, (___:haxe.Rest<Any>) -> Bool>):nvim.type.ArrayIter;
 
-	inline private function rskip(self:nvim.type.ArrayIter, n:Float):nvim.type.ArrayIter {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __rskip(self, n);
-	}
+	extern private function slice(first:Float, last:Float):nvim.type.ArrayIter;
 
-	@:native("skip")
-	private extern function __skip(self:nvim.type.ArrayIter, n:haxe.extern.EitherType<Int, (___:haxe.Rest<Any>) -> Bool>):nvim.type.ArrayIter;
+	extern private function take(n:haxe.extern.EitherType<Int, (___:haxe.Rest<Any>) -> Bool>):nvim.type.ArrayIter;
 
-	inline private function skip(self:nvim.type.ArrayIter, n:haxe.extern.EitherType<Int, (___:haxe.Rest<Any>) -> Bool>):nvim.type.ArrayIter {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __skip(self, n);
-	}
-
-	@:native("slice")
-	private extern function __slice(self:nvim.type.ArrayIter, first:Float, last:Float):nvim.type.ArrayIter;
-
-	inline private function slice(self:nvim.type.ArrayIter, first:Float, last:Float):nvim.type.ArrayIter {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __slice(self, first, last);
-	}
-
-	@:native("take")
-	private extern function __take(self:nvim.type.ArrayIter, n:haxe.extern.EitherType<Int, (___:haxe.Rest<Any>) -> Bool>):nvim.type.ArrayIter;
-
-	inline private function take(self:nvim.type.ArrayIter, n:haxe.extern.EitherType<Int, (___:haxe.Rest<Any>) -> Bool>):nvim.type.ArrayIter {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __take(self, n);
-	}
-
-	@:native("totable")
-	private extern function __totable(self:nvim.type.ArrayIter):lua.Table.AnyTable;
-
-	inline private function totable(self:nvim.type.ArrayIter):lua.Table.AnyTable {
-		final self:nvim.helper.Native.LuaObject<nvim.type.ArrayIter> = self;
-		return __totable(self);
-	}
-
-	@:native("unique")
-	private extern function __unique(self:nvim.type.Iter, ?key:(___:haxe.Rest<Any>) -> Any):nvim.type.Iter;
+	extern private function totable():lua.Table.AnyTable;
 
 	/**
 		 Removes duplicate values from an iterator pipeline.
@@ -337,9 +206,6 @@ package nvim.type;
 		
 		@*param* `key` — Optional hash function to determine uniqueness of values.
 	**/
-	inline public function unique(self:nvim.type.Iter, ?key:(___:haxe.Rest<Any>) -> Any):nvim.type.Iter {
-		final self:nvim.helper.Native.LuaObject<nvim.type.Iter> = self;
-		return __unique(self, key);
-	}
+	extern public function unique(?key:(___:haxe.Rest<Any>) -> Any):nvim.type.Iter;
 
 }

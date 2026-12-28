@@ -8,9 +8,6 @@ package nvim.type;
 	
 **/
 @:structInit class TSQuery {
-	@:native("disable_capture")
-	private extern function __disable_capture(self:nvim.type.TSQuery, capture_name:String):Dynamic;
-
 	/**
 		 Disable a specific capture in this query; once disabled the capture cannot be re-enabled.
 		 {capture_name} should not include a leading "@".
@@ -22,13 +19,7 @@ package nvim.type;
 		 vim.treesitter.get_parser():parse()
 		 ```
 	**/
-	inline public function disable_capture(self:nvim.type.TSQuery, capture_name:String):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.TSQuery> = self;
-		return __disable_capture(self, capture_name);
-	}
-
-	@:native("disable_pattern")
-	private extern function __disable_pattern(self:nvim.type.TSQuery, pattern_index:Int):Dynamic;
+	extern public function disable_capture(capture_name:String):Dynamic;
 
 	/**
 		 Disable a specific pattern in this query; once disabled the pattern cannot be re-enabled.
@@ -43,20 +34,11 @@ package nvim.type;
 		 local tree = vim.treesitter.get_parser():parse()[1]
 		 ```
 	**/
-	inline public function disable_pattern(self:nvim.type.TSQuery, pattern_index:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.TSQuery> = self;
-		return __disable_pattern(self, pattern_index);
-	}
-
-	@:native("inspect")
-	private extern function __inspect(self:nvim.type.TSQuery):nvim.type.TSQueryInfo;
+	extern public function disable_pattern(pattern_index:Int):Dynamic;
 
 	/**
 		 Get information about the query's patterns and captures.
 	**/
-	inline public function inspect(self:nvim.type.TSQuery):nvim.type.TSQueryInfo {
-		final self:nvim.helper.Native.LuaObject<nvim.type.TSQuery> = self;
-		return __inspect(self);
-	}
+	extern public function inspect():nvim.type.TSQueryInfo;
 
 }

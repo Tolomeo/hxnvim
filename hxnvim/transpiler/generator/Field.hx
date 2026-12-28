@@ -47,13 +47,11 @@ class PropertyGenerator extends FieldGenerator {
 	function generateMeta(propertyMeta:Array<SymbolMeta>) {
 		final propertyMetas = new Array();
 
-		// TODO: check why Symbol.Method reaches here
 		propertyMeta.iter(m -> switch (m) {
 			case SymbolMeta.Deprecated:
 				propertyMetas.push(new MetaGenerator("deprecated").generate());
 			case SymbolMeta.Native(native):
 				propertyMetas.push(new MetaGenerator("native", [macro $v{native}]).generate());
-			case SymbolMeta.Method: // it is left to overrides to decide what to do with this
 			case _:
 				throw new Exception('Invalid meta for property: ${m}');
 		});

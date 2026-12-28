@@ -6,36 +6,28 @@ package nvim.type.vim.treesitter;
 **/
 @:structInit class Query {
 	@:native("_apply_directives")
-	private extern function ___apply_directives(self:nvim.type.vim.treesitter.Query, directives:lua.Table<Int, nvim.type.vim.treesitter.query.ProcessedDirective>, pattern_i:Int, captures:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, source:haxe.extern.EitherType<String, Int>):nvim.type.vim.treesitter.query.TSMetadata;
+	private extern function ___apply_directives(directives:lua.Table<Int, nvim.type.vim.treesitter.query.ProcessedDirective>, pattern_i:Int, captures:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, source:haxe.extern.EitherType<String, Int>):nvim.type.vim.treesitter.query.TSMetadata;
 
-	inline private function _apply_directives(self:nvim.type.vim.treesitter.Query, directives:Array<nvim.type.vim.treesitter.query.ProcessedDirective>, pattern_i:Int, captures:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, source:haxe.extern.EitherType<String, Int>):nvim.type.vim.treesitter.query.TSMetadata {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.Query> = self;
+	inline private function _apply_directives(directives:Array<nvim.type.vim.treesitter.query.ProcessedDirective>, pattern_i:Int, captures:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, source:haxe.extern.EitherType<String, Int>):nvim.type.vim.treesitter.query.TSMetadata {
 		final directives:nvim.helper.Native.LuaArray<nvim.type.vim.treesitter.query.ProcessedDirective> = directives;
-		return ___apply_directives(self, directives, pattern_i, captures, source);
+		return ___apply_directives(directives, pattern_i, captures, source);
 	}
 
 	@:native("_match_predicates")
-	private extern function ___match_predicates(self:nvim.type.vim.treesitter.Query, predicates:lua.Table<Int, nvim.type.vim.treesitter.query.ProcessedPredicate>, pattern_i:Int, captures:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, source:haxe.extern.EitherType<String, Int>):Bool;
+	private extern function ___match_predicates(predicates:lua.Table<Int, nvim.type.vim.treesitter.query.ProcessedPredicate>, pattern_i:Int, captures:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, source:haxe.extern.EitherType<String, Int>):Bool;
 
 	/**
 		@*return* `whether` — the predicates match
 	**/
-	inline private function _match_predicates(self:nvim.type.vim.treesitter.Query, predicates:Array<nvim.type.vim.treesitter.query.ProcessedPredicate>, pattern_i:Int, captures:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, source:haxe.extern.EitherType<String, Int>):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.Query> = self;
+	inline private function _match_predicates(predicates:Array<nvim.type.vim.treesitter.query.ProcessedPredicate>, pattern_i:Int, captures:lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, source:haxe.extern.EitherType<String, Int>):Bool {
 		final predicates:nvim.helper.Native.LuaArray<nvim.type.vim.treesitter.query.ProcessedPredicate> = predicates;
-		return ___match_predicates(self, predicates, pattern_i, captures, source);
+		return ___match_predicates(predicates, pattern_i, captures, source);
 	}
-
-	@:native("_process_patterns")
-	private extern function ___process_patterns(self:nvim.type.vim.treesitter.Query):Dynamic;
 
 	/**
 		 Splits the query patterns into predicates and directives.
 	**/
-	inline public function _process_patterns(self:nvim.type.vim.treesitter.Query):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.Query> = self;
-		return ___process_patterns(self);
-	}
+	extern public function _process_patterns():Dynamic;
 
 	extern private var _processed_patterns : lua.Table<Int, nvim.type.vim.treesitter.query.ProcessedPattern>;
 
@@ -60,7 +52,7 @@ package nvim.type.vim.treesitter;
 	extern public var info : nvim.type.vim.treesitter.QueryInfo;
 
 	@:native("iter_captures")
-	private extern function __iter_captures(self:nvim.type.vim.treesitter.Query, node:nvim.type.TSNode, source:haxe.extern.EitherType<String, Int>, ?start_row:Int, ?end_row:Int, ?opts:lua.Table.AnyTable):(?end_line:Null<Int>, ?end_col:Null<Int>) -> nvim.helper.Multireturn<Int, nvim.type.TSNode, nvim.type.vim.treesitter.query.TSMetadata, nvim.type.TSQueryMatch, nvim.type.TSTree, nvim.helper.Nothing>;
+	private extern function __iter_captures(node:nvim.type.TSNode, source:haxe.extern.EitherType<String, Int>, ?start_row:Int, ?end_row:Int, ?opts:lua.Table.AnyTable):(?end_line:Null<Int>, ?end_col:Null<Int>) -> nvim.helper.Multireturn<Int, nvim.type.TSNode, nvim.type.vim.treesitter.query.TSMetadata, nvim.type.TSQueryMatch, nvim.type.TSTree, nvim.helper.Nothing>;
 
 	/**
 		 Iterates over all captures from all matches in {node}.
@@ -109,15 +101,14 @@ package nvim.type.vim.treesitter;
 		
 		        capture id, capture node, metadata, match, tree
 	**/
-	inline public function iter_captures(self:nvim.type.vim.treesitter.Query, node:nvim.type.TSNode, source:haxe.extern.EitherType<String, Int>, ?start_row:Int, ?end_row:Int, ?opts:lua.Table.AnyTable):(?end_line:Null<Int>, ?end_col:Null<Int>) -> nvim.helper.Multireturn<Int, nvim.type.TSNode, nvim.type.vim.treesitter.query.TSMetadata, nvim.type.TSQueryMatch, nvim.type.TSTree, nvim.helper.Nothing> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.Query> = self;
+	inline public function iter_captures(node:nvim.type.TSNode, source:haxe.extern.EitherType<String, Int>, ?start_row:Int, ?end_row:Int, ?opts:lua.Table.AnyTable):(?end_line:Null<Int>, ?end_col:Null<Int>) -> nvim.helper.Multireturn<Int, nvim.type.TSNode, nvim.type.vim.treesitter.query.TSMetadata, nvim.type.TSQueryMatch, nvim.type.TSTree, nvim.helper.Nothing> {
 		final node:nvim.helper.Native.LuaObject<nvim.type.TSNode> = node;
 		final opts:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = opts;
-		return __iter_captures(self, node, source, start_row, end_row, opts);
+		return __iter_captures(node, source, start_row, end_row, opts);
 	}
 
 	@:native("iter_matches")
-	private extern function __iter_matches(self:nvim.type.vim.treesitter.Query, node:nvim.type.TSNode, source:haxe.extern.EitherType<String, Int>, ?start:Int, ?stop:Int, ?opts:lua.Table.AnyTable):() -> nvim.helper.Multireturn<Int, lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, nvim.type.vim.treesitter.query.TSMetadata, nvim.type.TSTree, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __iter_matches(node:nvim.type.TSNode, source:haxe.extern.EitherType<String, Int>, ?start:Int, ?stop:Int, ?opts:lua.Table.AnyTable):() -> nvim.helper.Multireturn<Int, lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, nvim.type.vim.treesitter.query.TSMetadata, nvim.type.TSTree, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Iterates the matches of self on a given range.
@@ -160,11 +151,10 @@ package nvim.type.vim.treesitter;
 		
 		@*return* — : pattern id, match, metadata, tree
 	**/
-	inline public function iter_matches(self:nvim.type.vim.treesitter.Query, node:nvim.type.TSNode, source:haxe.extern.EitherType<String, Int>, ?start:Int, ?stop:Int, ?opts:lua.Table.AnyTable):() -> nvim.helper.Multireturn<Int, lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, nvim.type.vim.treesitter.query.TSMetadata, nvim.type.TSTree, nvim.helper.Nothing, nvim.helper.Nothing> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.Query> = self;
+	inline public function iter_matches(node:nvim.type.TSNode, source:haxe.extern.EitherType<String, Int>, ?start:Int, ?stop:Int, ?opts:lua.Table.AnyTable):() -> nvim.helper.Multireturn<Int, lua.Table<Int, lua.Table<Int, nvim.type.TSNode>>, nvim.type.vim.treesitter.query.TSMetadata, nvim.type.TSTree, nvim.helper.Nothing, nvim.helper.Nothing> {
 		final node:nvim.helper.Native.LuaObject<nvim.type.TSNode> = node;
 		final opts:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = opts;
-		return __iter_matches(self, node, source, start, stop, opts);
+		return __iter_matches(node, source, start, stop, opts);
 	}
 
 	/**

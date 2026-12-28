@@ -6,21 +6,9 @@ package nvim.type.vim.lsp.rpc;
 	**/
 	extern public var dispatchers : nvim.type.vim.lsp.rpc.Dispatchers;
 
-	@:native("encode_and_send")
-	private extern function __encode_and_send(self:nvim.type.vim.lsp.rpc.Client, payload:Any):Bool;
+	extern private function encode_and_send(payload:Any):Bool;
 
-	inline private function encode_and_send(self:nvim.type.vim.lsp.rpc.Client, payload:Any):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.rpc.Client> = self;
-		return __encode_and_send(self, payload);
-	}
-
-	@:native("handle_body")
-	private extern function __handle_body(self:nvim.type.vim.lsp.rpc.Client, body:String):Dynamic;
-
-	inline private function handle_body(self:nvim.type.vim.lsp.rpc.Client, body:String):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.rpc.Client> = self;
-		return __handle_body(self, body);
-	}
+	extern private function handle_body(body:String):Dynamic;
 
 	/**
 		dict of message_id to callback
@@ -30,7 +18,7 @@ package nvim.type.vim.lsp.rpc;
 	extern public var message_index : Int;
 
 	@:native("notify")
-	private extern function __notify(self:nvim.type.vim.lsp.rpc.Client, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Notification, params:Any):Bool;
+	private extern function __notify(method:nvim.type.vim.lsp.protocol.method.clienttoserver.Notification, params:Any):Bool;
 
 	/**
 		 Sends a notification to the LSP server.
@@ -67,10 +55,9 @@ package nvim.type.vim.lsp.rpc;
 		    | 'workspace/didRenameFiles'
 		```
 	**/
-	inline private function notify(self:nvim.type.vim.lsp.rpc.Client, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Notification, params:Any):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.rpc.Client> = self;
+	inline private function notify(method:nvim.type.vim.lsp.protocol.method.clienttoserver.Notification, params:Any):Bool {
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.method.clienttoserver.Notification> = method;
-		return __notify(self, method, params);
+		return __notify(method, params);
 	}
 
 	/**
@@ -79,24 +66,22 @@ package nvim.type.vim.lsp.rpc;
 	extern public var notify_reply_callbacks : lua.Table<Int, haxe.Constraints.Function>;
 
 	@:native("on_error")
-	private extern function __on_error(self:nvim.type.vim.lsp.rpc.Client, errkind:nvim.type.vim.lsp.rpc.ClientErrors, ___:haxe.Rest<Any>):Dynamic;
+	private extern function __on_error(errkind:nvim.type.vim.lsp.rpc.ClientErrors, ___:haxe.Rest<Any>):Dynamic;
 
-	inline private function on_error(self:nvim.type.vim.lsp.rpc.Client, errkind:nvim.type.vim.lsp.rpc.ClientErrors, ___:haxe.Rest<Any>):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.rpc.Client> = self;
+	inline private function on_error(errkind:nvim.type.vim.lsp.rpc.ClientErrors, ___:haxe.Rest<Any>):Dynamic {
 		final errkind:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.rpc.ClientErrors> = errkind;
-		return __on_error(self, errkind, ...___);
+		return __on_error(errkind, ...___);
 	}
 
 	@:native("pcall_handler")
-	private extern function __pcall_handler(self:nvim.type.vim.lsp.rpc.Client, errkind:Int, status:Bool, head:Any, ___:haxe.Rest<Any>):nvim.helper.Multireturn<Bool, Any, Null<Any>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __pcall_handler(errkind:Int, status:Bool, head:Any, ___:haxe.Rest<Any>):nvim.helper.Multireturn<Bool, Any, Null<Any>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
-	inline private function pcall_handler(self:nvim.type.vim.lsp.rpc.Client, errkind:Int, status:Bool, head:Any, ___:haxe.Rest<Any>):nvim.helper.Multireturn.Return3<Bool, Any, Null<Any>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.rpc.Client> = self;
-		return __pcall_handler(self, errkind, status, head, ...___);
+	inline private function pcall_handler(errkind:Int, status:Bool, head:Any, ___:haxe.Rest<Any>):nvim.helper.Multireturn.Return3<Bool, Any, Null<Any>> {
+		return __pcall_handler(errkind, status, head, ...___);
 	}
 
 	@:native("request")
-	private extern function __request(self:nvim.type.vim.lsp.rpc.Client, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:lua.Table.AnyTable, callback:(?err:nvim.type.lsp.ResponseError, result:Any, message_id:Int) -> Dynamic, ?notify_reply_callback:(message_id:Int) -> Dynamic):nvim.helper.Multireturn<Bool, Null<Int>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __request(method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:lua.Table.AnyTable, callback:(?err:nvim.type.lsp.ResponseError, result:Any, message_id:Int) -> Dynamic, ?notify_reply_callback:(message_id:Int) -> Dynamic):nvim.helper.Multireturn<Bool, Null<Int>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Sends a request to the LSP server and runs {callback} upon response. |vim.lsp.rpc.request()|
@@ -173,32 +158,24 @@ package nvim.type.vim.lsp.rpc;
 		    | 'workspace/willRenameFiles'
 		```
 	**/
-	inline private function request(self:nvim.type.vim.lsp.rpc.Client, method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:lua.Table.AnyTable, callback:(?err:nvim.type.lsp.ResponseError, result:Any, message_id:Int) -> Dynamic, ?notify_reply_callback:(message_id:Int) -> Dynamic):nvim.helper.Multireturn.Return2<Bool, Null<Int>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.rpc.Client> = self;
+	inline private function request(method:nvim.type.vim.lsp.protocol.method.clienttoserver.Request, ?params:lua.Table.AnyTable, callback:(?err:nvim.type.lsp.ResponseError, result:Any, message_id:Int) -> Dynamic, ?notify_reply_callback:(message_id:Int) -> Dynamic):nvim.helper.Multireturn.Return2<Bool, Null<Int>> {
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.method.clienttoserver.Request> = method;
 		final params:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = params;
-		return __request(self, method, params, callback, notify_reply_callback);
+		return __request(method, params, callback, notify_reply_callback);
 	}
-
-	@:native("send_response")
-	private extern function __send_response(self:nvim.type.vim.lsp.rpc.Client, request_id:Any, err:Any, result:Any):Bool;
 
 	/**
 		 sends an error object to the remote LSP process.
 	**/
-	inline private function send_response(self:nvim.type.vim.lsp.rpc.Client, request_id:Any, err:Any, result:Any):Bool {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.rpc.Client> = self;
-		return __send_response(self, request_id, err, result);
-	}
+	extern private function send_response(request_id:Any, err:Any, result:Any):Bool;
 
 	extern public var transport : nvim.type.vim.lsp.rpc.Transport;
 
 	@:native("try_call")
-	private extern function __try_call(self:nvim.type.vim.lsp.rpc.Client, errkind:Int, fn:haxe.Constraints.Function, ___:haxe.Rest<Any>):nvim.helper.Multireturn<Bool, Any, Null<Any>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __try_call(errkind:Int, fn:haxe.Constraints.Function, ___:haxe.Rest<Any>):nvim.helper.Multireturn<Bool, Any, Null<Any>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
-	inline private function try_call(self:nvim.type.vim.lsp.rpc.Client, errkind:Int, fn:haxe.Constraints.Function, ___:haxe.Rest<Any>):nvim.helper.Multireturn.Return3<Bool, Any, Null<Any>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.rpc.Client> = self;
-		return __try_call(self, errkind, fn, ...___);
+	inline private function try_call(errkind:Int, fn:haxe.Constraints.Function, ___:haxe.Rest<Any>):nvim.helper.Multireturn.Return3<Bool, Any, Null<Any>> {
+		return __try_call(errkind, fn, ...___);
 	}
 
 }

@@ -35,13 +35,7 @@ package nvim.type.vim.lsp;
 	**/
 	extern public var client_state : lua.Table<Int, lua.Table.AnyTable>;
 
-	@:native("destroy")
-	private extern function __destroy(self:nvim.type.vim.lsp.Capability):Dynamic;
-
-	inline public function destroy(self:nvim.type.vim.lsp.Capability):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Capability> = self;
-		return __destroy(self);
-	}
+	extern public function destroy():Dynamic;
 
 	@:native("enable")
 	@:luaDotMethod
@@ -98,31 +92,19 @@ package nvim.type.vim.lsp;
 	extern public var name : nvim.type.vim.lsp.capability.Name;
 
 	@:native("new")
-	extern public function new_<T:(nvim.type.vim.lsp.Capability)>(self:T, bufnr:Int):T;
-
-	@:native("on_attach")
-	private extern function __on_attach(self:nvim.type.vim.lsp.Capability, client_id:Int):Dynamic;
+	extern public function new_<T:(nvim.type.vim.lsp.Capability)>(bufnr:Int):T;
 
 	/**
 		 Callback invoked when an LSP client attaches.
 		 Use it to initialize per-client state (empty table, new namespaces, etc.),
 		 or issue requests as needed.
 	**/
-	inline public function on_attach(self:nvim.type.vim.lsp.Capability, client_id:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Capability> = self;
-		return __on_attach(self, client_id);
-	}
-
-	@:native("on_detach")
-	private extern function __on_detach(self:nvim.type.vim.lsp.Capability, client_id:Int):Dynamic;
+	extern public function on_attach(client_id:Int):Dynamic;
 
 	/**
 		 Callback invoked when an LSP client detaches.
 		 Use it to clear per-client state (cached data, extmarks, etc.).
 	**/
-	inline public function on_detach(self:nvim.type.vim.lsp.Capability, client_id:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Capability> = self;
-		return __on_detach(self, client_id);
-	}
+	extern public function on_detach(client_id:Int):Dynamic;
 
 }

@@ -4,16 +4,10 @@ package nvim.type.vim.lsp.completion;
 	 @nodoc
 **/
 @:structInit class Context {
-	@:native("cancel_pending")
-	private extern function __cancel_pending(self:nvim.type.vim.lsp.completion.Context):Dynamic;
-
 	/**
 		 @nodoc
 	**/
-	inline public function cancel_pending(self:nvim.type.vim.lsp.completion.Context):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.completion.Context> = self;
-		return __cancel_pending(self);
-	}
+	extern public function cancel_pending():Dynamic;
 
 	extern public var cursor : Null<lua.Table.AnyTable>;
 
@@ -23,16 +17,10 @@ package nvim.type.vim.lsp.completion;
 
 	extern public var pending_requests : lua.Table<Int, haxe.Constraints.Function>;
 
-	@:native("reset")
-	private extern function __reset(self:nvim.type.vim.lsp.completion.Context):Dynamic;
-
 	/**
 		 @nodoc
 	**/
-	inline public function reset(self:nvim.type.vim.lsp.completion.Context):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.completion.Context> = self;
-		return __reset(self);
-	}
+	extern public function reset():Dynamic;
 
 	/**
 		 Handles "completionItem/resolve".

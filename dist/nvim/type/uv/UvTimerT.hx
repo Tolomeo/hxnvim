@@ -9,7 +9,7 @@ package nvim.type.uv;
 **/
 @:structInit class UvTimerT {
 	@:native("again")
-	private extern function __again(self:nvim.type.uv.UvTimerT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __again():nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Stop the timer, and if it is repeating restart it using the repeat value as the
@@ -102,13 +102,9 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function again(self:nvim.type.uv.UvTimerT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvTimerT> = self;
-		return __again(self);
+	inline public function again():nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __again();
 	}
-
-	@:native("close")
-	private extern function __close(self:nvim.type.uv.UvHandleT, ?callback:() -> Dynamic):Dynamic;
 
 	/**
 		 Request handle to be closed. `callback` will be called asynchronously after this
@@ -121,13 +117,10 @@ package nvim.type.uv;
 		 In-progress requests, like `uv_connect_t` or `uv_write_t`, are cancelled and
 		 have their callbacks called asynchronously with `ECANCELED`.
 	**/
-	inline public function close(self:nvim.type.uv.UvHandleT, ?callback:() -> Dynamic):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __close(self, callback);
-	}
+	extern public function close(?callback:() -> Dynamic):Dynamic;
 
 	@:native("fileno")
-	private extern function __fileno(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __fileno():nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets the platform dependent file descriptor equivalent.
@@ -225,47 +218,33 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function fileno(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __fileno(self);
+	inline public function fileno():nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __fileno();
 	}
-
-	@:native("get_due_in")
-	private extern function __get_due_in(self:nvim.type.uv.UvTimerT):Int;
 
 	/**
 		 Get the timer due value or 0 if it has expired. The time is relative to `uv.now()`.
 	**/
-	inline public function get_due_in(self:nvim.type.uv.UvTimerT):Int {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvTimerT> = self;
-		return __get_due_in(self);
-	}
-
-	@:native("get_repeat")
-	private extern function __get_repeat(self:nvim.type.uv.UvTimerT):Int;
+	extern public function get_due_in():Int;
 
 	/**
 		 Get the timer repeat value.
 	**/
-	inline public function get_repeat(self:nvim.type.uv.UvTimerT):Int {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvTimerT> = self;
-		return __get_repeat(self);
-	}
+	extern public function get_repeat():Int;
 
 	@:native("get_type")
-	private extern function __get_type(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<String, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __get_type():nvim.helper.Multireturn<String, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns the name of the struct for a given handle (e.g. `"pipe"` for `uv_pipe_t`)
 		 and the libuv enum integer for the handle's type (`uv_handle_type`).
 	**/
-	inline public function get_type(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return2<String, Int> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __get_type(self);
+	inline public function get_type():nvim.helper.Multireturn.Return2<String, Int> {
+		return __get_type();
 	}
 
 	@:native("has_ref")
-	private extern function __has_ref(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __has_ref():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns `true` if the handle referenced, `false` if not.
@@ -354,13 +333,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function has_ref(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __has_ref(self);
+	inline public function has_ref():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __has_ref();
 	}
 
 	@:native("is_active")
-	private extern function __is_active(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __is_active():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns `true` if the handle is active, `false` if it's inactive. What "active”
@@ -463,13 +441,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function is_active(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __is_active(self);
+	inline public function is_active():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __is_active();
 	}
 
 	@:native("is_closing")
-	private extern function __is_closing(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __is_closing():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Returns `true` if the handle is closing or closed, `false` otherwise.
@@ -561,13 +538,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function is_closing(self:nvim.type.uv.UvHandleT):nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __is_closing(self);
+	inline public function is_closing():nvim.helper.Multireturn.Return3<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __is_closing();
 	}
 
 	@:native("recv_buffer_size")
-	private extern function __recv_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __recv_buffer_size(?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets or sets the size of the receive buffer that the operating system uses for
@@ -665,25 +641,18 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function recv_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __recv_buffer_size(self, size);
+	inline public function recv_buffer_size(?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __recv_buffer_size(size);
 	}
-
-	@:native("ref")
-	private extern function __ref(self:nvim.type.uv.UvHandleT):Dynamic;
 
 	/**
 		 Reference the given handle. References are idempotent, that is, if a handle is
 		 already referenced calling this function again will have no effect.
 	**/
-	inline public function ref(self:nvim.type.uv.UvHandleT):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __ref(self);
-	}
+	extern public function ref():Dynamic;
 
 	@:native("send_buffer_size")
-	private extern function __send_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __send_buffer_size(?size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Gets or sets the size of the send buffer that the operating system uses for the
@@ -781,13 +750,9 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function send_buffer_size(self:nvim.type.uv.UvHandleT, ?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __send_buffer_size(self, size);
+	inline public function send_buffer_size(?size:Int):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __send_buffer_size(size);
 	}
-
-	@:native("set_repeat")
-	private extern function __set_repeat(self:nvim.type.uv.UvTimerT, repeat_:Int):Dynamic;
 
 	/**
 		 Set the repeat interval value in milliseconds. The timer will be scheduled to
@@ -799,13 +764,10 @@ package nvim.type.uv;
 		 following the first timer callback, then the callback will run as soon as
 		 possible.
 	**/
-	inline public function set_repeat(self:nvim.type.uv.UvTimerT, repeat_:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvTimerT> = self;
-		return __set_repeat(self, repeat_);
-	}
+	extern public function set_repeat(repeat_:Int):Dynamic;
 
 	@:native("start")
-	private extern function __start(self:nvim.type.uv.UvTimerT, timeout:Int, repeat_:Int, callback:() -> Dynamic):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __start(timeout:Int, repeat_:Int, callback:() -> Dynamic):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Start the timer. `timeout` and `repeat` are in milliseconds.
@@ -901,13 +863,12 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function start(self:nvim.type.uv.UvTimerT, timeout:Int, repeat_:Int, callback:() -> Dynamic):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvTimerT> = self;
-		return __start(self, timeout, repeat_, callback);
+	inline public function start(timeout:Int, repeat_:Int, callback:() -> Dynamic):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __start(timeout, repeat_, callback);
 	}
 
 	@:native("stop")
-	private extern function __stop(self:nvim.type.uv.UvTimerT):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __stop():nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Stop the timer, the callback will not be called anymore.
@@ -999,21 +960,14 @@ package nvim.type.uv;
 		    | 'ESOCKTNOSUPPORT' -- socket type not supported.
 		```
 	**/
-	inline public function stop(self:nvim.type.uv.UvTimerT):nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvTimerT> = self;
-		return __stop(self);
+	inline public function stop():nvim.helper.Multireturn.Return3<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>> {
+		return __stop();
 	}
-
-	@:native("unref")
-	private extern function __unref(self:nvim.type.uv.UvHandleT):Dynamic;
 
 	/**
 		 Un-reference the given handle. References are idempotent, that is, if a handle
 		 is not referenced calling this function again will have no effect.
 	**/
-	inline public function unref(self:nvim.type.uv.UvHandleT):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.uv.UvHandleT> = self;
-		return __unref(self);
-	}
+	extern public function unref():Dynamic;
 
 }

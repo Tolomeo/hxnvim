@@ -11,31 +11,19 @@ package nvim.type;
 	**/
 	extern public var bufnr : Null<Int>;
 
-	@:native("cancel_pending_requests")
-	private extern function __cancel_pending_requests(self:nvim.type.CompletionResolver):Dynamic;
-
 	/**
 		 @nodoc
 		
 		 Cancels any pending requests.
 	**/
-	inline public function cancel_pending_requests(self:nvim.type.CompletionResolver):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.CompletionResolver> = self;
-		return __cancel_pending_requests(self);
-	}
-
-	@:native("cleanup")
-	private extern function __cleanup(self:nvim.type.CompletionResolver):Dynamic;
+	extern public function cancel_pending_requests():Dynamic;
 
 	/**
 		 @nodoc
 		
 		 Cleans up the timer and cancels any ongoing requests.
 	**/
-	inline public function cleanup(self:nvim.type.CompletionResolver):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.CompletionResolver> = self;
-		return __cleanup(self);
-	}
+	extern public function cleanup():Dynamic;
 
 	/**
 		Last request timestamp
@@ -49,7 +37,7 @@ package nvim.type;
 	extern public var doc_rtt_ms : Int;
 
 	@:native("is_valid")
-	private extern function __is_valid(self:nvim.type.CompletionResolver):nvim.helper.Multireturn<Bool, lua.Table.AnyTable, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __is_valid():nvim.helper.Multireturn<Bool, lua.Table.AnyTable, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 @nodoc
@@ -59,9 +47,8 @@ package nvim.type;
 		
 		@*return* `Validity` — of the request and the completion info
 	**/
-	inline public function is_valid(self:nvim.type.CompletionResolver):nvim.helper.Multireturn.Return2<Bool, lua.Table.AnyTable> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.CompletionResolver> = self;
-		return __is_valid(self);
+	inline public function is_valid():nvim.helper.Multireturn.Return2<Bool, lua.Table.AnyTable> {
+		return __is_valid();
 	}
 
 	/**
@@ -79,7 +66,7 @@ package nvim.type;
 	extern public function new_():nvim.type.CompletionResolver;
 
 	@:native("request")
-	private extern function __request(self:nvim.type.CompletionResolver, bufnr:Int, param:lua.Table.AnyTable, selected_word:String):Dynamic;
+	private extern function __request(bufnr:Int, param:lua.Table.AnyTable, selected_word:String):Dynamic;
 
 	/**
 		 @nodoc
@@ -92,10 +79,9 @@ package nvim.type;
 		
 		@*param* `selected_word` — The word being completed
 	**/
-	inline public function request(self:nvim.type.CompletionResolver, bufnr:Int, param:lua.Table.AnyTable, selected_word:String):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.CompletionResolver> = self;
+	inline public function request(bufnr:Int, param:lua.Table.AnyTable, selected_word:String):Dynamic {
 		final param:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = param;
-		return __request(self, bufnr, param, selected_word);
+		return __request(bufnr, param, selected_word);
 	}
 
 	/**

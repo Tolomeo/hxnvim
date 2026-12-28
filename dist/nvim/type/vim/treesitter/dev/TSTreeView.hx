@@ -1,9 +1,6 @@
 package nvim.type.vim.treesitter.dev;
 
 @:structInit class TSTreeView {
-	@:native("draw")
-	private extern function __draw(self:nvim.type.vim.treesitter.dev.TSTreeView, buf:Int):Dynamic;
-
 	/**
 		 Write the contents of this View into {bufnr}.
 		
@@ -11,13 +8,7 @@ package nvim.type.vim.treesitter.dev;
 		
 		@*param* `buf` — Buffer number to write into.
 	**/
-	inline private function draw(self:nvim.type.vim.treesitter.dev.TSTreeView, buf:Int):Dynamic {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.dev.TSTreeView> = self;
-		return __draw(self, buf);
-	}
-
-	@:native("get")
-	private extern function __get(self:nvim.type.vim.treesitter.dev.TSTreeView, i:Int):Null<nvim.type.vim.treesitter.dev.Node>;
+	extern private function draw(buf:Int):Dynamic;
 
 	/**
 		 Get node {i} from this View.
@@ -26,13 +17,10 @@ package nvim.type.vim.treesitter.dev;
 		
 		@*param* `i` — Node number to get
 	**/
-	inline private function get(self:nvim.type.vim.treesitter.dev.TSTreeView, i:Int):Null<nvim.type.vim.treesitter.dev.Node> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.dev.TSTreeView> = self;
-		return __get(self, i);
-	}
+	extern private function get(i:Int):Null<nvim.type.vim.treesitter.dev.Node>;
 
 	@:native("iter")
-	private extern function __iter(self:nvim.type.vim.treesitter.dev.TSTreeView):nvim.helper.Multireturn<() -> nvim.helper.Multireturn<Int, nvim.type.vim.treesitter.dev.Node, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, lua.Table.AnyTable, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __iter():nvim.helper.Multireturn<() -> nvim.helper.Multireturn<Int, nvim.type.vim.treesitter.dev.Node, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, lua.Table.AnyTable, Int, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Iterate over all of the nodes in this View.
@@ -43,15 +31,14 @@ package nvim.type.vim.treesitter.dev;
 		
 		@*return*
 	**/
-	inline private function iter(self:nvim.type.vim.treesitter.dev.TSTreeView):nvim.helper.Multireturn.Return3<() -> nvim.helper.Multireturn<Int, nvim.type.vim.treesitter.dev.Node, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, lua.Table.AnyTable, Int> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.dev.TSTreeView> = self;
-		return __iter(self);
+	inline private function iter():nvim.helper.Multireturn.Return3<() -> nvim.helper.Multireturn<Int, nvim.type.vim.treesitter.dev.Node, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, lua.Table.AnyTable, Int> {
+		return __iter();
 	}
 
 	extern public var named : lua.Table<Int, nvim.type.vim.treesitter.dev.Node>;
 
 	@:native("new")
-	private extern function __new_(self:nvim.type.vim.treesitter.dev.TSTreeView, buf:Int, ?lang:Null<String>):nvim.helper.Multireturn<Null<nvim.type.vim.treesitter.dev.TSTreeView>, Null<String>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private extern function __new_(buf:Int, ?lang:Null<String>):nvim.helper.Multireturn<Null<nvim.type.vim.treesitter.dev.TSTreeView>, Null<String>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Create a new treesitter view.
@@ -65,9 +52,8 @@ package nvim.type.vim.treesitter.dev;
 		
 		@*return* `Error` — message, if any
 	**/
-	inline private function new_(self:nvim.type.vim.treesitter.dev.TSTreeView, buf:Int, ?lang:Null<String>):nvim.helper.Multireturn.Return2<Null<nvim.type.vim.treesitter.dev.TSTreeView>, Null<String>> {
-		final self:nvim.helper.Native.LuaObject<nvim.type.vim.treesitter.dev.TSTreeView> = self;
-		return __new_(self, buf, lang);
+	inline private function new_(buf:Int, ?lang:Null<String>):nvim.helper.Multireturn.Return2<Null<nvim.type.vim.treesitter.dev.TSTreeView>, Null<String>> {
+		return __new_(buf, lang);
 	}
 
 	extern public var nodes : lua.Table<Int, nvim.type.vim.treesitter.dev.Node>;
