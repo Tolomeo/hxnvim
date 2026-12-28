@@ -42,7 +42,8 @@ abstract class Parser {
 
 			case "alias":
 				final aliasType = symbol.select('infer', 'type');
-				final alias = new AliasSymbolParser(name, doc, meta, access, aliasType).parse();
+				final aliasParams = symbol.select('generics').array();
+				final alias = new AliasSymbolParser(name, doc, meta, access, aliasType, aliasParams).parse();
 				return Symbol.AliasSymbol(alias);
 
 			case "enumerator":

@@ -83,9 +83,9 @@ class FunctionSymbolParser extends SymbolParser {
 }
 
 class AliasSymbolParser extends SymbolParser {
-	private final params:Array<Param>;
+	private final params:Array<Json>;
 
-	override public function new(name:String, doc:String, meta:Array<SymbolMeta>, access:Array<SymbolAccess>, origin:Json, ?params:Array<Param>) {
+	override public function new(name:String, doc:String, meta:Array<SymbolMeta>, access:Array<SymbolAccess>, origin:Json, ?params:Array<Json>) {
 		super(name, doc, meta, access, origin);
 		this.params = params.or([]);
 	}
@@ -96,7 +96,10 @@ class AliasSymbolParser extends SymbolParser {
 			doc: this.doc,
 			meta: this.meta,
 			access: this.access,
-			params: this.params,
+			params: this.params.map(param -> ({
+				name: param.select('name').string(),
+				constraints: param.select('constraints').array().map(constraint -> new LiteralTypeParser(constraint.select('type')).parse())
+			})),
 			type: new LiteralTypeParser(this.origin).parse()
 		}
 	}
@@ -112,11 +115,6 @@ class EnumeratorSymbolParser extends SymbolParser {
 		final fields = fieldsJson.fold((field:Json, _fields:Map<String, String>) -> {
 			final fieldName = field.select('name').string().toTypeName();
 			final fieldValue = field.select('value').string();
-			// TODO: verify enumerators integrity
-			/* final fieldValue = switch (field.select('value')) {
-				case v if (new LiteralTypeParser(v).parse().matches(type)): v.select('value').string();
-				case _: throw new Exception('Error parsing "${fieldName}" member of "${name}" enumerator in ${field.getValue()}: field type does not match enumerator type');
-			}*/
 
 			_fields.set(fieldName, fieldValue);
 
