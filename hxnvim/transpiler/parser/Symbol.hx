@@ -144,10 +144,13 @@ class EnumeratorSymbolParser extends SymbolParser {
 }
 
 class TableSymbolParser extends SymbolParser {
+	private final params:Array<Json>;
 	final transpileChild:TranspileChild;
 
-	override public function new(name:String, doc:String, meta:Array<SymbolMeta>, access:Array<SymbolAccess>, origin:Json, transpileChild:TranspileChild) {
+	override public function new(name:String, doc:String, meta:Array<SymbolMeta>, access:Array<SymbolAccess>, origin:Json, params:Array<Json>,
+			transpileChild:TranspileChild) {
 		super(name, doc, meta, access, origin);
+		this.params = params;
 		this.transpileChild = transpileChild;
 	}
 
@@ -187,6 +190,10 @@ class TableSymbolParser extends SymbolParser {
 			doc: this.doc,
 			meta: this.meta,
 			access: this.access,
+			params: this.params.map(param -> ({
+				name: param.select('name').string(),
+				constraints: param.select('constraints').array().map(constraint -> new LiteralTypeParser(constraint.select('type')).parse())
+			})),
 			fields: [],
 		}
 

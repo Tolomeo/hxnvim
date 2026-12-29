@@ -92,7 +92,8 @@ typedef Table = {
 	doc:String,
 	meta:Array<SymbolMeta>,
 	access:Array<SymbolAccess>,
-	fields:Array<TableField>
+	fields:Array<TableField>,
+	params:Array<Param>,
 }
 
 typedef Alias = {

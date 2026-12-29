@@ -1,5 +1,6 @@
 package hxnvim.transpiler.generator;
 
+import hxnvim.transpiler.generator.Type.LiteralTypeGenerator;
 import haxe.Exception;
 import haxe.macro.Expr;
 import haxe.macro.Expr.TypeDefinition;
@@ -27,6 +28,13 @@ private abstract class ClassGenerator {
 
 	function generateMethod(method:Function) {
 		return new MethodGenerator(method).generate();
+	}
+
+	function generateParams(params:Array<Param>):Array<TypeParamDecl> {
+		return params.map(param -> ({
+			name: param.name,
+			constraints: param.constraints.map(constraint -> new LiteralTypeGenerator(constraint).generate())
+		} : TypeParamDecl));
 	}
 
 	function generateFields(fields:Array<TableField>):Array<Field> {
@@ -62,11 +70,12 @@ private abstract class ClassGenerator {
 		});
 	}
 
-	function generateDefinition(name:String, doc:String, meta:Array<MetadataEntry>, fields:Array<Field>):TypeDefinition {
+	function generateDefinition(name:String, doc:String, meta:Array<MetadataEntry>, params:Array<TypeParamDecl>, fields:Array<Field>):TypeDefinition {
 		return {
 			name: name,
 			doc: doc,
 			pack: [],
+			params: params,
 			kind: TDClass(),
 			meta: meta,
 			fields: fields,
@@ -89,7 +98,8 @@ private abstract class ClassGenerator {
 			TDClass(superClass);
 		}*/
 
-		return this.generateDefinition(this.table.name, this.table.doc, this.generateMeta(meta), this.generateFields(this.table.fields));
+		return this.generateDefinition(this.table.name, this.table.doc, this.generateMeta(meta), this.generateParams(this.table.params),
+			this.generateFields(this.table.fields));
 	}
 }
 
@@ -102,8 +112,8 @@ class AnnotationClassGenerator extends ClassGenerator {
 		return new AnnotationPropertyGenerator(property).generate();
 	}
 
-	override function generateDefinition(name:String, doc:String, meta:Array<MetadataEntry>, fields:Array<Field>):TypeDefinition {
-		final definition = super.generateDefinition(name, doc, meta, fields);
+	override function generateDefinition(name:String, doc:String, meta:Array<MetadataEntry>, params:Array<TypeParamDecl>, fields:Array<Field>):TypeDefinition {
+		final definition = super.generateDefinition(name, doc, meta, params, fields);
 
 		definition.isExtern = false;
 

@@ -37,30 +37,31 @@ abstract class Parser {
 
 		return switch (kind) {
 			case "class":
-				final symbol = new TableSymbolParser(name, doc, meta, access, symbol, this.transpileChild).parse();
-				return Symbol.TableSymbol(symbol);
+				final clssParams = symbol.select('generics').array();
+				final clss = new TableSymbolParser(name, doc, meta, access, symbol, clssParams, this.transpileChild).parse();
+				Symbol.TableSymbol(clss);
 
 			case "alias":
 				final aliasType = symbol.select('infer', 'type');
 				final aliasParams = symbol.select('generics').array();
 				final alias = new AliasSymbolParser(name, doc, meta, access, aliasType, aliasParams).parse();
-				return Symbol.AliasSymbol(alias);
+				Symbol.AliasSymbol(alias);
 
 			case "enumerator":
 				final enumerator = new EnumeratorSymbolParser(name, doc, meta, access, symbol).parse();
-				return Symbol.EnumeratorSymbol(enumerator);
+				Symbol.EnumeratorSymbol(enumerator);
 
 			case k:
 				final type = symbol.select('infer', 'type');
 
-				return switch (type.select('kind').string()) {
+				switch (type.select('kind').string()) {
 					case "table":
-						final symbol = new TableSymbolParser(name, doc, meta, access, type, this.transpileChild).parse();
-						return Symbol.TableSymbol(symbol);
+						final symbol = new TableSymbolParser(name, doc, meta, access, type, [], this.transpileChild).parse();
+						Symbol.TableSymbol(symbol);
 
 					case "typereference", "union", "unknown", "function", "builtin", "stringliteral", "numericliteral", "array":
 						final symbol = new AliasSymbolParser(name, doc, meta, access, type, []).parse();
-						return Symbol.AliasSymbol(symbol);
+						Symbol.AliasSymbol(symbol);
 
 					case u: throw new Exception('Error parsing ${name}: ${u} not implemented');
 				}
