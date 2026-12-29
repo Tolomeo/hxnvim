@@ -1414,6 +1414,7 @@
             }
         }
     ],
+    "generics": [],
     "kind": "class",
     "meta": [
         "public"

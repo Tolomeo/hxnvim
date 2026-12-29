@@ -1,6 +1,7 @@
 {
     "documentation": "",
     "fields": [],
+    "generics": [],
     "kind": "class",
     "meta": [
         "private"

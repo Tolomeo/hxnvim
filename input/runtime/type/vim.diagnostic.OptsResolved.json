@@ -224,6 +224,7 @@
             }
         }
     ],
+    "generics": [],
     "kind": "class",
     "meta": [
         "private"

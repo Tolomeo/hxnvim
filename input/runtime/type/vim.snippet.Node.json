@@ -1,6 +1,12 @@
 {
     "documentation": "",
     "fields": [],
+    "generics": [
+        {
+            "constraints": [],
+            "name": "T"
+        }
+    ],
     "kind": "class",
     "meta": [
         "public"
