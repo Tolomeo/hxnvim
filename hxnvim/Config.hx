@@ -4,31 +4,24 @@ import haxe.Exception;
 import haxe.DynamicAccess;
 import Reflect;
 
-typedef Override = DynamicAccess<String>
+typedef Override = String;
 
 class Config {
 	public static var logLevel:Int = 5;
 	public static var outputDir:String = "";
 	public static var outputPack:String = "";
 	public static var overrides:DynamicAccess<Override> = {
-		/* "vim.treesitter": {},
-				  "vim.opt": {
-			parsedProperty: "{
-			  name: parsedProperty.name,
-			  doc: parsedProperty.doc,
-			  access: parsedProperty.access,
-			  meta: parsedProperty.meta,
-			  type:'externs.type.VimOption<' + parsedProperty.type + '>'
-			}",
-		}*/
+		"vim.Ringbuf": '{
+			generics: []
+		}'
 		/* "TSNode": {
 				  range: '{
-			type: {
-			  generics: value.type.overloads[0].generics,
-			  arguments: value.type.overloads[0].arguments,
-			  returns: value.type.overloads[0].returns,
-			  overloads: []
-			}
+						type: {
+							generics: value.type.overloads[0].generics,
+							arguments: value.type.overloads[0].arguments,
+							returns: value.type.overloads[0].returns,
+							overloads: []
+						}
 				  }'
 		}*/
 	};

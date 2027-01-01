@@ -2,6 +2,7 @@ package hxnvim.transpiler;
 
 import haxe.Exception;
 
+using hxnvim.common.DynamicTools;
 using hxnvim.common.StringTools;
 using hxnvim.common.NullTools;
 
@@ -59,8 +60,17 @@ class Transpiler {
 		}
 
 		State.provide(this.target, () -> {
-			final symbol = Json.fromString(this.target.input.spec, this.target.input.file);
-			this.result.push(this.transpileSymbol(symbol));
+			final inputJson = Json.fromString(this.target.input.spec, this.target.input.file);
+			final json = switch (this.target.overrides) {
+				case null: inputJson;
+				case inputOverride:
+					final value = inputJson.getValue();
+					final overrideValue = inputOverride.eval(["value" => value]);
+					final file = '${inputJson.pos.file}:${inputJson.pos.min}-${inputJson.pos.max}&${inputOverride}';
+					Json.fromDynamic(value.merge(overrideValue), file);
+			};
+
+			this.result.push(this.transpileSymbol(json));
 		});
 
 		return this.result.join("\n\n");

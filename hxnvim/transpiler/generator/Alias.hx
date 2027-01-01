@@ -12,8 +12,8 @@ import hxnvim.transpiler.generator.Meta;
 class AliasGenerator {
 	public function new() {}
 
-	function generateMeta(tableMeta:Array<SymbolMeta>) {
-		return tableMeta.map(m -> switch (m) {
+	function generateMeta(aliasMeta:Array<SymbolMeta>) {
+		return aliasMeta.map(m -> switch (m) {
 			case SymbolMeta.Deprecated:
 				new MetaGenerator("deprecated").generate();
 			case _:
@@ -21,13 +21,19 @@ class AliasGenerator {
 		});
 	}
 
-	public function generate(alias:Alias, ?aliasMeta:Array<SymbolMeta>):TypeDefinition {
-		final name = alias.name;
-		final params = alias.params.map(param -> ({
+	function generateParams(aliasParams:Array<Param>) {
+		return aliasParams.map(param -> ({
 			name: param.name,
 			constraints: param.constraints.map(constraint -> new LiteralTypeGenerator(constraint).generate()),
+			#if (haxe_ver >= "4.3.0")
 			defaultType: new LiteralTypeGenerator(param.defaultType).generate()
+			#end
 		} : TypeParamDecl));
+	}
+
+	public function generate(alias:Alias, ?aliasMeta:Array<SymbolMeta>):TypeDefinition {
+		final name = alias.name;
+		final params = this.generateParams(alias.params);
 		final kind = TDAlias(new LiteralTypeGenerator(alias.type).generate());
 		final meta = this.generateMeta(aliasMeta.or([]));
 

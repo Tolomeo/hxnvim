@@ -9,7 +9,6 @@ using hxnvim.common.StringTools;
 using hxnvim.transpiler.symbol.SymbolTools;
 
 import hxnvim.common.Json;
-import hxnvim.transpiler.State;
 import hxnvim.transpiler.Transpiler;
 import hxnvim.transpiler.symbol.Symbol;
 import hxnvim.transpiler.parser.Type;
@@ -215,15 +214,15 @@ class TableSymbolParser extends SymbolParser {
 			case k: throw new Exception('Unsupported field kind <${k}> received');
 		});
 
-		for (fieldJson in fields) {
-			final field = switch (State.consume(t -> t.overrides).get(fieldJson.select('name').string())) {
+		for (field in fields) {
+			/* final field = switch (State.consume(t -> t.overrides).get(fieldJson.select('name').string())) {
 				case null: fieldJson;
 				case fieldOverride:
 					final fieldValue = fieldJson.getValue();
 					final fieldOverrideValue = fieldOverride.eval(["value" => fieldValue]);
 					final file = '${fieldJson.pos.file}:${fieldJson.pos.min}-${fieldJson.pos.max}&${fieldOverride}';
 					Json.fromDynamic(fieldValue.merge(fieldOverrideValue), file);
-			}
+			} */
 
 			final fieldName = field.select('name').string();
 

@@ -22,7 +22,7 @@ private typedef TargetOutput = {
 	pack:String,
 };
 
-private typedef TargetOverride = Override;
+private typedef TargetOverride = Null<Override>;
 
 private class TargetFile {
 	final path:Path;
@@ -136,7 +136,7 @@ class Target {
 		}
 
 		final overrides = switch (Config.overrides.get(inputModule)) {
-			case null: {};
+			case null: null;
 			case moduleOverrides: moduleOverrides;
 		}
 
@@ -180,7 +180,7 @@ class Target {
 
 		final nativeFullPath = [output.native].concat(output.nativeChild).join(".");
 		final overrides = switch (Config.overrides.get(nativeFullPath)) {
-			case null: {};
+			case null: null;
 			case moduleOverrides: moduleOverrides;
 		}
 
