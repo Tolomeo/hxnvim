@@ -1408,7 +1408,7 @@ package nvim.type;
 
 	@:native("fs_access")
 	@:luaDotMethod
-	@:overload(function (path:String, mode:String, callback:(?err:String, ?permission:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, mode:String, callback:(?err:String, ?permission:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_access(path:String, mode:String):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -1510,7 +1510,7 @@ package nvim.type;
 
 	@:native("fs_chmod")
 	@:luaDotMethod
-	@:overload(function (path:String, mode:Int, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, mode:Int, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_chmod(path:String, mode:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -1610,7 +1610,7 @@ package nvim.type;
 
 	@:native("fs_chown")
 	@:luaDotMethod
-	@:overload(function (path:String, uid:Int, gid:Int, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, uid:Int, gid:Int, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_chown(path:String, uid:Int, gid:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -1708,7 +1708,7 @@ package nvim.type;
 
 	@:native("fs_close")
 	@:luaDotMethod
-	@:overload(function (fd:Int, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (fd:Int, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_close(fd:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -1806,7 +1806,7 @@ package nvim.type;
 
 	@:native("fs_closedir")
 	@:luaDotMethod
-	@:overload(function (dir:nvim.type.uv.LuvDirT, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (dir:nvim.type.uv.LuvDirT, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_closedir(dir:nvim.type.uv.LuvDirT):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -1905,7 +1905,7 @@ package nvim.type;
 
 	@:native("fs_copyfile")
 	@:luaDotMethod
-	@:overload(function (path:String, new_path:String, ?flags:haxe.extern.EitherType<Int, nvim.type.uv.fs_copyfile.Flags>, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, new_path:String, ?flags:haxe.extern.EitherType<Int, nvim.type.uv.fs_copyfile.Flags>, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_copyfile(path:String, new_path:String, ?flags:haxe.extern.EitherType<Int, nvim.type.uv.fs_copyfile.Flags>):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -2300,7 +2300,7 @@ package nvim.type;
 
 	@:native("fs_fchmod")
 	@:luaDotMethod
-	@:overload(function (fd:Int, mode:Int, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (fd:Int, mode:Int, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_fchmod(fd:Int, mode:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -2398,7 +2398,7 @@ package nvim.type;
 
 	@:native("fs_fchown")
 	@:luaDotMethod
-	@:overload(function (fd:Int, uid:Int, gid:Int, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (fd:Int, uid:Int, gid:Int, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_fchown(fd:Int, uid:Int, gid:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -2496,7 +2496,7 @@ package nvim.type;
 
 	@:native("fs_fdatasync")
 	@:luaDotMethod
-	@:overload(function (fd:Int, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (fd:Int, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_fdatasync(fd:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -2594,7 +2594,7 @@ package nvim.type;
 
 	@:native("fs_fstat")
 	@:luaDotMethod
-	@:overload(function (fd:Int, callback:(?err:String, ?stat:nvim.type.uv.fs_stat.Result) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (fd:Int, callback:(?err:String, ?stat:nvim.type.uv.fs_stat.Result) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_fstat(fd:Int):nvim.helper.Multireturn<Null<nvim.type.uv.fs_stat.Result>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -2692,7 +2692,7 @@ package nvim.type;
 
 	@:native("fs_fsync")
 	@:luaDotMethod
-	@:overload(function (fd:Int, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (fd:Int, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_fsync(fd:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -2790,7 +2790,7 @@ package nvim.type;
 
 	@:native("fs_ftruncate")
 	@:luaDotMethod
-	@:overload(function (fd:Int, offset:Int, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (fd:Int, offset:Int, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_ftruncate(fd:Int, offset:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -2888,7 +2888,7 @@ package nvim.type;
 
 	@:native("fs_futime")
 	@:luaDotMethod
-	@:overload(function (fd:Int, ?atime:haxe.extern.EitherType<String, Float>, ?mtime:haxe.extern.EitherType<String, Float>, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (fd:Int, ?atime:haxe.extern.EitherType<String, Float>, ?mtime:haxe.extern.EitherType<String, Float>, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_futime(fd:Int, ?atime:haxe.extern.EitherType<String, Float>, ?mtime:haxe.extern.EitherType<String, Float>):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -2994,7 +2994,7 @@ package nvim.type;
 
 	@:native("fs_lchown")
 	@:luaDotMethod
-	@:overload(function (fd:Int, uid:Int, gid:Int, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (fd:Int, uid:Int, gid:Int, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_lchown(fd:Int, uid:Int, gid:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -3092,7 +3092,7 @@ package nvim.type;
 
 	@:native("fs_link")
 	@:luaDotMethod
-	@:overload(function (path:String, new_path:String, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, new_path:String, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_link(path:String, new_path:String):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -3190,7 +3190,7 @@ package nvim.type;
 
 	@:native("fs_lstat")
 	@:luaDotMethod
-	@:overload(function (path:String, callback:(?err:String, ?stat:nvim.type.uv.fs_stat.Result) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, callback:(?err:String, ?stat:nvim.type.uv.fs_stat.Result) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_lstat(path:String):nvim.helper.Multireturn<Null<nvim.type.uv.fs_stat.Result>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -3288,7 +3288,7 @@ package nvim.type;
 
 	@:native("fs_lutime")
 	@:luaDotMethod
-	@:overload(function (path:String, ?atime:haxe.extern.EitherType<String, Float>, ?mtime:haxe.extern.EitherType<String, Float>, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, ?atime:haxe.extern.EitherType<String, Float>, ?mtime:haxe.extern.EitherType<String, Float>, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_lutime(path:String, ?atime:haxe.extern.EitherType<String, Float>, ?mtime:haxe.extern.EitherType<String, Float>):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -3394,7 +3394,7 @@ package nvim.type;
 
 	@:native("fs_mkdir")
 	@:luaDotMethod
-	@:overload(function (path:String, mode:Int, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, mode:Int, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_mkdir(path:String, mode:Int):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -3494,7 +3494,7 @@ package nvim.type;
 
 	@:native("fs_mkdtemp")
 	@:luaDotMethod
-	@:overload(function (template:String, callback:(?err:String, ?path:String) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (template:String, callback:(?err:String, ?path:String) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_mkdtemp(template:String):nvim.helper.Multireturn<Null<String>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -3690,7 +3690,7 @@ package nvim.type;
 
 	@:native("fs_open")
 	@:luaDotMethod
-	@:overload(function (path:String, flags:haxe.extern.EitherType<String, Int>, mode:Int, callback:(?err:String, ?fd:Int) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, flags:haxe.extern.EitherType<String, Int>, mode:Int, callback:(?err:String, ?fd:Int) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_open(path:String, flags:haxe.extern.EitherType<String, Int>, mode:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -3796,7 +3796,7 @@ package nvim.type;
 
 	@:native("fs_opendir")
 	@:luaDotMethod
-	@:overload(function (path:String, callback:(?err:String, ?dir:nvim.type.uv.LuvDirT) : Dynamic, ?entries:Int) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, callback:(?err:String, ?dir:nvim.type.uv.LuvDirT) -> Dynamic, ?entries:Int) : nvim.type.uv.UvFsT {})
 	private extern function __fs_opendir(path:String, ?callback:Void, ?entries:Int):nvim.helper.Multireturn<Null<nvim.type.uv.LuvDirT>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -4196,7 +4196,7 @@ package nvim.type;
 
 	@:native("fs_read")
 	@:luaDotMethod
-	@:overload(function (fd:Int, size:Int, ?offset:Int, callback:(?err:String, ?data:String) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (fd:Int, size:Int, ?offset:Int, callback:(?err:String, ?data:String) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_read(fd:Int, size:Int, ?offset:Int):nvim.helper.Multireturn<Null<String>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -4298,7 +4298,7 @@ package nvim.type;
 
 	@:native("fs_readdir")
 	@:luaDotMethod
-	@:overload(function (dir:nvim.type.uv.LuvDirT, callback:(?err:String, ?entries:lua.Table<Int, { var name : String; var type : String; }>) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (dir:nvim.type.uv.LuvDirT, callback:(?err:String, ?entries:lua.Table<Int, { var name : String; var type : String; }>) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_readdir(dir:nvim.type.uv.LuvDirT):nvim.helper.Multireturn<Null<lua.Table<Int, { var name : String; var type : String; }>>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -4400,7 +4400,7 @@ package nvim.type;
 
 	@:native("fs_readlink")
 	@:luaDotMethod
-	@:overload(function (path:String, callback:(?err:String, ?path:String) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, callback:(?err:String, ?path:String) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_readlink(path:String):nvim.helper.Multireturn<Null<String>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -4498,7 +4498,7 @@ package nvim.type;
 
 	@:native("fs_realpath")
 	@:luaDotMethod
-	@:overload(function (path:String, callback:(?err:String, ?path:String) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, callback:(?err:String, ?path:String) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_realpath(path:String):nvim.helper.Multireturn<Null<String>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -4596,7 +4596,7 @@ package nvim.type;
 
 	@:native("fs_rename")
 	@:luaDotMethod
-	@:overload(function (path:String, new_path:String, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, new_path:String, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_rename(path:String, new_path:String):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -4694,7 +4694,7 @@ package nvim.type;
 
 	@:native("fs_rmdir")
 	@:luaDotMethod
-	@:overload(function (path:String, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_rmdir(path:String):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -4993,7 +4993,7 @@ package nvim.type;
 
 	@:native("fs_sendfile")
 	@:luaDotMethod
-	@:overload(function (out_fd:Int, in_fd:Int, in_offset:Int, size:Int, callback:(?err:String, ?bytes:Int) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (out_fd:Int, in_fd:Int, in_offset:Int, size:Int, callback:(?err:String, ?bytes:Int) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_sendfile(out_fd:Int, in_fd:Int, in_offset:Int, size:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -5091,7 +5091,7 @@ package nvim.type;
 
 	@:native("fs_stat")
 	@:luaDotMethod
-	@:overload(function (path:String, callback:(?err:String, ?stat:nvim.type.uv.fs_stat.Result) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, callback:(?err:String, ?stat:nvim.type.uv.fs_stat.Result) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_stat(path:String):nvim.helper.Multireturn<Null<nvim.type.uv.fs_stat.Result>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -5189,7 +5189,7 @@ package nvim.type;
 
 	@:native("fs_statfs")
 	@:luaDotMethod
-	@:overload(function (path:String, callback:(?err:String, ?stat:nvim.type.uv.fs_statfs.Result) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, callback:(?err:String, ?stat:nvim.type.uv.fs_statfs.Result) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_statfs(path:String):nvim.helper.Multireturn<Null<nvim.type.uv.fs_statfs.Result>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -5289,7 +5289,7 @@ package nvim.type;
 	@:luaDotMethod
 	@:overload(function (path:String, new_path:String, ?flags:haxe.extern.EitherType<Int, { @:optional
 var dir : Null<Bool>; @:optional
-var junction : Null<Bool>; }>, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+var junction : Null<Bool>; }>, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_symlink(path:String, new_path:String, ?flags:haxe.extern.EitherType<Int, { @:optional
 	var dir : Null<Bool>; @:optional
 	var junction : Null<Bool>; }>):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
@@ -5391,7 +5391,7 @@ var junction : Null<Bool>; }>, callback:(?err:String, ?success:Bool) : Dynamic) 
 
 	@:native("fs_unlink")
 	@:luaDotMethod
-	@:overload(function (path:String, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_unlink(path:String):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -5489,7 +5489,7 @@ var junction : Null<Bool>; }>, callback:(?err:String, ?success:Bool) : Dynamic) 
 
 	@:native("fs_utime")
 	@:luaDotMethod
-	@:overload(function (path:String, ?atime:haxe.extern.EitherType<String, Float>, ?mtime:haxe.extern.EitherType<String, Float>, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (path:String, ?atime:haxe.extern.EitherType<String, Float>, ?mtime:haxe.extern.EitherType<String, Float>, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_utime(path:String, ?atime:haxe.extern.EitherType<String, Float>, ?mtime:haxe.extern.EitherType<String, Float>):nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -5595,7 +5595,7 @@ var junction : Null<Bool>; }>, callback:(?err:String, ?success:Bool) : Dynamic) 
 
 	@:native("fs_write")
 	@:luaDotMethod
-	@:overload(function (fd:Int, data:nvim.type.uv.Buffer, ?offset:Int, callback:(?err:String, ?bytes:Int) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (fd:Int, data:nvim.type.uv.Buffer, ?offset:Int, callback:(?err:String, ?bytes:Int) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __fs_write(fd:Int, data:nvim.type.uv.Buffer, ?offset:Int):nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -5823,7 +5823,7 @@ var junction : Null<Bool>; }>, callback:(?err:String, ?success:Bool) : Dynamic) 
 
 	@:native("getaddrinfo")
 	@:luaDotMethod
-	@:overload(function (?host:String, ?service:String, ?hints:nvim.type.uv.getaddrinfo.Hints, callback:(?err:String, ?addresses:lua.Table<Int, nvim.type.uv.Address>) : Dynamic) : nvim.helper.Multireturn<Null<nvim.type.uv.UvGetaddrinfoT>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing> {})
+	@:overload(function (?host:String, ?service:String, ?hints:nvim.type.uv.getaddrinfo.Hints, callback:(?err:String, ?addresses:lua.Table<Int, nvim.type.uv.Address>) -> Dynamic) : nvim.helper.Multireturn<Null<nvim.type.uv.UvGetaddrinfoT>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing> {})
 	private extern function __getaddrinfo(?host:String, ?service:String, ?hints:nvim.type.uv.getaddrinfo.Hints):nvim.helper.Multireturn<Null<lua.Table<Int, nvim.type.uv.Address>>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -11560,7 +11560,7 @@ var mmsgs : Null<Int>; }> = flags;
 
 	@:native("random")
 	@:luaDotMethod
-	@:overload(function (len:Int, ?flags:haxe.extern.EitherType<lua.Table.AnyTable, Int>, callback:(?err:String, ?bytes:String) : Dynamic) : nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing> {})
+	@:overload(function (len:Int, ?flags:haxe.extern.EitherType<lua.Table.AnyTable, Int>, callback:(?err:String, ?bytes:String) -> Dynamic) : nvim.helper.Multireturn<Null<Int>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing> {})
 	private extern function __random(len:Int, ?flags:haxe.extern.EitherType<lua.Table.AnyTable, Int>):nvim.helper.Multireturn<Null<String>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**

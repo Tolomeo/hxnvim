@@ -1190,7 +1190,7 @@ var match_limit : Null<Int>; }> = opts;
 	static function stricmp(a:String, b:String):Int;
 
 	@:native("system")
-	@:overload(function (cmd:lua.Table<Int, String>, on_exit:(out:nvim.type.vim.SystemCompleted) : Dynamic) : nvim.type.vim.SystemObj {})
+	@:overload(function (cmd:lua.Table<Int, String>, on_exit:(out:nvim.type.vim.SystemCompleted) -> Dynamic) : nvim.type.vim.SystemObj {})
 	private static function __system(cmd:lua.Table<Int, String>, ?opts:nvim.type.vim.SystemOpts, ?on_exit:(out:nvim.type.vim.SystemCompleted) -> Dynamic):nvim.type.vim.SystemObj;
 
 	/**

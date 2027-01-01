@@ -2,7 +2,7 @@ package nvim.type.uv;
 
 @:structInit class LuvDirT {
 	@:native("closedir")
-	@:overload(function (dir:nvim.type.uv.LuvDirT, callback:(?err:String, ?success:Bool) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (dir:nvim.type.uv.LuvDirT, callback:(?err:String, ?success:Bool) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __closedir():nvim.helper.Multireturn<Null<Bool>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
@@ -99,7 +99,7 @@ package nvim.type.uv;
 	}
 
 	@:native("readdir")
-	@:overload(function (dir:nvim.type.uv.LuvDirT, callback:(?err:String, ?entries:lua.Table<Int, { var name : String; var type : String; }>) : Dynamic) : nvim.type.uv.UvFsT {})
+	@:overload(function (dir:nvim.type.uv.LuvDirT, callback:(?err:String, ?entries:lua.Table<Int, { var name : String; var type : String; }>) -> Dynamic) : nvim.type.uv.UvFsT {})
 	private extern function __readdir():nvim.helper.Multireturn<Null<lua.Table<Int, { var name : String; var type : String; }>>, Null<String>, Null<nvim.type.uv.ErrorName>, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**

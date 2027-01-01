@@ -10,6 +10,18 @@ final endsWith = StringTools.endsWith;
 final startsWith = StringTools.startsWith;
 final trim = StringTools.trim;
 
+function replaceLast(str:String, sub:String, by:String):String {
+	final start = str.lastIndexOf(sub);
+
+	if (start == -1) {
+		return str;
+	}
+
+	final end = start + sub.length;
+
+	return '${str.substr(0, start)}${by}${str.substr(end)}';
+}
+
 function capitalize(str:String) {
 	return str.charAt(0).toUpperCase() + str.substr(1);
 }

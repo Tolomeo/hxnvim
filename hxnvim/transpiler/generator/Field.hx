@@ -108,7 +108,9 @@ class MethodGenerator extends FieldGenerator {
 		});
 
 		overloads.iter(o -> {
-			final overloadType = 'function ${new LiteralTypeGenerator(LiteralType.Function(o)).generateAsString().replace("->", ":")} {}';
+			// HACK: this is quite flimsy, as we just generate the function string and manually tweak it to fit the overload syntax
+			// TODO: think of a more robust solution
+			final overloadType = 'function ${new LiteralTypeGenerator(LiteralType.Function(o)).generateAsString().replaceLast("->", ":")} {}';
 			methodMetas.push(new MetaGenerator("overload", [macro $i{overloadType}]).generate());
 		});
 
