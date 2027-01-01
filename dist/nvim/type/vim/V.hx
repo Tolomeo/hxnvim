@@ -289,7 +289,8 @@ package nvim.type.vim;
 		 operator) and to zero when used as a Number (e.g. in `expr5`
 		 or `expr7` when used with numeric operators).  Read-only.
 	**/
-	extern public var false : Dynamic;
+	@:native("false")
+	extern public var false_ : Dynamic;
 
 	/**
 		 What should happen after a `FileChangedShell` event was
@@ -513,7 +514,8 @@ package nvim.type.vim;
 		 that is not set.  That is slightly different than an empty
 		 List, Dict, etc.
 	**/
-	extern public var null : nvim.type.vim.NIL;
+	@:native("null")
+	extern public var null_ : nvim.type.vim.NIL;
 
 	/**
 		 Maximum value of a number.
@@ -561,7 +563,8 @@ package nvim.type.vim;
 		 commands.
 		 Read-only.
 	**/
-	extern public var operator : String;
+	@:native("operator")
+	extern public var operator_ : String;
 
 	/**
 		 Command used to set the option.  Valid while executing an
@@ -896,7 +899,8 @@ package nvim.type.vim;
 		 operator) and to one when used as a Number (e.g. in `expr5` or
 		 `expr7` when used with numeric operators).  Read-only.
 	**/
-	extern public var true : Dynamic;
+	@:native("true")
+	extern public var true_ : Dynamic;
 
 	/**
 		 Value of the current item of a `List` or `Dictionary`.  Only

@@ -65,7 +65,8 @@ package nvim.type.vim.v;
 		 example if |TextYankPost| is triggered by the |:yank| Ex command then
 		 `v:event.operator` is "y".
 	**/
-	extern public var operator : Null<String>;
+	@:native("operator")
+	extern public var operator_ : Null<String>;
 
 	/**
 		Reason for completion being done. |CompleteDone|
