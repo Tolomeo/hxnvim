@@ -18,7 +18,7 @@
                     "value": "number"
                 },
                 {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 }
             ]

@@ -186,7 +186,7 @@ package nvim.vim;
 		 assert(b:match('(') == nil)
 		 ```
 	**/
-	static function V(v:haxe.extern.EitherType<Bool, haxe.extern.EitherType<String, haxe.extern.EitherType<Float, haxe.extern.EitherType<haxe.Constraints.Function, haxe.extern.EitherType<lua.Table.AnyTable, haxe.extern.EitherType<nvim.type.Lightuserdata, haxe.extern.EitherType<nvim.type.Thread, nvim.type.Userdata>>>>>>>):nvim.type.vim.lpeg.Pattern;
+	static function V(v:haxe.extern.EitherType<Bool, haxe.extern.EitherType<String, haxe.extern.EitherType<Float, haxe.extern.EitherType<haxe.Constraints.Function, haxe.extern.EitherType<lua.Table.AnyTable, haxe.extern.EitherType<lua.UserData, nvim.type.Thread>>>>>>):nvim.type.vim.lpeg.Pattern;
 
 	@:native("locale")
 	private static function __locale(?tab:lua.Table.AnyTable):nvim.type.vim.lpeg.Locale;

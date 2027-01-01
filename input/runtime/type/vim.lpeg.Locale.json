@@ -5,7 +5,7 @@
             "documentation": "",
             "infer": {
                 "type": {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 },
                 "view": "userdata"
@@ -34,7 +34,7 @@
             "documentation": "",
             "infer": {
                 "type": {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 },
                 "view": "userdata"
@@ -63,7 +63,7 @@
             "documentation": "",
             "infer": {
                 "type": {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 },
                 "view": "userdata"
@@ -92,7 +92,7 @@
             "documentation": "",
             "infer": {
                 "type": {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 },
                 "view": "userdata"
@@ -121,7 +121,7 @@
             "documentation": "",
             "infer": {
                 "type": {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 },
                 "view": "userdata"
@@ -150,7 +150,7 @@
             "documentation": "",
             "infer": {
                 "type": {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 },
                 "view": "userdata"
@@ -179,7 +179,7 @@
             "documentation": "",
             "infer": {
                 "type": {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 },
                 "view": "userdata"
@@ -208,7 +208,7 @@
             "documentation": "",
             "infer": {
                 "type": {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 },
                 "view": "userdata"
@@ -237,7 +237,7 @@
             "documentation": "",
             "infer": {
                 "type": {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 },
                 "view": "userdata"
@@ -266,7 +266,7 @@
             "documentation": "",
             "infer": {
                 "type": {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 },
                 "view": "userdata"
@@ -295,7 +295,7 @@
             "documentation": "",
             "infer": {
                 "type": {
-                    "kind": "typereference",
+                    "kind": "builtin",
                     "value": "userdata"
                 },
                 "view": "userdata"

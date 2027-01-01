@@ -1127,7 +1127,7 @@
                                                     "value": "table"
                                                 },
                                                 {
-                                                    "kind": "typereference",
+                                                    "kind": "builtin",
                                                     "value": "lightuserdata"
                                                 },
                                                 {
@@ -1135,7 +1135,7 @@
                                                     "value": "thread"
                                                 },
                                                 {
-                                                    "kind": "typereference",
+                                                    "kind": "builtin",
                                                     "value": "userdata"
                                                 }
                                             ]
