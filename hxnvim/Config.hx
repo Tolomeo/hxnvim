@@ -11,18 +11,19 @@ class Config {
 	public static var outputDir:String = "";
 	public static var outputPack:String = "";
 	public static var overrides:DynamicAccess<Override> = {
-		"vim.Ringbuf": '{
+		// The class vim.Ringbuf is annotated as having a generic which then is never used
+		"vim.Ringbuf": "{
 			generics: []
-		}'
+		}"
 		/* "TSNode": {
-				  range: '{
-						type: {
-							generics: value.type.overloads[0].generics,
-							arguments: value.type.overloads[0].arguments,
-							returns: value.type.overloads[0].returns,
-							overloads: []
-						}
-				  }'
+			range: '{
+									type: {
+										generics: value.type.overloads[0].generics,
+										arguments: value.type.overloads[0].arguments,
+										returns: value.type.overloads[0].returns,
+										overloads: []
+									}
+			}'
 		}*/
 	};
 
