@@ -18,8 +18,36 @@
                                 "value": "'callable'"
                             },
                             {
-                                "kind": "typereference",
-                                "value": "type"
+                                "kind": "stringliteral",
+                                "value": "'nil'"
+                            },
+                            {
+                                "kind": "stringliteral",
+                                "value": "'number'"
+                            },
+                            {
+                                "kind": "stringliteral",
+                                "value": "'string'"
+                            },
+                            {
+                                "kind": "stringliteral",
+                                "value": "'boolean'"
+                            },
+                            {
+                                "kind": "stringliteral",
+                                "value": "'table'"
+                            },
+                            {
+                                "kind": "stringliteral",
+                                "value": "'function'"
+                            },
+                            {
+                                "kind": "stringliteral",
+                                "value": "'thread'"
+                            },
+                            {
+                                "kind": "stringliteral",
+                                "value": "'userdata'"
                             }
                         ]
                     },
@@ -68,8 +96,36 @@
                     ]
                 },
                 {
-                    "kind": "typereference",
-                    "value": "type"
+                    "kind": "stringliteral",
+                    "value": "'nil'"
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "'number'"
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "'string'"
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "'boolean'"
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "'table'"
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "'function'"
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "'thread'"
+                },
+                {
+                    "kind": "stringliteral",
+                    "value": "'userdata'"
                 }
             ]
         },
