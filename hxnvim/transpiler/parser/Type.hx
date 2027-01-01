@@ -12,11 +12,9 @@ import hxnvim.transpiler.symbol.Symbol;
 
 class FunctionTypeParser {
 	private final origin:Json;
-	private final params:Array<Param>;
 
-	public function new(origin:Json, ?params:Array<Param>) {
+	public function new(origin:Json) {
 		this.origin = origin;
-		this.params = params.or([]);
 	}
 
 	function parseArguments(arguments:Array<Json>) {

@@ -33,7 +33,8 @@ private abstract class ClassGenerator {
 	function generateParams(params:Array<Param>):Array<TypeParamDecl> {
 		return params.map(param -> ({
 			name: param.name,
-			constraints: param.constraints.map(constraint -> new LiteralTypeGenerator(constraint).generate())
+			constraints: param.constraints.map(constraint -> new LiteralTypeGenerator(constraint).generate()),
+			defaultType: new LiteralTypeGenerator(param.defaultType).generate()
 		} : TypeParamDecl));
 	}
 

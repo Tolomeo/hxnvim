@@ -56,7 +56,8 @@ typedef Variable = {
 
 typedef Param = {
 	name:String,
-	constraints:Array<LiteralType>
+	constraints:Array<LiteralType>,
+	defaultType:LiteralType
 }
 
 typedef Arg = {

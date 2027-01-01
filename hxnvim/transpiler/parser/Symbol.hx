@@ -36,24 +36,28 @@ class FunctionSymbolParser extends SymbolParser {
 		return params.map(param -> {
 			final name = param.select('name').string();
 			final constraints = param.select('constraints').array().map(constraintJson -> new LiteralTypeParser(constraintJson.select("type")).parse());
+			// TODO: default param type support
+			final defaultType = LiteralType.Unknown;
 
 			return {
 				name: name,
-				constraints: constraints
+				constraints: constraints,
+				defaultType: defaultType
 			}
 		});
 	}
 
-	function parseOverloads(overloads:Array<Json>, params:Array<Param>) {
+	function parseOverloads(overloads:Array<Json>) {
 		return overloads.map(o -> {
 			final overloadType:Dynamic = o.getValue().merge({
 				kind: 'function'
 			});
 			final overloadFile = '${o.pos.file}:${o.pos.min}-${o.pos.max}';
 			final overloadJson = Json.fromDynamic(overloadType, overloadFile);
-			final functionType = new FunctionTypeParser(overloadJson.select('type'), params).parse();
+			final functionType = new FunctionTypeParser(overloadJson.select('type')).parse();
 
 			return {
+				// TODO: remove params
 				params: [],
 				args: functionType.args,
 				ret: functionType.ret
@@ -63,7 +67,7 @@ class FunctionSymbolParser extends SymbolParser {
 
 	public function parse() {
 		final params = this.parseParams(this.origin.select('generics').array());
-		final functionType = new FunctionTypeParser(this.origin, params).parse();
+		final functionType = new FunctionTypeParser(this.origin).parse();
 
 		// Removing the "self" receiver argument when the function is a method
 		if (this.meta.contains(SymbolMeta.Method)) {
@@ -76,7 +80,7 @@ class FunctionSymbolParser extends SymbolParser {
 			}
 		}
 
-		final overloads = this.parseOverloads(this.origin.select('overloads').array(), params);
+		final overloads = this.parseOverloads(this.origin.select('overloads').array());
 
 		return {
 			name: this.name,
@@ -102,15 +106,19 @@ class AliasSymbolParser extends SymbolParser {
 	}
 
 	public function parse() {
+		final params = this.params.map(param -> ({
+			name: param.select('name').string(),
+			constraints: param.select('constraints').array().map(constraint -> new LiteralTypeParser(constraint.select('type')).parse()),
+			// TODO: default param type support
+			defaultType: LiteralType.Unknown
+		}));
+
 		return {
 			name: this.name,
 			doc: this.doc,
 			meta: this.meta,
 			access: this.access,
-			params: this.params.map(param -> ({
-				name: param.select('name').string(),
-				constraints: param.select('constraints').array().map(constraint -> new LiteralTypeParser(constraint.select('type')).parse())
-			})),
+			params: params,
 			type: new LiteralTypeParser(this.origin).parse()
 		}
 	}
@@ -185,15 +193,19 @@ class TableSymbolParser extends SymbolParser {
 	}
 
 	public function parse() {
+		final params = this.params.map(param -> ({
+			name: param.select('name').string(),
+			constraints: param.select('constraints').array().map(constraint -> new LiteralTypeParser(constraint.select('type')).parse()),
+			// TODO: default param type support
+			defaultType: LiteralType.Unknown
+		}));
+
 		final parsedTable = {
 			name: this.name,
 			doc: this.doc,
 			meta: this.meta,
 			access: this.access,
-			params: this.params.map(param -> ({
-				name: param.select('name').string(),
-				constraints: param.select('constraints').array().map(constraint -> new LiteralTypeParser(constraint.select('type')).parse())
-			})),
+			params: params,
 			fields: [],
 		}
 

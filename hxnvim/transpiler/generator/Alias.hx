@@ -25,7 +25,8 @@ class AliasGenerator {
 		final name = alias.name;
 		final params = alias.params.map(param -> ({
 			name: param.name,
-			constraints: param.constraints.map(constraint -> new LiteralTypeGenerator(constraint).generate())
+			constraints: param.constraints.map(constraint -> new LiteralTypeGenerator(constraint).generate()),
+			defaultType: new LiteralTypeGenerator(param.defaultType).generate()
 		} : TypeParamDecl));
 		final kind = TDAlias(new LiteralTypeGenerator(alias.type).generate());
 		final meta = this.generateMeta(aliasMeta.or([]));

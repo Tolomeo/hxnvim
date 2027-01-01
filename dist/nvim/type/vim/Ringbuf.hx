@@ -1,6 +1,6 @@
 package nvim.type.vim;
 
-@:structInit class Ringbuf<T> {
+@:structInit class Ringbuf<T=Dynamic> {
 	extern private var _idx_read : Int;
 
 	extern private var _idx_write : Int;
