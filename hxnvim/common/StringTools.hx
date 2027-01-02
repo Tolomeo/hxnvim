@@ -103,10 +103,11 @@ private final reservedKeyword = [
 // TODO: add elements to be sanitized to a separated map, like with reservedKeywords
 function sanitize(name:String) {
 	var sanitizedName = name;
-	sanitizedName = sanitizedName.replace("+", "Plus");
-	sanitizedName = sanitizedName.replace("#", "Hash");
-	sanitizedName = sanitizedName.replace("/", "Slash");
-	sanitizedName = sanitizedName.replace("\\", "BSlash");
+	sanitizedName = sanitizedName.replace(".", "_dot_");
+	sanitizedName = sanitizedName.replace("+", "_plus_");
+	sanitizedName = sanitizedName.replace("#", "_hash_");
+	sanitizedName = sanitizedName.replace("/", "_slash_");
+	sanitizedName = sanitizedName.replace("\\", "_bslash_");
 	sanitizedName = switch sanitizedName.charCodeAt(0) {
 		case s if (s >= '0'.code && s <= '9'.code): '_$sanitizedName';
 		default: sanitizedName;
@@ -139,7 +140,7 @@ function toTypeName(name:String) {
 
 function toFieldName(name:String) {
 	return switch (isReservedKeyword(name)) {
-		case false: name;
+		case false: sanitize(name);
 		case true: toSafeIdentifier(name);
 	};
 }

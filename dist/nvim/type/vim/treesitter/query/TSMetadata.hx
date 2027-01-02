@@ -1,7 +1,8 @@
 package nvim.type.vim.treesitter.query;
 
 @:structInit class TSMetadata {
-	extern public var bo.commentstring : Null<String>;
+	@:native("bo.commentstring")
+	extern public var bo_dot_commentstring : Null<String>;
 
 	extern public var conceal : Null<String>;
 
