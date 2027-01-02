@@ -54,6 +54,10 @@ class LiteralTypeGenerator {
 		return ComplexType.TPath({name: "UserData", params: [], pack: ["lua"]});
 	}
 
+	function generateFile() {
+		return ComplexType.TPath({name: "FileHandle", params: [], pack: ["lua"]});
+	}
+
 	function generateVoid() {
 		return ComplexType.TPath({name: "Void", params: [], pack: []});
 	}
@@ -322,6 +326,8 @@ class LiteralTypeGenerator {
 				this.generateString();
 			case LiteralType.AnyTable:
 				this.generateAnyTable();
+			case LiteralType.File:
+				this.generateFile();
 			case LiteralType.Array(type):
 				this.generateArray(type);
 			case LiteralType.NumericLiteral(value):

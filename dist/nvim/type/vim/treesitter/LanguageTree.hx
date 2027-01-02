@@ -113,7 +113,7 @@ package nvim.type.vim.treesitter;
 		[View documents](command:extension.lua.doc?["en-us/51/manual.html/pdf-file"])
 		
 	**/
-	extern private var _logfile : Null<nvim.type.File*>;
+	extern private var _logfile : Null<lua.FileHandle>;
 
 	extern private var _logger : Null<(logtype:String, msg:String) -> Dynamic>;
 

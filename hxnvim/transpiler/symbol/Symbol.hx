@@ -13,6 +13,7 @@ enum LiteralType {
 	Number;
 	Str;
 	AnyTable;
+	File;
 	Optional(type:LiteralType);
 	Union(types:Array<LiteralType>);
 	Array(itemsType:LiteralType);

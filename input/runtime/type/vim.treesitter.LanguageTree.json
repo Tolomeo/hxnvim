@@ -1137,8 +1137,8 @@
                 "type": {
                     "kind": "optional",
                     "type": {
-                        "kind": "typereference",
-                        "value": "file*"
+                        "kind": "builtin",
+                        "value": "file"
                     }
                 },
                 "view": "file*?"
