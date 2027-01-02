@@ -101,12 +101,12 @@ package nvim.vim.lsp;
 	}
 
 	@:native("is_enabled")
-	private static function __is_enabled(?filter:nvim.type.vim.lsp.capability.enable.Filter):nvim.type.False;
+	private static function __is_enabled(?filter:nvim.type.vim.lsp.capability.enable.Filter):Bool;
 
 	/**
 		 Query whether semantic tokens is enabled in the {filter}ed scope
 	**/
-	inline static function is_enabled(?filter:nvim.type.vim.lsp.capability.enable.Filter):nvim.type.False {
+	inline static function is_enabled(?filter:nvim.type.vim.lsp.capability.enable.Filter):Bool {
 		final filter:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.capability.enable.Filter> = filter;
 		return __is_enabled(filter);
 	}

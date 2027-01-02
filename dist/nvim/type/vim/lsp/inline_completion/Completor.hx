@@ -96,7 +96,7 @@ package nvim.type.vim.lsp.inline_completion;
 
 	@:native("is_enabled")
 	@:luaDotMethod
-	private extern function __is_enabled(name:nvim.type.vim.lsp.capability.Name, ?filter:nvim.type.vim.lsp.capability.enable.Filter):nvim.type.False;
+	private extern function __is_enabled(name:nvim.type.vim.lsp.capability.Name, ?filter:nvim.type.vim.lsp.capability.enable.Filter):Bool;
 
 	/**
 		```lua
@@ -109,7 +109,7 @@ package nvim.type.vim.lsp.inline_completion;
 		    | 'inline_completion'
 		```
 	**/
-	inline public function is_enabled(name:nvim.type.vim.lsp.capability.Name, ?filter:nvim.type.vim.lsp.capability.enable.Filter):nvim.type.False {
+	inline public function is_enabled(name:nvim.type.vim.lsp.capability.Name, ?filter:nvim.type.vim.lsp.capability.enable.Filter):Bool {
 		final name:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.capability.Name> = name;
 		final filter:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.capability.enable.Filter> = filter;
 		return __is_enabled(name, filter);

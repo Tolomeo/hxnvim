@@ -460,7 +460,7 @@
                                     "documentation": "",
                                     "infer": {
                                         "type": {
-                                            "kind": "typereference",
+                                            "kind": "booleanliteral",
                                             "value": "false"
                                         },
                                         "view": "false"
