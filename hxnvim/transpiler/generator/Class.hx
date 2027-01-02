@@ -34,9 +34,9 @@ private abstract class ClassGenerator {
 		return params.map(param -> ({
 			name: param.name,
 			constraints: param.constraints.map(constraint -> new LiteralTypeGenerator(constraint).generate()),
-			#if (haxe_ver >= "4.2.5")
+			/* #if (haxe_ver >= "4.3.0")
 			defaultType: new LiteralTypeGenerator(param.defaultType).generate()
-			#end
+			#end */
 		} : TypeParamDecl));
 	}
 

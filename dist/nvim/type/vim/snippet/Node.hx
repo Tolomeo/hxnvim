@@ -1,5 +1,5 @@
 package nvim.type.vim.snippet;
 
-@:structInit class Node<T=Dynamic> {
+@:structInit class Node<T> {
 
 }
