@@ -14,6 +14,7 @@ enum LiteralType {
 	Str;
 	AnyTable;
 	File;
+	Thread;
 	Optional(type:LiteralType);
 	Union(types:Array<LiteralType>);
 	Array(itemsType:LiteralType);

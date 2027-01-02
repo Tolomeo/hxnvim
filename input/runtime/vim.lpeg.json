@@ -1131,7 +1131,7 @@
                                                     "value": "lightuserdata"
                                                 },
                                                 {
-                                                    "kind": "typereference",
+                                                    "kind": "builtin",
                                                     "value": "thread"
                                                 },
                                                 {

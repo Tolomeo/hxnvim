@@ -135,7 +135,7 @@ class LiteralTypeParser {
 					case "table": LiteralType.AnyTable;
 					case "userdata", "lightuserdata": LiteralType.UserData;
 					case "file": LiteralType.File;
-					case "thread": throw new Exception('Unsupported builtin type value "thread" received');
+					case "thread": LiteralType.Thread;
 					case v: throw new Exception('Error parsing builtin type: unimplemented "${v}"');
 				};
 			case "optional": LiteralType.Optional(new LiteralTypeParser(this.type.select('type')).parse());
