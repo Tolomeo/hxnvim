@@ -34,15 +34,23 @@ class Transpiler {
 		this.result.push(transpiledChild);
 	}
 
-	function transpileSymbol(symbol:Json) {
+	function transpileSymbol(inputJson:Json) {
 		final currentTarget = State.consume(t -> t);
+		final json = switch (currentTarget.overrides) {
+			case null: inputJson;
+			case inputOverride:
+				final value = inputJson.getValue();
+				final overrideValue = inputOverride.eval(["value" => value]);
+				final file = '${inputJson.pos.file}:${inputJson.pos.min}-${inputJson.pos.max}&${inputOverride}';
+				Json.fromDynamic(value.merge(overrideValue), file);
+		};
 
 		Logger.verbose('Transpiling ${currentTarget}');
 
 		final parsed = switch (currentTarget.type) {
-			case TargetType.Annotation: new AnnotationModuleParser(symbol, this.transpileChildSymbol).parse();
-			case TargetType.Module: new ModuleParser(symbol, this.transpileChildSymbol).parse();
-			case TargetType.Namespace: new NamespaceModuleParser(symbol, this.transpileChildSymbol).parse();
+			case TargetType.Annotation: new AnnotationModuleParser(json, this.transpileChildSymbol).parse();
+			case TargetType.Module: new ModuleParser(json, this.transpileChildSymbol).parse();
+			case TargetType.Namespace: new NamespaceModuleParser(json, this.transpileChildSymbol).parse();
 			case _: throw new Exception('Error parsing ${currentTarget.file}: unexpected target type received <${currentTarget.output}>');
 		}
 
@@ -60,17 +68,7 @@ class Transpiler {
 		}
 
 		State.provide(this.target, () -> {
-			final inputJson = Json.fromString(this.target.input.spec, this.target.input.file);
-			final json = switch (this.target.overrides) {
-				case null: inputJson;
-				case inputOverride:
-					final value = inputJson.getValue();
-					final overrideValue = inputOverride.eval(["value" => value]);
-					final file = '${inputJson.pos.file}:${inputJson.pos.min}-${inputJson.pos.max}&${inputOverride}';
-					Json.fromDynamic(value.merge(overrideValue), file);
-			};
-
-			this.result.push(this.transpileSymbol(json));
+			this.result.push(this.transpileSymbol(Json.fromString(this.target.input.spec, this.target.input.file)));
 		});
 
 		return this.result.join("\n\n");

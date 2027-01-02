@@ -14,17 +14,19 @@ class Config {
 		// The class vim.Ringbuf is annotated as having a generic which then is never used
 		"vim.Ringbuf": "{
 			generics: []
-		}"
-		/* "TSNode": {
-			range: '{
-									type: {
-										generics: value.type.overloads[0].generics,
-										arguments: value.type.overloads[0].arguments,
-										returns: value.type.overloads[0].returns,
-										overloads: []
-									}
-			}'
-		}*/
+		}",
+		// The nvim_eval_statusline returns a type which is incorrectly read by luals, taking it from the method documentation
+		// which contains a help tag |Dict| and as such is read as a type in a type union
+		"vim.api": "
+			var nvim_eval_statusline_return = Lambda.find(
+				value.infer.type.fields,
+				function(field) { return field.name == 'nvim_eval_statusline'; }
+			).infer.type.returns[0];
+
+			nvim_eval_statusline_return.infer.type = nvim_eval_statusline_return.infer.type.types[1];
+
+			value;
+		"
 	};
 
 	public static function set(values:Dynamic<Dynamic>) {

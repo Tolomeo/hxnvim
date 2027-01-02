@@ -11,6 +11,8 @@
 
 # --macro nullSafety("hxnvim", Strict)
 
+-D hscriptPos
+
 --class-path .
 --main hxnvim.HxNvim
 

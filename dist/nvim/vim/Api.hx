@@ -1710,7 +1710,7 @@ package nvim.vim;
 	static function nvim_eval(expr:String):Any;
 
 	@:native("nvim_eval_statusline")
-	private static function __nvim_eval_statusline(str:String, opts:nvim.type.vim.api.keyset.EvalStatusline):haxe.extern.EitherType<nvim.type.Dict, nvim.type.vim.api.keyset.EvalStatuslineRet>;
+	private static function __nvim_eval_statusline(str:String, opts:nvim.type.vim.api.keyset.EvalStatusline):nvim.type.vim.api.keyset.EvalStatuslineRet;
 
 	/**
 		 Evaluates statusline string.
@@ -1732,7 +1732,7 @@ package nvim.vim;
 		     - group: (string) Deprecated. Use `groups` instead.
 		     - groups: (array) Names of stacked highlight groups (highest priority last).
 	**/
-	inline static function nvim_eval_statusline(str:String, opts:nvim.type.vim.api.keyset.EvalStatusline):haxe.extern.EitherType<nvim.type.Dict, nvim.type.vim.api.keyset.EvalStatuslineRet> {
+	inline static function nvim_eval_statusline(str:String, opts:nvim.type.vim.api.keyset.EvalStatusline):nvim.type.vim.api.keyset.EvalStatuslineRet {
 		final opts:nvim.helper.Native.LuaObject<nvim.type.vim.api.keyset.EvalStatusline> = opts;
 		return __nvim_eval_statusline(str, opts);
 	}

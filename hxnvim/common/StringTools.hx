@@ -162,6 +162,8 @@ function eval(scriptString:String, ?variables:Map<String, Any>) {
 		return scriptInterpreter.execute(script);
 	}
 
+	scriptInterpreter.variables.set("Lambda", Lambda);
+
 	for (variableName => variableValue in variables.keyValueIterator()) {
 		scriptInterpreter.variables.set(variableName, variableValue);
 	}
