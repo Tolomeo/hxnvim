@@ -1,5 +1,7 @@
 package hxnvim.transpiler.generator;
 
+using hxnvim.common.NullTools;
+
 import haxe.macro.Expr;
 
 class MetaGenerator {
@@ -12,7 +14,6 @@ class MetaGenerator {
 	}
 
 	public function generate():MetadataEntry {
-		return {name: ':${this.name}', params: this.params?.map(p -> p), pos: (macro null).pos};
-		// return {name: ':${this.name}', params: this.params?.map(p -> macro $v{p}), pos: (macro null).pos};
+		return {name: ':${this.name}', params: this.params.or([]).map(p -> p), pos: (macro null).pos};
 	}
 }
