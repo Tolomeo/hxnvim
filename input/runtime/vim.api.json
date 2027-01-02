@@ -5399,17 +5399,8 @@
                                     "documentation": "",
                                     "infer": {
                                         "type": {
-                                            "kind": "union",
-                                            "types": [
-                                                {
-                                                    "kind": "typereference",
-                                                    "value": "Dict"
-                                                },
-                                                {
-                                                    "kind": "typereference",
-                                                    "value": "vim.api.keyset.eval_statusline_ret"
-                                                }
-                                            ]
+                                            "kind": "typereference",
+                                            "value": "vim.api.keyset.eval_statusline_ret"
                                         },
                                         "view": "Dict|vim.api.keyset.eval_statusline_ret"
                                     },
