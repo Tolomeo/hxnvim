@@ -158,8 +158,7 @@ class LiteralTypeParser {
 				final type = new LiteralTypeParser(this.type.select('base')).parse();
 				final params = this.type.select('arguments').array().map(typeArgumentJson -> new LiteralTypeParser(typeArgumentJson).parse());
 				LiteralType.TypeGenericReference(type, params);
-			// TODO: REMOVE
-			// case "modulereference": LiteralType.ModuleReference(this.type.select('value').string());
+			case "modulereference": LiteralType.ModuleReference(this.type.select('value').string());
 			case kind: throw new Exception('Error parsing literal type: unimplemented "${kind}" kind');
 		}
 	}

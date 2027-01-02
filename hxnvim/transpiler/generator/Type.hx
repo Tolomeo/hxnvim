@@ -276,7 +276,7 @@ class LiteralTypeGenerator {
 		});
 	}
 
-	/* public function generateModuleReference(reference:String) {
+	public function generateModuleReference(reference:String) {
 		final modulePack = Target.modulePack();
 		final referencePath = reference.split(".");
 		final pack = referencePath.initial().map(p -> p.toLowerCase().toIdentifierName());
@@ -287,7 +287,8 @@ class LiteralTypeGenerator {
 			params: [],
 			pack: modulePack.concat(pack)
 		});
-	}*/
+	}
+
 	function generateHelperReference(name:String, ?helperParams:Array<LiteralType>, ?sub:String) {
 		return ComplexType.TPath({
 			name: name,
@@ -349,9 +350,8 @@ class LiteralTypeGenerator {
 				this.generateTypeGenericReference(type, params);
 			case LiteralType.TypeReference(name):
 				this.generateTypeReference(name);
-			// TODO: remove?
-			/* case LiteralType.ModuleReference(name):
-				this.generateModuleReference(name); */
+			case LiteralType.ModuleReference(name):
+				this.generateModuleReference(name);
 			case LiteralType.HelperReference(name, params, sub):
 				this.generateHelperReference(name, params, sub);
 			case _: throw new Exception('Error generating type string: unimplemented type ${this.origin}');

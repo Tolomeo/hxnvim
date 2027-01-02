@@ -4,6 +4,35 @@
         "type": {
             "fields": [
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp._snippet_grammar.NodeType"
+                        },
+                        "view": "vim.lsp._snippet_grammar.NodeType"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "NodeType",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp/_snippet_grammar.lua",
+                            "finish": [
+                                80,
+                                10
+                            ],
+                            "start": [
+                                80,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Parses the given input into a snippet tree.",
                     "infer": {
                         "type": {

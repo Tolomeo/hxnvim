@@ -7,6 +7,35 @@
                     "documentation": "",
                     "infer": {
                         "type": {
+                            "kind": "modulereference",
+                            "value": "vim.F"
+                        },
+                        "view": "vim.F"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "F",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                11,
+                                5
+                            ],
+                            "start": [
+                                11,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
                             "kind": "typereference",
                             "value": "vim.NIL"
                         },
@@ -865,6 +894,35 @@
                     }
                 },
                 {
+                    "documentation": " There are things which have special rules in vim._init_packages\n for legacy reasons (uri) or for performance (_inspector).\n most new things should go into a submodule namespace ( vim.foobar.do_thing() )",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim._extra"
+                        },
+                        "view": "vim._extra"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "_extra",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/editor.lua",
+                            "finish": [
+                                33,
+                                10
+                            ],
+                            "start": [
+                                33,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Efficiently insert items into the middle of a list.\n\n Calling table.insert() in a loop will re-index the tail of the table on\n every iteration, instead this function will re-index  the table exactly\n once.\n\n Based on https://stackoverflow.com/questions/12394841/safely-remove-items-from-an-array-table-while-iterating/53038524#53038524",
                     "infer": {
                         "type": {
@@ -1448,6 +1506,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim._submodules"
+                        },
+                        "view": "vim._submodules"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "_submodules",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_init_packages.lua",
+                            "finish": [
+                                54,
+                                15
+                            ],
+                            "start": [
+                                54,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Coerces {x} to an integer, like `tonumber()`, but rejects fractional values.\n\n Returns `nil` if {x} cannot be converted with `tonumber()`, or if the\n resulting number is not integral.\n\n@*param* `x` — Value to convert.\n\n@*param* `base` — Numeric base passed to `tonumber()`.\n\n@*return* `integer` — Converted integer value, or `nil`.",
                     "infer": {
                         "type": {
@@ -1912,6 +1999,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim._watch"
+                        },
+                        "view": "vim._watch"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "_watch",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                12,
+                                10
+                            ],
+                            "start": [
+                                12,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Executes function `f` with the given context specification.\n\n Notes:\n - Context `{ buf = buf }` has no guarantees about current window when\n   inside context.\n - Context `{ buf = buf, win = win }` is yet not allowed, but this seems\n   to be an implementation detail.\n - There should be no way to revert currently set `context.sandbox = true`\n   (like with nested `vim._with()` calls). Otherwise it kind of breaks the\n   whole purpose of sandbox execution.\n - Saving and restoring option contexts (`bo`, `go`, `o`, `wo`) trigger\n   `OptionSet` events. This is an implementation issue because not doing it\n   seems to mean using either 'eventignore' option or extra nesting with\n   `{ noautocmd = true }` (which itself is a wrapper for 'eventignore').\n   As `{ go = { eventignore = '...' } }` is a valid context which should be\n   properly set and restored, this is not a good approach.\n   Not triggering `OptionSet` seems to be a good idea, though. So probably\n   only moving context save and restore to lower level might resolve this.",
                     "infer": {
                         "type": {
@@ -1982,6 +2098,35 @@
                     "documentation": "",
                     "infer": {
                         "type": {
+                            "kind": "modulereference",
+                            "value": "vim.api"
+                        },
+                        "view": "vim.api"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "api",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta/api.gen.lua",
+                            "finish": [
+                                10,
+                                7
+                            ],
+                            "start": [
+                                10,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
                             "kind": "typereference",
                             "value": "vim.b"
                         },
@@ -2002,6 +2147,35 @@
                             "start": [
                                 417,
                                 2
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.base64"
+                        },
+                        "view": "vim.base64"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "base64",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta/base64.lua",
+                            "finish": [
+                                4,
+                                10
+                            ],
+                            "start": [
+                                4,
+                                0
                             ]
                         },
                         "type": "setfield"
@@ -8047,6 +8221,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.diagnostic"
+                        },
+                        "view": "vim.diagnostic"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "diagnostic",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                13,
+                                14
+                            ],
+                            "start": [
+                                13,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Renamed to `vim.text.diff`, remove at Nvim 1.0\n\n@*param* `a` — First string to compare\n\n@*param* `b` — Second string to compare\n\n@*return* — See {opts.result_type}. `nil` if {opts.on_hunk} is given.",
                     "infer": {
                         "type": {
@@ -8290,6 +8493,122 @@
                     "documentation": "",
                     "infer": {
                         "type": {
+                            "kind": "modulereference",
+                            "value": "vim.filetype"
+                        },
+                        "view": "vim.filetype"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "filetype",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                14,
+                                12
+                            ],
+                            "start": [
+                                14,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": " vim.fn.{func}(...)",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.fn"
+                        },
+                        "view": "vim.fn"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "fn",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/editor.lua",
+                            "finish": [
+                                279,
+                                6
+                            ],
+                            "start": [
+                                279,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.fs"
+                        },
+                        "view": "vim.fs"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "fs",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                15,
+                                6
+                            ],
+                            "start": [
+                                15,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.func"
+                        },
+                        "view": "vim.func"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "func",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                16,
+                                8
+                            ],
+                            "start": [
+                                16,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
                             "arguments": [
                                 {
                                     "documentation": "",
@@ -8397,6 +8716,64 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.glob"
+                        },
+                        "view": "vim.glob"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "glob",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                17,
+                                8
+                            ],
+                            "start": [
+                                17,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": " Gets or sets global |options|. Like `:setglobal`. Invalid key is an error.\n\n Note: unlike |vim.o|, this accesses the global option value and thus is mostly useful\n with |global-local| options.\n\n Example:\n\n ```lua\n vim.go.cmdheight = 4\n print(vim.go.columns)\n print(vim.go.bar)     -- error: invalid key\n ```",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.go"
+                        },
+                        "view": "vim.go"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "go",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/options.lua",
+                            "finish": [
+                                261,
+                                6
+                            ],
+                            "start": [
+                                261,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Gets an |iterator| that splits a string at each instance of a separator, in \"lazy\" fashion\n (as opposed to |vim.split()| which is \"eager\").\n\n Example:\n\n ```lua\n for s in vim.gsplit(':aa::b:', ':', {plain=true}) do\n   print(s)\n end\n ```\n\n If you want to also inspect the separator itself (instead of discarding it), use\n |string.gmatch()|. Example:\n\n ```lua\n for word, num in ('foo111bar222'):gmatch('([^0-9]*)(%d*)') do\n   print(('word: %s num: %s'):format(word, num))\n end\n ```\n\n @see |string.gmatch()|\n @see |vim.split()|\n @see |lua-pattern|s\n\n@*param* `s` — String to split\n\n@*param* `sep` — Separator or pattern\n\n@*param* `opts` — Keyword arguments |kwargs|:\n\n@*return* — : Iterator over the split components\n\nSee:\n  * ~https~ ://www.lua.org/pil/20.2.html\n  * ~http~ ://lua-users.org/wiki/StringLibraryTutorial",
                     "infer": {
                         "type": {
@@ -8495,6 +8872,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.health"
+                        },
+                        "view": "vim.health"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "health",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                18,
+                                10
+                            ],
+                            "start": [
+                                18,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Deprecated. Remove at Nvim 2.0",
                     "infer": {
                         "type": {
@@ -8517,6 +8923,35 @@
                             ],
                             "start": [
                                 1312,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.hl"
+                        },
+                        "view": "vim.hl"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "hl",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                19,
+                                6
+                            ],
+                            "start": [
+                                19,
                                 0
                             ]
                         },
@@ -9128,6 +9563,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.json"
+                        },
+                        "view": "vim.json"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "json",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta/json.lua",
+                            "finish": [
+                                5,
+                                8
+                            ],
+                            "start": [
+                                5,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Translates keycodes.\n\n Example:\n\n ```lua\n local k = vim.keycode\n vim.g.mapleader = k'<bs>'\n ```\n\n@*param* `str` — String to be converted.\n\n @see |nvim_replace_termcodes()|",
                     "infer": {
                         "type": {
@@ -9178,6 +9642,64 @@
                             "start": [
                                 1137,
                                 9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.keymap"
+                        },
+                        "view": "vim.keymap"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "keymap",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                21,
+                                10
+                            ],
+                            "start": [
+                                21,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.list"
+                        },
+                        "view": "vim.list"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "list",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/shared.lua",
+                            "finish": [
+                                376,
+                                8
+                            ],
+                            "start": [
+                                376,
+                                0
                             ]
                         },
                         "type": "setfield"
@@ -9466,6 +9988,64 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.loader"
+                        },
+                        "view": "vim.loader"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "loader",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                22,
+                                10
+                            ],
+                            "start": [
+                                22,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": " @nodoc",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.log"
+                        },
+                        "view": "vim.log"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "log",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/editor.lua",
+                            "finish": [
+                                43,
+                                7
+                            ],
+                            "start": [
+                                43,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Remove at Nvim 1.0",
                     "infer": {
                         "type": {
@@ -9489,6 +10069,64 @@
                             ],
                             "start": [
                                 1309,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lpeg"
+                        },
+                        "view": "vim.lpeg"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "lpeg",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta/lpeg.lua",
+                            "finish": [
+                                21,
+                                8
+                            ],
+                            "start": [
+                                21,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp"
+                        },
+                        "view": "vim.lsp"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "lsp",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                23,
+                                7
+                            ],
+                            "start": [
+                                23,
                                 0
                             ]
                         },
@@ -9578,6 +10216,64 @@
                             "start": [
                                 1081,
                                 11
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.mpack"
+                        },
+                        "view": "vim.mpack"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "mpack",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta/mpack.lua",
+                            "finish": [
+                                7,
+                                9
+                            ],
+                            "start": [
+                                7,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.net"
+                        },
+                        "view": "vim.net"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "net",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                24,
+                                7
+                            ],
+                            "start": [
+                                24,
+                                0
                             ]
                         },
                         "type": "setfield"
@@ -9758,6 +10454,35 @@
                             "start": [
                                 566,
                                 11
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": " Gets or sets |options|. Works like `:set`, so buffer/window-scoped options target the current\n buffer/window. Invalid key is an error.\n\n Example:\n\n ```lua\n vim.o.cmdheight = 4\n print(vim.o.columns)\n print(vim.o.foo)     -- error: invalid key\n ```",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.o"
+                        },
+                        "view": "vim.o"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "o",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/options.lua",
+                            "finish": [
+                                240,
+                                5
+                            ],
+                            "start": [
+                                240,
+                                0
                             ]
                         },
                         "type": "setfield"
@@ -9975,6 +10700,35 @@
                             ],
                             "start": [
                                 925,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.pack"
+                        },
+                        "view": "vim.pack"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "pack",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                25,
+                                8
+                            ],
+                            "start": [
+                                25,
                                 0
                             ]
                         },
@@ -10264,6 +11018,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.provider"
+                        },
+                        "view": "vim.provider"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "provider",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                43,
+                                12
+                            ],
+                            "start": [
+                                43,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Represents a range. Call `vim.range()` to create a new range.\n\n A range contains a start and end position (see |vim.Pos|). The end position is exclusive.\n Positions must have the same optional fields.\n\n May include optional fields that enable additional capabilities, such as format conversions.\n\n Example:\n ```lua\n local pos1 = vim.pos(0, 3, 5)\n local pos2 = vim.pos(0, 4, 0)\n\n -- Create a range from two positions.\n local range1 = vim.range(pos1, pos2)\n -- Or create a range from four integers representing start and end positions.\n local range2 = vim.range(0, 3, 5, 4, 0)\n\n -- Because `vim.Range` is end exclusive, `range1` and `range2` both represent\n -- a range starting at the row 3, column 5 and ending at where the row 3 ends\n -- (including the newline at the end of line 3).\n\n -- Operators are overloaded for comparing two `vim.Pos` objects.\n if range1 == range2 then\n   print(\"range1 and range2 are the same range\")\n end\n ```\n",
                     "infer": {
                         "type": {
@@ -10399,6 +11182,35 @@
                             ],
                             "start": [
                                 27,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.re"
+                        },
+                        "view": "vim.re"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "re",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                28,
+                                6
+                            ],
+                            "start": [
+                                28,
                                 0
                             ]
                         },
@@ -10904,6 +11716,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.secure"
+                        },
+                        "view": "vim.secure"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "secure",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                29,
+                                10
+                            ],
+                            "start": [
+                                29,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": "Show all the items at a given buffer position.\n\nCan also be shown with `:Inspect`. [:Inspect](file:///usr/local/share/nvim/runtime/lua/vim)\n\nExample: To bind this function to the vim-scriptease\ninspired `zS` in Normal mode:\n\n```lua\nvim.keymap.set('n', 'zS', vim.show_pos)\n```\n\n@*param* `buf` — defaults to the current buffer\n\n@*param* `row` — row to inspect, 0-based. Defaults to the row of the current cursor\n\n@*param* `col` — col to inspect, 0-based. Defaults to the col of the current cursor",
                     "infer": {
                         "type": {
@@ -10987,6 +11828,35 @@
                             "start": [
                                 165,
                                 9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.snippet"
+                        },
+                        "view": "vim.snippet"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "snippet",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                30,
+                                11
+                            ],
+                            "start": [
+                                30,
+                                0
                             ]
                         },
                         "type": "setfield"
@@ -13075,6 +13945,64 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.text"
+                        },
+                        "view": "vim.text"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "text",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                31,
+                                8
+                            ],
+                            "start": [
+                                31,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.treesitter"
+                        },
+                        "view": "vim.treesitter"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "treesitter",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                32,
+                                14
+                            ],
+                            "start": [
+                                32,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Trim whitespace (Lua pattern \"%s\") from both sides of a string.\n\n@*param* `s` — String to trim\n\n@*return* `String` — with whitespace removed from its beginning and end\n\nSee: ~https~ ://www.lua.org/pil/20.2.html",
                     "infer": {
                         "type": {
@@ -13125,6 +14053,35 @@
                             "start": [
                                 1058,
                                 9
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.ui"
+                        },
+                        "view": "vim.ui"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "ui",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                33,
+                                6
+                            ],
+                            "start": [
+                                33,
+                                0
                             ]
                         },
                         "type": "setfield"
@@ -13800,6 +14757,35 @@
                             "start": [
                                 1296,
                                 11
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.version"
+                        },
+                        "view": "vim.version"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "version",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_meta.lua",
+                            "finish": [
+                                34,
+                                11
+                            ],
+                            "start": [
+                                34,
+                                0
                             ]
                         },
                         "type": "setfield"

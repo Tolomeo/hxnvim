@@ -2,7 +2,37 @@
     "documentation": " @nodoc",
     "infer": {
         "type": {
-            "fields": [],
+            "fields": [
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.log.levels"
+                        },
+                        "view": "vim.log.levels"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "levels",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_core/editor.lua",
+                            "finish": [
+                                45,
+                                8
+                            ],
+                            "start": [
+                                45,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                }
+            ],
             "kind": "table"
         },
         "view": "table"

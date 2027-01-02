@@ -4,6 +4,35 @@
         "type": {
             "fields": [
                 {
+                    "documentation": " Types of events watchers will emit.",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim._watch.FileChangeType"
+                        },
+                        "view": "vim._watch.FileChangeType"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "FileChangeType",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/_watch.lua",
+                            "finish": [
+                                6,
+                                16
+                            ],
+                            "start": [
+                                6,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": "@*param* `path` — The path to watch. Must refer to a directory.\n\n@*param* `callback` — Callback for new events\n\n@*return* `cancel` — Stops the watcher",
                     "infer": {
                         "type": {

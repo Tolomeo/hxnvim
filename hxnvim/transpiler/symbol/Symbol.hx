@@ -26,8 +26,7 @@ enum LiteralType {
 	TypeParamReference(name:String);
 	TypeGenericReference(type:LiteralType, params:Array<LiteralType>);
 	TypeReference(name:String);
-	// TODO: REMOVE
-	// ModuleReference(name:String);
+	ModuleReference(name:String);
 	HelperReference(name:String, ?params:Array<LiteralType>, ?sub:String);
 	Rest(type:LiteralType);
 }

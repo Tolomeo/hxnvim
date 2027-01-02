@@ -20,8 +20,12 @@ package nvim.vim;
 	**/
 	static var _capability : nvim.type.vim.lsp.Capability;
 
+	static var _changetracking : nvim.vim.lsp.Changetracking;
+
 	static var _enabled_configs : lua.Table<String, { @:optional
 	var resolved_config : Null<nvim.type.vim.lsp.Config>; }>;
+
+	static var _folding_range : nvim.vim.lsp.FoldingRange;
 
 	static function _get_workspace_folders(?workspace_folders:haxe.extern.EitherType<String, lua.Table<Int, nvim.type.lsp.WorkspaceFolder>>):Null<lua.Table<Int, nvim.type.lsp.WorkspaceFolder>>;
 
@@ -32,6 +36,8 @@ package nvim.vim;
 		final client:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.Client> = client;
 		return ___set_defaults(client, bufnr);
 	}
+
+	static var _snippet_grammar : nvim.vim.lsp.SnippetGrammar;
 
 	static function _tagfunc(pattern:Any, flags:Any):haxe.extern.EitherType<lua.Table<Int, lua.Table.AnyTable>, nvim.type.vim.NIL>;
 
@@ -131,6 +137,10 @@ package nvim.vim;
 		final method:nvim.helper.Native.LuaObject<nvim.type.vim.lsp.protocol.method.ClientToServer> = method;
 		return ___unsupported_method(method);
 	}
+
+	static var _watchfiles : nvim.vim.lsp.Watchfiles;
+
+	static var buf : nvim.vim.lsp.Buf;
 
 	/**
 		 Implements the `textDocument/did…` notifications required to track a buffer
@@ -520,6 +530,8 @@ package nvim.vim;
 	@:deprecated
 	static function client_is_stopped(client_id:Int):Bool;
 
+	static var codelens : nvim.vim.lsp.Codelens;
+
 	/**
 		 Map of client-defined handlers implementing custom (off-spec) commands which a server may
 		 invoke. Each key is a unique command name; each value is a function which is called when an LSP
@@ -555,10 +567,16 @@ package nvim.vim;
 	**/
 	static var commands : lua.Table<String, (command:nvim.type.lsp.Command, ctx:lua.Table.AnyTable) -> Dynamic>;
 
+	static var completion : nvim.vim.lsp.Completion;
+
 	/**
 		 @nodoc
 	**/
 	static var config : nvim.type.vim.lsp.Config;
+
+	static var diagnostic : nvim.vim.lsp.Diagnostic;
+
+	static var document_color : nvim.vim.lsp.DocumentColor;
 
 	/**
 		 Auto-activates LSP in each buffer based on the |lsp-config| `filetypes`, `root_markers`, and
@@ -776,6 +794,10 @@ package nvim.vim;
 
 	static var handlers : lua.Table<String, nvim.type.lsp.Handler>;
 
+	static var inlay_hint : nvim.vim.lsp.InlayHint;
+
+	static var inline_completion : nvim.vim.lsp.InlineCompletion;
+
 	/**
 		 Checks if the given LSP config is enabled (globally, not per-buffer).
 		
@@ -784,6 +806,10 @@ package nvim.vim;
 		@*param* `name` — Config name
 	**/
 	static function is_enabled(name:String):Bool;
+
+	static var linked_editing_range : nvim.vim.lsp.LinkedEditingRange;
+
+	static var log : nvim.vim.lsp.Log;
 
 	/**
 		 Log level dictionary with reverse lookup as well.
@@ -812,15 +838,21 @@ package nvim.vim;
 	**/
 	static function omnifunc(findstart:Int, base:Int):haxe.extern.EitherType<Int, lua.Table.AnyTable>;
 
+	static var on_type_formatting : nvim.vim.lsp.OnTypeFormatting;
+
 	/**
 		 Protocol for the Microsoft Language Server Protocol (mslsp)
 	**/
 	static var protocol : nvim.type.vim.lsp.Protocol;
 
+	static var rpc : nvim.vim.lsp.Rpc;
+
 	/**
 		 Export these directly from rpc.
 	**/
 	static function rpc_response_error(code:Int, ?message:String, ?data:Any):nvim.type.lsp.ResponseError;
+
+	static var semantic_tokens : nvim.vim.lsp.SemanticTokens;
 
 	/**
 		 Sets the global log level for LSP logging.
@@ -952,6 +984,8 @@ package nvim.vim;
 		@*return* `tags` — A list of matching tags
 	**/
 	static function tagfunc(pattern:String, flags:String):lua.Table<Int, lua.Table.AnyTable>;
+
+	static var util : nvim.vim.lsp.Util;
 
 	@:native("with")
 	private static function __with(handler:nvim.type.lsp.Handler, override_config:lua.Table.AnyTable):(err:Any, result:Any, ctx:Any, config:Any) -> Dynamic;

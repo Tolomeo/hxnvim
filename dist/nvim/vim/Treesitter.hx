@@ -17,6 +17,16 @@ package nvim.vim;
 	**/
 	static function _create_parser(buf:Int, lang:String, ?opts:Null<lua.Table.AnyTable>):nvim.type.vim.treesitter.LanguageTree;
 
+	static var _fold : nvim.vim.treesitter.Fold;
+
+	static var _query_linter : nvim.vim.treesitter.QueryLinter;
+
+	static var _range : nvim.vim.treesitter.Range;
+
+	static var _select : nvim.vim.treesitter.Select;
+
+	static var dev : nvim.vim.treesitter.Dev;
+
 	/**
 		 Returns the fold level for {lnum} in the current buffer. Can be set directly to 'foldexpr':
 		
@@ -234,6 +244,8 @@ package nvim.vim;
 		return __is_in_node_range(node, line, col);
 	}
 
+	static var language : nvim.vim.treesitter.Language;
+
 	/**
 		 @nodoc
 	**/
@@ -260,6 +272,8 @@ package nvim.vim;
 		final range:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = range;
 		return __node_contains(node, range);
 	}
+
+	static var query : nvim.vim.treesitter.Query;
 
 	/**
 		 Starts or adjusts a |Visual| selection at cursor, based on tree nodes. The `target` parameter

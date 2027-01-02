@@ -1,6 +1,11 @@
 package nvim.vim;
 
 @:native("vim._watch") extern class Watch {
+	/**
+		 Types of events watchers will emit.
+	**/
+	static var FileChangeType : nvim.vim._watch.FileChangeType;
+
 	@:native("inotify")
 	private static function __inotify(path:String, ?opts:nvim.type.vim._watch.Opts, callback:nvim.type.vim._watch.Callback):() -> Dynamic;
 

@@ -406,6 +406,8 @@ package nvim.vim;
 		return __setqflist(opts);
 	}
 
+	static var severity : nvim.vim.diagnostic.Severity;
+
 	@:native("show")
 	private static function __show(?namespace:Int, ?bufnr:Int, ?diagnostics:lua.Table<Int, nvim.type.vim.Diagnostic>, ?opts:nvim.type.vim.diagnostic.Opts):Dynamic;
 

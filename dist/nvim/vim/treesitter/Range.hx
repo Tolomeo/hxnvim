@@ -9,6 +9,8 @@ package nvim.vim.treesitter;
 		return __add_bytes(source, range);
 	}
 
+	static var cmp_pos : nvim.vim.treesitter._range.CmpPos;
+
 	@:native("contains")
 	private static function __contains(r1:nvim.type.Range, r2:nvim.type.Range):Bool;
 

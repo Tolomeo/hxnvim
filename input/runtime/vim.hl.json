@@ -57,6 +57,35 @@
                     }
                 },
                 {
+                    "documentation": " Table with default priorities used for highlighting:\n - `syntax`: `50`, used for standard syntax highlighting\n - `treesitter`: `100`, used for treesitter-based highlighting\n - `semantic_tokens`: `125`, used for LSP semantic token highlighting\n - `diagnostics`: `150`, used for code analysis such as diagnostics\n - `user`: `200`, used for user-triggered highlights such as LSP document\n   symbols or `on_yank` autocommands",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.hl.priorities"
+                        },
+                        "view": "vim.hl.priorities"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "priorities",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/hl.lua",
+                            "finish": [
+                                11,
+                                12
+                            ],
+                            "start": [
+                                11,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": " Apply highlight group to range of text.\n\n@*param* `buf` — Buffer number to apply highlighting to\n\n@*param* `ns` — Namespace to add highlight to\n\n@*param* `higroup` — Highlight group to use for highlighting\n\n@*param* `start` — Start of region as a (line, column) tuple or string accepted by |getpos()|\n\n@*param* `finish` — End of region as a (line, column) tuple or string accepted by |getpos()|\n\n@*return* `range_timer` — A timer which manages how much time the\n\n highlight has left\n\n@*return* `range_clear` — A function which allows clearing the highlight manually.\n\n nil is returned if timeout is not specified",
                     "infer": {
                         "type": {

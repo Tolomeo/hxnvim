@@ -2,7 +2,95 @@
     "documentation": "",
     "infer": {
         "type": {
-            "fields": [],
+            "fields": [
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.provider.perl"
+                        },
+                        "view": "vim.provider.perl"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "perl",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/provider.lua",
+                            "finish": [
+                                1,
+                                6
+                            ],
+                            "start": [
+                                1,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.provider.python"
+                        },
+                        "view": "vim.provider.python"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "python",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/provider.lua",
+                            "finish": [
+                                2,
+                                8
+                            ],
+                            "start": [
+                                2,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.provider.ruby"
+                        },
+                        "view": "vim.provider.ruby"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "ruby",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/provider.lua",
+                            "finish": [
+                                3,
+                                6
+                            ],
+                            "start": [
+                                3,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                }
+            ],
             "kind": "table"
         },
         "view": "table"

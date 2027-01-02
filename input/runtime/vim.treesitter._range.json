@@ -80,6 +80,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.treesitter._range.cmp_pos"
+                        },
+                        "view": "vim.treesitter._range.cmp_pos"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "cmp_pos",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter/_range.lua",
+                            "finish": [
+                                51,
+                                9
+                            ],
+                            "start": [
+                                51,
+                                0
+                            ]
+                        },
+                        "type": "setfield"
+                    }
+                },
+                {
                     "documentation": "@*return* `whether` — r1 contains r2",
                     "infer": {
                         "type": {

@@ -91,6 +91,151 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.treesitter._fold"
+                        },
+                        "view": "vim.treesitter._fold"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "_fold",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter.lua",
+                            "finish": [
+                                6,
+                                7
+                            ],
+                            "start": [
+                                6,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.treesitter._query_linter"
+                        },
+                        "view": "vim.treesitter._query_linter"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "_query_linter",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter.lua",
+                            "finish": [
+                                7,
+                                15
+                            ],
+                            "start": [
+                                7,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.treesitter._range"
+                        },
+                        "view": "vim.treesitter._range"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "_range",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter.lua",
+                            "finish": [
+                                8,
+                                8
+                            ],
+                            "start": [
+                                8,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.treesitter._select"
+                        },
+                        "view": "vim.treesitter._select"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "_select",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter.lua",
+                            "finish": [
+                                14,
+                                9
+                            ],
+                            "start": [
+                                14,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.treesitter.dev"
+                        },
+                        "view": "vim.treesitter.dev"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "dev",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter.lua",
+                            "finish": [
+                                9,
+                                5
+                            ],
+                            "start": [
+                                9,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
                     "documentation": " Returns the fold level for {lnum} in the current buffer. Can be set directly to 'foldexpr':\n\n ```lua\n vim.wo.foldexpr = 'v:lua.vim.treesitter.foldexpr()'\n ```\n\n@*param* `lnum` — Line number to calculate fold level for",
                     "infer": {
                         "type": {
@@ -1179,6 +1324,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.treesitter.language"
+                        },
+                        "view": "vim.treesitter.language"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "language",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter.lua",
+                            "finish": [
+                                11,
+                                10
+                            ],
+                            "start": [
+                                11,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
                     "documentation": " @nodoc",
                     "infer": {
                         "type": {
@@ -1330,6 +1504,35 @@
                             ]
                         },
                         "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.treesitter.query"
+                        },
+                        "view": "vim.treesitter.query"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "query",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/treesitter.lua",
+                            "finish": [
+                                13,
+                                7
+                            ],
+                            "start": [
+                                13,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
                     }
                 },
                 {

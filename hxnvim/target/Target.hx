@@ -71,8 +71,8 @@ class Target {
 
 	static public function modulePack() {
 		return switch Config.outputPack {
-			case "": ["module"];
-			default: Config.outputPack.split(".").concat(["module"]);
+			case "": [""];
+			default: Config.outputPack.split(".");
 		}
 	}
 

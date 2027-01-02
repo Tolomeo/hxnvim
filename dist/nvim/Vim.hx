@@ -1,6 +1,8 @@
 package nvim;
 
 @:native("vim") extern class Vim {
+	static var F : nvim.vim.F;
+
 	static var NIL : nvim.type.vim.NIL;
 
 	/**
@@ -86,6 +88,13 @@ var match_limit : Null<Int>; }> = opts;
 		return ___expand_pat_get_parts(lua_string);
 	}
 
+	/**
+		 There are things which have special rules in vim._init_packages
+		 for legacy reasons (uri) or for performance (_inspector).
+		 most new things should go into a submodule namespace ( vim.foobar.do_thing() )
+	**/
+	static var _extra : nvim.vim.Extra;
+
 	@:native("_list_insert")
 	private static function ___list_insert(t:lua.Table<Int, Any>, first:Int, last:Int, v:Any):Dynamic;
 
@@ -153,6 +162,8 @@ var match_limit : Null<Int>; }> = opts;
 
 	static var _so_trails : lua.Table<Int, String>;
 
+	static var _submodules : nvim.vim.Submodules;
+
 	/**
 		 Coerces {x} to an integer, like `tonumber()`, but rejects fractional values.
 		
@@ -186,6 +197,8 @@ var match_limit : Null<Int>; }> = opts;
 	**/
 	static function _ts_parse_query(lang:String, query:String):nvim.type.TSQuery;
 
+	static var _watch : nvim.vim.Watch;
+
 	@:native("_with")
 	private static function ___with(context:nvim.type.vim.context.Mods, f:haxe.Constraints.Function):Any;
 
@@ -214,7 +227,11 @@ var match_limit : Null<Int>; }> = opts;
 		return ___with(context, f);
 	}
 
+	static var api : nvim.vim.Api;
+
 	static var b : nvim.type.vim.B;
+
+	static var base64 : nvim.vim.Base64;
 
 	static var bo : haxe.extern.EitherType<{ var ac : Bool; var ai : Bool; var ar : Bool; var autocomplete : Bool; var autoindent : Bool; var autoread : Bool; var backupcopy : String; var bh : String; var bin : Bool; var binary : Bool; var bkc : String; var bl : Bool; var bomb : Bool; var bt : String; var bufhidden : String; var buflisted : Bool; var buftype : String; var busy : Int; var cfu : String; var channel : Int; var ci : Bool; var cin : Bool; var cindent : Bool; var cink : String; var cinkeys : String; var cino : String; var cinoptions : String; var cinscopedecls : String; var cinsd : String; var cinw : String; var cinwords : String; var cms : String; var com : String; var comments : String; var commentstring : String; var complete : String; var completefunc : String; var completeopt : String; var completeslash : String; var copyindent : Bool; var cot : String; var cpt : String; var csl : String; var def : String; var define : String; var dia : String; var dict : String; var dictionary : String; var diffanchors : String; var efm : String; var endoffile : Bool; var endofline : Bool; var eof : Bool; var eol : Bool; var ep : String; var equalprg : String; var errorformat : String; var et : Bool; var expandtab : Bool; var fenc : String; var fex : String; var ff : String; var ffu : String; var fileencoding : String; var fileformat : String; var filetype : String; var findfunc : String; var fixendofline : Bool; var fixeol : Bool; var flp : String; var fo : String; var formatexpr : String; var formatlistpat : String; var formatoptions : String; var formatprg : String; var fp : String; var fs : Bool; var fsync : Bool; var ft : String; var gfm : String; var gp : String; var grepformat : String; var grepprg : String; var imi : Int; var iminsert : Int; var ims : Int; var imsearch : Int; var inc : String; var include : String; var includeexpr : String; var inde : String; var indentexpr : String; var indentkeys : String; var indk : String; var inex : String; var inf : Bool; var infercase : Bool; var isk : String; var iskeyword : String; var keymap : String; var keywordprg : String; var kmp : String; var kp : String; var lisp : Bool; var lispoptions : String; var lispwords : String; var lop : String; var lw : String; var ma : Bool; var makeencoding : String; var makeprg : String; var matchpairs : String; var menc : String; var ml : Bool; var mod : Bool; var modeline : Bool; var modifiable : Bool; var modified : Bool; var mp : String; var mps : String; var nf : String; var nrformats : String; var ofu : String; var omnifunc : String; var pa : String; var path : String; var pi : Bool; var preserveindent : Bool; var qe : String; var quoteescape : String; var readonly : Bool; var ro : Bool; var scbk : Int; var scrollback : Int; var shiftwidth : Int; var si : Bool; var smartindent : Bool; var smc : Int; var softtabstop : Int; var spc : String; var spellcapcheck : String; var spellfile : String; var spelllang : String; var spelloptions : String; var spf : String; var spl : String; var spo : String; var sts : Int; var sua : String; var suffixesadd : String; var sw : Int; var swapfile : Bool; var swf : Bool; var syn : String; var synmaxcol : Int; var syntax : String; var tabstop : Int; var tag : String; var tagcase : String; var tagfunc : String; var tags : String; var tc : String; var textwidth : Int; var tfu : String; var thesaurus : String; var thesaurusfunc : String; var ts : Int; var tsr : String; var tsrfu : String; var tw : Int; var udf : Bool; var ul : Int; var undofile : Bool; var undolevels : Int; var varsofttabstop : String; var vartabstop : String; var vsts : String; var vts : String; var wm : Int; var wrapmargin : Int; }, nvim.type.vim.Bo>;
 
@@ -361,6 +378,8 @@ var match_limit : Null<Int>; }> = opts;
 	**/
 	static function deprecate(name:String, alternative:Null<String>, version:String, ?plugin:Null<String>, ?backtrace:Null<Bool>):Null<String>;
 
+	static var diagnostic : nvim.vim.Diagnostic;
+
 	@:native("diff")
 	private static function __diff(a:String, b:String, ?opts:nvim.type.vim.text.diff.Opts):Null<haxe.extern.EitherType<String, lua.Table<Int, lua.Table<Int, Int>>>>;
 
@@ -414,9 +433,38 @@ var match_limit : Null<Int>; }> = opts;
 	**/
 	static var env : lua.Table.AnyTable;
 
+	static var filetype : nvim.vim.Filetype;
+
+	/**
+		 vim.fn.{func}(...)
+	**/
+	static var fn : nvim.vim.Fn;
+
+	static var fs : nvim.vim.Fs;
+
+	static var func : nvim.vim.Func;
+
 	static private function funcref(viml_func_name:Any):Dynamic;
 
 	static var g : haxe.extern.EitherType<nvim.type.vim.G, lua.Table.AnyTable>;
+
+	static var glob : nvim.vim.Glob;
+
+	/**
+		 Gets or sets global |options|. Like `:setglobal`. Invalid key is an error.
+		
+		 Note: unlike |vim.o|, this accesses the global option value and thus is mostly useful
+		 with |global-local| options.
+		
+		 Example:
+		
+		 ```lua
+		 vim.go.cmdheight = 4
+		 print(vim.go.columns)
+		 print(vim.go.bar)     -- error: invalid key
+		 ```
+	**/
+	static var go : nvim.vim.Go;
 
 	@:native("gsplit")
 	private static function __gsplit(s:String, sep:String, ?opts:nvim.type.vim.gsplit.Opts):() -> Null<String>;
@@ -463,10 +511,14 @@ var match_limit : Null<Int>; }> = opts;
 		return __gsplit(s, sep, opts);
 	}
 
+	static var health : nvim.vim.Health;
+
 	/**
 		 Deprecated. Remove at Nvim 2.0
 	**/
 	static var highlight : lua.Table.AnyTable;
+
+	static var hl : nvim.vim.Hl;
 
 	/**
 		 The result is a String, which is the text {str} converted from
@@ -579,6 +631,8 @@ var match_limit : Null<Int>; }> = opts;
 
 	static var iter : nvim.type.IterMod;
 
+	static var json : nvim.vim.Json;
+
 	/**
 		 Translates keycodes.
 		
@@ -594,6 +648,10 @@ var match_limit : Null<Int>; }> = opts;
 		 @see |nvim_replace_termcodes()|
 	**/
 	static function keycode(str:String):String;
+
+	static var keymap : nvim.vim.Keymap;
+
+	static var list : nvim.vim.List;
 
 	@:native("list_contains")
 	private static function __list_contains(t:lua.Table.AnyTable, value:Any):Bool;
@@ -654,11 +712,22 @@ var match_limit : Null<Int>; }> = opts;
 		return __list_slice(list, start, finish);
 	}
 
+	static var loader : nvim.vim.Loader;
+
+	/**
+		 @nodoc
+	**/
+	static var log : nvim.vim.Log;
+
 	/**
 		 Remove at Nvim 1.0
 	**/
 	@:deprecated
 	static var loop : nvim.type.Uv;
+
+	static var lpeg : nvim.vim.Lpeg;
+
+	static var lsp : nvim.vim.Lsp;
 
 	/**
 		 Omnifunc for completing Lua values from the runtime Lua interpreter,
@@ -673,6 +742,10 @@ var match_limit : Null<Int>; }> = opts;
 		```
 	**/
 	static function lua_omnifunc(find_start:Int, _:Any):haxe.extern.EitherType<Int, lua.Table<Int, Any>>;
+
+	static var mpack : nvim.vim.Mpack;
+
+	static var net : nvim.vim.Net;
 
 	/**
 		 Displays a notification to the user.
@@ -706,6 +779,20 @@ var match_limit : Null<Int>; }> = opts;
 		@*return* `true` — if message was displayed, else false
 	**/
 	static function notify_once(msg:String, ?level:Null<Int>, ?opts:Null<lua.Table.AnyTable>):Bool;
+
+	/**
+		 Gets or sets |options|. Works like `:set`, so buffer/window-scoped options target the current
+		 buffer/window. Invalid key is an error.
+		
+		 Example:
+		
+		 ```lua
+		 vim.o.cmdheight = 4
+		 print(vim.o.columns)
+		 print(vim.o.foo)     -- error: invalid key
+		 ```
+	**/
+	static var o : nvim.vim.O;
 
 	@:native("on_key")
 	private static function __on_key(?fn:Null<(key:String, typed:String) -> Null<String>>, ?ns_id:Int, ?opts:lua.Table.AnyTable):Int;
@@ -761,6 +848,8 @@ var match_limit : Null<Int>; }> = opts;
 		 @nodoc
 	**/
 	static var opt_local : lua.Table.AnyTable;
+
+	static var pack : nvim.vim.Pack;
 
 	@:native("paste")
 	private static function __paste(lines:lua.Table<Int, String>, phase:Int):Bool;
@@ -864,6 +953,8 @@ var match_limit : Null<Int>; }> = opts;
 	**/
 	static function print(___:haxe.Rest<Any>):Any;
 
+	static var provider : nvim.vim.Provider;
+
 	/**
 		 Represents a range. Call `vim.range()` to create a new range.
 		
@@ -894,6 +985,8 @@ var match_limit : Null<Int>; }> = opts;
 		
 	**/
 	static var range : haxe.extern.EitherType<(buf:Int, start_row:Int, start_col:Int, end_row:Int, end_col:Int) -> nvim.type.vim.Range, haxe.extern.EitherType<(start:nvim.type.vim.Pos, end_:nvim.type.vim.Pos) -> nvim.type.vim.Range, nvim.type.vim.Range>>;
+
+	static var re : nvim.vim.Re;
 
 	/**
 		 Parses the Vim regex `re` and returns a regex object. Regexes are "magic" and case-sensitive by
@@ -1002,6 +1095,8 @@ var match_limit : Null<Int>; }> = opts;
 	**/
 	static function schedule_wrap(fn:haxe.Constraints.Function):haxe.Constraints.Function;
 
+	static var secure : nvim.vim.Secure;
+
 	@:native("show_pos")
 	private static function __show_pos(?buf:Int, ?row:Int, ?col:Int, ?filter:nvim.type.vim._inspector.Filter):Dynamic;
 
@@ -1027,6 +1122,8 @@ var match_limit : Null<Int>; }> = opts;
 		final filter:nvim.helper.Native.LuaObject<nvim.type.vim._inspector.Filter> = filter;
 		return __show_pos(buf, row, col, filter);
 	}
+
+	static var snippet : nvim.vim.Snippet;
 
 	@:native("spairs")
 	private static function __spairs<T:(lua.Table.AnyTable), K, V>(t:T):nvim.helper.Multireturn<(table:lua.Table<K, V>, ?index:K) -> nvim.helper.Multireturn<K, V, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, T, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
@@ -1528,6 +1625,10 @@ var match_limit : Null<Int>; }> = opts;
 	**/
 	static function tbl_values<T>(t:lua.Table<Any, T>):lua.Table<Int, T>;
 
+	static var text : nvim.vim.Text;
+
+	static var treesitter : nvim.vim.Treesitter;
+
 	/**
 		 Trim whitespace (Lua pattern "%s") from both sides of a string.
 		
@@ -1538,6 +1639,8 @@ var match_limit : Null<Int>; }> = opts;
 		See: ~https~ ://www.lua.org/pil/20.2.html
 	**/
 	static function trim(s:String):String;
+
+	static var ui : nvim.vim.Ui;
 
 	/**
 		 Subscribe to |ui-events|, similar to |nvim_ui_attach()| but receive events in a Lua callback.
@@ -1938,6 +2041,8 @@ var match_limit : Null<Int>; }> = opts;
 	overload inline static function validate(spec:lua.Table<String, lua.Table.AnyTable>):Dynamic {
 		return __validate(spec);
 	}
+
+	static var version : nvim.vim.Version;
 
 	static var w : nvim.type.vim.W;
 

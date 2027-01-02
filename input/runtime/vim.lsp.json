@@ -148,6 +148,35 @@
                     "documentation": "",
                     "infer": {
                         "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp._changetracking"
+                        },
+                        "view": "vim.lsp._changetracking"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "_changetracking",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                5,
+                                17
+                            ],
+                            "start": [
+                                5,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
                             "arguments": [
                                 {
                                     "kind": "builtin",
@@ -203,6 +232,35 @@
                             ]
                         },
                         "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp._folding_range"
+                        },
+                        "view": "vim.lsp._folding_range"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "_folding_range",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                6,
+                                16
+                            ],
+                            "start": [
+                                6,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
                     }
                 },
                 {
@@ -341,6 +399,35 @@
                     "documentation": "",
                     "infer": {
                         "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp._snippet_grammar"
+                        },
+                        "view": "vim.lsp._snippet_grammar"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "_snippet_grammar",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                7,
+                                18
+                            ],
+                            "start": [
+                                7,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
                             "arguments": [
                                 {
                                     "documentation": "",
@@ -470,6 +557,64 @@
                             ]
                         },
                         "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp._watchfiles"
+                        },
+                        "view": "vim.lsp._watchfiles"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "_watchfiles",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                9,
+                                13
+                            ],
+                            "start": [
+                                9,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.buf"
+                        },
+                        "view": "vim.lsp.buf"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "buf",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                10,
+                                5
+                            ],
+                            "start": [
+                                10,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
                     }
                 },
                 {
@@ -1446,6 +1591,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.codelens"
+                        },
+                        "view": "vim.lsp.codelens"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "codelens",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                12,
+                                10
+                            ],
+                            "start": [
+                                12,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
                     "documentation": " Map of client-defined handlers implementing custom (off-spec) commands which a server may\n invoke. Each key is a unique command name; each value is a function which is called when an LSP\n action (code action, code lenses, …) requests it by name.\n\n If an LSP response requests a command not defined client-side, Nvim will forward it to the\n server as `workspace/executeCommand`.\n\n - Argument 1 is the `Command`:\n   ```\n   Command\n     title: String\n     command: String\n     arguments?: any[]\n   ```\n - Argument 2 is the |lsp-handler| `ctx`.\n\n Example:\n\n ```lua\n vim.lsp.commands['java.action.generateToStringPrompt'] = function(_, ctx)\n   require(\"jdtls.async\").run(function()\n     local _, result = request(ctx.bufnr, 'java/checkToStringStatus', ctx.params)\n     local fields = ui.pick_many(result.fields, 'Include item in toString?', function(x)\n       return string.format('%s: %s', x.name, x.type)\n     end)\n     local _, edit = request(ctx.bufnr, 'java/generateToString', { context = ctx.params; fields = fields; })\n     vim.lsp.util.apply_workspace_edit(edit, offset_encoding)\n   end)\n end\n ```\n",
                     "infer": {
                         "type": {
@@ -1512,6 +1686,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.completion"
+                        },
+                        "view": "vim.lsp.completion"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "completion",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                13,
+                                12
+                            ],
+                            "start": [
+                                13,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
                     "documentation": " @nodoc",
                     "infer": {
                         "type": {
@@ -1538,6 +1741,64 @@
                             ]
                         },
                         "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.diagnostic"
+                        },
+                        "view": "vim.lsp.diagnostic"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "diagnostic",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                14,
+                                12
+                            ],
+                            "start": [
+                                14,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.document_color"
+                        },
+                        "view": "vim.lsp.document_color"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "document_color",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                15,
+                                16
+                            ],
+                            "start": [
+                                15,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
                     }
                 },
                 {
@@ -2274,6 +2535,64 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.inlay_hint"
+                        },
+                        "view": "vim.lsp.inlay_hint"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "inlay_hint",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                17,
+                                12
+                            ],
+                            "start": [
+                                17,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.inline_completion"
+                        },
+                        "view": "vim.lsp.inline_completion"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "inline_completion",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                18,
+                                19
+                            ],
+                            "start": [
+                                18,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
                     "documentation": " Checks if the given LSP config is enabled (globally, not per-buffer).\n\n Unlike `vim.lsp.config['…']`, this does not have the side-effect of resolving the config.\n\n@*param* `name` — Config name",
                     "infer": {
                         "type": {
@@ -2327,6 +2646,64 @@
                             ]
                         },
                         "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.linked_editing_range"
+                        },
+                        "view": "vim.lsp.linked_editing_range"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "linked_editing_range",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                19,
+                                22
+                            ],
+                            "start": [
+                                19,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.log"
+                        },
+                        "view": "vim.lsp.log"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "log",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                20,
+                                5
+                            ],
+                            "start": [
+                                20,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
                     }
                 },
                 {
@@ -2470,6 +2847,35 @@
                     }
                 },
                 {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.on_type_formatting"
+                        },
+                        "view": "vim.lsp.on_type_formatting"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "on_type_formatting",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                21,
+                                20
+                            ],
+                            "start": [
+                                21,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
                     "documentation": " Protocol for the Microsoft Language Server Protocol (mslsp)",
                     "infer": {
                         "type": {
@@ -2492,6 +2898,35 @@
                             ],
                             "start": [
                                 22,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.rpc"
+                        },
+                        "view": "vim.lsp.rpc"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "rpc",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                23,
+                                5
+                            ],
+                            "start": [
+                                23,
                                 2
                             ]
                         },
@@ -2580,6 +3015,35 @@
                             ]
                         },
                         "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.semantic_tokens"
+                        },
+                        "view": "vim.lsp.semantic_tokens"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "semantic_tokens",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                24,
+                                17
+                            ],
+                            "start": [
+                                24,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
                     }
                 },
                 {
@@ -2982,6 +3446,35 @@
                             ]
                         },
                         "type": "setfield"
+                    }
+                },
+                {
+                    "documentation": "",
+                    "infer": {
+                        "type": {
+                            "kind": "modulereference",
+                            "value": "vim.lsp.util"
+                        },
+                        "view": "vim.lsp.util"
+                    },
+                    "kind": "property",
+                    "meta": [
+                        "public"
+                    ],
+                    "name": "util",
+                    "origin": {
+                        "location": {
+                            "file": "lua/vim/lsp.lua",
+                            "finish": [
+                                25,
+                                6
+                            ],
+                            "start": [
+                                25,
+                                2
+                            ]
+                        },
+                        "type": "tablefield"
                     }
                 },
                 {

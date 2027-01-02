@@ -215,15 +215,6 @@ class TableSymbolParser extends SymbolParser {
 		});
 
 		for (field in fields) {
-			/* final field = switch (State.consume(t -> t.overrides).get(fieldJson.select('name').string())) {
-				case null: fieldJson;
-				case fieldOverride:
-					final fieldValue = fieldJson.getValue();
-					final fieldOverrideValue = fieldOverride.eval(["value" => fieldValue]);
-					final file = '${fieldJson.pos.file}:${fieldJson.pos.min}-${fieldJson.pos.max}&${fieldOverride}';
-					Json.fromDynamic(fieldValue.merge(fieldOverrideValue), file);
-			} */
-
 			final fieldName = field.select('name').string();
 
 			final fieldDoc = field.select('documentation').string().split("\n").toDoc();
