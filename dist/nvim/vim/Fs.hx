@@ -22,7 +22,7 @@ package nvim.vim;
 		
 		@*return* `Basename` — of {file}
 	**/
-	static function basename<T:(String, Void)>(file:T):T;
+	static function basename<T:String,Void>(file:T):T;
 
 	@:native("dir")
 	private static function __dir(path:String, ?opts:nvim.type.vim.fs.dir.Opts):nvim.type.Iterator_;
@@ -52,7 +52,7 @@ package nvim.vim;
 		
 		@*return* `Parent` — directory of {file}
 	**/
-	static function dirname<T:(String, Void)>(file:T):T;
+	static function dirname<T:String,Void>(file:T):T;
 
 	@:native("ext")
 	private static function __ext(file:String, ?opts:lua.Table.AnyTable):String;

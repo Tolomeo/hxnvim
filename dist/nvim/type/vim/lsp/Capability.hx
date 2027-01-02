@@ -92,7 +92,7 @@ package nvim.type.vim.lsp;
 	extern public var name : nvim.type.vim.lsp.capability.Name;
 
 	@:native("new")
-	extern public function new_<T:(nvim.type.vim.lsp.Capability)>(bufnr:Int):T;
+	extern public function new_<T:nvim.type.vim.lsp.Capability>(bufnr:Int):T;
 
 	/**
 		 Callback invoked when an LSP client attaches.

@@ -37,6 +37,6 @@ package nvim.vim;
 		
 		@*return* — Memoized version of {fn}
 	**/
-	static function _memoize<F:(haxe.Constraints.Function)>(hash:haxe.extern.EitherType<String, haxe.extern.EitherType<Int, haxe.Constraints.Function>>, fn:F, ?weak:Bool):F;
+	static function _memoize<F:haxe.Constraints.Function>(hash:haxe.extern.EitherType<String, haxe.extern.EitherType<Int, haxe.Constraints.Function>>, fn:F, ?weak:Bool):F;
 
 }

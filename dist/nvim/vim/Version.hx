@@ -77,12 +77,12 @@ package nvim.vim;
 	}
 
 	@:native("last")
-	private static function __last<T:(nvim.type.vim.Version)>(versions:lua.Table<Int, T>):Null<T>;
+	private static function __last<T:nvim.type.vim.Version>(versions:lua.Table<Int, T>):Null<T>;
 
 	/**
 		TODO: generalize this, move to func.lua
 	**/
-	inline static function last<T:(nvim.type.vim.Version)>(versions:Array<T>):Null<T> {
+	inline static function last<T:nvim.type.vim.Version>(versions:Array<T>):Null<T> {
 		final versions:nvim.helper.Native.LuaArray<T> = versions;
 		return __last(versions);
 	}

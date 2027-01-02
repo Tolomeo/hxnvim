@@ -325,7 +325,7 @@ var match_limit : Null<Int>; }> = opts;
 		
 		@*return* `Table` — of copied keys and (nested) values.
 	**/
-	static function deepcopy<T:(lua.Table.AnyTable)>(orig:T, ?noref:Bool):T;
+	static function deepcopy<T:lua.Table.AnyTable>(orig:T, ?noref:Bool):T;
 
 	/**
 		 Creates a table whose missing keys are provided by {createfn} (like Python's "defaultdict").
@@ -672,7 +672,7 @@ var match_limit : Null<Int>; }> = opts;
 	}
 
 	@:native("list_extend")
-	private static function __list_extend<T:(lua.Table.AnyTable)>(dst:T, src:lua.Table.AnyTable, ?start:Int, ?finish:Int):T;
+	private static function __list_extend<T:lua.Table.AnyTable>(dst:T, src:lua.Table.AnyTable, ?start:Int, ?finish:Int):T;
 
 	/**
 		 Extends a list-like table with the values of another list-like table.
@@ -688,7 +688,7 @@ var match_limit : Null<Int>; }> = opts;
 		
 		@*param* `finish` — Final index on src. Defaults to `#src`
 	**/
-	inline static function list_extend<T:(lua.Table.AnyTable)>(dst:T, src:lua.Table.AnyTable, ?start:Int, ?finish:Int):T {
+	inline static function list_extend<T:lua.Table.AnyTable>(dst:T, src:lua.Table.AnyTable, ?start:Int, ?finish:Int):T {
 		final src:nvim.helper.Native.LuaObject<lua.Table.AnyTable> = src;
 		return __list_extend(dst, src, start, finish);
 	}
@@ -1126,7 +1126,7 @@ var match_limit : Null<Int>; }> = opts;
 	static var snippet : nvim.vim.Snippet;
 
 	@:native("spairs")
-	private static function __spairs<T:(lua.Table.AnyTable), K, V>(t:T):nvim.helper.Multireturn<(table:lua.Table<K, V>, ?index:K) -> nvim.helper.Multireturn<K, V, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, T, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
+	private static function __spairs<T:lua.Table.AnyTable, K, V>(t:T):nvim.helper.Multireturn<(table:lua.Table<K, V>, ?index:K) -> nvim.helper.Multireturn<K, V, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, T, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>;
 
 	/**
 		 Enumerates key-value pairs of a table, ordered by key.
@@ -1140,7 +1140,7 @@ var match_limit : Null<Int>; }> = opts;
 		
 		See: ~Based~ on https://github.com/premake/premake-core/blob/master/src/base/table.lua
 	**/
-	inline static function spairs<T:(lua.Table.AnyTable), K, V>(t:T):nvim.helper.Multireturn.Return2<(table:lua.Table<K, V>, ?index:K) -> nvim.helper.Multireturn<K, V, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, T> {
+	inline static function spairs<T:lua.Table.AnyTable, K, V>(t:T):nvim.helper.Multireturn.Return2<(table:lua.Table<K, V>, ?index:K) -> nvim.helper.Multireturn<K, V, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing, nvim.helper.Nothing>, T> {
 		return __spairs(t);
 	}
 
@@ -1482,7 +1482,7 @@ var match_limit : Null<Int>; }> = opts;
 		    | 'force'
 		```
 	**/
-	static function tbl_deep_extend<T1:(lua.Table.AnyTable), T2:(lua.Table.AnyTable)>(behavior:haxe.extern.EitherType<String, (key:Any, ?prev_value:Any, value:Any) -> Any>, ___:haxe.Rest<T2>):haxe.extern.EitherType<T1, T2>;
+	static function tbl_deep_extend<T1:lua.Table.AnyTable, T2:lua.Table.AnyTable>(behavior:haxe.extern.EitherType<String, (key:Any, ?prev_value:Any, value:Any) -> Any>, ___:haxe.Rest<T2>):haxe.extern.EitherType<T1, T2>;
 
 	/**
 		 Merges two or more tables.

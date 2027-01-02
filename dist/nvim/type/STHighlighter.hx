@@ -85,7 +85,7 @@ package nvim.type;
 	extern public var name : String;
 
 	@:native("new")
-	extern public function new_<T:(nvim.type.vim.lsp.Capability)>(bufnr:Int):T;
+	extern public function new_<T:nvim.type.vim.lsp.Capability>(bufnr:Int):T;
 
 	extern private function on_attach(client_id:Int):Dynamic;
 
